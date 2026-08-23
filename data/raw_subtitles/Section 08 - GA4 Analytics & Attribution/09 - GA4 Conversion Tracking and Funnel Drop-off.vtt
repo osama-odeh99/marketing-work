@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.000
+Google Analytics 4 (GA4) utilizes an event-based data model rather than the legacy session model.
+
+00:00:05.010 --> 00:00:10.000
+To establish accurate conversion attribution:
+First, implement standard UTM parameter taxonomy: utm_source, utm_medium, utm_campaign, utm_content, and utm_term.
+Second, configure custom key conversion events: 'generate_lead', 'begin_checkout', and 'purchase'.
+Third, build Funnel Exploration reports to pinpoint exact step-by-step drop-off percentages between landing page view and final checkout.

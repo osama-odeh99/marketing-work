@@ -1,0 +1,179 @@
+'use client';
+
+import React from 'react';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { 
+  LayoutDashboard, 
+  Compass, 
+  Sparkles, 
+  Layers, 
+  Calendar, 
+  Dna, 
+  BookOpen, 
+  PlusCircle,
+  Video
+} from 'lucide-react';
+import { useLanguage } from '@/context/LanguageContext';
+import { useClient } from '@/context/ClientContext';
+import { useTheme } from '@/context/ThemeContext';
+
+export function Sidebar() {
+  const pathname = usePathname();
+  const { t, language } = useLanguage();
+  const { activeClient } = useClient();
+  const { theme } = useTheme();
+
+  const navItems = [
+    {
+      label: t('nav_dashboard'),
+      href: '/',
+      icon: LayoutDashboard,
+      badge: null
+    },
+    {
+      label: t('nav_strategy'),
+      href: '/strategy',
+      icon: Compass,
+      badge: 'AI'
+    },
+    {
+      label: t('nav_reels'),
+      href: '/reels',
+      icon: Video,
+      badge: '7s Viral'
+    },
+    {
+      label: t('nav_consultant'),
+      href: '/consultant',
+      icon: Sparkles,
+      badge: '5 Personas'
+    },
+    {
+      label: t('nav_carousel'),
+      href: '/carousel',
+      icon: Layers,
+      badge: null
+    },
+    {
+      label: t('nav_calendar'),
+      href: '/calendar',
+      icon: Calendar,
+      badge: '21d'
+    },
+    {
+      label: t('nav_brand_dna'),
+      href: '/brand-dna',
+      icon: Dna,
+      badge: null
+    },
+    {
+      label: t('nav_knowledge'),
+      href: '/knowledge',
+      icon: BookOpen,
+      badge: '1,796'
+    }
+  ];
+
+  return (
+    <aside className="w-64 border-e flex-shrink-0 flex flex-col justify-between transition-colors duration-200 select-none bg-white dark:bg-[#090a0f] border-slate-200 dark:border-white/5">
+      {/* Top Branding & Navigation */}
+      <div className="p-4 space-y-6">
+        {/* App Logo */}
+        <Link href="/" className="flex items-center gap-3 px-2 py-1 group">
+          <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-purple-600 via-indigo-600 to-cyan-400 p-[1.5px] shadow-glow-primary">
+            <div className="w-full h-full rounded-[10px] bg-white dark:bg-[#090a0f] flex items-center justify-center">
+              <Sparkles className="w-4 h-4 text-purple-600 dark:text-purple-400" />
+            </div>
+          </div>
+          <div>
+            <div className="font-black text-sm text-slate-950 dark:text-white tracking-tight leading-none group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">
+              {t('app_name')}
+            </div>
+            <span className="text-[10px] font-mono font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">
+              {t('app_subtitle')}
+            </span>
+          </div>
+        </Link>
+
+        {/* Active Client Workspace Pill */}
+        {activeClient && (
+          <div className="p-3 rounded-2xl border transition-all bg-purple-50 dark:bg-white/[0.03] border-purple-200 dark:border-white/10 shadow-sm">
+            <div className="flex items-center justify-between mb-1">
+              <span className="text-[10px] font-mono uppercase text-purple-900 dark:text-purple-300 font-extrabold">
+                {t('active_workspace')}
+              </span>
+              <span 
+                className="w-2.5 h-2.5 rounded-full animate-pulse shadow-sm"
+                style={{ backgroundColor: activeClient.primary_color || '#a855f7' }}
+              />
+            </div>
+            <div className="text-xs font-black text-slate-950 dark:text-white truncate">
+              {activeClient.name}
+            </div>
+          </div>
+        )}
+
+        {/* Navigation Items */}
+        <nav className="space-y-1">
+          {navItems.map((item) => {
+            const isActive = pathname === item.href;
+            const Icon = item.icon;
+
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                className={`flex items-center justify-between px-3.5 py-2.5 rounded-xl text-xs font-bold transition-all ${
+                  isActive
+                    ? 'bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-glow-primary'
+                    : 'text-slate-700 dark:text-slate-300 hover:text-slate-950 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/5'
+                }`}
+              >
+                <div className="flex items-center gap-3">
+                  <Icon className={`w-4 h-4 ${isActive ? 'text-white' : 'text-slate-600 dark:text-slate-400'}`} />
+                  <span>{item.label}</span>
+                </div>
+
+                {item.badge && (
+                  <span className={`text-[10px] font-mono px-1.5 py-0.5 rounded-md font-bold ${
+                    isActive 
+                      ? 'bg-black/30 text-white' 
+                      : 'bg-slate-200 dark:bg-white/10 text-slate-800 dark:text-slate-300'
+                  }`}>
+                    {item.badge}
+                  </span>
+                )}
+              </Link>
+            );
+          })}
+        </nav>
+      </div>
+
+      {/* Bottom Infrastructure Status */}
+      <div className="p-4 border-t border-slate-200 dark:border-white/5 space-y-3">
+        <Link
+          href="/new-client"
+          className="w-full flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl text-xs font-extrabold text-purple-900 dark:text-purple-300 bg-purple-100 hover:bg-purple-200 dark:bg-purple-600/20 dark:hover:bg-purple-600/30 transition-all border border-purple-300 dark:border-purple-500/30 shadow-sm"
+        >
+          <PlusCircle className="w-4 h-4" />
+          <span>{t('add_new_workspace')}</span>
+        </Link>
+
+        <div className="p-3 rounded-xl bg-slate-100 dark:bg-black/40 border border-slate-200 dark:border-white/5 space-y-1.5 text-[10px] font-mono">
+          <div className="flex items-center justify-between text-slate-700 dark:text-slate-300 font-bold">
+            <span className="flex items-center gap-1.5">
+              <span className="w-2 h-2 rounded-full bg-emerald-500" />
+              {language === 'ar' ? 'الخدمات السحابية' : 'Cloud Stack'}
+            </span>
+            <span className="text-emerald-600 dark:text-emerald-400 font-extrabold">{language === 'ar' ? 'متصل' : 'LIVE'}</span>
+          </div>
+          <div className="flex justify-between text-slate-600 dark:text-slate-400 text-[9px] pt-1 border-t border-slate-200 dark:border-white/5 font-semibold">
+            <span>Qdrant: 1,796</span>
+            <span>Gemini: 3072d</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+  );
+}

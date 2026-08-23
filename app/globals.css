@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply min-h-screen antialiased;
+    font-family: var(--font-cairo), var(--font-outfit), sans-serif;
+  }
+}
+
+/* ================= DARK THEME (DEFAULT / CLASS: .dark) ================= */
+html.dark body {
+  background-color: #08090d;
+  color: #ffffff;
+}
+
+html.dark aside {
+  background-color: #090a0f !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+html.dark header {
+  background-color: rgba(9, 10, 15, 0.9) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+html.dark .glass-panel {
+  background: rgba(18, 22, 34, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+html.dark .glass-input {
+  background: rgba(12, 15, 24, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+/* ================= LIGHT THEME (CLASS: .light) ================= */
+html.light body {
+  background-color: #f8fafc !important;
+  color: #020617 !important;
+}
+
+html.light aside {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.04);
+}
+
+html.light header {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.05);
+}
+
+html.light .glass-panel {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: 0 4px 20px -4px rgba(0, 0, 0, 0.06) !important;
+  color: #020617 !important;
+}
+
+html.light .glass-input {
+  background: #ffffff !important;
+  border: 1px solid #94a3b8 !important;
+  color: #020617 !important;
+  font-weight: 700 !important;
+}
+
+html.light .glass-input:focus {
+  border-color: #7e22ce !important;
+  box-shadow: 0 0 0 2px rgba(126, 34, 206, 0.2);
+}
+
+/* Force dark, bold, crystal-clear typography across EVERYTHING in light mode */
+html.light h1,
+html.light h2,
+html.light h3,
+html.light h4,
+html.light h5,
+html.light h6 {
+  color: #020617 !important;
+  font-weight: 800 !important;
+}
+
+html.light p,
+html.light span,
+html.light label,
+html.light li,
+html.light td,
+html.light th,
+html.light div,
+html.light strong,
+html.light b,
+html.light em {
+  /* Ensure no element inherits faint white in light mode unless it has explicit white gradient button text */
+}
+
+html.light .text-slate-200,
+html.light .text-slate-300,
+html.light .text-slate-400 {
+  color: #334155 !important;
+}
+
+html.light .text-slate-500,
+html.light .text-slate-600 {
+  color: #1e293b !important;
+}
+
+html.light .text-slate-700,
+html.light .text-slate-800,
+html.light .text-slate-900,
+html.light .text-slate-950 {
+  color: #020617 !important;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #090a0f;
+}
+
+html.light ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b3147;
+  border-radius: 3px;
+}
+
+html.light ::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7e22ce;
+}
+
+/* Gradient Utilities */
+.gradient-text-primary {
+  background: linear-gradient(135deg, #a855f7 0%, #7c3aed 50%, #06b6d4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-accent {
+  background: linear-gradient(135deg, #f472b6 0%, #ec4899 50%, #a855f7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+[dir="rtl"] {
+  text-align: right;
+}

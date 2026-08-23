@@ -1,0 +1,54 @@
+import './globals.css';
+import React from 'react';
+import type { Metadata } from 'next';
+import { Cairo, Outfit } from 'next/font/google';
+import { ClientProvider } from '@/context/ClientContext';
+import { LanguageProvider } from '@/context/LanguageContext';
+import { ThemeProvider } from '@/context/ThemeContext';
+import { Sidebar } from '@/components/Sidebar';
+import { Header } from '@/components/Header';
+
+const cairo = Cairo({
+  subsets: ['arabic', 'latin'],
+  variable: '--font-cairo',
+  display: 'swap',
+});
+
+const outfit = Outfit({
+  subsets: ['latin'],
+  variable: '--font-outfit',
+  display: 'swap',
+});
+
+export const metadata: Metadata = {
+  title: 'AI Marketing OS | Direct-Response Growth Platform',
+  description: 'Enterprise AI Marketing Operating System powered by 1,796 course vectors, Qdrant, PocketBase, and Google Gemini.',
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="ar" dir="rtl" className={`dark ${cairo.variable} ${outfit.variable}`}>
+      <body className="antialiased selection:bg-purple-500/30 selection:text-purple-200 min-h-screen">
+        <ThemeProvider>
+          <LanguageProvider>
+            <ClientProvider>
+              <div className="flex min-h-screen">
+                <Sidebar />
+                <div className="flex-1 flex flex-col min-w-0">
+                  <Header />
+                  <main className="flex-1 p-6 md:p-8 overflow-y-auto">
+                    {children}
+                  </main>
+                </div>
+              </div>
+            </ClientProvider>
+          </LanguageProvider>
+        </ThemeProvider>
+      </body>
+    </html>
+  );
+}

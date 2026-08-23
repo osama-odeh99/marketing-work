@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.000
+Hello and welcome. In this video, we'll configure PHP settings and domain DNS.
+
+00:00:04.010 --> 00:00:08.500
+To point your GoDaddy domain to your web host, update the nameservers to ns1.hostgator.com.
+
+00:00:08.510 --> 00:00:13.000
+Wait 24 hours for DNS propagation to complete. Then open php.ini to increase memory limit.

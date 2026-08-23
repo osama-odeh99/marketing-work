@@ -1,0 +1,23 @@
+1
+00:00:01,000 --> 00:00:03,500
+In this tutorial, we will look at how to install WordPress.
+
+2
+00:00:03,510 --> 00:00:07,000
+First, log in to your cPanel hosting dashboard using your username and password.
+
+3
+00:00:07,010 --> 00:00:11,500
+Scroll down to the MySQL Database Wizard and create a new database called wp_database.
+
+4
+00:00:11,510 --> 00:00:15,800
+Next, create a database user and assign full privileges. Now open phpMyAdmin.
+
+5
+00:00:15,810 --> 00:00:20,000
+Download the latest WordPress zip file from wordpress.org and upload it via FileZilla FTP.
+
+6
+00:00:20,010 --> 00:00:24,000
+Edit the wp-config.php file with your database name, user, and password settings.

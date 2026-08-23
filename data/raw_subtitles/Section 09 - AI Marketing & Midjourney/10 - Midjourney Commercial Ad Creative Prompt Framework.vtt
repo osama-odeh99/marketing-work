@@ -1,0 +1,15 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.000
+Creating photorealistic commercial ad creatives in Midjourney requires a structured 5-part prompt formula:
+
+00:00:05.010 --> 00:00:10.000
+The Midjourney Marketing Prompt Formula:
+[Subject & Core Product] + [Action & Environment Context] + [Lighting & Color Palette] + [Camera Gear & Shot Angle] + [Midjourney Parameters]
+
+00:00:10.010 --> 00:00:15.000
+Example High-Converting Creative Prompt:
+'A sleek matte black energy drink bottle sitting on an icy wet stone surface in an urban gym, dramatic neon rim lighting, splash of water droplets, shot on Hasselblad H6D-100c, 85mm lens, f/2.8, hyper-realistic, commercial advertising photography --ar 16:9 --v 6.0 --style raw'
+
+00:00:15.010 --> 00:00:20.000
+Use parameter '--ar 9:16' for Instagram Stories and Reels ads, and '--ar 1:1' for Facebook feed carousels.

@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.000
+Search Engine Optimization is dominated by three algorithm pillars: Technical Crawlability, On-Page Relevance, and Authority.
+
+00:00:05.010 --> 00:00:10.000
+The Technical SEO Checklist:
+1. Ensure XML sitemaps are submitted directly in Google Search Console and returning 200 HTTP status.
+2. Optimize Core Web Vitals: Largest Contentful Paint (LCP) under 2.5s and Interaction to Next Paint (INP) under 200ms.
+3. Establish a semantic heading structure: Exactly one H1 tag per page, followed by H2 and H3 keyword clusters.
+
+00:00:10.010 --> 00:00:15.000
+For On-Page SEO, match search intent by answering user queries within the first 100 words and optimizing title tags with high-CTR power words.
