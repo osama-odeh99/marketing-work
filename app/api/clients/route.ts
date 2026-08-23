@@ -19,8 +19,8 @@ const DEFAULT_CLIENTS = [
 export async function GET() {
   try {
     const pb = await getAuthenticatedPocketBase();
-    const records = await pb.collection('clients').getFullList({ sort: '-created' });
-    if (records.length > 0) {
+    const records = await pb.collection('clients').getFullList();
+    if (records && records.length > 0) {
       return NextResponse.json(records);
     }
     return NextResponse.json(DEFAULT_CLIENTS);
