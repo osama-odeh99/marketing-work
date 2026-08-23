@@ -7,6 +7,7 @@ import { LanguageProvider } from '@/context/LanguageContext';
 import { ThemeProvider } from '@/context/ThemeContext';
 import { Sidebar } from '@/components/Sidebar';
 import { Header } from '@/components/Header';
+import { MobileBottomNav } from '@/components/MobileNav';
 
 const cairo = Cairo({
   subsets: ['arabic', 'latin'],
@@ -32,19 +33,21 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ar" dir="rtl" className={`dark ${cairo.variable} ${outfit.variable}`}>
-      <body className="antialiased selection:bg-purple-500/30 selection:text-purple-200 min-h-screen">
+      <body className="antialiased selection:bg-purple-500/30 selection:text-purple-200 min-h-screen overflow-x-hidden">
         <ThemeProvider>
           <LanguageProvider>
             <ClientProvider>
               <div className="flex min-h-screen">
                 <Sidebar />
-                <div className="flex-1 flex flex-col min-w-0">
+                <div className="flex-1 flex flex-col min-w-0 w-full">
                   <Header />
-                  <main className="flex-1 p-6 md:p-8 overflow-y-auto">
+                  <main className="flex-1 p-3.5 sm:p-6 md:p-8 pb-24 md:pb-8 overflow-y-auto overflow-x-hidden">
                     {children}
                   </main>
                 </div>
               </div>
+              {/* Mobile Bottom Navigation Bar */}
+              <MobileBottomNav />
             </ClientProvider>
           </LanguageProvider>
         </ThemeProvider>

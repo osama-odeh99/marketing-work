@@ -76,7 +76,7 @@ export function Sidebar() {
   ];
 
   return (
-    <aside className="w-64 border-e flex-shrink-0 flex flex-col justify-between transition-colors duration-200 select-none bg-white dark:bg-[#090a0f] border-slate-200 dark:border-white/5">
+    <aside className="hidden md:flex w-64 border-e flex-shrink-0 flex-col justify-between transition-colors duration-200 select-none bg-white dark:bg-[#090a0f] border-slate-200 dark:border-white/5">
       {/* Top Branding & Navigation */}
       <div className="p-4 space-y-6">
         {/* App Logo */}
