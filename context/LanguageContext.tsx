@@ -193,6 +193,20 @@ const DICTIONARY: Record<Language, Record<string, string>> = {
     'generate_campaign_plan': 'توليد خطة الحملة بالذكاء الاصطناعي',
     'generating_campaign': 'جاري بناء مسار الحملة الموسمي...',
 
+    // Tasks & Kanban
+    'smart_action_items': 'المهام التنفيذية والخطوات الذكية',
+    'synced_with_pocketbase': 'متزامنة فورياً مع قاعدة بيانات PocketBase السحابية',
+    'add_task_placeholder': 'أضف مهمة تسويقية جديدة للمشروع...',
+    'add_task_btn': 'إضافة مهمة',
+    'high_priority': 'عالية 🔴',
+    'med_priority': 'متوسطة 🟡',
+    'low_priority': 'منخفضة 🟢',
+    'action_items_in_progress': 'المهام قيد التنفيذ',
+    'no_pending_tasks': 'لا توجد مهام قيد التنفيذ حالياً، أضف مهمة جديدة للبدء.',
+    'completed': 'المهام المنجزة',
+    'no_completed_tasks': 'لم يتم إنجاز أي مهام بعد.',
+    'ai_generated': 'توليد ذكي',
+
     // Common
     'cancel': 'إلغاء',
     'save': 'حفظ',
@@ -378,6 +392,20 @@ const DICTIONARY: Record<Language, Record<string, string>> = {
     'phase_3': 'Phase 3: Last Call & FOMO Acceleration',
     'generate_campaign_plan': 'Generate Campaign Roadmap',
     'generating_campaign': 'Generating 3-phase seasonal roadmap...',
+
+    // Tasks & Kanban
+    'smart_action_items': 'Smart Execution Roadmap & Tasks',
+    'synced_with_pocketbase': 'Synchronized in real-time with PocketBase Cloud',
+    'add_task_placeholder': 'Add a new marketing task...',
+    'add_task_btn': 'Add Task',
+    'high_priority': 'High 🔴',
+    'med_priority': 'Medium 🟡',
+    'low_priority': 'Low 🟢',
+    'action_items_in_progress': 'In Progress Tasks',
+    'no_pending_tasks': 'No pending tasks currently. Add a new task to get started.',
+    'completed': 'Completed Tasks',
+    'no_completed_tasks': 'No completed tasks yet.',
+    'ai_generated': 'AI Generated',
 
     // Common
     'cancel': 'Cancel',

@@ -7,7 +7,8 @@ import {
   Sparkles, 
   CheckCircle2, 
   Circle, 
-  Trash2
+  Trash2,
+  ListTodo
 } from 'lucide-react';
 import { useClient } from '@/context/ClientContext';
 import { useLanguage } from '@/context/LanguageContext';
@@ -110,69 +111,73 @@ export function TaskKanban() {
   return (
     <div className="space-y-5">
       {/* Add Task Bar */}
-      <form onSubmit={handleCreateTask} className="p-3 rounded-2xl glass-panel flex items-center gap-3">
+      <form onSubmit={handleCreateTask} className="p-3 rounded-2xl glass-panel border border-slate-300 dark:border-white/10 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 bg-white dark:bg-[#12162a]">
         <input
           type="text"
           value={newTaskTitle}
           onChange={(e) => setNewTaskTitle(e.target.value)}
           placeholder={t('add_task_placeholder')}
-          className="flex-1 bg-transparent px-3 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none"
+          className="flex-1 bg-transparent px-3 py-2 text-xs text-slate-950 dark:text-white placeholder-slate-400 focus:outline-none font-bold"
         />
-        <select
-          value={newTaskPriority}
-          onChange={(e) => setNewTaskPriority(e.target.value as any)}
-          className="px-2.5 py-1.5 rounded-lg glass-input text-xs"
-        >
-          <option value="High">{t('high_priority')}</option>
-          <option value="Medium">{t('med_priority')}</option>
-          <option value="Low">{t('low_priority')}</option>
-        </select>
-        <button
-          type="submit"
-          disabled={!newTaskTitle.trim()}
-          className="px-4 py-1.5 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-semibold text-xs flex items-center gap-1.5 shadow-glow-primary transition-all disabled:opacity-40"
-        >
-          <Plus className="w-3.5 h-3.5" />
-          <span>{t('add_task_btn')}</span>
-        </button>
+        <div className="flex items-center gap-2">
+          <select
+            value={newTaskPriority}
+            onChange={(e) => setNewTaskPriority(e.target.value as any)}
+            className="px-3 py-2 rounded-xl bg-slate-100 dark:bg-[#1c223c] text-slate-950 dark:text-white border border-slate-300 dark:border-white/10 text-xs font-bold"
+          >
+            <option value="High">{t('high_priority')}</option>
+            <option value="Medium">{t('med_priority')}</option>
+            <option value="Low">{t('low_priority')}</option>
+          </select>
+          <button
+            type="submit"
+            disabled={!newTaskTitle.trim()}
+            className="flex-1 sm:flex-none px-5 py-2 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-black text-xs flex items-center justify-center gap-1.5 shadow-md transition-all disabled:opacity-40"
+          >
+            <Plus className="w-4 h-4" />
+            <span>{t('add_task_btn')}</span>
+          </button>
+        </div>
       </form>
 
       {/* 2-Column Task Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
         {/* Pending Column */}
-        <div className="p-5 rounded-3xl glass-panel space-y-3">
-          <div className="flex items-center justify-between pb-2 border-b border-white/5">
-            <div className="flex items-center gap-2 text-xs font-bold text-white">
-              <Circle className="w-3.5 h-3.5 text-amber-400 fill-amber-400/30" />
+        <div className="p-5 rounded-3xl glass-panel space-y-3 bg-white dark:bg-[#101426] border border-slate-300 dark:border-white/10 shadow-sm">
+          <div className="flex items-center justify-between pb-2.5 border-b border-slate-200 dark:border-white/10">
+            <div className="flex items-center gap-2 text-xs font-black text-slate-950 dark:text-white">
+              <Circle className="w-3.5 h-3.5 text-amber-500 fill-amber-500/30" />
               <span>{t('action_items_in_progress')} ({pendingTasks.length})</span>
             </div>
           </div>
 
           <div className="space-y-2 max-h-[380px] overflow-y-auto pr-1">
             {pendingTasks.length === 0 ? (
-              <p className="text-[11px] text-slate-500 py-6 text-center">{t('no_pending_tasks')}</p>
+              <p className="text-xs text-slate-500 py-8 text-center font-bold">{t('no_pending_tasks')}</p>
             ) : (
               pendingTasks.map((tItem) => (
                 <div
                   key={tItem.id}
-                  className="p-3 rounded-2xl bg-white/[0.02] border border-white/5 hover:border-white/10 flex items-start justify-between gap-3 group transition-all"
+                  className="p-3.5 rounded-2xl bg-slate-50 dark:bg-[#151a30] border border-slate-200 dark:border-white/10 hover:border-purple-400 flex items-start justify-between gap-3 group transition-all"
                 >
                   <button
                     onClick={() => toggleTask(tItem)}
-                    className="mt-0.5 text-slate-400 hover:text-emerald-400 transition-colors"
+                    className="mt-0.5 text-slate-400 hover:text-emerald-500 transition-colors flex-shrink-0"
                   >
                     <Circle className="w-4 h-4" />
                   </button>
                   <div className="flex-1 overflow-hidden">
-                    <p className="text-xs text-slate-200 leading-snug">{tItem.title}</p>
+                    <p className="text-xs text-slate-950 dark:text-slate-100 font-bold leading-snug">{tItem.title}</p>
                     <div className="flex items-center gap-2 mt-1.5">
-                      <span className={`text-[9px] font-mono px-1.5 py-0.5 rounded font-bold ${
-                        tItem.priority === 'High' ? 'bg-red-900/40 text-red-300' : 'bg-white/5 text-slate-400'
+                      <span className={`text-[10px] font-mono px-2 py-0.5 rounded font-black ${
+                        tItem.priority === 'High' 
+                          ? 'bg-red-100 dark:bg-red-950/60 text-red-700 dark:text-red-300' 
+                          : 'bg-slate-200 dark:bg-white/10 text-slate-700 dark:text-slate-300'
                       }`}>
                         {tItem.priority}
                       </span>
                       {tItem.ai_generated && (
-                        <span className="text-[9px] font-mono bg-purple-950/40 text-purple-300 px-1.5 py-0.5 rounded flex items-center gap-1">
+                        <span className="text-[10px] font-mono bg-purple-100 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 px-2 py-0.5 rounded flex items-center gap-1 font-bold">
                           <Sparkles className="w-2.5 h-2.5" /> {t('ai_generated')}
                         </span>
                       )}
@@ -180,7 +185,7 @@ export function TaskKanban() {
                   </div>
                   <button
                     onClick={() => deleteTask(tItem.id)}
-                    className="text-slate-600 hover:text-red-400 opacity-0 group-hover:opacity-100 transition-all p-1"
+                    className="text-slate-400 hover:text-rose-600 opacity-0 group-hover:opacity-100 transition-all p-1 flex-shrink-0"
                   >
                     <Trash2 className="w-3.5 h-3.5" />
                   </button>
@@ -191,35 +196,35 @@ export function TaskKanban() {
         </div>
 
         {/* Completed Column */}
-        <div className="p-5 rounded-3xl glass-panel space-y-3 bg-[#0e1017]">
-          <div className="flex items-center justify-between pb-2 border-b border-white/5">
-            <div className="flex items-center gap-2 text-xs font-bold text-slate-300">
-              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
+        <div className="p-5 rounded-3xl glass-panel space-y-3 bg-slate-50 dark:bg-[#0c0f1e] border border-slate-300 dark:border-white/10 shadow-sm">
+          <div className="flex items-center justify-between pb-2.5 border-b border-slate-200 dark:border-white/10">
+            <div className="flex items-center gap-2 text-xs font-black text-slate-800 dark:text-slate-300">
+              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" />
               <span>{t('completed')} ({completedTasks.length})</span>
             </div>
           </div>
 
           <div className="space-y-2 max-h-[380px] overflow-y-auto pr-1">
             {completedTasks.length === 0 ? (
-              <p className="text-[11px] text-slate-500 py-6 text-center">{t('no_completed_tasks')}</p>
+              <p className="text-xs text-slate-500 py-8 text-center font-bold">{t('no_completed_tasks')}</p>
             ) : (
               completedTasks.map((tItem) => (
                 <div
                   key={tItem.id}
-                  className="p-3 rounded-2xl bg-white/[0.01] border border-white/5 flex items-start justify-between gap-3 group opacity-60 hover:opacity-100 transition-all"
+                  className="p-3.5 rounded-2xl bg-white dark:bg-[#12162a] border border-slate-200 dark:border-white/5 flex items-start justify-between gap-3 group opacity-70 hover:opacity-100 transition-all"
                 >
                   <button
                     onClick={() => toggleTask(tItem)}
-                    className="mt-0.5 text-emerald-400 hover:text-slate-400 transition-colors"
+                    className="mt-0.5 text-emerald-500 hover:text-slate-400 transition-colors flex-shrink-0"
                   >
                     <CheckCircle2 className="w-4 h-4" />
                   </button>
                   <div className="flex-1 overflow-hidden">
-                    <p className="text-xs text-slate-400 line-through leading-snug">{tItem.title}</p>
+                    <p className="text-xs text-slate-600 dark:text-slate-400 line-through leading-snug font-bold">{tItem.title}</p>
                   </div>
                   <button
                     onClick={() => deleteTask(tItem.id)}
-                    className="text-slate-600 hover:text-red-400 opacity-0 group-hover:opacity-100 transition-all p-1"
+                    className="text-slate-400 hover:text-rose-600 opacity-0 group-hover:opacity-100 transition-all p-1 flex-shrink-0"
                   >
                     <Trash2 className="w-3.5 h-3.5" />
                   </button>

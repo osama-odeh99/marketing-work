@@ -48,9 +48,9 @@ export function Header() {
 
   return (
     <>
-      <header className="h-16 border-b transition-colors duration-200 sticky top-0 z-30 px-3 sm:px-6 flex items-center justify-between bg-white/95 dark:bg-[#090a0f]/90 border-slate-200 dark:border-white/5 backdrop-blur-md">
+      <header className="h-16 border-b transition-colors duration-200 sticky top-0 z-[100] px-3 sm:px-6 flex items-center justify-between bg-white/95 dark:bg-[#090a0f]/90 border-slate-200 dark:border-white/5 backdrop-blur-md">
         {/* Left Side: Mobile Menu Button + Client Workspace Selector */}
-        <div className="flex items-center gap-2 sm:gap-4 overflow-hidden">
+        <div className="flex items-center gap-2 sm:gap-4 relative z-[110]">
           {/* Hamburger button for Mobile */}
           <button
             onClick={() => setMobileDrawerOpen(true)}
@@ -77,9 +77,14 @@ export function Header() {
 
             {/* Dropdown Menu */}
             {dropdownOpen && (
-              <div className={`absolute top-full mt-2 w-72 sm:w-80 rounded-2xl shadow-2xl p-2 z-50 animate-fade-in border transition-all ${
-                dir === 'rtl' ? 'right-0' : 'left-0'
-              } bg-white dark:bg-[#12141c] border-slate-300 dark:border-white/15 text-slate-950 dark:text-slate-100`}>
+              <>
+                <div 
+                  className="fixed inset-0 z-[115]" 
+                  onClick={() => setDropdownOpen(false)} 
+                />
+                <div className={`absolute top-full mt-2 w-72 sm:w-80 rounded-2xl shadow-2xl p-2 z-[120] animate-fade-in border transition-all ${
+                  dir === 'rtl' ? 'right-0' : 'left-0'
+                } bg-white dark:bg-[#12141c] border-slate-300 dark:border-white/15 text-slate-950 dark:text-slate-100`}>
                 <div className="px-3 py-1.5 text-[10px] font-mono font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider flex items-center justify-between">
                   <span>{t('workspaces')} ({clients.length})</span>
                 </div>
@@ -136,8 +141,9 @@ export function Header() {
                   </Link>
                 </div>
               </div>
-            )}
-          </div>
+            </>
+          )}
+        </div>
 
           {/* Industry Badge */}
           {activeClient && (
