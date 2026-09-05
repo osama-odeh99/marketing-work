@@ -1,0 +1,981 @@
+################################################################################
+# S18: The Complete SEO Training
+# Course: Digital Marketing Strategy
+# Total Lectures: 32
+################################################################################
+
+================================================================================
+FILE: S18_L231_SEO trainning documents.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 231: SEO trainning documents
+======================================================
+
+Welcome to this SEO training. Before we begin, let's take a look at the documents that I have prepared for you on this subject. And the documents are on my website. My website is pouyaeti.com I will put the link on the next article or down in the description, when you come here. You can click. The page, the documents that I've prepared for you are on this URL: pouyaeti.com/seo-training/ So here it is to complete SEO training and as you can see, we have 5 chapters to learn.
+
+So the first one is SEO basics where we are going to learn 13 fundamental rules about SEO, which is very helpful. Then we have pro-on-page SEO or advance on Page SEO, which is the next step to get you better on SEO and hopefully, rank on the first page of Google on any keyboard that you wish. Then we have link building, WordPress SEO plugin, or other structures for other tools besides WordPress we will take about Wix a little bit. We will talk about HTML, Squarespace and so on.
+
+And finally, we will have a section on page speed, which is very important. On the right side, I have put down the chapters as well, so you can have access to them all the time where ever you are. And under it you can see we have SEO terms. So I have selected some of the most common terms on SEO. It's like a dictionary, right?
+
+So whenever you don't know something, you can take a look at the right side and just click on it and learn more about it. For example, if you have some question about the anchor takes. Just come here and click on it. And on the next page, we have examples, we have an explanation that what it is, where you can use it, how you should use it.
+
+So let's get back to our SEO training documents. Under the chapters here we have some featured SEO tools. I put them here to make you more excited about the whole process that we have together. The first featured SEO tool is Surfer SEO. First of all these tools, I use them myself on my own website or other projects that they have.
+
+They are very good. OK! And I made a lot of improvements in ranking in the keywords that I want and using these tools. OK, so the first tool is Surfer SEO. And here it is Surfer SEO is not free. It is paid, but I think you can use it 30 days free and that way you can check it out and use some of the tools before your trial version finish.
+
+So here there are different tools that we can use. But right now, let's take a look at the audit one. And as you can see here, I can put one of my pages with the keyword that I want to rank in. And this tool, what it does, it will compare my website, my web page with the top 10 pages on the search engine, for example.
+
+It can tell me that, all right Pouya, you have used the term search engines 4 times, But the top 10 pages use approximately something between 5 to 10 times, so you need to use it more or less, as you can see here. There are a lot of other sections, word count, for example, Pouya, you wrote down 2000 words, but on these top pages, they wrote something between 5000, 16000. So if you want to rank on the first page, you got to make these changes. There are different as I said, topics here, the exact keywords, partial keywords, page structure, title, and meta description length and so on.
+
+OK. So this is one of the tools of this website. Surfer SEO But don't worry about these things as we go forward when we get to these topics. I will explain all of them, alright? Let's get back to our documents. So here, the next tool, the next featured tool is key search. It's a really good tool for doing keyword research, which we will have it and the next upcoming lectures.
+
+And you can make a really good keyword research, select good keywords that you have a chance to rank in. There are other tools here, as you can see at the top. Competitive analysis, YouTube research, Even if you want to do YouTube marketing or rank tracking, I use this a lot, you can select the pages that you want to rank with the keywords that you want to rank in, and it will just keep tracking and see if you are getting higher or lower in the search engine. This way, when you make some changes, you would know that your page got better or worse.
+
+OK. So and finally, the last tool is the ranked math, which is the WordPress plugin. Again, we will talk about it in a moment, and in my experience, this is the best tool by now for WordPress. It has a lot of good features inside it. And under it, I have written down more information about SEO in case if you need them.
+
+So on the next part, we will take a look at the basics the 13 fundamental rules about SEO.
+
+================================================================================
+FILE: S18_L232_The documents page.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 232: The documents page
+======================================================
+
+No Transcript Available
+
+================================================================================
+FILE: S18_L233_SEO Basics & Starter Kit.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 233: SEO Basics & Starter Kit
+======================================================
+
+All right ... So let's get to the SEO basics. Come here. Open this page, click on SEO basics, and on the next part, on the next page. I have written down 13 easy rules about SEO. They're very simple. You can just learn them quickly. But anyway, here are the 13 rules. But before we begin with the rules, we need to make some preparation, especially if you are going to use WordPress.
+
+We need a plugin to be able to work on the SEO. Now, for those of you who are not using WordPress, for example, you may use Wix. I have a lot of different students that use different platforms. They use Wix, Squarespace or even HTML file. So what you can do to know where you can make some changes for SEO.
+
+All you have to do is just go on Google how to edit SEO sitting on Wix, for example, it will tell you the steps or, for example, how to edit SEO settings for Squarespace Web page. It will tell you the settings and what we are looking for here is the places that we can add keywords, let's come down. Page title, URL, which is the permalink and meta description, OK, we need a place to add these information. Our main focus here is to learn more about WordPress and how we can do it on WordPress.
+
+But the structure that I'm going to tell you and these 13 rules, you can apply them on all other platforms ok? whatever you are using out there. So. The first thing that you should do if you are using WordPress is to install the rank math plugin, and all you have to do is to go to the WordPress dashboard. As I put down the images here, go to plugins, search for rank math and you will see something like this by rank math with and click on install and then make sure to activate the plugin.
+
+OK, when you activate the plugin, as you can see on the left side, let me see if I can make it bigger. OK. As you can see, on the left side, the rank will be added and there are a lot of different settings here, but we don't need them right now. What will happen after you install rank meth, on the page sitting, OK, this is the SEO of basics for beginners, the page that we are on right now, here.
+
+Well, it's just a little bit big. So it is the settings of this page. So the edit part and when you come down after you install the rank math plugin, this section will be added rank math SEO, which under it we have general tab, advanced, schema, and social. So as you can see, there are a lot of different keyboards that I'm trying to rank in, but all of them are green and I got the score 96 out of 100.
+
+But I will tell you what you can do, what you must do to get the same result. We have a preview of what our web page may look on Google or other search engines. And under it, we have some suggestions which some of these suggestions include in these 13 rules, which we'll get to them in a moment. OK, so right now, pause the video and go to your WordPress dashboard.
+
+Let me just switch to screens, OK? Pause the video. Go to your WordPress dashboard. Go to plugins. Go to "add new", in the search bar. Write down. Rank math. Install it, activate it and create a page. Or if you have a page, go to the edit part of that page and let's prepare everything for the next part. Where we are going to talk about keyword.
+
+What is it? What is the focus keyboard and how we should do a keyword research So I try to make it short and to the point. So you have the best learning experience. So let's go for the next part.
+
+================================================================================
+FILE: S18_L234_Keyword research.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 234: Keyword research
+======================================================
+
+So the first rule that we need to learn is connected to the focus keyword. OK. And how we can do a successful keyword research. So let's learn more about it. Here we are on our documents. And after you install the plugin on your WordPress, or if you are using other platforms like Wix, Squarespace, or HTML file, when you learn how you can add the keyword to your file or how to add the title.
+
+Stay there and let's learn more about this structure. So Here it is, the focus keyword, first of all, if you don't know what is keyword again, I have written it down for you here. keyword, and here is the description. It is called to a word or a group of words that a user writes in a search engine to look for a topic so Now that we know what his keyword. We need to make a research to find the best possible choice for our web page.
+
+Now it is not so easy to just start a website and I want to rank in this keyword, for example, SEO course, or SEO training. And I want to get to the first page. Pouya is going to tell me 13 rules and I'm going to use these 13 rules And finally, after these rules, I will get to the first page. That's not how it works.
+
+There are a lot of different factors that matters. But one of them is the traffic. If your website is new, it means that you have low traffic. When you have low traffic, it is harder to rank higher for keywords that are competitive. So, for example. If I come here on Google, let me just search for something.
+
+SEO, for example, basics, OK? If I come here. And search for SEO basics, as you can see, there are different ads for it, one, two, There are a lot of different ads for it. You see, for example, the United States, the estimated search volume monthly is one thousand six hundred times, ok! Now I will tell you how you can get these numbers, but if the keyword itself, it is competitive, it is way more difficult for you to ranking.
+
+So based on this stage that you are in right now, your website, the traffic that you have, you should select the easy keyword or phrases to rank in to make your work much easier, for example, instead of going after, for example, if I right now, just instead SEO basics search for SEO, you see the number is one hundred thirty five thousand searches only on United States. Meaning if I want to rank for SEO, it's way more difficult, comparing to SEO basics. So I targeted SEO basics, which is much easier for me. Now I want to teach you how you can do this keyword research faster to find the best possible choices.
+
+To do that, there are different tools that I have suggested here, Keyword Planner, which is a tool for Google ads. It is completely free. Key search, which is paid and keyword surfer extension, which is also free. Keyword surfer extension, It was this tool that I just showed you. And on the right side, there are a lot of other things which we'll get to it in a moment.
+
+So the first one, where is it? Keyword planner, which is free, all you need to do is just come here, click on Keyword Planner, it will take you to the Keyword Planner page. Click on this button here. Go to Keyword Planner and if you don't have a Google ad account, you must create a Google ad account. It is completely free.
+
+I'm not sure how it is right now, but after some time, Google forced people to create an ad when they create a Google ad account. So if you're trying to create a Google account and Google is telling you OK to do that, you must create an ad and add your credit card, for example. It's OK, you can do it, but after you created your ad, you can turn off or remove your ad from your account. This way, first of all, it takes time for Google or other platforms like Facebook to review your ad and make it active so you won't be charged.
+
+But anyway, you get your account running and you will have access to keyword planner. OK. So when you created your ad account, come to Keyword Planner. You can have access to it from the tools as well. Keyword Planner I have written down all of the information here, come to the tools, then click on Discover New Keyboards as we have it here, discovering new keywords.
+
+And when I click on it. It will ask me to write down the keywords that I have in my mind. OK? So for example, SEO basic, OK, this is one of the keywords and you can separate them with pressing comma. OK. And ... Whatever SEO training, for example, SEO course. OK. And so on. I can write down different examples and also make sure to select the right location.
+
+Right now it is in Armenia. I can change it. For example, the United States. OK. And save it. And that would be all, then click and get results, and on the next page, there are a couple of things that matters much. For example, I searched for SEO basics. It will tell me that what is the average monthly search for example, for SEO basics, it is one thousand to ten thousand.
+
+But the competition is low, so I have a chance here, right? But here, for example, on SEO training, it is a bit more difficult, but it has more or less the same traffic. So let's go back and try again. This time I'm going to write down, for example, SEO. Just SEO itself and let's. Run And see the result.
+
+It's also when you search for one or less keywords, it gives you more idea. For example, for SEO, the average monthly searches is 100,000 to one million searches. But one thing you need to pay attention. Most people don't say this. Here on the competition. OK? As you can see here, you may say, OK, this is very competitive, but it is low.
+
+It is difficult to rank. Remember that this is Google ads, and the competition here is for getting the ads. OK. So for example, when you are here, you see there is no ad here. So if I want to run ads on SEO keyword. I easily can get the first place at the top here. The competition for ads is not much, but what we need is not the competition to run ads, but the competition to get higher in the search engine to drive organic traffic.
+
+How we can understand that. Well, when the estimated search volume is high, it is more likely that it would be difficult. But there are some other tools that can help you figure that out. For example. Here ... Here we have key search, which is paid. It's the same tool, this is the tool. And for example, here if I write down SEO to search for this keyword.
+
+You can see here is giving me the volume and the score. Now, this difficulty is to getting high on the search page, OK? So this is sixty eight. For example, there are some other, SEO consultant. It is much easier, for example, it is ... 39 comparing to 68 For me, if I want to rank in a keyword, I would select a SEO consultant, which also the traffic is good 27,000, but it is much easier comparing to SEO itself.
+
+OK. So this way, more or less, you can understand on which. Keyboard you can ranking. All right. And also on the left side, we have some additional information, which we will not talk about it right now because I don't want to make you confuse. All you need to learn right now is to select keywords that have high volume search but low competition.
+
+Now on keyword Planner. We cannot use the competition part. We cannot understand if a keyboard is competitive to rank in organically, but we can find out about the traffic. You can use some other tools, like SEMrush. There are a lot of other tools that you can use to do the keyword research, but I prefer this one key search.
+
+It is, as I said, it is paid, but you can use it for one month for free. OK, so all you can do right now, you can just join this tool, create an account and start using it to do it. Good analysis. There is another tool which is free, keyword surfer extension, just come here and click on it. It's a chrome extension.
+
+Come here and just click on install. It's from Surfer SEO tool, but it's just the free extension and you can use it. It gives you some additional information, when you install it. You will see the search volume and how much approximately it will cost to run an ad on this keyword under it, there are a lot of other stuff.
+
+For example, some keyword ideas, you can get some inspiration that maybe I should go for. For example, "YouTube SEO full form", right? "SEO Google YouTube", there are other suggestions here that you can use. And there's another tool which give you some. Which gives you some other ideas to select keyword, and that is keywords everywhere, it's again a chrome extension just right down here in Google.
+
+Write down keywords everywhere. I think keywords everywhere it was. Yeah. Here it is, the Chrome extension. And just install it. It is a paid tool when you pay for it, it will give you more information, but the information that you see here, there. These are all free because I didn't pay for it. You see, for example, when I searched for, let's say, keywords.
+
+Let's see what suggestions it has for me. For example, keywords meaning, keywords generators, Google keywords, OK, so it gives you some idea for what keywords you can rank in. And also here at the bottom of the search page on Google, Google itself will give you some other ideas. Select keywords. OK, so this was the first step to do the keyword research.
+
+You can select some of these keywords that you have a better chance to rank in. And then let's come down and see what we have here. We have some explanation about the keyword planner about the key search. Also, you can come here, click on, visit the tool here and see the key search. And that would be all when you figured out the keywords that you want to rank in, the next step is to write them into focus keywords section.
+
+So here I am on the edit page of my WordPress dashboard, and this is the part that I can write the focus keywords. So you see, we have SEO basics, SEO basics for beginner, 13 SEO basic rules, on-page SEO, web page SEO, keyword research, organic traffic. So all the topics that they have talked about in this page, I've put them here, so I have a chance rank in. OK, so.
+
+That was all for the first rule. And on the next part, we are going to talk about the title. So what I wanted to do as a practice right now before we go to the next part is to take a look at the tools we talked about. Two of them are free, and you can use them right now. And let's think about the topic, for example, let's whatever you like, whatever you have in your mind.
+
+OK, I want to sell T-shirts and let's make a research about T-shirt. OK? Let's find out what keywords I can use. How much is the traffic OK? So sometimes people try to rank for keywords that have very low amount of traffic. You may rank first, but there's no traffic, and they wonder why their website, even though that they're ranking high for some keywords, they are not receiving a lot of traffic.
+
+The reason is because they're ranking for low-traffic keywords. So the keyword research is very important. Just play with the stuff that we talked about. This way it will sit in your mind much better and you will be prepared for the next part.
+
+================================================================================
+FILE: S18_L235_Page Title.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 235: Page Title
+======================================================
+
+All right, now that we have learned how to do keyword research and we have selected our keywords for our page, it's time to go to the next step, which is about the page title. So Here we are. On our documents. Number two is a page title and its rules. So first of all, where you can add the page title. Here we are in the edit page part.
+
+As you can see, and if we go up here at the beginning, we can add the page title here as the page title. And so what are the rules that we need to pay attention and follow? Step one is that our page title must include our focus keyword. Now there's one thing here. As you can see, we have a lot of different keywords here, right?
+
+So when we're talking about the focus keyword, we are talking about the first one, which is the most important one, the one that you really want the rank in, But yeah, we add other keywords to our page so we can rank in other keywords. But for the first one, there are a lot of different other rules that we need to follow, right? That's why when we're talking about focus keywords, we are talking about the first one because the rules that you need to follow for the first one is a little bit different. Comparing to the others.
+
+OK. So. The page title must include the focus keyword as an example, let's say, if our focus keyword is SEO basics, which is in this page, title will be SEO basics for beginners. OK, we have the SEO basics in the title. Now, step two is that the focus keyword must be in the first four words of your page title, now ...
+
+First four or five words. I put four to be sure, but don't cross the fifth word. The bad example is that 13 easy rules for on-page SEO and SEO basics for beginners, which you can see at the end of our title. But here, in a good example, is at the beginning SEO basics for beginners. 13 Easy Rules for on-page SEO.
+
+Now the third step is to increase the readability. How we can do that? To improve the reliability of your page title, it is better to use a number and a power word in your title as well. So as you can see here, for example, we have 13 now. I put this 13 for a reason. One of them was this. Even though that we have 13 rules to follow for SEO here in this, SEO basic part.
+
+But mentioning it in the title was to increase the ability also, it is more attractive for people. Right? Oh, there's only 13 rules that I need to learn. Right. So it's more clear for people that what we are going to offer. Beside that, we need a power word. Now you can read more about power words here. You can just click on it.
+
+It will go to the rank math blog and they explain very well. But the power words are the one that brings some emotion or they're defining something. For example, here we have easy rules. Okay? SEO basics, OK? The basic, easy, ... these are the power words, and you can think about it. For example, five important tips.
+
+The important is the power word, OK? There are a lot of power words out there that you can use. All you need to do is to take a look at this blog post to learn more about what they are. So that was all about the page title. Let's have a quick summary. All you need to do is to include the focus keyword in the title.
+
+The focus keyboard must be at the beginning and try to use a number and a power word. That's all you need to do. Come here, in the edit part of your post or page. Write right here at the top, OK? That's all you need to do. So in the next part, we are going to talk about the URL, the link of your web page, what you should do, and where you can write or edit this URL.
+
+OK, so let's go for the next one.
+
+================================================================================
+FILE: S18_L236_URL or Permalink.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 236: URL or Permalink
+======================================================
+
+The next one, URL or permalink. So ... First of all, where is the place that you can edit the URL off your web page? And also what rules you need to follow? Here we are in our document. So the first thing that I need to mention is that trying not to pass the 75 characters. OK, yeah, you can go further than that.
+
+But in order to be better at SEO, do not cross that 75 characters. Now you need to mention the focus keyword in our case, SEO basics in your URL. OK, so the bad example is, for example, seo-for-beginners. A good one is seo-basics-for-beginners. And remember that you cannot use the space in your URL. Instead of a space, you must use a dash, as you can see here, right?
+
+And the place that you can edit the URL is here, you see permalink. And here it is. For example, in my case, my domain name pouyaeti.com The part that I can edit is the rest of it. SEO basics for beginners. OK, so this is the place that you can edit your your. But one thing when you come down here, we see under rank month, we see.
+
+The way our page may look on search engines, if you click here or click on edit a snippet, a pop up will appear. Now here you see title, permalink, and description. Now you see, here it is written title, sep, site name. OK, so the way my website will look like on Google. It will write down the name. No, it's a little bit like the title, but at the end of it, it will write down the name of my website as well, OK, with this separation and my website name.
+
+You can change that as well. If you don't want to have your website name at the end of your page title on search engines like Google, the place that you must edit them is here. Also for the link, you can edit it from here as well. You can see this seventy five characters here too. OK, so that was all about the you URL on the next part ... we are going to talk about the description.
+
+================================================================================
+FILE: S18_L237_Meta Description.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 237: Meta Description
+======================================================
+
+The rule number four on our basics is the meta description. Now the meta description is additional information about your web page that will be visible on search engines. So let's take a look at it. Here we are on our documents, and let's go to the edit part of our web page under our page title. There is a short description now you have seen it a lot on, for example, on Google, here we have the page title and under it we have the description, as you can see here.
+
+OK, this is the description. This is the description. Now why we need to have a description. First of all, it will provide more information to the visitors that what this page is about. For example, here we have searched about keywords, and the first page here is that choose the right keywords with our search tool.
+
+Now what is your research tool? If I want to have more information, I can read more about our keyword research tool gives you insight into how often certain boards are searched and how those searches have changed over time. OK, so this is a complete description that what this tool is about, what this page is about and more or less, what am I going to get out of it? So when you want to write Your description, your meta description, first of all, the place that you should write it is to come here.
+
+I clicked on this part or edit a snippet. At the bottom of the pop up page, you can see it's a written description. You can see the maximum number of characters that you can use, which is 160. As you can see, the first important thing that you should do when you are writing the description is to use the focus keyword.
+
+In our case, it is SEO basics. So we have 13 rules of SEO basics for beginners to improve the on-page SEO of your website. Now I can add more information so people more or less can understand what they are going to get out of this web page. So I'm going to write down. OK. As you can see, I added, these 13 rules will improve the ranking of your page on Google.
+
+OK, so what are these 13 rules about? It will help me to rank higher on Google. OK, so I'm more or less giving the audience a reward that if you come here, if you visit this page and read more about it and learn these things, you can rank higher on Google. OK. So try to give them a reason, that why they should visit your page.
+
+OK, this is another step that you need to follow when you're writing this description. So to summarize it, the first important thing is to use the focus keyword. OK, and then provide more information in a short way and also provide a reason why people should click on your link and visit your page. OK, so that was all till now.
+
+And on the next partner is going to have a quick assignment together so you can practice and get better at these stuff.
+
+================================================================================
+FILE: S18_L238_Keyword In 10_.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 238: Keyword In 10%
+======================================================
+
+The rule number 5, it's very simple, but effective on SEO. So ... The title is the keyword in the 10%. When you are writing the content of your page, you must make sure to use the Focus Keyboard in the first 10 percent of your content. Meaning if you have, for example, one thousand words on your page, the focus keyword must be in the first 100 words.
+
+If you mention the Focus keyboard after that, you will have lower chance to rank in that keyword. And the reason is that search engines will analyze your web page. And if they don't see the focus keyword right at the beginning, they think ok, it's not maybe connected. Or maybe this page is not very good, so we show it to our audience.
+
+That's why it is very important to put it at the first 10 percent of your content.
+
+================================================================================
+FILE: S18_L239_The 600 words.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 239: The 600 words
+======================================================
+
+The next rule to follow is to write at least, at least 600 words on your page. The reason is because you must have enough content to provide to the audience, OK? Less than 600 words, ... search engines will not look at it as a complete content. So that's why you must at least cross that number. But if you look at the pages on the SERP, the websites on the SERP, and the SERP ... for those of you who don't know, is the short for search engine results page the first page, for example, here this is the SERP.
+
+OK, when you look at some of these pages that they're ranking high in their own keywords. You may find that they wrote more than 600 words. In some cases, two thousand four thousand ten thousand words. If you want to compete with them or even rank higher, you can write more. But the minimum number is 600.
+
+OK, so let's go for the next part.
+
+================================================================================
+FILE: S18_L240_Headings - H2 to H6.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 240: Headings - H2 to H6
+======================================================
+
+All right, in this part, you're going to talk about headlines now ... this is a little bit important, so pay more attention. When we are building our Web page, we can use different headlines with different sizes. Now the headlines start from H1 to h6 ... So to learn more about the sizes and the differences, you can come here.
+
+Click on headline sizes. And here I have explained everything about headlines. And here you can see the difference between H1, H2, H3, H4, H5, and H6. You see, it gets smaller, but it's not just about the size. The code is different, so when search engines look at your Web page, when they see H1, they think that all right.
+
+This is very important when they see it H4, they think that alright, ... this is not that important, but it is more important compared to a paragraph, right? So. To see that better, here, there is a Chrome extension: SEO meta in one click. You can just click on it, install it on your chrome. Then you will see this "S" icon at the top.
+
+Just click on it. And when you click on this icon, a pop up will appear and it will analyze the pages that you are in. For example, here in this page, it is telling me that my title is sixty eight characters. The description is 80 characters. The keyword ... Well, the keyword exists, but the tool is not finding it and the rest of the information.
+
+For example, I have only one H1, 15 H2, 3 H3, 7 H4, and 2 H5 and ... 0 H6. OK, if you want to go deeper, you can come here to header and you see these are the headlines, the headings that they have, and this is the part that matters. It's not just about the size, it's these tags that Google or other search engines will find them.
+
+So when they see that alright, here it is H1. So this must be very important. OK? When they say, OK, this is H2, it is important, but it will be less important comparing to H1. Now the thing that you must pay attention to is that every page must have only and only one H1, not zero, not two, one H1. OK. And.
+
+The rule that we have here right now is that you must use the focus keyword at least one time in H2 to H6, in one of them, not in all. OK. For example, here we have your basics. If I take a look at the headlines that you have somewhere from H2 to age five, I can find SEO basics, as you can see here on H2.
+
+I have SEO basics. Okay, so you just need to use it once on H2 up to H6, only once, not one in H2, one in H3, one in H4 ... Only one in any one of these headlines that you prefer. OK. So to summarize it, you must have only one H1 in every page, and you must use the focus keyword in headings from H2 to H6.
+
+================================================================================
+FILE: S18_L241_Alt text.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 241: Alt text
+======================================================
+
+The next rule, which is rule number eight, it is "Alt Text". So first of all, what is Alt text? Now alt text is the short form of alternative text. And we use this text for images. Ok? It somehow explain what this image is about. OK, so here we have a lot of images. OK. We have a lot of images. And each of these images have a specific text that explain what this image is about.
+
+So if I come here on this? And the tool that we downloaded, on the Chrome extension, SEO meta in one click. And if I click on it, here we have images. OK, so if I come down, for example, this one. You see, you can see the image itself, and under it, you can see the alt text. For example, this one, it was about the snippet, how to write the description and the alt text is saying, description snippet on rank math for SEO basics.
+
+Now the important thing is that. All of your images on your Web page must have alt text, search engines, they won't see what is inside your image, but they pay attention to the alt text. Whatever you write there, if I write down this is a, for example, wedding cake, search engines will think that this is a wedding cake. Now they're smarter than that, but I'm trying to make it simple.
+
+If I write down, it is a red car. They may think that this image is about a red car, but when I write down, this is the description, a snippet on rank math for SEO basics, Google will understand that this image is about SEO, and rank math and etc. OK, so all of your images must have alt text, but besides that, you must at least have one image on your web page with the focus keyword in the alt text. OK, so here, as you can see, I have SEO basics.
+
+OK, so that's the rule that you need to follow. Use the focus keyword in at least one image on your page in the alt text. OK, so that was all about this part. If you're ready, let's go for the rule number nine.
+
+================================================================================
+FILE: S18_L242_Keyword density.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 242: Keyword density
+======================================================
+
+The next rule is keyword density. How many times we should use the focus keyword or other keywords in our content? So the thing is that there is no exact number for this, but based on my experience and based on the suggestions of SEO tools, it's usually something between one to two and a half percent. So when we come here, on the edit page, so all of these are our keywords.
+
+If I use, for example, two of these, two of these, and two of these, it will all count as the keyword, meaning I have used the focus keyboard in my content, for example, six times. OK, but not the first one. Two times from the first one, two times from the second one, and two times from the third one. Now the thing is that here when you're writing ... when you are building your Web page, rank math itself, it will suggest to you what you should do or how it is going on right now, for example, here under additional, the third one is keyword density.
+
+Right now for this page, it is two point forty four. The focus, keyword and combination appears 41 times how many words they have. One thousand six hundred eighty three. So this is ok. The reason that we are talking about the keyword density is because if you use a lot, search engines don't like it, they think that or you're pushing it and you are just trying to tell them that right.
+
+This website is about this keyword and they don't like it. So it should be between a number that sound reasonable. A good content is not just about repeating this same keyword, but providing or delivering value to the customer, right? So this is what search engines trying to get out of your content when you don't use the focus, keyword and the combinations more than two, two and a half percent.
+
+They think that, alright, this is normal, right? But more than that, for example, you have one hundred words and well, you use the focus keyboard 10 times? So that is 10 percent, right? So search engines will say that, all right, you are just pushing it. This is probably not a good content, so we will not show it to our audience.
+
+OK. So as I said, there is not an exact number for this, but this is what rank math is suggesting. And another thing that you can do, you can analyze the top pages in SERP search engine results page. You can analyze them and say, for example, let's go back here and this page, you can analyze the first page and see how many times they have used the keyword, how many words they have.
+
+You can analyze them, or you can use the tools like Surfer SEO. They will do this for you, right? So that was all about the keyword density. If you're ready, let's go for the next rule.
+
+================================================================================
+FILE: S18_L243_External link.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 243: External link
+======================================================
+
+Rule number 10: External dofollow links. Now every page that you create on your website must have one external link, which is dofollow. Let's go deeper and let's see what is this? First of all, what is external link and then what do we mean by dofollow? So external links are the links on your web page toward other websites, for example, here we have a link, but it is not external.
+
+It is internal which. We will talk about it in the next part, but this one here. Google If you pay attention to the bottom of the screen, it will direct us to Google.com from my website to another website. This link here is called External Link. Now what do we mean by ... dofollow? Links have a setting that it is called dofollow or nofollow.
+
+Generally, it is for search engines when they analyse your website. If your links are on, dofollow. It means they can track traffic from your web page to other websites, and they consider this as a credit for the other website. Meaning if you put an external, dofollow link on your web page. It will be considered.
+
+Search engines will consider it as a credit as a good point for the other websites. So later we will ... go deeper into this in the link building section. But right now, I just want you to have an idea what it is. So here I explain. You can come here and click on do follow. And when you create a link to another website, which will be external links.
+
+Search engines will follow those links and it will be considered as inbound or back backlinks for the other website. Okay. Unless when you create the link, mark it as no follow in the settings. So let me show you what does this mean? I'm in the edit part, in the element or edit part of this, the page, SEO basics.
+
+Here we have a text which includes two links like Let's take a look at the first one, for example, this one, if I select it and click on Edit here there is a setting. OK, now this settings. This setting exists on other platforms. It may look different, but you can find settings for links on all other platforms.
+
+So I'm going to click on it, and here you see there is an option. Add Rel equal to no follow. It means that if I turn this on, search engines will not consider this as a credit for another website. OK, so search engines will stop following to be precise, they will stop following. All right, there's a link here to another website, but we are not going to look into it.
+
+But if I let it be. Normally it is on do follow. Unless you mark this or if it is a code, you add this to your code, add rel equal nofollow. If you add this to your code or if you turn it on in the option in the settings of your link. Search engines will stop following. OK, now the thing is that when you are creating a web page, you must have at least one, one external link, which is dofollow.
+
+OK. Meaning you must have a link to another website. Give them a credit. OK. Doing this has a positive effect on your web page SEO and ranking higher.
+
+================================================================================
+FILE: S18_L244_Internal link.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 244: Internal link
+======================================================
+
+The next rule is about internal links and why it matters a lot. So let's first of all, I pointed out in the previous part that what internal links are, but let's go deeper. Internal links are the links that exist on your web page, and they drive traffic from your web page to another page on your website. For example, here, as you can see, I have the word "internal links", is linking to another article on my own website about internal links.
+
+So if I open it, it will open my web site. It's another page, so I'm driving traffic from this page on my own website to another web page. Okay, so here it is, and all of these links on the right side, as you can see, these are all internal links. It is happening inside my website. Now why they matter so much.
+
+OK. First of all, when you have a lot of internal links inside a web page which those links are connected to the topic that you have, for example, here on this page, I'm talking about SEO basics. And here we have internal links, bounce rate, external links. Do follow stuff like that headings. OK. So all of these topics are connected to this topic.
+
+OK, somehow we can say. All of these pages are giving more credit to this one, to SEO basics. And they will help to push this page to rank higher. And also search engines like Google, they will consider it as a good thing that, all right, this website is really talking about SEO and are really providing value.
+
+They're delivering value to people. So let's bring them higher in the search result, OK? So the great example about internal links is Wikipedia. Now, let's take a look it. This is the Wikipedia page about internal links, and you have seen a lot that they have a lot of different internal links. And you see, it's a short page, a couple of paragraphs, but they have a lot of internal links.
+
+Let's take a look at how many internal links they have. Here we come on the links and. They have 85 internal links. OK, now let's take a look at the page that we are in. SEO basics here. And links, so on this page, I have two hundred eleven internal links, ok! two hundred eleven links that are connected to other pages on my own website.
+
+This is creating value. This is creating credit for this page. OK, so this is really useful, really effective. And you can follow this strategy. You can create different pages connected to your page. Later, we have a lecture which the name is topic relevancy. I think in the next 10 15 lectures, we will get to it.
+
+We will talk just about this and how effective this can be for your pages to rank higher in Google.
+
+================================================================================
+FILE: S18_L245_The first time keyword.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 245: The first time keyword
+======================================================
+
+Rule number 12, the first time to use focus keyword. Let's take a look at the page that we have here. In the edit part. You see, I have different keywords here right. Now, for example, the main one here is SEO basics. If I have another page. With this same keyword, SEO basics, it means that I use this keyword two times on my website with two different pages, I'm trying to rank for this, this keyword.
+
+This is not a good thing. This is a bad thing. This will hurt your ranking on search engines, so you must always make sure that every keyword that you use on your web page, it is only used once. You can use it several times, but it will decrease your chance in ranking higher. OK. So if you use, for example, if you are using WordPress and using rank math itself, it will tell you that if you use this keyboard before or not, so we can come here under additional part.
+
+As you can see, the last item is that you haven't used this focused keyword before. And when we say focus keyword, we're talking about the first keyword, of course. So I haven't used the SEO basics keyword anywhere else on my website before. OK. This is a good thing. This will help me rank higher in search engines.
+
+OK. So do not forget to check it. Make sure it is your first time to use that focus keyword.
+
+================================================================================
+FILE: S18_L246_The paragraph length.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 246: The paragraph length
+======================================================
+
+The last rule on SEO basics is short paragraphs. Now this has different effects. It has its effect, but it also have ... some readability effect on your audience, so let's say you as an audience, come to my web page and instead of this tree line paragraph, I write down, I don't know, 10 20 lines. So it's something huge.
+
+Now the first thing that happens as an audience, people stop reading, OK, why should they read this long paragraph? OK, if you pay attention? All of my texts here are very short. All of the paragraphs I just write down maximum four lines. More than that, I don't write. OK. The first reason is that when it gets long, people have stopped reading.
+
+And when people stop reading, they will close your pace, OK? So you will have a lower session time, ok? session time is called to the time that people come to your website. OK. They are there, for example, for a couple of minutes on your web page and then they close it or they leave it to date. So then you have a shorter session time.
+
+It considers as a negative thing for SEO. If you have a longer session time. Search engines will value it more, so you will have a higher chance to rank in the keywords that you want ranking. OK, so the suggestion that I have for you is to try, minimize your paragraphs, remove the useless words, remove the useless topics that people don't care about.
+
+Sometimes you are writing and we just start speaking about different things that we only care, people don't care about it, and it's more or less useless. They don't read it, OK? Sometimes we start talking about ourselves that no one even care to read about. So generally, try to keep your paragraphs short.
+
+It will help you to rank higher.
+
+================================================================================
+FILE: S18_L247_Voice search.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 247: Voice search
+======================================================
+
+All right, so we have completed the first chapter of this SEO training. In this chapter, we will go a little bit deeper into some advanced stuff about SEO learning, a couple of tools or more powerful tips about SEO. So let's take a look at them. Here we are in our official documents and we are done with the basics.
+
+And right now we are here pro on-page SEO. Let's take a look at it. So on this chapter, we are going to talk about three important tips or three important, I can say field of a SEO. The first one is the voice search, which matters a lot as we go forward. The next one is LSI keywords, which we'll talk about it in the next lecture.
+
+And finally, the Surfer SEO and what it has to offer. We will talk about all the tools, all the features that exist on this platform. So if you are ready, let's talk about the voice search. Now, the thing is that as we go forward, people tend to use the voice search more and more. But here there is a difference in using keywords.
+
+For example, let's say if I want to search for good fast food in Los Angeles when I'm using my computer or my phone, what would I write compared to when I want to ... search for the same thing when I'm using the voice search. So let's take a look at an example. Here is the writing version. Best Fast Foods in Los Angeles Okay, so you're on your computer or on your phone?
+
+You want to know what is the list of top fast food in Los Angeles or any other city? You just write it down. Best blah blah, right? But maybe are using the voice search. It's completely another story. Now here, the keywords will be more like a conversation. And when you think about this before you build your page and plan for these keywords as well, keyphrases as well, in the future as we go forward.
+
+You will have a higher chance to grab more attention to drive more traffic. So the voice search, it can be something like this. What are the best fast foods in Los Angeles? So it's more like a conversation, more like a complete question. So the thing that matters here, when you're building your page, you must think about these kind of key phrases.
+
+So how we can benefit from this? When you're building your web page. You must try to use these kind of phrases or questions or keywords in your web page. Now here for this question What are the best fast foods in Los Angeles? You can have it as a question as a heading right, for example, heading four or heading three, boom right in your page.
+
+What are the best fast foods in Los Angeles? Right? So this way, when someone search for the same question using voice search, you will have a higher chance. Now, of course, you can have the normal key phrases as we had before, but you can think about the voice search as well a plan for it and have it in your page structure.
+
+OK, so that was all for this part and the next part, we are going to talk about LSI keywords, which are very important and effective.
+
+================================================================================
+FILE: S18_L248_LSI Keywords.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 248: LSI Keywords
+======================================================
+
+The next thing that we are going to learn on the advanced SEO chapter is the LC keyword. Let's take a look at it. So here we are on our documents and LC keyword is called to the words or phrases which have a connection to the focus keyword. For example, if our page focus keyword is electric car, then we can consider the list below as listed keywords.
+
+So generally we have, let's say, a focus keyword focus key phrase, and there will be some. Key words or some phrases connected to this. Let's take a look at the example here. Electric car is our focus keyword. Now the keywords can be tyre range, battery combustion engine, green energy and so on. Now what?
+
+I'm going with this why key words matter when you are talking about the topic. For example, electric cars on your web page, you must. Somewhere to mention these keywords, right? Because you are talking about, for example, electric cars, the battery matter. Right. At some point maybe you point out to combustion engine, right.
+
+The range that the car can go also matter. So these are the things that matter and are very important to the focus keyword. This way when you use the keyword on your article or your blog or whatever it is, search engines like Google will more or less understand that. All right. You're on the right path to deliver value to the audiences.
+
+Right? So let's show this Web page how you rank. This is why it matters. So every time that you want to talk about something, for example, here we have, let's say, SEO training, right? So what will be the key words to that? You can pause the video. Think a little about it. And then we can continue and take a look at what can be the keywords for the keyword SEO training.
+
+All right. So I assume you have the video and let's go further and finally find out. So here there is a tool. I have mentioned this key search tool before. I told you it is paid. But the thing is that key search has another what can I say it site tool that it is free and you can use it to find like keywords and you can come here and click on this link at the site keyword generator and I'm going to open it in a new window.
+
+But she didn't. So here. It's like keyword generator. It's just completely free. You can use it. Also, if you have the page version, I will show you in a moment where you can find the other side keywords so you can come here and write down whatever you have in your mind and it will analyze and tell you what are the results.
+
+So SEO training, right? Let's do a search and see what order is lost. So there are three columns here. One word, two words and three words. So here we have in the one word section, we have training course, for example, of course, is and it looks like keyword, right? LAN certification is another secure. So when you have a training or when we have a course, of course people will look for a certification.
+
+Right. So this is a word this is a phrase that is connected to our. Main focus keyword, we have engine optimization, online marketing, Google used, WordPress advanced beginners use and WordPress for example. These are connected tools. Use is a plugin for WordPress keyword Udemy. Right now let's look at what we have on the towards column SEO training, which is our focus.
+
+Keyword and certification is your course free SEO Learn SEO Training Courses, Marketing Training, Complete SEO Link Building Link Building is one of the important tasks in SEO and we have it here as a list like keyword. Let's go to the next column. It's your training course. It's your WordPress plugin, search engine optimization.
+
+So if I want to rank higher in SEO training, if I have all of these stuff on my list, then on my website, then I have a higher chance ranking in Google, right? So you can come here and search for other stuff that you have in your mind to practice more and get better at this lazy keyword. And on the next part, we are going to talk about Surfer SEO. I'm going to since it is big, it has a couple of great and powerful tools in it.
+
+I'm going to divide it into a couple of lectures to get to each one, each of them, and learn them deeper. Right? So let's go for the next part.
+
+================================================================================
+FILE: S18_L249_Surfer SEO - Content editor.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 249: Surfer SEO - Content editor
+======================================================
+
+The next thing that we are going to talk about here is the surfer website, which inside it it includes four or five tools and you're going to take a look at it. But before that, let's have a quick look at the key words, the key search tool I mentioned that I will tell you if you have the pro version, how you can find the lazy keywords. Let's take a look at that and then go for surfer SEO. So here we are in the key search and where you are here on the keyword research, when you're searching for a phrase or keyword and when it is done here, you see it is written deep analysis in yellow, just click on it.
+
+It usually take a couple of seconds and when you come down here, you have a site keyword, you can get it from here or you can use the tool that we mentioned on the previous lecture. So there we are. Let's go to Surfer SEO now. Surfer SEO has four major tools that you can use. The first one is Content Editor, which more or less gives you the ability to edit or write content from scratch.
+
+Then we have content planner who will take a look at it, how it is. It will help you to manage your website, the contents that you have there. Page audit to analyze your web page connected to the top pages on the search engine. And finally, surf audit, which will analyze the top pages on the search results themselves.
+
+And later, you can compare it to any other page that you like or you can just learn from that, right? So come here, click on visit the tool. As I mentioned before, the tool is paid, but it is a really good tool and suggestions are really helpful. I use it for myself and the projects that I have. So let's jump in the pro version.
+
+And. Okay. So they have an update, right? So here we are. And the first thing that we are going to talk about is the content editor. Now, the content editor here is here to improve the issue of the pages that you already have or you want to or the pages that you want to start from the beginning. You can start writing all of the content there.
+
+So how you can use the tool. Let me just a little bit. Okay. Right. You see. So here we are in the homepage and we have added content and content. Editor I'm going to click on content editor And you see I have two pages here. You have a limit monthly and one of the pages here as a practice we are going to work on it and I will improve it here and later I will show you the result in the search engine.
+
+But all you have to do here is to write down the keyword that you want to rank in, or the list of the keywords and the country that you want to rank in and click on create content. So I already done that here and I have added the keyword and. I just went to my page and just copy paste all of them. Let me open the page if I can find it.
+
+So I don't know. Where is the post? I'm going to search for it. Instagram post template. Right. So let's do a search for it and see where this page is. They think it's this one. Now, I made this pitch about one year, two years ago, and I wanted to I was using a template for my Instagram post. I built it myself on Photoshop, and I wanted just to give this template to my students so I didn't work on the SEO or anything else.
+
+And here is the page. You see it has some comments here, a couple of images, maybe less than 50, less than 30 words here. So this page is not very good for ranking on Google, but how we can use the keyword content editor to improve this page. I all I did I just went to my page there and copy paste everything selected all copied them and paste in here.
+
+So that's why you see it's not very understandable and there are some stuff here that it's not very clear. But anyway, our main point is the content. So I'm going to remove part of this stuff. And I'm just going to keep the content. All right, everything. So here we are. The content that I have right now, the score is the score is 52.
+
+So all I can do, I can come here. These are the phrases that I can use so we can take a look at how many. For example, I have 77 boards more than what I thought and I can reach. If I want to make it better, I should reach to 1000 801,600 words. I have three majors I can push myself to reach at least 25 majors.
+
+I have four paragraphs. 6 to 7 paragraph is the minimum here for me. Headings I have to. I need at least 47 headings to be able to compete with others on the surf. Right. So how I can do that here? There are some suggestions. So if one want to write down content here, I can talk about font, I can talk about style, photo photoshop, download editable icons, smart and stuff like that.
+
+All of these are LSAT keywords. Okay, but here in the content editor, you can have access to these stuff much easier. Oh, sorry. You see? You don't see part of it. So let me just move myself and. Okay. Here I am. Let me just move myself out of this or I'm going to put myself here so you don't miss me much. Okay.
+
+So on the right side, you see the. Stuff. And this way, when you're writing here on the left side, you can take a look. Okay. I need to use, for example, design work five more times. Right? I can use the social word three more times at least. So this way you can write a better content. But that's not all. Here at the top, here we have headings.
+
+Okay, so there are a couple of headings, but for example, Instagram templates, I don't have it as a heading Instagram stories, I don't have a have it have them as a heading. And also if you want to find them, you can just highlight them to see where they are on your page. Okay, so here was the heading and if you pay attention at the top here, there is a customize, you can click on it and there are a lot of other things. For example, here we have competitors.
+
+You can come here, see who are your competitors. For example, the first the number one page on Google, it has 3000 words. So you can use this stuff. You can think about them while you're creating the content. This will make it more useful, right? We have the content, the structure here, and you can edit this stuff.
+
+This is this is a suggestion, but you can change it. For example, you don't want to have 4 to 7, you want to have 27. You can change it and click on Let's Go. So the program will suggest you 27 but I will keep it as on the number that it was. Right. And you can go on with the rest of the stuff, add some other stuff, for example.
+
+So these are the suggested words and phrases. I can add more to them if I want to. And there are some topic topics and questions. For example, what is Instagram, PSG? I can answer to this question on this page. I can create a heading with this title, for example, heading for or heading three. How do I create an Instagram post in Photoshop?
+
+I can add all of these stuff on this page, an answer to this question. So when people are asking these questions, I can offer the answer. So my page will get there and I will drive more traffic. So it is a very amazing tool, but that's not all at the top. You see there is a tab name beef. Now, right now this is a better version.
+
+But what it does is that it will suggest topics, it will suggest content to you. For example, you want to write topics on each one. For example, it will give you some. They use AI to create to form topics. So all you have to do if you are not even a good writer or if you don't want to spend so much time on this page, but anyway, you want to make it better.
+
+All you can do is to just come here and copy and paste it. Okay. Now I suggest you to read it at least once. So you know what you're showing people. But these are you can or sometimes when you're writing, it's tough. You have to think about some ideas and nothing comes to your mind. It's difficult this way you can come here and easily get some inspirations, right?
+
+It's really useful in that case. So more or less that was all about the content editor. On the next part, we are going to talk about content planning. So that was all. If you have the tool, go ahead, take a look at the stuff there and practice. Also, I'm going to make some changes on the page that I just showed you.
+
+And later on, as we go forward in the course, I will show you the results.
+
+================================================================================
+FILE: S18_L250_Content planner.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 250: Content planner
+======================================================
+
+So the next tool that we are going to talk about is content planner. But right now that I'm recording, it's a better version. So it may have some issues, but in general it's very useful. So let me go back and here we are in the content planner. And all you have to do is to come here, write down your domain, select the country that you want to rank in.
+
+And that's all. Create. Click on Create Content Planner. But also you can come here, click on Google Search Console here. And this way you can connect Google Search Console to Surfer SEO. So surfers get the information directly from your Google search console. And this way, the result, the analysis that they will show you here will be more accurate.
+
+So I have done this before. And let's take a look at the results. So what content planner does is that it will analyze your websites almost the most part of it, and it will tell you that what are your weaknesses or where you can improve the web pages that you have? For example, you see, these are some of my top pages.
+
+And if I, for example, click on it, it will tell me on what keywords I am ranking in, what is my position, how much traffic I'm receiving, and so on. So you can go through the list and take a look at the ones that are weak. For example, here I have a page about book suggestions. I didn't work on the SEO.
+
+I just wanted to provide some good suggestions to people who are on my website. That's why I didn't work on the SEO. But anyway, the suggestions are here and all you have to do is to improve them is to just come here, click on this edit and then it will be linked to your content editor. When you come to content editor here, you will have the page.
+
+So here it is. You can you will have the page. You can come here and the content editor and you see it itself. It will bring all this stuff, all the documents here, so you don't even need to copy and paste this stuff. And so we have the suggestions that the stuff that I have to work on to make this page better.
+
+So as you saw, it is very easy. All you need to do is to just come here, click and assign, and it will be ready and prepared on your content editor section. Okay, so more or less that's all the content planners do. It will help you to get better results on pages that are on your website. Okay. On the next part, let me see.
+
+In the next part, we're going to talk about page audit, which is important and really helpful. And till now, if you have any question, you can write it down for me. Also, if you have the tool, go ahead, practice a little. These are really interesting tools that can help you easily improve a website ranking on SEO, so I will see you on the next part.
+
+================================================================================
+FILE: S18_L251_Page audit.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 251: Page audit
+======================================================
+
+The next tool that you are going to learn is the page audit, which is one of my favorites. So let's have a look at what we have here. So generally, what page audit does the way to use this tool is to provide one of your web pages with the focus keyword that you want to rank in, and then it will analyze the SERP, the first page of Google Search Engine Result page. It will analyze the first five or ten pages there, and then it will compare them to the page that you have and it will tell you, okay, what weaknesses that you have and what you should improve on your page rank higher.
+
+So let's take a look at it together. Here we are on audit and here it is. So here I should write down the keywords, keywords or keywords that I want to rank in. Then I paste my the URL off my web page, select a country and click on Run Audit. So I have here for, for example, for SEO basics, I have the audit.
+
+So let's take a look at it. Now you saw that on the first part. On the basic section, I improved everything that I possibly could improve on my web page based on the suggestions of rank math. But yet, when we come here and compare my page to the best pages on the search engine, on the search results page, I have a lot of weaknesses.
+
+So you see my score from 100 is 62. Now, there are a lot of places that I can improve my web page there. That's why I'm telling that this is a little bit more advanced compared to the first part, because on the first part, on your basics topic, we learn the basics of everything connected to SEO, but here we will go one step further. Now it's a greater strategy that I have done this a lot on, not just on SEO and doing anything regarding business.
+
+When I want to do something, I will go ahead and take a look at the best people, the best in the market, the best pages, best companies, best products. I will take a look at what they have done. I will start learning from them. This is a great strategy to improve anything. Whatever you want to do, just take a look at the best five, best ten, and then what they did right.
+
+Now, here, this tool is the same. On this tool. We will learn what the top pages on search engine did and how we can do the same. So the first thing that we have here is missing common backlinks. So let's take a look at it. You can click on the right button to see more information. For example, most of these pages have backlinks from these websites from Reddit, GitHub, Quora, medium and so on.
+
+When I see when I come here and see this, I can go on these websites and try to create some backlinks if I can do it myself. If not, I somehow contact the website owner and talk about having the backlinks now in the future. Lectures somewhere. Inside. If I'm not mistaken. Yeah. In the link building chapter, we'll talk more about how we can create backlinks.
+
+Right. So this is one of the parts that is my weaknesses on this topic. Internal links. Let's take a look at them now. The suggestion is that five internal links opportunities found on this URL. So I can go on some of these pages that you see here. I have a lot some internal links as you can see, but the first five are the parts that I can have, but I don't write.
+
+I can take a look at them. For example, the free keyword research tool. I can have a backlink, the Instagram marketing course, Google page, I can have a backlink there. Some of them I can, some of them it's for example, category, it's a search result page and maybe I can, maybe I cannot. So but anyway, I can use this information to improve my page.
+
+Term of use. There are a lot of stuff here. I can go through them and take a look at them. The next one word count. For example, I have 2000 words on this page, but the top pages on search engine, they have 5000 to 16000 words and click on show details and learn more about it. You see, here I am the first page which is Nordstrom.com.
+
+They have 8000, the next one, 4000, 4000, 4000 and x one sixth, almost 16,000. So you can take a look at this map and more or less you get an idea that where you should be. So when I look at this, 8000 words is the sweet part that I can get there. For example, how many headings each? 2 to 6 I must have.
+
+I have 91 as you can see. But here more or less they are on 202, 183, 206. You see, there is one page here that they have a lot of content. So of course when you have 16,000 words. You will have a lot of like 900 headings as well. Then we have exact keywords I have. It's more or less good. There's a part that I can improve here.
+
+Then we have partial keywords. I have a lot of room to grow, pages, structure. I can take a look at them. For example, here, add at least 148 paragraphs again. You come here, you see, I have 40, 78 paragraphs, 120 for the page number one on Google, 170, 118, 152 and so on. Right. So in general, you can go through the suggestions on this page, improve your web page, make it better comparing to the top pages on Google and you will get the results.
+
+So again, I will work on the suggestions for the Instagram template page and I will show you the result in the upcoming lectures. So that was all for this part. And the next part, we are going to talk about the last tool on SERP and Surfer SEO, which is SERP Analyzer. So that was all. If you are ready, let's go for the next part.
+
+================================================================================
+FILE: S18_L252_SERP analyzer.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 252: SERP analyzer
+======================================================
+
+All right. The next tool that we are going to learn is Surf Analyzer, and I'm going to repeat myself. Surf is a short form of search engine result page, the first page of Google. When you are searching for any keyword. Now, the next tool will analyze. The keyword, the first page of the keywords that we ask to.
+
+So let's take a look at it. Here is the SERP analyzer. And you come here, you write down the keyword, select the country and run the SERP analyzer. So here I have a training that I've done this. I have done this search before. And let's take a look at the result that we have here. So on the left side, we have the somehow the categories, the topics that we can take a look at and see the information.
+
+And on the right side, we have more on depth information. So here we are right now on Buddy and on the words topic. But you see here, for example, this is the average that exists. So from on the from the page 1 to 10 on Google, they more or less have about 1900 words, 11 to 22000 words, 21 to 3900 words.
+
+So you get a pattern of how it's going on. Right. But I can turn off this average ten. We can I can make it less average, for example, five or whatever. I can turn it off as well to see every single page the result on the search engine and see how they are doing. For example, page one has 980, the next one has 1000.
+
+The next one has 800, 2000, 600, 100, 1000, 300 and so on. So this is the word count. Now I can go, I can try other stuff. For example, here I can come and take a look at the characters, 5000 characters, 6000 K, I can take a look at exact keywords. That they use, for example here to keyword exact keywords as your training.
+
+Let's see how many times they have used it. For example, the first page uses zero time, which is interesting. The next one, five times three. So when when it is an average, you get more or less some idea that how many times you should use it. Here is a place that I told you before that about using the focus keyword.
+
+How many times there is not a great answer for that. But here you can take a look that all right the average one to. For example this is five. The average 1 to 5 page five pages, they use more or less about 1 to 2 times, then eight times almost 8 to 5. So you get a better idea that what you should do. But here, this is just about the body.
+
+Let's turn it off and look for the rest of it. For example, here we have title. Now let's take a look at the titles that they have, the wards, for example, how many titles that they have. The characters. We can go very deep on this search. And for example, the image alt j. Let's compare the image all towards in the.
+
+In every one of them. For example, the first one is 16 words for page all text makes one five. Now again, this is an average right at 1255. So the images have very long old. Text. All right. So we can take a look at them and learn more about this information. The pages speed, for example, on page speed. But we can check the load time, right.
+
+Let me turn off the boards here. You can compare two things together if you turn them on. Right, both of them up. So here on the page, the speed. The first page takes almost 9 seconds to load. Next one, 2.8. Next one for six. Okay. So here was the result of the search of the topics that we have on the left side.
+
+But let's come down here. Here we have search results. Different tabs here. The first one is search result. And here you can add your own website or the web pages that you want to compare. You can take a look at them, go through it and check each one of them. You can go on other topics. For example, let's click on questions.
+
+And on questions. Let's see, for example, the questions that they answered most on these top pages. What is a SEAL course? What is the training? Learn how to seal. These are the questions that most of these pages answer to them. Popular words on this page is. It will take a look. And so you see seal course learn.
+
+So these are you see some of them are highlighted. These are the ones that are used as well. It will tell you that you have used this, but you didn't use, for example, online, you didn't use Google, you didn't use marketing and so on. So this way again, you can compare your page with the top pages, popular phrases, and you get the idea.
+
+This way you can just compare the top ones, see what they have done better, and how you can do the same. All right. So that was all about the. SERP analyzer. Yeah, it's more or less similar to the rest of the tools, but with more depth you could see everything. Even the HTML sizes on each of these web pages, on each of these pages and so on.
+
+Okay, so that was all for this part and for the second chapter that we had. We'll see. What's the next on the advanced SEO path? On the next chapter, we are going to talk about the link building. So see you on the next one.
+
+================================================================================
+FILE: S18_L253_Link building.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 253: Link building
+======================================================
+
+The next chapter that we have here is the link building. So let's take a look at what is link building and generally what you will have on the next upcoming lectures. So. Here we are on the documents. Number three is a link building. You can click on it and you will come to this page. First of all, what is link building?
+
+Link building is called to the process of adding links to your content or from other websites to your page. Now we will get get deeper into these topics, but what we're going to learn during the upcoming lectures, we will learn more about topic, relevancy and the effect of it on our website. Internal links. We talked about it before.
+
+We will take a look at it again here. Inbound link or backlinks and how we can create or achieve them, right? So that's all the topics that we have here. And if you are ready, let's just start with the next topic, which is topic relevancy.
+
+================================================================================
+FILE: S18_L254_Topic relevancy.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 254: Topic relevancy
+======================================================
+
+Topic, relevancy, what it is, how we can use it, what is the effect of topic relevancy on our website? Let's take a look at it. The topics that you are trying to rank for must be connected to each other. For example, my website is mostly about marketing, business and self development. On this website, when it is about marketing, I can go ahead and talk about SEO.
+
+I can go ahead and talk about how to build a website that is good for marketing, how to design ads, social media marketing, email marketing. All of these topics are connected to each other, right? I can go ahead and talk about business. Starting a company and starting your marketing agency. Right. All of these topics are connected this way.
+
+I'm trying to tell the search engines that, hey, I am focused on this. Right? I am working on this topic from all angles on different topics that are connected to each other. Right. And suddenly in the middle of all of this, marketing in business is off. If I come and talk to you about chocolate or cooking, for example, it's not connected.
+
+And well, Google won't understand or other search engines won't understand that. Am I really delivering value here or it's just something random, right? So what I'm trying to tell you is that when you want to. Create new pages, try to make them connected to what you have on your website. If in case that you want to start a new topic on your website, for example, let's say I don't have anything about cooking on my website.
+
+Right? But I want to have it. I can create different pages on the same subject, for example. I want to rank for a specific food in cooking, right? I can create different pages connected to the cooking or connected to this topic in general. Maybe cooking other recipes or other stuff, or doing other things that is connected to cooking.
+
+I can create different pages to support the one that I want to try to rank, right? For example, here on my website, when I was working on this issue of training, I built this five chapters, right? But to support it more. I made about 26 other pages here. You can see to support my main SEO training pages.
+
+Right? So even though that I'm using these as internal links, for example, here we have keyword, you see it will drive traffic to number 16. You can see it right here it is number 16. What is keyword? Okay, here I have internal link. Internal links. It will drive the traffic to. So over here, here it is, number 14, internal link.
+
+See, so this is all connected to each other and all of these pages are supporting each other. So I will have higher chance to rank. So it is very important that when you want to focus on a topic that the rest of the pages should be connected. If you don't have those pages, start building them.
+
+================================================================================
+FILE: S18_L255_Internal & Back links.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 255: Internal & Back links
+======================================================
+
+The next topic is internal links and inbound link or backlinks. I'm going to talk about both of them in the same lecture. So. So about internal links. We already talked about it at the beginning of this training, but I'm going to point out to it very fast. So you see there are some links here. We have two links.
+
+One of them is with the word internal links and the other one, Wikipedia now. To this link. As you can see, it is driving traffic to my other page on my own website, which is this one internal links. It will drive traffic to that page which is hosted on my own website because the movement is inside my website.
+
+We call this internal internal links. Right. But this one is pointing out to Wikipedia, right? So it is external. I'm driving traffic from my website to another website. Okay. So it is external, but what is inbound links or back links? So here we have external link. I'm driving traffic from my website to Wikipedia.
+
+Now this link here on my website for Wikipedia, it will be a backlink, a backlink that is driving traffic from another website to our website. So if you create a website and on your website, you create a link. Which connects your website to my website. For example, you will put a text there dot com and it is clickable.
+
+People can click on it and they come to my website. That link on your website is a backlink for me or is an inbound link for me, right? So that is the meaning of backlinks. But the thing, the hard part about it is that we cannot just go ahead and create them ourselves. Right. Creating backlinks is happening on other websites.
+
+So that's the tough part. That's the difficult part that we need to learn more about that how we can connect other pages, how we can convince them to put a link to our website. So let's take a look at what we have here. We have four steps, right? We'll go ahead and take a look at each of them, one by one.
+
+So generally the process is that we want to convince someone who has a website to create a link on one of their articles that drive traffic to our website. So the first step is to find relevant blog posts. So the first step, is that right? I have a page about SEO, for example, and I want other websites to use this link.
+
+Drive traffic to my page here to this. Is your training page. Right? So I must go ahead and find topics, find blog posts that more or less are connected so I can go on Google Search about connected keyboards or keyboards. Right? For example, here I'm talking about SEO. WordPress can be connected, rank, math use.
+
+All of these plug ins can be connected to my topic. There are a lot of things, right? Coding the link, building. All of the strategies that we learned on training till now can be helpful. All I need is to find different blog posts so I can go ahead on Google for example. Make it bigger. For example, what is ranked math right.
+
+So. The first page that appear here, the first website is it's an article on LinkedIn. I'm going to go ahead and try to find an article which can be more or less edited on the LinkedIn one. I think they can edit, but I'm not sure. So we can go ahead. For example, here, site care.com. A Beginner's Guide to Rank Math.
+
+So if I open it. Here is their article. Right? You see, it's an educational article. Of course they have. Maybe they have a product about or service about SEO. They made an article and are ranking in it. So the next step when I found. Some examples. Now, this is one example you can find, for example, ten, 20, 50, 100 blog posts that are connected to your page.
+
+And the next step is to analyze the page. What are we looking for here? The second step is to analyze each page, each blogpost, and to find the top choices for your website. You should select blog posts with a good amount of traffic, but have a few external links. Now the fact that, for example, this website site, care.com is ranking here number four or five under rank math.
+
+It shows us that it must have a good amount of traffic. Right? But if you want to make sure you can use other tools like Rush or you can search, there's a website, for example, website wars. I use this a lot. You can take a look at their value. The value that this website shows is based on the traffic that websites has.
+
+For example, here we are on. I'm going to just copy paste the whole link here. Okay. Where is it? Let me remove these ads. Hey. So. It is telling us 46,000 or so, more or less. If you come down, it will show you how much it should be daily. This is the money that they can make somewhere here. Estimated visitor visits per day is about 9000.
+
+This website increased the numbers a little bit, so I guess the estimated visits per day should be between 1000 502,000 visitors. So it's not bad. It can be helpful for us. So this is this can be a good website, a good choice for us. But let's take a look at the links that they have. So we want a website with no external links.
+
+So let's take a look at the links that they have here. When I'm hovering my most you see at the bottom of the screen, it is showing the links, but it's very small. Probably you won't see it. But what I see here, these are all internal links. They are referring to other topics connected on their own website.
+
+So I don't guess that they have a lot of external links as I see here. So generally, this website can be a good option for us. All right. So let's say we selected this website, this blog post for ourselves, and you can go ahead and analyse, for example, 30, 40, 50 other blog posts as well. And when you select when you found the top ones for your.
+
+Page. The next step is to get connected, right? You have to get in touch with the website owner or the admin there and offer them something valuable. So first of all, this is not just about SEO. Whenever you want to get in touch with someone and you have a request in your mind, do not start with the request.
+
+You have to create a connection first. Now, every time I receive tons of messages on different platforms that I cannot respond to all of them. There are too many, and there are hundreds or even thousands of offers in the middle of them. Now, when I receive a message that someone wrote, for example, five paragraphs that I have to spend 10 minutes reading them when someone send me something like this, that is, hey, for example, we saw your content on this platform.
+
+That's the platform. And let me tell you about what we do. Our service is to this. We want to do this. My request is this. So when they start to talk about these things, they request, they're talking about what they want. I immediately ignore them. Come on, I don't have a time for this. Right. But when someone come to me and.
+
+Right. Just a short message that, hey, I want to thank you, for example, your content is like this, you can do the same. Hey, I have read your blog post. It was really good. You are really delivering value. I just wanted to thank you, by the way. For example, I'm poor and it's nice to be connected, for example.
+
+Right? Just try to create a connection. Usually when you come friendly, let me make myself bigger. When you come friendly and you are just trying to connect with people, usually people will respond. Some people are always busy. It doesn't matter how you message them, you won't be able to reach them. They won't respond.
+
+But for example, when you are trying 100. Admins 100 messages to 100 people. When you are trying this in the middle of this, 100 people, at least maybe 30% will respond. So 30% is a good number. So when you try six people, if two of them respond back, it's a good number, right? So try to be friendly, get in touch with them, try to have a small chat.
+
+Maybe it takes, for example, a couple of days or even weeks for you to get in touch with these people so they respond. Most people are busy, right? Then little by little you can start talking about your request. So when they responded, you and you have a conversation, you got connected. You can go ahead and ask them, Hey, I saw that.
+
+You have a great blog post here. It is really interesting. I think I may be able to add more value to your article by just adding a couple of links. Are you interested or not? Okay. So the thing is that out of those 30%, maybe most of them, maybe 60% drop out because people do not just want to deliver drive traffic to other websites.
+
+Right. And they don't want to make some changes. They don't want to spend time on this things. So this process is not very easy or simple that you sit down, okay, I'm going to spend 10 minutes and I'm going to create three backlinks. It's not like that, but it will worth it. It will help you. For example, maybe you spend two or three weeks creating backlinks for just one page, but it will worth that time because then your page will rank high in the keywords that you want to rank in.
+
+Then you can drive that traffic to buy some product or services and make a lot more money. Right. So. One other thing that I want to mention before we go to the next step is that the reason that we are selecting the articles that have been written already and not going after some, for example, I get some messages that people tell me, Hey, I have a great article that is a great fit for your website.
+
+Can you just post it? So they prepared everything, all the text and all all the images. Everything is ready. They just give it to me and I just and they ask me to post it. The reason that we don't go after these options to start from scratch and be instead we go after articles that are already written is because those articles are already ranking in Google.
+
+They already have traffic and that can deliver more value to your page. Okay, that's completely a different story. So the next step. Is to when they accept your offer, that, hey, if you really have a good idea that can deliver more value to my audience, yeah, I will be open to that when they say that. Go for the step number for the editor text.
+
+Now your task is to just select part of the article that is a great, great fit for your website and try to deliver value. Write one or two line, add one or two line and in the middle of them, add your website link to it as well. So for example, I brought a practice here in a step to analyze the page. We talked about it a couple of minutes ago.
+
+We have a paragraph. Let's practice on that. So here it is. The second step is to analyze the page. Let's come down here. So this is before editing. The second step is to analyze each page and to find the top choices for your website. You should select the blog posts with a good amount of traffic, but have a few external links.
+
+Now, after I added my text to it, you see here the bold takes is the one that I added. So let's take a look at it to complete this task easier, you can read more about it here and find out about the three tools that help you analyze each page, each article faster. So the main point here is that I'm trying to deliver value to those audiences who are reading this text. I'm talking about the task in SEO that you should do this.
+
+Now, here are three tools that can help you. Now, where I wrote about these three tools on an article on my own website, and then I will put my link here that can click on this link. You will find out what those three tools are, right? And then so all you need to do is to create something like this that, hey, I edited this text, take a look at it.
+
+If you are happy with it, you can just add it the way it is to your website. And when you prepare everything, it will be easier for them. And again, it will be harder for them to reject your offer. And well, it will. It is easy. It takes us a couple of minutes for them to drag and drop the text on their web page.
+
+So that was all about internal links and backlinks. And on the next part, we're going to talk about another important thing, which I didn't write it here, but we have it in our SEO dictionary and that is anchor text.
+
+================================================================================
+FILE: S18_L256_Anchor text.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 256: Anchor text
+======================================================
+
+The next topic that we are going to talk about in this chapter is Anchor Takes. Now, let's take a look at the documents that we have. Here we are in the third chapter, but on the right side, under your terms. The second one is anchor text. Click on it and you will come to this page. First of all, what is anchor text?
+
+Anchor text is called to the text of a link. So here you see we have a link to this text. The text itself. It is written for you. That's anchor text here. YouTube channel. The text of the YouTube channel is the anchor text. The training text is the anchor text. So why we need to learn this when we are creating links?
+
+We use different text, different words. Right? Now these anchor takes have different types. To be more effective, you should use different type of anchor takes toward a page. For example, you create backlinks for yourself. You can use different anchor text types to derive that traffic from other website to your web page.
+
+You can do the same when you are linking when you're creating internal links. All right. So let's take a look at the different types of anchor text. So the first type is exact match, partial match, branded, naked link, generic and image. So click on the first one. Here it is, the exact match. So what is exact match?
+
+Anchor Text. The exact match is when the anchor takes is exactly the same as the main key phrase of the page. We'll link to. For example, here this. The main key phrase of this page is anchor text. And if I you for example, here I use anchor text. This is exact match, this is exact. This word is exactly the same as the main key phrase.
+
+The key phrase that I have here. Partial match is part of the text is a match. Right. So for example, my let's say my main key phrase is anchor phrase. But here, when I want to create a link, I use this text. Anchor text types. So part of it, anchor and anchor are the same. The rest of it is different. So we call this partial match.
+
+The next one is branded. Branded is when you use a brand name as an anchor text toward a website or a web page. For example, here this page is about anchor text. The link is created dot com slash anchor dash text. But instead of that I use the brand of my website. I can refer to a tool on Google like keyword planner, but instead of I write the name of the product or the rest of the things, I use Google.
+
+Brand instead. The next one is Naked Link. Well, it's obvious you use the exact u r l as the anchor takes for example. Created dot com google.com udemy dot com. Right. The next one is generic. Some random words that we use. For example, click here, learn more, view the product. K These are generic and the last one is image that you put an image.
+
+That image is clickable. When you click on it, you will go to a web page. So these are the different types of anchor text that you can use when you are creating internal links or when you are trying to create backlinks on other platforms. You can be aware of this and in different places, on different locations use different types of anchor text.
+
+So that was all about this chapter. On the next part, we are going to talk about. The ranked math WordPress plugin and some other tools, for example, how you can create all this stuff on V6 or if you are just writing the code yourself, how you can create the same stuff, the same settings for SEO on those platforms. So if you're ready, let's go for it.
+
+================================================================================
+FILE: S18_L257_Rank math.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 257: Rank math
+======================================================
+
+All right, if you're ready, let's go for the next chapter, which is about the skill settings, the plugins or different platforms, how we can set up the SEO for every page and different platforms like WordPress, like weeks or even an HTML five. So let's take a look at it. All right. So here we are in the chapter for WordPress is your plugin, as you can see here.
+
+And I have written down all the information that you may need, but I'm going to show you myself every step that is very important. And you must know about them. So, so first of all, let's take a look at what we have. We have plugins for WordPress which we are going to talk about rank math and we'll go through all the settings and all this stuff that rank math has that you can use and improve your SEO after that.
+
+We have. The issue is settings for weeks, which is another common platform. I'm just going to point out. We are not going to go very deep in it, but I'm going to point out to some important stuff there. And finally, SEO for HTML file. So let's begin with the rank method SEO. So we talked about it at the beginning of this is a training.
+
+It's a great I have used different SEO plugins for WordPress. This one till now was the best of them. So in order to install this, you must go to dashboard to your WordPress dashboard, go to plugins, then go to add new and in the search bar, write down the name, the rank mass and this will come and all you need to do is to install it. So the rest of the way I'm going to show you on my WordPress dashboard.
+
+Okay. Let's go there. So here we are. This is my WordPress dashboard. Let's go to rank math. And. The first part that we have here is the general dashboard of rank mass. There are different tools or different features here that you can enable them. For example, on the pro version of Rank method, you can monitor 404 error page.
+
+There are different features and tools here that you can take a look. For example, the analytics that we are going to talk about for the Google search console is for the pro version. There are different features that you can work on, but most of them that are really useful are free. For example, if you want to work on SEO for local area or local shops, this one, this tool here can come very handy.
+
+So you can go through these tools. Just sitemap is very important. We need it. We will talk about it and it's on the free version. And more or less, that's all for the dashboard. Let's go for the next part and the analytic part. Now, when you install rank mass, you can connect the plugin with your Google Analytics and it will receive some of the information and show it to you more or less in a better way here.
+
+Right. So these are some keywords that I'm ranking in. These are some pages that I got a better position. For example, what is page title? I got at position 22 and I had a 78 jump in my rankings. It will show you a lot of good things. You can just take a look and find out. Good stuff, good information about how you're doing very fast.
+
+At the top, you see we have the site. This was the analytic, the dashboard part. The next part, we have each part, each of these windows that you just saw but very deep. We have it here. For example, we have the site analytics, the pages that can be improved, the pages that are good and can be improved.
+
+We have SEO performance, we have keywords, we have ranked tracker rank tracker is really useful. We had it on key search tool as well. You can add some of the keywords that you have a page for and you want to rank in those keywords. You can add them and track the rank that you have on them. I explain everything also on the documents as well.
+
+Let's go to the general setting the next part. And here, as the title is obvious, we have the general settings for some of the tools that are important. For, for example, on the webmaster tool, you can connect your rank to Google Search Console, to Bing Webmaster Tools to other search engine search engines platform. This way there will be a connection between those search engines and your website and they can receive the information a bit better and easier.
+
+I'm not going to go very deep into the settings. Most of them you don't need. But this last part, the analytics is the part that you connect your website to Google Search Console and to Google Analytics. Okay, so the next one is title and matter titles on MATTER. You can come here and edit the preferences for the title and matter for your pages.
+
+For example, here we have let's come down. For example, here we have post. I can change this, I can say for example from my post for all of them follow this a strategy, for example, use a title, then a space, then use another name instead of my website name. Use this name. You can change this stuff here.
+
+This will help you that every time that you are creating something new, for example, for categories, for tags, for portfolio categories, for pages, landing pages, campaigns and so on. You will have a pre organized preferences for those stuff, right? The next part is the site map settings. It's very important for those of you who are not.
+
+Who don't know what is Sitemap? Sitemap. The name is obvious. It's a map of your website that you give this map to search engines so they know what you have on your website. The list of the categories. The list of the posts. The list of the pages. The list of a lot of other stuff which is inside. Now, these SEO tools, what they do is that they update this sitemap every day so search engines can have access to the final sitemap map of your website.
+
+For example, today I may sit and create two posts on my website and I can repeat this for a week or for a month. And every time that I create something new. Search engines will know about it. Right? This is why the site map is very important. So in the settings here right now, we are on General. We can go deeper.
+
+For example, what do we want to include in our site map images and site map? How many links do we want to include in our sitemap? For example, if your website has, for example, 2000 pages, you can increase that number according to the links or pages or posts that you have on your website. Okay, so here is the setting for the sitemap.
+
+You can go through it. You can take a look at this stuff here. And if you want to include or exclude something, for example, you may say that. All right, I don't want to include categories on my sitemap. You can come here and remove it. But the place of the sitemap, because you need to provide this sitemap to search engines like for example, if you have an account on Google search console.
+
+You need to copy and paste this link. But for yourself this is for me. We can see that the top in the general part you can. All you need to do is to just copy and paste this link in the sitemap tab of Google Search console or other platforms, and then they will keep reading your website and have access to this file.
+
+The next part is instant indexing. I explained a little about it on the documents, and just right now I'm just going to point out two important things that you may need. The schema templates, it's I think it's in the pro version, but it's useful, but you don't need it. It's not something essential. The next one after that is the SEO analytics, which it will analyze.
+
+You can run a start analyzing your website and it will run an audit and tell you, okay, this part is good, this part is bad. You need to work on this part, on that part so you can go through this list and improve your website. Okay. The next part is a status and tools, and after that we have help and so forth.
+
+It's not really important for you to know about this more or less. That would be all for the rank mass that you may need them to improve your website SEO. And the next part we are going to point out to weeks and how we can access to some of these settings that we talked about.
+
+================================================================================
+FILE: S18_L258_Wix.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 258: Wix
+======================================================
+
+The next part that you have is the SEO settings for another platform, which name is Wix. So Wix is some other platform that will help you to create a website. It's not like WordPress is a little bit easier. WordPress is a bit more complex, and it's for people who are not very good with creating websites.
+
+They don't know coding. They don't know, for example, some complicated platform like WordPress. So they need something really fast, really quick to create their website. All right. So this is a platform for these type of people. I'm not going to spend a lot of time here, but for some of you, I know that you may have a question that all these things that you talked about during the SEO training, where can I find them?
+
+How can I edit the page title How can I add keywords? And in Wix when you are in the edit page, edit part of your page. On the top right side, there is a menu that you can click on, on the side. As you can see in this image, you can click on that. And here you see that there is an option. Get found on Google.
+
+OK. You can click on that, and the next tab it will give you, it will provide some steps that you need to follow. For example, set the home pages title for search results. You follow the steps. And the last one, for example, is to connect your website to the Google search console. This way, Google will find out about your website and what you have on there.
+
+Here In this place, you can find some of the tools that we talked about. I'm not sure if they have everything that we talked about because, well, as I said, Wix is a easy platform for beginners. Of course, they won't have some advanced the stuff that we talked about, right? But you can find a lot of different things.
+
+They may charge you for some of it. I'm not sure I don't use Wix at all, but to let you know, I made the research and wrote down more documents about it. If you want to have access and if you want to learn more. OK, so that was all I wanted to share with you about Wix, the SEO settings on Wix and on the next part, ...
+
+Let's take a look at the HTML file.
+
+================================================================================
+FILE: S18_L259_SEO for HTML.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 259: SEO for HTML
+======================================================
+
+All right, the next part is SEO settings for HTML. I'm going to keep it short because it's really simple. It doesn't have much to talk about. So for those of you who understand an HTML code at the top of every HTML code there is a head tag, that inside that head tag, we add some information about that web page, right?
+
+Like the title, like what files it should use and so on. There are many things the settings for SEO is there, so you have to add the information between the two head tags you see here. These are the head tags and for example, here in this code, we have the type of our file. Here we have the title. This is the page title that we talked about earlier in the SEO basics "how to add meta to a web page".
+
+This is the title part. The next line, as you can see here, is for the meta description. This is a meta file. The name of it is description, and the content is all of your blah blah. So this is the part that Google will show in the search result under the link and the title OK. And for example, here we have another meta file.
+
+These meta tags include the information about the web page that we are creating using an HTML file. Now the name is keywords. Now here are our keywords like the same way that we had on rank math. You can write it like this and separate them with a comma here, right. More or less. That was all the settings that you can have access on an HTML file.
+
+Of course, on WordPress, we had a lot of other settings, but this will do the work for SEO when you want to set a title, when you want to write a description or keywords. This will do the job. OK, so that was all for this part. On the next part, we are going to talk about pages speed, which is very important actually not on the next part, but on the next chapter.
+
+So let's go for it.
+
+================================================================================
+FILE: S18_L260_Page speed.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 260: Page speed
+======================================================
+
+Welcome to the next chapter where we are going to talk about the pages, speed. Pages. Speed is extremely important because if you have a great website with a great SEO settings, everything perfect, but it takes 15 seconds to load your web page. Well, first of all, people won't wait that long and search engines will decrease the value of your website because it is just very slow.
+
+Right. So having a fast website will have a very good positive effect on search engines. So when your website is loading really fast, search engines will say that. All right, this page, this website is okay. We are going to show it to our audiences. So on this part and this lecture, I'm going to introduce three plugins that will help you to improve the speed of your website when you're using WordPress.
+
+But before that, first of all, here we are in the page speed chapter as you can see. But before we go to we talked about the plugins, I want to talk about what we have on a web page that can take some time to load and what are the different types for them and how we can find them, how we can minimize them or make them lighter. So our website loads faster. So the first step is to analyze your website on Google, come and search for a tool which name means you can go on Google, just search for Google pages speed.
+
+And to Google has a tool that will analyze your website. And the first link is that one page is Speed Insights Dash Google developers. Just click on that and a page like this will appear and make it bigger. Okay. And as you can see, all you have to do at the top, just write down the URL of your website or your web pages and click on Analyze.
+
+Now it will analyze your website on two different devices device types, mobile and desktop. And it will tell you it will give you the information. It will show you the problems and so on. Now, the score between 52 to 89 is okay, but it's not the best. The best is between 90 to 100. If you are less than 50, you need to work on your website.
+
+So let's come down here. I'm going to just point out to the important things that you must consider. The first thing here you see first contentful paint. This is the first content that appear on your website. You can see that the way it looks here. You see, for example, on this one, I don't have most of my elements and the next one is up here and so on.
+
+So on my website, it takes about 2.8 seconds to load the first content that users can see right now. My suggestion to you is that under 3 seconds it is good. If you can do it better, it's perfect, but not always. It is possible. Sometimes there are a lot of stuff to load depending on the type of your website, depending on what you are doing.
+
+And 2.8 seconds is good. Less than three. It's good. Let's compare this. This is on mobile. Let's compare it to desktop. Now, as you can see, my desktop score is 95 and it takes 0.7 seconds to load the first content. So it is very fast. Less than 1/2 people can see something on my website. Okay, let's go back on mobile.
+
+And under this part, the tier in the opportunity section, there are some suggestions. So for example, it is telling me to reduce unused JavaScript files so I can click on it. It will give me some information and it will tell me what plugins are. What files are very heavy on my website as a JavaScript code that are making it tough to load, for example.
+
+Here. I have a file for Auto Optimized Plugin. I'm going to talk about it in a moment that it is 400 kilobytes so maybe I can make it a smaller. I can. If I don't use it on this page, I can remove it, but I'm using it so I have no other choice. And this is for the first part for my website. The first thing was the JavaScript files.
+
+Depending on your website and what you have, it may show you something else. The next item that we have here for my website is the images. Now, as you can see, there is only one image. I compress all of the images that I had on my website. This one I also did compress, but since I needed some high quality image here, I made it a little bit bigger.
+
+So it's a little bit heavy, but it's okay. Sometimes if you really need a high quality image on your website, it's okay. But compress it. I'm going to introduce a website to you which is really useful. The name is Tiny Key and PNG search is on Google. Tiny PNG. This is this website and it's a really great website.
+
+It's free. You can use it as much as you want and all you need to do is to just drag and drop your images here. It will compress it. For example, your image have, for example, 200 kilobytes each after compression. It may give you, for example, 60 kilobytes, right? Or even less. So it's a really good website, tiny png, as you can see somewhere in the screen.
+
+It's really good platform that you can use. So the next thing that we had are different files, as you can see here, based on what you have. For example, this one for my other logo is for, for, for another image. It's my logo it takes and it is telling us how many seconds or milliseconds it takes to load.
+
+Okay. So it can go through this list on for your own website and find out the things that you can remove. Find out the things that you can compress to make your website work faster. Now, on the next part, I'm going to tell you about those three. I saw plugins for those free pages with plugins for WordPress.
+
+So if you're ready, let's go for the next part.
+
+================================================================================
+FILE: S18_L261_WordPress page speed plugins.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 261: WordPress page speed plugins
+======================================================
+
+All right. In this part, we are going to talk to you about three useful plugins that will help you to improve the page speed of your website, your pages on your website and so on. So let's take a look at them. Here we are on the Chapter five and the first one. I have been using these plugins for some of them for a couple of years, some of them for a couple of months.
+
+And they are really good, very easy to use. They are free and there is a really big difference. Before I use these three plugins, I'm using all of them at the same time before I use them. My pager speed. I think it was something around on website, something around six or 7 seconds on mobile it was 14, 15 seconds.
+
+So you see here the number that you see, for example, for desktop, it is 0.7 seconds before these plug ins. It was something like seven, 8 seconds, right? So the first one is auto optimized. It's a really simple and easy plug in just in a solid and there are some settings for it. Let me see if I can show you.
+
+On the left side, you can see, for example, this is one of them. I'm going to mention the moment asset clean up. It's really good the auto optimized settings. So it will appear here for example, this is for the cache and various settings. It should be somewhere around here. Right here it is auto optimized.
+
+Okay. So I'm not going to go very deep into the settings of these plug ins. But for example, here on the first part, it is giving you the option to compress the JavaScript and clean HTML files if you want to. You can just turn some of them on and make some changes. For example, optimize the HTML code. Yes.
+
+Mark So there are a lot of things here. When you are done, you can save changes and import cache, but before using any of these, have a backup of your website. It's really important because some of these changes may damage your website, may change something that your website don't load anymore. So it is really important for you to.
+
+Have a back up before running this stuff on it. Then we have images, for example, can. Compress your images. But because I compress my images myself, I'm not going to use it because I didn't feel very good about it. It wasn't really my thing. Right. So. The next re the next tool is WP dash optimized. This one is also really good.
+
+I used it a lot. Let me just show you. Where is it? Here it is. So this tool also it will optimize your database. See, it will optimize your database again before running anything using these plug ins. I strongly recommend to have a backup. It will also compress your images. It will. For example, this. If I just turn this off, let me show you paid cash.
+
+This will what this part does is that it will load some of the information or images on my website once and keep it as a cache. So next time that I or any other people in my area use want to load my page, it won't load everything. It will show them what they have load before. So it will be faster. So. You saw the pages with right now, if I just turn this off.
+
+Okay. And save it. All right. And if we go back, where is it? If we go back to the pages, speed and run the test again? You see, the desktop is 95 is called, the mobile is 55 and it takes 0.7 or 8 seconds to load. This one is 2.8. So let's run this test. I want you to see how it will affect my website and what will be the difference.
+
+It will take usually between 10 to 20 seconds for the page Google pages with insights to analyze every website. And after that, it will be ready. Okay, I'm going to pause it until it's ready. It's ready. All right. So this is the result. As you can see, there is a big difference. But if we come down, for example, on mobile, the timings are a little bit similar.
+
+But you see this is the timestamp of showing some content. You see before it was here and you see there are some options here that some additional things we have here to decrease. We have also the same thing here. You see it takes much longer to load the first content. So. I'm going to turn it back on because I want my website to be faster.
+
+And for example, we have pre load. There are a lot of different things here. You can go through it magnify. You can compress the, for example, JavaScript files, CSS fonts and so on. The next tool that we are going to talk about is Where is it? The next plug in is acid clean. Now, acid cleanup is a little bit more complex.
+
+It will give you the access. Let me explain it here on every page. For example, on your website, you are using different plug ins and maybe some of these plug ins will be loaded on some of the pages that you don't need them. So it will show you a list of everything that will be loading for that web page in the edit page setting.
+
+So you can go there in the edit page part and turn them off. I'm not using this plug in at all on this web page, so turn it off. It makes your page load faster before I use this plugin. With this plugin alone, I've saved something between 3 to 4 seconds on my website loading, so it was really amazing. Okay, so that was all I wanted to mention in this lecture.
+
+On the next part, I'm going to talk a little about traffic because it's important and we will end this SEO training.
+
+================================================================================
+FILE: S18_L262_Traffic for SEO.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: The Complete SEO Training
+Lecture 262: Traffic for SEO
+======================================================
+
+All right. This is almost our final lecture on this issue of training and I want to talk about. Traffic. Traffic is really important. Even if you create the best. Structure for SEO, for your pages. You do everything great, you create a lot of different backlinks, you have a lot of internal links. All the structure is perfect.
+
+If you don't have traffic, you will not rank anywhere. So to start the pages, to make them running, to make them noticeable on Google or other search engines, you need to drive some traffic. For example, right now that I'm recording this video, I have created a lot of different pages and documents on my own website about SEO, but I didn't share it with people, so it means that I don't have traffic on those pages. They are not ranking, but they're ranking much higher than 100, meaning after the 10th page of Google, maybe page 1520, I don't know.
+
+But when I drive traffic toward these pages, little by little they will start getting higher in the search engines because the structure is good. Now we have traffic and these two work together to boost your page in Google and rank much higher. So the traffic is it is very important. Now, what you can do about it, it's not something that right download this plugin and you will have more traffic.
+
+You need to come up with solutions. Generally on marketing, we have two solutions for traffic. First one. That's right. You can you build a page, you can go on Facebook, create an ad, you can go on Google and create an ad for it. Drive traffic. Spend some money. I know it will be expensive sometimes depending on where you want to target people.
+
+And but since it is important, you should choose one of these ways. The second way is to drive traffic organically. How you can do that? Well, you may say, all right, one of the organic ways that we can drive traffic is SEO itself. Yes. But there are other ways as well. For example, there are a lot of Facebook groups that what you are creating or providing or offering, they may like it, they may need it.
+
+And on those groups, you may find, for example, 50,000 people, for example, my brother sometime ago, he was creating some YouTube videos about cooking and he had he was struggling with traffic. And I told him that, for example, on Facebook, you can find a lot of groups about cooking. Right. Go there and share your videos.
+
+Now, this is the same. That was your YouTube video. This is a Web page that want to rank in Google, right? So when you share these, you can receive traffic. Now I have an email list. You may have an email list. You can email your friends, you can share it on your social media. If you have an Instagram, if you have Facebook, if you have Twitter, you can share these pages that you want to rank in, in different platforms, in different places.
+
+This way you can drive more traffic. Now, some of you may have more audiences right now and some of you may have less, but this is a great advantage. So as you go forward in the marketing area, you need to create a bigger audience. I have different groups, I have different email lists, I have different places that I keep my audiences there.
+
+For example, on Facebook, I have a group of 10,000 people right now that just connected about marketing and stuff. Of course, there we are trying to deliver in value. But for example, if I write something, if I create a page about marketing or business, something like that, I can share it there. Yes, not all those 10,000 will come and visit, but maybe 500 of them come and visit my page.
+
+I have an email list. I can email them and ask them, Hey, I have created a web page about this topic and you can use it. So if you want, just click on this link. So what I'm trying to tell you here is that you must find different ways to drive traffic toward the pages. It can be using influencers, it can be using ads, organic traffic.
+
+There are a lot of different places that people are hanging out. They need your content and you can easily share it with them and receive those traffics. All you need to do is to search for it, look for it, and you will find it. Okay, so that was all I wanted to share with you during this lecture, and I hope you have enjoyed this as your training.
+
+I hope you have learned new things. I hope that you have done the assignments, quizzes that we had, and I hope to see you soon.

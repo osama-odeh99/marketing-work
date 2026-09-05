@@ -1,0 +1,603 @@
+################################################################################
+# S02: Market Research & Analytics
+# Course: Digital Marketing Strategy
+# Total Lectures: 12
+################################################################################
+
+================================================================================
+FILE: S02_L06_Market Research Intro.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Market Research & Analytics
+Lecture 6: Market Research Intro
+======================================================
+
+Welcome to this section, which is about market research. Now first of all, what is market research? To the process of gathering and analyzing information about our product, about, um, the customers that we want to have, the customers that we may already have, about our competitors, about the surveys that you want to do right, to the process of gathering and analyzing all this information we call market research. And for you as a digital marketer, you must learn how to do market research properly when you want to do marketing for a specific product.
+
+Maybe I just got hired in a company and they asked me to do marketing for their new product, right? The first thing that we have to do as a digital marketer is to do market research. And even if, for example, I'm not alone, we are, for example, 4 or 5 different digital marketers, the whole team first must do market research. Okay, so for this section, I have prepared many different documents that will help you, that will improve your learning experience.
+
+First of all. Right now we are on a student workstation. I have put down the link to the student's workstation in case if you don't have it inside the resources of this lesson. Or you can come on my website and here are all the workstations that I have. And here is a specific workstation for this course.
+
+So if we come here, the second chapter that we have right now is market research. And here I have put down the document. And if you click on it this page will open. And here I have written all the information, all the examples, all the tools and all the files that we will need along this chapter here in this page.
+
+Okay. And we will go through it together. Right. So I also put down the link to this page inside the resources of this lesson as well. And there's one other thing here in along this chapter we are going to use this Google sheet that I have prepared for you. And it has five different sections. The first part that we are going to learn is product definition.
+
+Then we will talk about market segmentation. Then we will talk about competitor analysis, which is really important. Finally a step for market validation and finally buyer persona. Today I cannot speak. So these are the five steps that we can say that we are going to talk about inside this chapter. And along this chapter, I have an important gift for you that will make your work for doing market research much easier as a digital marketer.
+
+Okay, I have created a specific tool for the students of this course, which I'm going to share along this chapter with you. Right. So these are the five parts that we are going. We are going to talk about. I also put the link to this Google sheet inside the resources of this lesson as well. And also you can get the link here as well.
+
+So here I have put down the link, click here to view the Google Sheet. All right. So that was all about the Introduction to Market Research. If you are ready let's start our first lesson in this chapter which is about product definition. Let's go for the next part.
+
+================================================================================
+FILE: S02_L07_Product Definition Structure.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Market Research & Analytics
+Lecture 7: Product Definition Structure
+======================================================
+
+Welcome to the next part. In this lesson we are going to talk about product definition and learn the structure. So let's go to the page that I have created for you for this specific chapter. So here we are again in case if you miss it, I will put the link down in the in the resources of this lesson. Right.
+
+So here we have the link to the Google sheet. Right. And the thing is that in order for you to use this sheet to make changes, to write the responses based on your own product or your own market research that you want to do, first of all, you need to log in into your Google account, right? Second, um, you can, uh, you have to come here, click on file and then click on make a copy.
+
+Okay. Then it will create a copy exactly similar as what you see here. But then you will have access to edit it. I also wrote it here and explained it okay. so you have to create a copy for yourself. Click on file, make a copy right. Also, I will put down a PDF of this, the whole sheet that we have here, and CSV file again of the same tables down in the resources of this lesson.
+
+So if you want to download it and for example use a CSV file in Excel, right. If you prefer you prefer using Excel, you can do it as well. So let's begin here. First of all, this table may sound a little bit complicated, but actually it's not. So here on the left side we have our topics. Then we have question for each row that we have to find answer.
+
+And then here we have the response column. As you can see for all the tables we have this response column. And our job as a digital marketer is to complete this column based on the product that we want to do marketing for, right and on the right side I have made examples for four different type of products. First, we have a chocolate bar which is an example of a food product.
+
+Then we have project management software which is an example of digital product. Then we have yoga mat which is an example of physical product. And finally we have home cleaning service which is an example for service product. So in case if you want to do marketing for service, for example, a dentist may hire you as a digital marketer and tell you that do marketing for my business okay, as a dentist.
+
+So dentistry is a service, okay. And everything that we learn in this course, every strategy that we learn in this course will be, will apply for all of these different types of products. Physical digital service. Right. So let's begin with product definition. Let's go back to our page that I created for you.
+
+Let's come till here. Product definition. First of all why we need to define our product. Our job is to do marketing. Why should we care about product? We are not in the product team. We are not producing the product, right? We are not designing the product. Why should we define the product? The reason is because when you want to sell a product, when you want to do marketing, you want to convince people to purchase a product.
+
+You must know everything about that product. Okay. What good things it has, what bad things it has, what abilities, what features, where you can use it, where you shouldn't use it. Right. You have to know all of these information to be able to do marketing properly. Okay. And all these information that we talk about here that we write here later in the marketing process, we'll use those information.
+
+So the first question here, I wrote down five question for you. The first question what problem does it solve? Okay. For example, if I'm selling a smartphone, right, I have to know what problem does this smartphone is solving. Okay, I can take images with it, right? Um, I can make payments. I can send messages or talk with my friends.
+
+Right. These are all the problems that this device is solving. Let's go for the second question in a moment. We'll get to the examples part and you will understand all these questions better. So what are the main three features of this product? When we talk about features we are talking about the good elements that this product has which is valuable for the customers.
+
+Okay. For example, for this smartphone, um, you can take good images, high quality images with it. Um, it has the storage of for example, 256GB. Gigabyte, right? All of these are the features. Who is it for? The next question number three. Who is it for? Is it for students. Is it for, um, people who are managers in businesses?
+
+Right. Is it for entrepreneurs? Is it for digital marketers? Right. So it's different. Why choose this product over alternatives over its competitors? Now when we get to the, um, competitor part, we'll talk more about this question. But here we need to, um, analyze it a little bit. Right. So why people should use should buy this phone over the other competitors out there, over the other alternatives out there, maybe because of this or maybe because of that.
+
+Okay. We need to think about it. We need to speak with the product team and get the information from them. Or we may need to analyze our product ourselves. Okay. So how and when is it used? So let's go to the Google sheet that we have here and look at the examples. So here as I mentioned we have four type of examples.
+
+Let's talk about yoga mat okay a physical product. So the first question the core purpose what problem does it solve. Now for this yoga mat that you want to sell this imaginary product, it provides a comfortable non-slip surface for yoga practice supporting various poses and movements. Okay, so this is the problem that this imaginary yoga mat is solving, right?
+
+We get that. We wrote it here later in the marketing. We will use it. So before we go to the next question here we have question number one which is a title of product or name of the product. I wrote it here because later when we want to use I, I also knows what is our product. Okay. So forget about the first row.
+
+Okay. And here we are on the third question. Key features. What are the main three features of this product? For example, for this image, any yoga mat, it's non-slip surface extra cushioning which makes it comfortable, right? Eco friendly material. Next question. Target user. Who is this product for? Now here we have yoga practitioners of all levels, from beginners to advanced right who value quality and sustainability.
+
+These are the people who will be more interested in using our product. If you remember before we talked about it, that our goal here as a digital marketer is to focus on the majority of the people who want our product. Okay, not all the people, of course. For example, there may be some people who don't care about, for example, sustainability, right And purchase this product. right?
+
+We don't care about that. We are talking about the majority of our targeted customers that are interested in this product. Okay, get the idea. So next question unique value. Why choose this over alternatives. So based on the product that we have for example for this yoga mat it is made from biodegradable materials with a lifetime warranty.
+
+Wow. This is for example life changing right? So if you want to purchase a product and if it gives you a lifetime warranty, probably will be convinced to choose that product over the alternatives, right. Offering both performance and sustainability. Next question how and when is it used? This product? This yoga mat is used for personal practice at home, brought to yoga classes, or taken on travels for on the go sessions.
+
+Okay. So these are the three different situations that people can use this product. Now this was one example. Now based on your own interest okay. You can go through the other examples. For example here we have um digital product okay. For example I myself am more interested in digital products right. For example, this marketing course that you are in right now is a digital product.
+
+Okay. And we can see the samples, the responses here. And if it is a service because I get some questions from my students that all right I want to do marketing for this service. How should I do it. It's exactly the same. And here we have the examples right. So this was a practice a simple practice to get familiar with the product definition and structure.
+
+Right. On the next lesson we will practice more together and I will show you different ways to complete the response column. Much easier. And faster. If you are ready, let's go for the next lesson.
+
+================================================================================
+FILE: S02_L08_[Practice] Product Definition.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Market Research & Analytics
+Lecture 8: [Practice] Product Definition
+======================================================
+
+All right. So in this lesson we are going to practice what we have learned in the previous lesson about product definition and how we can complete the response column. So beside that you have access to this sheet here inside this page if we scroll down here, I have put down the link to download this, the first table that we have here with the examples in two formats PDF and CSV. Okay.
+
+In case if you want to use it for different purposes, you will have it here. Now in today's world, right, we have many different tools that can help us to find the responses for these questions that we talked about much easier, faster and better with higher quality, right. So why shouldn't we use it? So in this lesson I'm going to show you how you can use AI models out there to find the responses for these questions based on your own specific product.
+
+Okay, so let's come here. I have put down, as I said, I have put down these files. I also add these two files in the resources of this lesson. In case if you lost this page or had or didn't work for some reason, you can download the files from the resources as well. So I'm going to come here. You can come for example, click on the PDF version and download it from here.
+
+Or I can come here. Click on the CSV file and it will download it on my hard drive. Right. And now I'm going to use a AI models out there to get the responses for these questions. So if you pay attention uh, in this table I have written all the examples and the questions and AI models can read read them right So here we have ChatGPT, which most people are familiar with.
+
+And here we also have cloud. And right now that I'm recording this lesson, cloud 3.5 sonnet is out there, which is the smartest one. And I usually use that so we can come here. Uh, first, uh, here I have wrote down a prompt for you all the text in purple in this page are prompts, okay, that you can use for AI models okay.
+
+So let's go back there. So here's a prompt I have written down that act as a professional digital marketer and a researcher, I want you to complete the response column of the attached table about product definition, similar to the examples provided in the table. But according to the to my own product and the additional information that I provided below. So what I'm going to do I'm just going to copy this prompt.
+
+Click on copy. I'm going to come on Cloud or ChatGPT or any other AI models that you prefer. I'm going to paste it and right here below then we have our product. Okay. And the next line we have company. And on the next line we have additional information. Now let's say again we have a yoga mat. Right. And I don't know much about it.
+
+I'm just going to come here and write down yoga mat. Okay. This is my product. And uh, for example, my company name is Pooja Sport for example. Something an additional information. Um, let's say I'm going to write down the for example, the price of this yoga mat is for example. $30. Right. And it will be sold online only in, for example, Dubai.
+
+Right now I'm living in Dubai, so if you are selling that product in a specific location or if it is worldwide, like this course, um, you can mention it. So in the additional information part, you have to add as much as information that you have. What is it? For example, this product has six different colors right.
+
+So I'm just explaining what this product is. And when I'm done I'm just going to click on Add Content. And here I'm going to add the CSV table that I just downloaded. Right. Let's copy the prompt as well. And I'm just going to submit it okay. It will take a couple of seconds. And cloud will write the responses based on our own specific product.
+
+Um, for us, and maybe the responses here won't be very clear. They may they may not be true. Right. But it gives us some idea to begin with. Right. We can look at these answers and say, oh, okay, this point is good, right? Oh okay. I have to change this part. Right? You get the idea. We should use these AI models to make the process easier.
+
+So here, for example, for the, uh, second question, what problem does it solve? Provides comfort, comfortable and, uh, stable surface for yoga practice. Then for the main three features available in six different colors. Right? Affordable price at $30 and designed for online purchase and delivered in Dubai, for example.
+
+Right So these are because we are practicing on an imaginary product. These are the responses, right? So this is how you can use AI models to make your work much easier. And one good thing about it is that AI models will give you some ideas sometimes. Uh, there are some good points out there that we don't think of, but when we do some process with AI, when we see the responses that, oh, right.
+
+This is a really good point, we can use it. Okay. So this way you can, um, get the responses. If you are happy, you can download it or you can copy. Or for example, I can come here for the response tab. Right. I'm just gonna okay. It's just copying all of it. If I just want to want the response column, I can come here and ask, Lord, just write the response False column.
+
+Okay. To make my work much, much easier. Right. So. It will take a couple of seconds and then it will only write the responses. Right. I can just come here, copy the first response. And, um, where is it? Come to my sheet and paste it. Go for the next question. Copy and paste it and then I can edit it if I, for example, think otherwise.
+
+I write this. The first part of it is true. The second part I think it's it needs to be changed. Right? Or maybe I think, um, these features are not enough. I can come here and say, for example, for the third question, for the fourth question, suggest some more ideas. Okay. So this way we can use AI models to make our work much easier and complete the responses.
+
+Okay, so that was all for this lesson. If you are ready, let's go for the next lesson and talk about market segmentation.
+
+================================================================================
+FILE: S02_L09_Market Segmentation Beginner.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Market Research & Analytics
+Lecture 9: Market Segmentation Beginner
+======================================================
+
+Welcome to the next lesson where we are going to talk about market segmentation now. Market segmentation is a little bit more complicated than the previous part. That's why I divided it into two parts. One as a beginner version, which is simpler. So we can learn it, we can practice it and we can understand it easier.
+
+Then we will go to the pro version, which we can use the Pro version for real projects out there. Okay, so here we are in the blog post that I created for you. And here we are at number two market Segmentation. And as I said we have a beginner version. And if we scroll down we have a pro version as well which we will talk about it in the next upcoming lessons.
+
+So let's come here. First of all, what is market segmentation? When we want to gather information about the targeted audience about the people that who will be more interested in buying our product or gathering information about the customers that we already have. We call it market segmentation. Okay. So in this part, we need to understand exactly who will purchase our product, who will be interested in our product.
+
+Okay. So here I have written down seven questions for you. And we are going to practice on this yoga mat example okay. Now here I also wrote down how to answer these questions. I put down two steps okay. That will go through it right now. Step one think about it and do a guess work. Now it may sound very simple or maybe unprofessional to do a guess work for market research, right?
+
+You are correct. But right now we just want to practice. We want to learn how we can find the information about market segmentation. That's why we need to practice it a little and learn it a little at the beginning. Then we will do a deep research for it. So step one, we will do a guesswork. We'll think about it in step two.
+
+We will use AI to compare our responses and see how correct we were or not. So let's talk about this yoga mat. Okay, let me zoom in a little. So you see everything better. So question number one age range and gender. Now I want you to think about this question. Who will use this product. First of all gender men will use yoga mat mostly or women.
+
+Well I think it should be women. And we can say for example, based on what I know in general, about 80% of the people who use a yoga mat should be women. Okay, so for gender we say mostly women or mostly female, right So this for the first question, the first part of it, and the age range. Now, teenagers usually don't go after yoga.
+
+Okay. That's what what I'm telling you. You should think about it with yourself. Teenagers usually don't go for yoga, right? And if they go, they usually go for other kind of exercises. So I will put teenagers out of it. And usually very old people, they don't go after yoga. So I think the answer should be between 20 and 25 all the way up to 5560 years old.
+
+Okay. Next question. Interest. What do they like? Okay. They obviously should be interested in, um, wellness of their body. Right. Exercising sport. Right. These are the interests of this group. And then the next question what do they value. And let's say here there are some questions that we don't know okay. We don't know the answer.
+
+For example what do these potential customers value about a product like this. What do they want out of this product? Okay, if you don't know the answer and you thought about it, you can just skip it. Okay, go for the next question. But here I would say probably it should be high quality durable. Okay. People don't want to use to buy a yoga mat now.
+
+And after two months again they have to go to purchase another yoga mat. So it should be with high quality, durable comfortable. Okay. When you do some poses on a yoga mat, you don't want to feel pain on a hard ground, right? So these are the things that I think people would value regarding this product.
+
+Now about location. So if you want to target a specific city or a specific country, or if it is a worldwide, we have to know which countries or which locations or which part of the city people would be more interested to purchase our product. And let's say if we want to sell this product in a city, usually, um, people who have low amount of income, they don't go to yoga classes. Right.
+
+Okay. Because it it could be a little bit more expensive, maybe mid range of people who are making average amount of income. They go after it or high level of income. Right. So the part of the city which they mostly have low amount of income, we shouldn't do marketing there, right. We shouldn't target them.
+
+We should target the other part which have higher amount of income. So this way we can define the location like for example urban areas that they have higher amount of income maybe. Or for example we shouldn't target business areas right. We should mostly focus on urban areas. Next question. Where do they spend time online.
+
+Okay. So the people who will be interested in purchasing my product is yoga mat. Where do they spend time online? Probably they spend time on YouTube. They see some yoga videos maybe, right. They want to, for example, practice at home. They put a mat on the in front of TV, for example, or their monitor. They play YouTube and they use it.
+
+Right. So YouTube is one of the choices. Instagram probably is one of the choices. And for example, they may not spend a lot of time on LinkedIn, right? LinkedIn is mostly about business, but yoga and sport, it's not very related to LinkedIn, right? So maybe some, um, yoga apps, some sport and exercise apps.
+
+Right? Blogs. Right. So where do they look for this product? Okay. So they may look for purchasing a product like this. Maybe if there is a e-commerce store like Amazon they will look for it on Amazon. Right. Or for example sport stores. Right. Or the website of those store, uh, those sport stores, right? So next question which customer group will be more likely to purchase this.
+
+Okay. So let's say again we don't know the answer and we'll skip this question. Now that we thought about it, it's time to pass these questions into one of the AI models that we have and see the answers. I already did that for you. And here I put down the response. So for the age range and gender we have 20 till 60 years old, predominantly female right.
+
+More or less the same thing that we guessed interest health oriented. Right. So that's why what I tell you to use AI, it will give you more organized and clear answers for your research. It just makes your work much easier. What do they value? Durability and comfort. Exactly what we talked about. Location.
+
+Urban areas, urban and suburban areas. Right? Where do they spend time online Instagram YouTube fitness apps. Right? Where do they look for this product? Yoga websites and forums. Fitness influencers on social media. This was one of the things that I missed, right? For example, my potential customers may follow some influencers on Instagram or YouTube and purchase a yoga mat that they offer, right?
+
+So I have to consider that as well. And which group of people will be more likely to purchase my product? Urban young adult regular practitioners, right? These are the the main group of people that probably will purchase my product. Okay. Number one. Okay. Now right now, we just talked about the responses that we could guess and checked it with AI.
+
+But in general, when you want to do a research, let's say we don't have AI. And of course doing the guesswork. It's not very professional. So what should we do in real life. You got hired in a company and they ask you to do market segmentation. What you should do. You have to. If, for example, that company already have some accounts on social media, like they have an account on Instagram, you have to go to the settings and check the analytics of that specific page and see, for example, the age range, um, the gender and the locations.
+
+It will give you all the information if you if that company, for example, have a YouTube channel, you can get the analytics. If they are using Google Analytics, you can get the information from there as well. Right? But if none of this exists, okay, you have to do a hard research. You have to look for it.
+
+For example, the least I can do is that I can go on one of these stores that is selling yoga mat. Stand there for a couple of hours and see how many people will purchase a yoga mat. What do they look like? What? How old are they? Okay, just by looking at them, I can gather some information. Okay. That's why we call it doing a research.
+
+Okay. You have to do some things specifically if we go to the next part. Okay. Right now here we are. Market segmentation. If we go to competitor analysis and finally market validation we have to do more work ourselves. Okay. So till now we just practiced on the beginner format of the market segmentation. And I also put down the download files for PDF and CSV file of this specific form here.
+
+For the beginner version, you can download it and upload it on AI models, or keep it for yourself and respond to questions for different products. I will also add them in the resources of this lesson as well. So that was all till now. On the next lesson I'm going to give you a practice and together we will practice the market segmentation beginner version.
+
+================================================================================
+FILE: S02_L10_[Practice] Market Segmentation Beginner.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Market Research & Analytics
+Lecture 10: [Practice] Market Segmentation Beginner
+======================================================
+
+Welcome to the next part in this lesson. We are going to practice the market segmentation beginner version together so we can get better at this. Okay. So um, here we are on our blog post. And the practice that we are going to do, we are going to do market segmentation for this specific course that we are in right now.
+
+Okay. So I have put down a prompt here. The first thing that I want you to do is that look at these questions and do a guesswork for yourself okay. For example, who would purchase this digital marketing course with which gender and age range. Right. What are their interests? Okay. For example, you are one of them, right?
+
+You're one of the people who purchased this product, this digital marketing course. Now, I want you to do a guesswork. Pause the video right now, do a guesswork. And then together we will submit these questions on cloud one of the ah, AI models that we have. And then look at the answers. Okay, so pause the video and think about the answers to these questions.
+
+All right. I assume you have practiced. You have paused the video and looked at the questions and come up with some solutions. Now let's come here. Let's first download the CSV file okay. And now I'm going to jump into cloud. Paste the um the prompt here I wrote down prompt act as a professional digital marketer and a researcher.
+
+I want you to complete the response column of the attached table about market segmentation, similar to the examples provided in the table, but according to my product and the additional information provided below. So I'm just going to copy this prompt and come here to cloud. And here I need to just put them in the separate into separate lines by holding shift and pressing enter. So product will go to the next Part.
+
+And here we have company. And again here we have additional information. Okay. So the product name is Mega digital marketing course. The company let's say because it is sold only on Udemy. Let's say the company is Udemy. And additional information. The course includes over 80 hours of video content with a student workstation and I assume assistant.
+
+This course will be sold exclusively on Udemy, for example for this price. Okay, now in the additional information part, you have to do your best to add as many information as you can about your product and about the company. Okay, these information will play a major role for AI models to make a correct decision and respond to the questions. Okay, now I'm going to add the table as well.
+
+So here is our table market segmentation beginner version. And I'm just going to submit this and let's look at the responses that Claude will write for us. And sometimes if you don't agree with the responses, if you don't don't like the way the responses are, you can just click on, um, retry. And Claude will try to respond to the questions in another way.
+
+Okay. Let's look at the responses here. So the name of the first question is what is our product. Okay. Make a digital marketing course online course on Udemy. Now the age range and gender 18 to 45 years old. All genders but slightly more male. Right? And since I have access to the analytics of my product, I can tell you that these responses are correct.
+
+Okay, mostly people from 18 to 45 years old are my students. I also have other students with other age range, but most of my students are from this group. Okay, and mostly men will purchase this product. I can say like 60% of my students are male and 40% are female. Right. So these responses are corrected.
+
+Now let's come here. What are their interests? Okay. Marketing. Business. Entrepreneurship. Technology. Self-Defense. Self-development. Right. So again this answer is also correct. What do they value about this product. Okay. Comprehensive learning career advancement. Practical skills right. Flexibility in learning.
+
+Right. These are all the things that, as far as I know, are working in this field for a couple of years. All of my students, most of my students value almost all of these. Right. So again, cloud responded correctly. So location since it is sold global, it's written global English speaking countries which is correct Most of my students are from English speaking countries, but I also have a students from non-English speaking countries.
+
+But we as we said before, we have to focus on the majority. So let's come here. We have where do they spend time online? LinkedIn. Twitter. Facebook. Instagram. YouTube. Marketing blogs and forums. Okay, now you can dig deeper. For example, we can say, um, for the role. For example, for online presence, I want you to dig deeper and exactly tell me, for example, if I want to do marketing, which channels or which platform I should begin first to attract more people to my courses.
+
+Right. So. All right. I wrote the same thing that I explained to you, uh, which platform I have to begin if I want to do marketing to get higher sales. Okay. Regarding this, regarding this question. Okay. Online presence. Now it's doing a complete market research. Okay. Now, um, it's, uh, a bit it wrote more explanations, for example, for LinkedIn.
+
+What are the pros? What are the cons for Facebook? For Instagram. And here it gave me additional information and actionable plan, for example, for LinkedIn marketing. So I think it chose LinkedIn as the first platform. Okay. Yeah. Here it is. Okay. LinkedIn stands out as the best platform to begin your marketing efforts for several reasons.
+
+And here it wrote down seven reasons for me. And then it wrote an actionable plan. So, uh, AI models are making our life much simpler. Okay. Before AI models, we had to do this ourselves. We have to look online and see, for example, how our competitors are selling their product. Where do they do marketing?
+
+Where do they run ads And then based on their success, we have to do it ourselves. Or maybe we have to test it from scratch. Do, for example, ads on Instagram. Do ads on YouTube. Do ads on LinkedIn and see which one of them will respond better. But now we have the solution easier, right? So let's go back to the first table that we had.
+
+Let's go for the next question. Information sources. Where do they want. Where do they look for this product okay. So Udemy platform online course review sites, marketing influencers on social media and etc. priority segments okay. Which group of people will be more likely to purchase this product? Young professionals from the age of 25 and 35 looking to advance their marketing career.
+
+Right. And I can say because I have the analytics of this specific product, all the responses here are correct, okay. And if we come back to our page here, I did this before and wrote the responses here for you, and you can come and check with your own answers as well. Okay. All right. So that was all for this lesson.
+
+On the next lesson we are going to talk about the pro version of market segmentation. And um, if you have any questions or if you need more help, first of all you can come to the student's workstation here. I have put down help Center for you. Okay. You can come here, ask some of your questions. And this AI model is connected to ChatGPT four.
+
+And plus it has all the knowledge that we have inside the course. So it can help you much better. So if you need more examples on for example market segmentation okay you can come here and ask your question or you can contact me and ask me your questions. And I do my best to help you as soon as possible.
+
+Okay. So that was all for this lesson And the next part we are going to learn more about market segmentation the Pro version.
+
+================================================================================
+FILE: S02_L11_Market Segmentation Pro.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Market Research & Analytics
+Lecture 11: Market Segmentation Pro
+======================================================
+
+All right. So in this lesson we are going to talk about market segmentation Pro version. So the Pro version is very similar to the beginner version right. But um the questions are a bit more complete okay. That's why I wanted you to first learn the beginner version. Get familiar with the questions. Then we come here and go with more complicated questions.
+
+For example, before as the first question, we had age range and gender, and here as the first question we have who are the typical customers for this product in terms of age, gender, income and occupation? Okay, it's more complete. It's the same thing but more complete. And for example, for the second question we have, what are the lifestyle choice choices, personal values and interests that characterize the target customers?
+
+Okay. So this way we can get a better idea of who our customer is and when we want to do marketing, we will focus on those specific point. We will focus on those specific target and convince them okay. So Here we have the link to our Google Sheet, which has the market segmentation here, and with the same questions with the same topics.
+
+And on the right side, again, I have put down all the examples for four different products that you can go through if you need to. For example, if you want to do market segmentation for, as I said, a dentist, you can look at the home cleaning service because it's similar. Both of them are service. Go through the responses and based on that, think about the solution, write down the solution.
+
+And also you can use the help of AI models. Here I have put down the CSV file of the Pro version. I will also add them into the resources of this lesson as well. I'm just going to come here and copy this prompt. Right. And and I'm going to try it. Try the pro version with the same prompt but different table again on cloud.
+
+So here we have The beginner version and pro version. I'm going to select Pro and I'm going to submit this. So let's wait for the response. The response should be similar to this table but more complete right. So let's come here. Right. So for example for the agent we have 18 to 45. Here we have 18 to 45 all genders low to middle income students aspiring marketers right.
+
+Small business owners career changers. Right. All of these could be my target audience. Now let's go for the next question, which is, for example, their value and interest. Self-motivated learners, career driven individuals, tech savvy. Right? Next question. Let's look at our previous table. Here we had what do they value right.
+
+Question number three actually. And here we have for example comparative learning career advancement okay. These are the things that they value. But here we have more complete response. Okay. Behavioral. How do customers typically use the product? How loyal are they to the brands in this category and what specific benefits are they seeking.
+
+Okay. So self-paced learners right. Usually people who want to learn something in a group in a class, they usually won't purchase an online course, for example. Right. So as you can see, the responses here are more complete. And also for the last question, which group of people will be more likely to purchase our product?
+
+Here we have three groups of people okay. Recent graduates and young professionals. Okay. Small business owners and entrepreneurs. Mid-career professionals looking to transfer and etc.. Okay. Now let me tell you one thing. Back then in 2016 that I designed this course for the first time, 2017. Um, I didn't know this stuff.
+
+Okay. I back then, um, we didn't have AI, right? And also, I didn't have the analytics for this specific product. So what I did, I looked at other competitors and did a guesswork. And for example, a small business owners and entrepreneurs was one of the targeted groups in my marketing plan right back then, even though that I didn't have enough information.
+
+That's why I'm telling you doing a guesswork can help you a lot, because more or less, what you think about could be correct. Could be not. But it's a great start. Okay. It's a great point to begin with. Right. So this was about the market segmentation, the pro version. Right. I'm not going to get into it because it's very similar to what we have talked about before.
+
+Just the questions are a little bit more complicated. And um you can practice. For example you can pause the video right now if you are more interested in, for example, digital products, you can come here and read these examples for a project management software, right? For example, for a project management software, the age could be 25 to 55 all genders mid to high income.
+
+The next question what are their lifestyle choices and personal values? Efficiency driven, tech savvy, collaborative mindsets, and so on. And how do customers typically use the product daily? Users seeking productivity improvements write high brand loyalty value, ease of use, and so on. Okay, so you can go through the examples I wrote for you here and get better at this.
+
+But in general, that's the whole concept that we have. We have to know what is our product. Okay. Then we have to gather some information about who our potential customers will be, and then we will go through, uh, for the next part, which is competitor analysis, okay. Which is extremely important. And it can open many doors for you in the field of marketing.
+
+And on the next lesson we are going to talk about competitor analysis. Let's go for the next part.
+
+================================================================================
+FILE: S02_L12_Competitor Analysis.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Market Research & Analytics
+Lecture 12: Competitor Analysis
+======================================================
+
+Welcome to the next lesson where we are going to talk about competitor analysis, which is extremely important in market research. Okay. So let's come to our blog post. And here we have competitor analysis. I have wrote down some information some explanation for you. But most important here we have six questions that we need to find the responses now before what we have now a couple of years ago when when you want to do competitor analysis, what you had to do is to you had to go online, search for it.
+
+If your product or your competitor they weren't online, then you have to do it physically. For example, I'm selling a product in a supermarket, right? And I have to go to the supermarket and find the competitors that I have on a specific shelf, right? And look what they are doing. Look what they are not doing.
+
+Follow them. Right. So let's get into competitor analysis and talk more about it. The first question that we have is to identify top players, okay, meaning our top competitors and the top competitors finding finding them is very easy because since they are at the best level of their game in our market, right, you can find them easily by doing a simple search on Google, right?
+
+For example, if I want to sell, let's say this yoga mat that we talked about it before, let's say I want to sell it on Amazon. Right. Let's come here to the questions right here it was the questions questions identify top layers I'm going to go on Amazon right. And here I'm going to search for yoga mat okay.
+
+And as you can see some examples are here. And usually the best of them are at the top okay. They are selling good. For example some of them are sponsored our ads. We're going to skip them. Okay. But for example, this one is one of the top products sold 2000 in the past month, right, with 92,000 feedbacks, which it is 4.5 okay.
+
+They're doing a good work. They have many colors. And for example, this could be one of them, right. They sold 8000 in the past month okay. This one sold 4000 in the past month. I'm going to open them because most of these it should most of them should be my top competitors, this one as well. So let's look at what they have okay.
+
+So they are um, uh for example this one is an Amazon choice okay. They have some slides here. Right. In a moment we'll go through each of them and analyze what they are doing. But for now let's just look at the look at each of them as our top competitors. Okay, this one also is an Amazon choice. And the slides are a little bit different with the first one.
+
+But anyway this one is also doing a good work. And here we also have another example. They sold 4000 in the past month right. Um this one, the for example, the um slides that they have, it's not very complete, but they're also an Amazon choice, right? They have many different colors as well. Let's go for the next one.
+
+This one as well okay. So these are all our top competitors. What I'm going to do for example in this um form that we have right here for top competitors, I'm going to come here, let's say for example, this one we have to copy the name. But since the name is too long, I'm just going to get part of it onto onto tier exercise yoga mat for example.
+
+I'm just going to copy the name okay. Where is it? I'm just going to come here and paste the name. And also I'm going to get the URL. So later I can find it easily. And I can also keep track of what they are doing. So I'm going to come here, add a comma for the next product. And I'm going to select this one and click on the link and paste this link here and apply it.
+
+Okay I'm sorry. And if I click on it and if I click on it it will open the link. Let's go for the next one. For example I'm going to get this part of the name. Come here, paste the name. And now also I'm going to paste the URL. All right. And paste it here apply okay. So we have two of our top competitors I'm going to close the last two.
+
+Now the next question here. What are the top competitors digital marketing strategies causing their success? 5 to 10 factors. Okay. Now my job here for this part of the research is to look closely at what this competitor is doing, both in here in Amazon or if they have a website and they're doing some other marketing services, maybe they have a website and they are, for example, selling through their email list.
+
+They are doing email marketing. I have to be aware of that. I have to know what they are doing. Maybe I can buy one of their products and receive some information about them, get on their customers list and maybe later they send emails to me. Right. So these are all the things that we have to do to figure out what they are doing correctly.
+
+Okay. The important thing here, the reason that we are doing competitor analysis is because our competitors, Specifically, our top competitors say they are doing some strategies in a correct way, and if we know exactly what they are doing in a correct way, we can do the same, right? And also, if we go forward in the questions, the next question is to identify weak competitors. And after that, what are the weak competitors competitors digital marketing mistakes causing their failure.
+
+Okay, now we have to find weak competitors and find out what they are doing that make them, uh, fail. Right. So when we know what we should do from our top competitors, when we know what we should do to become successful, we will do that. And when we also know what our weak competitors are doing to fail them, right?
+
+When we know what they are doing, we will avoid doing those things as well So we will jump ahead in the process of marketing. Why do we why should we do it ourselves? Okay. Why should we do all these strategies ourselves and figure it out when others are doing it? And we can just get the result and do it ourselves and become successful?
+
+Right. So it's it's much simpler. So let's go back on Amazon and let's find our weak competitors. For example I can come here and usually we competitors we cannot find them in the first page. Right. So I'm just going to jump ahead. Go to the for example page three okay. And look at some products. And as you can see for example here they are selling less for example 200.
+
+This one I think it's sold very little that it has. No um it has no record here. Right. Let's go down. As you can see, for example, this one sold 100in the past month. It's bad right Let's open this one as a bad as a weak competitor. Let's go again. Lower and find some other examples. Probably this one should be one of them, but it's so ugly I don't want to get into it.
+
+Let's try this one as well. Why this one? Sold 50 in the past month. Okay, so here we have two examples that are doing it wrong somehow and we'll figure it out. Now these are the two examples. And here are the other examples that they are doing it correct okay. Now of course the products are different okay.
+
+That can have effects on their sales as well. But also in this step we are focusing on the marketing okay. So I'm going to come here. First of all we have a title here. We have to go through the title and look at it how they write it. What do they talk about in the title? Okay. Let's look at the these bad examples.
+
+Okay yoga mat they wrote the size and again in inch write the thickness and purpose is yoga mat, exercise pillow test extra thick double foam, etc.. Now let's look at one of these signature fitness all poses right. So more or less the titles are a bit similar okay. So we cannot say the title is a problem.
+
+Now let's look at the slides for example this one, it has a lot of good reviews. And let's look at the slides okay. This is the first image. It's high quality right I can look at every part of it. Very clear. Then we have um another image here with a short title. Pick a color that speaks to you okay. They focus on the design and how it looks.
+
+And here it's written essentials Fitness mat by their brand. Right. Someone is doing a pose on it. Next one it is showing the thickness of it. Okay. And someone rolled it again. They have their brand at the bottom. All right, let's go for the next part is the carrier strap okay. So if I want to take this to gym um, it's very easy.
+
+Simple. They have a strap for it okay. Soft cushion texture grip okay. Additional information of features about it here. They put down the size and then finally they have a video about it. Now let's look at one of these bad examples okay. So first of all the quality of this image here it's bad right. The shadow is fake right.
+
+You can easily understand that. Uh, for example, if you look at the right side of this mat, it's like that they use Photoshop to just put this product on a white background. Next one we have a massive text here, and for some reason it's not getting bigger. So the quality of images are so low that when I hover my mouse on the image, it doesn't just make it bigger.
+
+Available in blue or pink. So it has two colors and you can just feel it's the low quality of a slice, right? Big massive titles later in the course, in the content creation part and the design part, I will explain all of this to you, how you should design things like that. So includes carry on strap. So it has the strap, but it is showing it in the wrong way.
+
+Okay. Here, um, it tries to show the quality from the sides, but because the image is so, um, low quality, it's hard to believe that this is a good product Right Now this one is better, you see? All right. You have this good, this good image. Why you don't use it. Okay. Why you use this one first? So these are the mistakes that they made.
+
+So here they wrote down some information and then they don't have any video about it. Okay. So till now, um, this one wins, right? It's much, much, much better. Now if you scroll down here, it has a lot of, a lot of different colors that make them sell more. 8000 in the past month. Then we have an about section for this product.
+
+And if you scroll down we can see other products by this brand okay. And then we can see some information, some more information about this product under it. But if we come here I guess we shouldn't have it. So the about uh, part for this product, it's a little bit small. They didn't don't explain enough.
+
+Maybe they have only two colors. Okay. And here they have some information about their brand. Okay. And this is the information about their product. Again it feels low quality. Anyway. That's one of the mistakes that they had. Okay. If we look at the other one okay this should be a disaster. So um, for example here it put an image of non-slip texture.
+
+It should be under it, but it would be much better if we saw it. Right. So these are the mistakes of content marketing okay. But again it's part of the marketing process right. Here we have durable double stitch nylon. What is it for. It's probably the strap right. So the quality of a strap, it's not usually the main case for people who want to purchase a yoga mat.
+
+Correct. All right. I'm not going to get into every single part of it. But in general, you have to do a market research like this. You have to analyze what exactly are they your competitors are doing. Okay. So, uh, for example, I myself when I want to do marketing for product, first of all, I'm going to buy their product, buy my competitor's product and see what will happen next.
+
+Will they send me an email? And if they send, what do they write inside it? Will they send me an email tomorrow? The next day after that? The next week after that? Right. What are they doing on Instagram? What are they doing on YouTube? Okay, I'm going to follow them everywhere. I'm going to just sign up on their email list, gather all this information and then see what they are doing.
+
+Correct. Okay. So all right the next question is that which areas or features do you think the market needs or wants but the competitors don't have it? Okay So there may be some areas that you can see the competitors. They don't have it at all, but you think it's a good idea. And later in the next part where we have the market validation, we will validate everything that we talked about inside surveys.
+
+Uh, so, um, we can if we have some good idea that we can add in marketing or in our product, okay, we can talk about it, we can write it here. Right. The idea here and later, um, in the next part for marketing validation, we can get back to it and double check it with our potential customers, which I will talk more about it later. But anyway, um, in this part we can gather some information about marketing and product and for product.
+
+Okay, here I wrote it for product. You can pass on the information regarding product to the product team and tell them that. All right. For example, our competitors are selling a lot. One of the reasons is that, for example, they have eight colors. We have only two colors. Can you produce eight colors or not?
+
+The reason is because if the product is bad but you are doing the best marketing possible, it won't last. Okay, it would work for some time, but after some time people would understand that this product doesn't worth it because the product is bad. Even though that that you are doing a good job on marketing because it's a teamwork, you have to pass on the information to your product team as well. Okay, so keep that in mind too.
+
+So the next question, what new competitors recently entered the market. You also have to keep an eye on that. Okay. For example, if I'm on Amazon every day I have to come here, look for new products, okay. That people are submitted here and check what they are doing. Maybe they are doing something good that I'm missing right Maybe not, but I have to keep an eye on that.
+
+So here I also wrote down how you have to, uh, find the answers, which I already explained to you. And here I wrote the same examples that we talked about as a sample here for you. So you can look at the results. For example, uh, here we have two top competitors for Amazon as well. Right. And here are the results.
+
+As you can see the slides are really good right. Explained very well. And this one is another a good example. As you can see they have good colors. And here I wrote down for example what are the top competitors digital marketing strategies causing their success showing the benefits of using the product.
+
+Um the top features inside the slides. They have good slides. Uh, short text, for example. They didn't use long text in the slides and etc.. Okay, you can go through it. But in general that was all the things that I wanted you to learn right now for the markets, for the competitor analysis. And also what you can do is that you can download the CSV and PDF version of this table, and also you can pass it to AI, okay, to AI models.
+
+But the problem is that for competitor analysis, usually AI models right now cannot respond it perfectly because they can find a top competitors. But finding the bad competitors, usually they cannot find it because they are not popular enough. Right? But if we go to our Google sheet, for example, for yoga mat, here we have some of our competitors.
+
+And as I'm repeating myself, if your product doesn't exist online, if you cannot go online and look at the feedbacks. For example, I can come here and I can go to the feedbacks. Right. See customers review and for example this customer is happy. Why this customer is happy. This customer for example, is angry about something.
+
+Why this customer is angry about it. Is it about the marketing? Is it about the product? I can gather all this information and later use it for marketing. Sorry that this lecture took a bit longer, but we had to talk about it here. And as we go forward in the course, when we learn different part of parts of marketing, you will also get better at market research because you will know what you should look for, okay, especially when you learn more about marketing strategies.
+
+So that was all about this lesson. So if you're ready let's go for the next part which is market validation. So I will see you on the next lesson.
+
+================================================================================
+FILE: S02_L13_Market Validation - Creating Survey.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Market Research & Analytics
+Lecture 13: Market Validation - Creating Survey
+======================================================
+
+Welcome to the next lesson. During this part we are going to talk about market validation. Market validation plays a major role in market research because it is at this point that we will validate whatever information we gathered and make sure it is correct. Okay. So market validation has three main steps.
+
+Let's look at the sheet that we have. So here we were competitor analysis on the previous lesson. And now here we are market validation. As you can see here we have three rows okay. And we cannot like the previous step. Upload a table on for example cloud and get the responses. It's you can do it but I don't suggest it because every part of this uh, could itself could be very complicated.
+
+And I suggest you to run each part, each row separately. So let's talk about the first part. Online survey. Okay. Now, till now, whatever we did, part of it, we did the guesswork part of it. We went online and gathered some information. Part of it we used AI to, uh, find some answers for the questions that we had.
+
+Now it is time to validate it and check the answers with the potential customers that we may have in the future. So what we have to do, we have to create surveys. Now, here I explained that you have to design a survey which includes 6 to 15 questions, right, that cover product usage, um, preferences, pain points, and willingness to pay. Things that more or less I can say you have doubt in.
+
+And it is really important for you. You have to create questions for those fields, right? So here I have put down an example for the yoga mat that we talked about right. Here are 15 questions for it. And if you want to see the choices as well you can come here and click on this link here. And it will open a Google Doc for you.
+
+Right now on this Google doc we have 15 questions. For example, how often do you practice yoga daily? 3 to 5 times per week. 1 to 2 times per week? A few times a month. Right. So this way we can validate the answers that we guessed, or gather the information before we can validate it. Right now in this survey, where do you primarily practice yoga?
+
+For example at home, yoga studio, gym, outdoor? Um, how long you have been using your current yoga mat and etc.? Okay, so you have to create these questions now before I we had to do it ourselves. We had to thought about it. All right. What kind of questions I should put on this survey. But now because we have AI models.
+
+We can use them to create these questions. Okay. For example, here I have written down a prompt for you. I'm going to copy this prompt okay. And now I'm going to jump into cloud and I'm going to paste it. Okay let's hold shift and press enter. Okay. So here we need to add information about our product about location and some additional information.
+
+Now I'm going to do this based on this specific course that we are in right now. Let's say this digital marketing course is our product. And we want to create a survey for it and send it to some people, which I'm going to explain in a moment. Let's for now focus on the survey. Okay. So let's come here. Um, this was the information about my product.
+
+Okay. Let me go to digital marketing course. This was the name for it. Then we had company which is Udemy here, but here we have location, which I'm going to write down global but mostly English countries, English speaking countries. Right. And then for additional information, I'm just going to copy the additional information part and paste it here.
+
+Right. So let's um submit this. And now cloud will create some questions. Usually when we say for example 6 to 15 it will create 15 questions for us. And now you can for example write 20 2530 questions and then select from those questions. Or you can write down for example maximum which has 3 or 4 choices okay.
+
+Because here I can see that there are for some questions that there are more, uh, choices. Right. The important thing about the surveys is that you have to validate the information, but also, on the other hand, you have to do your best to keep it simple, because when you make it complicated, people won't complete the surveys, right. So you have to just keep the middle ground, right.
+
+Keep it simple, but also validate the information that you need. So first question have you purchased this course. Yes. No I'm considering. So if this question is related to your case and you want to validate it, the information is important for you. You have to keep it. If not, forget about it. In this case, it's not important okay.
+
+Because I want to send it to people who are not my customers yet, right? So let's go for the next part again. Next part is, um, about how much you have watched the course. So let's I think we need to clear that in the prompt. Okay. I'm going to say that I'm gonna send this survey To potential customers who have not yet purchased the product.
+
+Okay. So I'm going to make sure it creates the questions for the users who are not yet my customer. So let's wait again for the response for the questions to get ready. Right? Oh, this time it looks much better. The this is a good thing about cloud because it has artifacts here on the right side. It can create something interesting for you.
+
+So the first question how would you rate your current knowledge of digital marketing. Now this is a good question right? So if I want to sell my product to, let's say, a group of potential customers that I don't know them, this way I can understand which group would be more interested in my product. Beginner in the field of marketing Intermediate in the field of marketing.
+
+Advanced or expert? Right? Have you taken any online courses? Right. You can go through the questions and they are very clear. Right. And you can just keep it like this here. You can publish it or you can just copy and paste the questions. Same as me. Put it inside a Google doc. Okay. To just keep the questions that you want.
+
+Now the next part, after you got your questions and you're happy with it, you need to use one of these tools. There are many other tools out there, but these are the three main tools that I suggest. Okay, so here we have Google Form, SurveyMonkey and Typeform. Let's open Google Form. Let's open all of them.
+
+So on Google Form you can come here. Click on blank right. You can sign in with your Google account. Click on blank. And now you have to create each question. For example here we will write down your title, the title of your survey, the description of your survey Then here you need to create the question.
+
+For example, let's come here. Let's go. For the first question, I'm just going to copy the question right. And I'm going to paste it here. Now option one. Now based on the type of your question, Google Form will decide what kind of question it should be. Okay. Here we have different kind of question. For example multiple choice checkbox drop down file, linear scale and so on.
+
+Okay. So I'm going to write down for example beginner intermediate. Now if I need more choices I have to add it because the type of the question is linear scale. Okay. Let me see if I can um put it on the preview mode okay. So this is on preview mode okay. So I can do it this way. Let's change it to expert okay.
+
+And let's preview it again so as you can see now my users can select from beginner to expert how beginner, how or how expert they are. Okay, so let me also come here. I think I can change the number as well to ten for example. And let's change this okay. So people now can for example 5 or 6 are intermediate and ten is expert.
+
+One is beginner right. So this way you can create your questions. Here we have SurveyMonkey. Um it has paid version and free version. Here we have Typeform. Some of them has some good features which here I explained. For example for Google form it is free, easy to use, interacts well with Google services if you want to use other Google services.
+
+Um, good for basic surveys. SurveyMonkey offers both free and paid plans, wide range of question type and analytics which the analytics part is important. Google forms I think as far as I remember, it doesn't have analytics. You have to analyze it Yourself user friendly interface. Okay, a lot of companies use SurveyMonkey and for Typeform, known for beautiful interactive design, good for engaging and conversational surveys, and offer free and paid plans.
+
+Okay, so this was all about a step one. So you have to create your form okay. Create your survey. And then you need to send it to some potential customers. Okay. So till now we create our survey. We prepare it. And on the next lesson we will talk more about to whom you should send this survey. Okay. So that was all till now.
+
+And after we learned the market validation I'm going to give you a couple of practices. So you practice and get better at this. And then we will go for the next part. Okay. So that was all for this lesson. On the next lesson we are going to talk about to whom we should send this survey. Let's go for the next part.
+
+================================================================================
+FILE: S02_L14_Survey Target Audience and Channels.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Market Research & Analytics
+Lecture 14: Survey Target Audience and Channels
+======================================================
+
+All right. So in this lesson we are going to talk about to whom we should send our survey. Now there are different scenarios okay. If you get hired in a company as a digital marketer and that company is already running, it has some customers already. You can send that survey to the customers that you already have.
+
+Or for example, that company may not have any customers, but they may have a social media account. For example, they may have Instagram. You can create a story on your Instagram, on the Instagram of that company, and ask the users to fill the survey and to push them a little. You can put a reward okay gift card or something to push them that all right.
+
+If you respond to this survey, we will select, for example, 2 or 3 winners from the people who have responded to this survey and give them, for example, a $50 $100 gift card. This is just an example. I'm just gonna I'm just trying to show you different ways here. Okay. So if the company doesn't have social media account, if the company doesn't have any, um, customers at the moment.
+
+So it's a new company, right? It's a new product to whom you should send it. Now you have to do your best to send the survey to the people who are more or less related to the product. For example, if you are selling yoga mats, we have to send it to the people who are interested in yoga. Okay, that's that way we can analyze the result of the survey much better.
+
+For example, imagine you have created a survey for um, yoga mat and send it to, for example, video gamers. Right. And they have no interest in yoga. So any response that they give it's not relatable. You cannot use it okay. Because they are not interested in your product at all. So you have to be careful here so that this is the part that we will go for.
+
+Step two identify a list of 3 to 5 channels where your target audience is most likely to engage with your survey. Okay, now it's the time to find some places to provide this survey to people. So you can come here again on AI models and write this. Uh, copy this prompt. If you continue with the place that you already created your survey, you don't need the second part.
+
+You don't need the product location and additional info. Just copy the first part, okay. And come here and paste it. Right. Identify a list of 3 to 5 channels where the target audience for the product. For example, above game is most likely to engage with our survey include both online and offline distribution methods.
+
+Right. So I'm going to send this. And Claude will offer a couple of channels. Now as I said before, it may not be perfect, but it's a good place to start. Right. So here we have social media platforms okay. Why? Because digital marketing enthusiasts and professionals are often active on social media. For example, I can go on LinkedIn and find people that are interested in digital marketing.
+
+Let's say our product is a digital marketing course. People who are interested, but they are not expert in digital marketing. People like for example, students or juniors in digital marketing. I can find them and I can send them the survey, right? So how create targeted ads? I can create ads also, or post on platforms like LinkedIn.
+
+As you can see, it's the same example that I made, right? Facebook and Twitter, which right now we call it X. Okay. We can create a post or ads there and a specific. For example, use LinkedIn for reaching professionals interested in upskilling right and etc. it gave some information digital marketing forums and communities right.
+
+Email marketing. If we have email lists, we can send them to our email list. Okay. Online. Online learning platforms. Right. There are many other places, right? For example, on Facebook, there are many groups on platforms like telegram. There are many groups there that they may be. For example, those groups may be related to my, uh, product.
+
+For example, I can go on Facebook and search for groups about yoga. Now, it doesn't matter if, for example, I'm selling my product, let's say in London, it doesn't matter if that group, uh, for the survey. It doesn't matter much that if that group is in, for example, New York. Okay. The responses, because they are interested in this type of product.
+
+The responses matters here and it can help us. So this way you can find some channels okay. Some places so you can share your survey and get feedbacks okay. So here for example for the I think this is the result for the yoga mat. Right. This was the result that I run before online channels like social media.
+
+Okay I can go on Instagram and target yoga influencers okay. I can find a yoga influencer which are willing to share this survey with their followers, fitness and wellness apps. And for offline, I can go to yoga studios. Okay, hey, we have a survey, I can print that survey and on a, for example, on a paper and give it to the people who are participating, they're okay.
+
+They can just check the answers and give it back to me and I can analyze it. Right. And there are some other places suggested here. Okay. So this way you can easily find your target and pass on the survey. And then when you receive the result analyze the result and validate. Okay. Validate. This is important.
+
+Let me close this pages. And validate what you have came up till now during all the other parts. For example I have to double check that um, for example, uh, if this problem that our product is solving. Right. Is it valuable for the customers or potential customers or not? Okay. For example, for yoga we wrote down non-slip surface, extra cushioning, eco friendly materials, right?
+
+I have to check with my potential customers. That do they value this? Am I going to the correct direction or not? Okay, this is the important part that you have to keep in mind. Okay, so that was all about this lecture. On the next part we are going to talk about the third row, which is about finding some activities that can help you complete the market validation part.
+
+Okay. So that was all about this lesson. If you have any question you can write it down for me. Of course. Watch the next couple of lectures. Sometimes some students have some questions right now, but I will have the response in the next upcoming lectures. Usually I suggest you to watch the whole chapter and again, if you have any questions or need any help, either you can send a message to me or go to the student workstation and ask our AI assistants for this course.
+
+Okay, so that was all about this part. If you're ready, let's jump into the next lesson.
+
+================================================================================
+FILE: S02_L15_Activities for Market Validation.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Market Research & Analytics
+Lecture 15: Activities for Market Validation
+======================================================
+
+All right. We are almost at the end. So the third step in the market validation part. So at this step it's more or less similar to the previous two part. But we will do the validation not the users. So we have to find some activities that will lead to us finding the responses to some of the questions on our market research.
+
+So here I have written down plan 2 to 3 activities that allowed direct interaction with potential customers in their natural environment or while using a similar product. Okay, so if I'm using if I'm going to sell a yoga mat, what I have to do, I have to find some places that people, potential customers, are using the same product. And I have to write down an observation, okay, now we can do this online much easier. But let's look at the examples we have for the yoga mat.
+
+For example, let's say I'm living in Dubai and I'm selling the yoga mat here. Okay. So you can pass on this prompt okay. You can pass on this prompt to the AI models and get a response like this okay. So activity one yoga class observation and post class interview okay. So I can go to a yoga studio. There are some examples here.
+
+I can go there, observe the users while they are using my product or while they're using a similar product. Okay. And I can write down my observation if they have any issue or if I see any problem while they're using that product. And also after the class, after the session ended, I can interview, I can ask some questions there and again write it down.
+
+Okay. Another activity. I can go to the beach yoga sessions. Positions. I can go to yoga equipment store. Okay. And visit there and see. Write down my observation. Write down what I see when people come in and they want to purchase a product. If they do, if they don't purchase the product, what are the issues, right?
+
+I can write all of these down and complete my market research. Okay, now if you want to do this online it is much easier. Let me show you. So I'm going to copy this and come here. And in this page which the product was this digital marketing course if I paste this okay. So here I wrote down the same thing almost.
+
+Okay. And I'm just going to send it okay. So let's look at the activity that cloud will create for this specific product which the product is digital right. So here as you can see the first part is implementation. I can find relevant meetups Tops on platforms like meetup.com, which is, for example, some meetings about digital marketing.
+
+Attend 2 to 3 meetings, both as a observe observer and active participant. Okay. Write down my observations and here is wrote down. It just made my work much easier. Right? Observation point. What I have to pay attention. What topics generate the most interest or discussions? How do participants describe their challenges in their.
+
+In digital marketing and so on. Okay. Open ended question I can ask some questions from the people who are there. Okay. What brought you to this meetup today? Okay. Can you tell me more about the recent digital marketing challenges you faced? Right. There are many in many cities around the world. You can find these meetups and go there.
+
+And also you can do this online here for activity two. It's written online course platform user showing. Okay. Uh, for example, I can go on to some competitor courses. Okay. Similar to mine. And read the feedback of users. Right. What did they feel when they used that similar product? We did this before in the competitor analysis, right?
+
+We looked at the feedback of people about their product. Okay. Here I can do the same. What are the issues? What are the problems? Okay. Um, and this way we can validate if we are going to the right direction or not. And here we have activity three digital marketing tools workshop and so on. It just gave all the information and all the instructions that you may need to continue.
+
+Okay. So that was all about the market validation part four. Okay. So we created our survey. Um, I know that here I created a table. But for example for activities or for the channels. You can write a short description here. For example, the channels that is good for, for example, the yoga mat I can do. I can go on Facebook and Instagram communities, partner with yoga influencers and so on.
+
+Okay, you can write a short version of it, but it's better to have it like this very deep. You can keep it in a um, like Google doc somewhere. You can keep it like that and follow up there. But for the first question, which you need to write down the questions. As you can see, it's very hard to write it like this.
+
+And the choices it's it's a little bit difficult. I put it here as a table for you to keep in your mind, same as the rest of the market. Validate market research steps. But in general I suggest you to do each part separately. Okay, so that was all about this part. On the next lesson we are going to talk about buyer Persona.
+
+If you're ready, let's go for the next lesson.
+
+================================================================================
+FILE: S02_L16_Buyer Persona.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Market Research & Analytics
+Lecture 16: Buyer Persona
+======================================================
+
+Welcome to the next part where we are going to talk about buyer persona. Okay, so let's come to our blog post. And the next step is buyer persona. First of all, what is buyer persona? Buyer persona is a semi-fictional representation of your ideal customer based on the market research that you have done.
+
+Okay, so based on the research that we did, we need to create a semi-fictional character which represents our ideal customer, the customer that we are looking for. Correct. So here I have written like 12 short questions that you need to answer based on the research that we already did. Okay. So here I also put them.
+
+Okay. So for example you have to select a name okay. If for example, um, the majority of my potential customers are male okay. I can select a male name For example, I can write down Tom. Right. If the majority of my customers are going to be female. I can, for example, write down some girl name, like for example Janet.
+
+Right. So age range, we already got that age range, right? We already got it in here. Where was it? Okay. In the market segmentation for example 20 to 60 years old right. Gender, mostly female, mostly male, right. Occupation, income level, education, family status. Now for some product family status matters.
+
+For some product it doesn't matter. So you can also, um, just make some changes in the questions as well. But I wrote something general here. But in a moment I also will show you how you can make some changes in the questions. So family status, interest and hobbies, goals, pain points, preferred channels, um, decision factors and so on.
+
+Okay, so this is my buyer persona okay. I also put the PDF and CSV file here as well. Okay. So I'm just going to click on CSV and download the CSV. And I'm going to come here to the example that we had before about our digital marketing course. As our as our product. I'm going to write down. Okay, I wrote down I want you to write a complete buyer persona based on the market research.
+
+So what I have to do, I already have completed all this market research. I can export it from here. For example, I can download it as a PDF or as a CSV file and upload this market research on my AI model on cloud, for example. Also, I want you to add or remove fields on the Buyer persona template that I added based on the product that we have here.
+
+Okay, so we downloaded the CSV file which is here Buyer Persona. We downloaded the CSV file and I'm just gonna submit this right now since we didn't, uh, since we don't have a complete market research on this product, I'm just going to upload the CSV file and I'm going to wait for the responses. Okay. So as you can see it is making a more complete buyer persona.
+
+So this was our template. We could just stick to this okay. And ask AI to write this answer or ourselves. We can go in and write the responses ourselves. Or since we asked um cloud to make some changes in the questions. So we have age range, we have gender, we have location. We did we have location here. We didn't have location here.
+
+So it added the location, occupation, income level education. Right. Then for background work experience, family status, interests and hobbies, we had some of these psychographics like personal traits, values, goals, pain points okay. All of these are really important. Now, as you can see, this is a very, very complete buyer persona.
+
+And as you can see it has 22 fields. Our template it only had 12 fields. As I said you can stick to this. But when we have the ability to make it more complete based on our market research, I'm repeating myself right now. I didn't upload any market research because we didn't do any market research on, for example, this, uh, product, this digital marketing course.
+
+Okay. But when you do this, when you have your product, when you have your market research complete, for example, um, here we had market validation. We have created some surveys. We can get the result of those surveys right. The analytics of those survey, extract it like in PDF or any other format and also upload that here for cloud as well.
+
+Okay. You can upload uh five files here. Right. So you can upload all of them here. And then cloud will create a buyer persona. Why do we need a buyer persona? Buyer persona. As I said, is our ideal imaginary potential customer. Now, based on this buyer persona, every time that you want to do marketing, we can come back to this buyer persona and design things based on the buyer persona.
+
+We don't need to go deep into the market research, look at the tables or look at the analytics. Right? We can come here, look at our buyer persona. It's more arranged. It's more it's easier to understand. Right. For example, digital behavior devices, social media usage, content consumption right. And so on okay.
+
+We can make decisions based on the buyer persona that we have. That's why it is important. Also in this page I have added a sample, an example for the um I forgot the product, the yoga mat. Right. So the name Mia age range 28 to 35. Gender female occupation for example this income level upper middle class.
+
+Right. And since I mentioned that the location is Dubai, it is telling me the income level based on the currency here. Right. Education, family status, single, no children, interests or hobbies. These are the hobbies. Goals. These are the goals. Pain points. These are the pain points right. Preferred channels decisions factor and so on okay.
+
+So in this version we stick to these 12 questions. And as you can see it is still a very complete buyer persona okay. So that was all about this lesson. I hope you have enjoyed it. Till now you have learned a lot of new things, I hope. And as I promised before, I'm going to give you a very useful tool that will make your work much easier in the field of market research.
+
+Okay. So if you are ready on the next lesson, I'm going to introduce you the research. So let's go for the next part.
+
+================================================================================
+FILE: S02_L17_V-Search - Market Research Tool.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Market Research & Analytics
+Lecture 17: V-Search - Market Research Tool
+======================================================
+
+Welcome to the next session where we are going to talk about voice search. So what is research? Research is a tool that I have created specifically for the students of this course as a gift to make the process of market research much easier. Okay, so if we come on our blog post, if you scroll down at the bottom of the page, we have the research tool.
+
+So as I said, it's a gift. Keep it for yourself and use it only yourself because it's just meant to be used by the students of this course. Okay. So come here. Click on view the tool right and it will take you to another page where you have the ability to write some information and then receive the responses for all the tables that we had till now.
+
+So I'm going to respond to these questions. So let's come here somewhere. Here we added all the information. For example our product is Mega Digital marketing course. Let's do the market research for this right. Mega digital marketing course. The company I'm going to write down Udemy for additional information.
+
+I'm just going to copy this part. Okay. Go back to the search and paste it. Now I'm just going to click on Start Market Research. It usually will take between 20 to 40s maximum one minute okay. And it will do a complete research for you based on the information that you added here. Right. So it's really important to add as much as information you can here in the additional information part.
+
+Of course it has a limit of characters right. And but do your best to provide more information. Right. So the research is complete. As you saw it took around 20s I think. And now as you can see all the tables are complete okay. For core purpose, the course aims to provide knowledge and training on digital marketing.
+
+Key features are these. Who is it for? It's for these type of people and so on. As you can see, it responded to each row. Of course, as I said before, the market validation part won't be so complete if you do it like this. But anyway, I just added it. You can check the channels. Okay. The first part, the first row.
+
+Forget it. Okay. Because you need the questions and doesn't have the questions. But for channels, for example, we have LinkedIn Facebook groups related to marketing activities that is telling us the activity. And finally we have our buyer persona, David, 25 to 35 years old, male digital marketer at early stage of a startup.
+
+How much is the income? This much education, single and so on. Okay, so it provided all the information and with a click of a button you can export this all the results as a PDF. Okay. So if I come here this is the PDF, right? Let's zoom in. Okay. Zoom too much. So these are the result. I can copy the result.
+
+I can copy every part that I want I can use it I can upload this on, um other platforms like cloud okay. It went on two pages okay. So we have market validation and finally we have buyer persona. Okay. If I make it like this we can see it better, right? So it exported all the information and you you can use it for your market research.
+
+So this was a tool that I created specifically for you to make your work much easier okay. So that was all about this lesson research I hope you enjoyed it. You liked it and use it for your future projects. Okay, so that was all for this lesson. If you're ready, let's go for the next part.

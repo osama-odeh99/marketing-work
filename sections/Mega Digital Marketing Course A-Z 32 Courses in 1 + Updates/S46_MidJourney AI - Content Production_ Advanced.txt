@@ -1,0 +1,324 @@
+################################################################################
+# S46: MidJourney AI - Content Production_ Advanced
+# Course: Digital Marketing Strategy
+# Total Lectures: 9
+################################################################################
+
+================================================================================
+FILE: S46_L481_Multi prompts.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Advanced
+Lecture 481: Multi prompts
+======================================================
+
+Welcome to the next lesson. During this part we are going to talk about multi prompts. It is possible to have the mid-journey bot consider two or more prompts separated from each other, and the way we separate each prompt is using two columns. So here is an example. I can come here and write down the imagine.
+
+And let's say my prompt is hot dog. Okay. Now this is one prompt right. So I'm going to press enter so we can see the result. And I'm going to fast forward till the image is ready. All right. So the image is ready. And as you can see we have a hot dog. Now what if we do it this way. What if we write down imagine and write down hot and after right after hot.
+
+We add two columns, then a space, then write dog. Okay, now with writing two columns, we are separating these two words from each other. Okay, now this is one prompt and this is another prompt. If I press enter we will not get the same result. Okay. Because. Earlier. In this example, the Midjourney bot was looking at this prompt as one.
+
+Okay, so it was one prompt here and it was combining the meaning. So it is a hot dog, right? But here, as you can see we don't have any more hot dog sandwiches okay. It's all either dog or it is showing some warm feeling inside the image. So this way using two columns we can separate different prompts inside one try okay.
+
+So in this example that we have hot separated from dog in the images we see dogs that somehow it is trying to show us the feeling of hot as well or warmness as well. Okay. For example, here there is a dog wearing something to become a little warmer, right? Or here, for example, we have a fluffy dog with sunshine from behind.
+
+Okay. So it tries to mix the meaning of different prompts that you have used. Okay. Let's have another example. Let's write down imagine. And here let's have cupcake. Okay. And let's run another example. Imagine that separate cup. From cake. Right and let's wait for these images to be ready. Then I will explain the next concept.
+
+All right, so the images are ready. This is the first try. The first example which we had cupcake as one prompt. And you can see we have cupcakes here right. Normal. But here we have separated cup from cake. And if you pay attention we have a cup here we have a cup here. Here we have a mixture of a cup and a cake.
+
+Somehow. Strange again here we have a cup. So the way it works, let's say we want to have more cake inside these images comparing to cup, right? How we can do that? We can come here and write down imagine and write down cup. Add the two colon after that, then the next word or the next prompt, which is cake.
+
+And here again we add the two columns. But if you want to increase the importance, the level of importance of that prompt, right after the columns, you can add a number. For example, here, if I write down two, it means that the cake is two times more important than the cup. So focus on the cake twice more as you're focusing on the cup.
+
+So if I press enter, we should see more cake inside our images than we see in the previous example. Until this image is getting ready, I will make another example. Instead of increasing the importance level of cake, we can decrease the importance of cup as well. We can come here and write down imagine cup two colon and here we can write down point five.
+
+Okay. We are decreasing the importance level of cup by half right. So space and write down cake. Now this should also give us something similar to this previous example. All right. The first example is ready. And if you pay attention here, we have more cake than we had before. We have the cup somehow. Here we have the cake.
+
+We have cake here. Okay. It's mostly focused on the cake. We have the cake here. We have the cake here. Okay. But as you can see in two of the images, we don't have the cup anymore. Okay. So this is why the numbers are also very important. If you want mid-journey to focus more on that specific prompt. So the other one is also ready.
+
+In this example we decrease the importance level of cup. As you can see, we have more cake inside these images as well comparing to what we had before which was this one. Okay. Now this technique can be very helpful in some cases that we don't want to have something in the image. For example, let me write down imagine an.
+
+Colorful flowers. Okay. So. Here. Midjourney bot is trying to generate images for colorful flowers and after it's ready, I will try to remove 1 or 2 of the colors that exist in this example and try again. The images are ready. And as you can see in almost all of them, we have flowers with blue color. Let's say we want to remove flowers with blue color.
+
+Okay. Let's say we don't want any flower in our image to be blue. So how we can do that? We can come here and write down the same prompt. Imagine. Colorful. Flowers. Okay. We can separate it with two columns and then write down. Blue. Okay. Colin. Colin. Then write down zero. Okay, this way we are telling the Mid-journey bot that we don't want to have any blue color in the image.
+
+But there is another way which is more easy, which is much easier. And that is, instead of separating prompts, we can come here and use a parameter. And that is to. Right. Dash, dash, no. Look. Okay. With this way, we are telling the Midjourney bot that we don't want to have any blue color inside our colorful flowers image, right?
+
+So let's press enter and see the result. All right. The result is ready. And if you pay attention, we have way less blue color. You see, we have only one blue color here in this example and one here. But inside the rest of them we almost don't have the blue color. But if we compare it to the previous example, we had a lot of flowers with blue color, right?
+
+So this way we almost remove the blue color from the images that we generated. Now you can do this also with objects. For example you create an image. You don't want an a specific object inside the image. Like for example you don't want a book or you don't want the table or the door or a person inside the image.
+
+You can write down dash, dash, no. Then the object that you don't want to have inside the image. Okay, so one other thing. If you just use negative numbers also, it means you don't want to have that specific object. For example, if I come here and write down imagine colorful. Flowers. Okay. We had this example before that I mentioned.
+
+You can separate it with two columns and then write down for example blue two columns zero. Okay. If you write down negative numbers for example minus one it will have the same meaning. It means that you don't want to have blue color inside your image. All right. So that was all about the multi prompts in Mid-journey.
+
+And on the next lesson we are going to learn more about permutation prompts together. See you in the next part.
+
+================================================================================
+FILE: S46_L482_Permutation prompts.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Advanced
+Lecture 482: Permutation prompts
+======================================================
+
+In this lesson, we are going to learn more about permutation prompts. Permutation prompts allow you to quickly generate variations of a prompt with a single imagine command. So here is how it works. We can come here and write down imagine. And let's say we want to generate an image about. Cute. For example.
+
+Blue. Monsters. Which are fighting. Okay. So cute. Blue monsters fighting. Now let's say I want to have different colors of monsters. Okay? Let's say blue is one of the examples. So if I want to have different colors okay, I'm going to come here and write down curly brackets opening and closing curly brackets.
+
+And inside it I'm going to write down blue. Let's say I want monsters with, for example, red color and also purple. Now what is happening is that right now, this way, I'm running the imagine command three times. The first time it will run it this way. Cute blue monsters fighting. The second time it will run it this way.
+
+Cute red monsters fighting. And the third time it will be cute purple monsters fighting. This way you can generate different variations of a prompt with a small changes. At once. Okay, so if I press enter, it will ask me that. Are you sure you want to imagine three prompts from this template? And I say yes.
+
+Then it will create the three prompts that I asked it to. So we have cute blue monsters fighting. We have cute red monsters fighting and cute purple monsters fighting. Okay, so it's it is trying to generate the images. I will fast forward the process until the images are ready. All right, the images are ready.
+
+This is the first version. The blue monsters. Okay, you can see we have it here. Then we had red monsters, and then we have purple monsters. Right? So this is how you can make a small change inside your prompt and and run different variations of it. For example, you can change the environments, you can change the colors, okay.
+
+Or the lightings. For example, one can be with cinematic lightings. In the upcoming lectures, we will talk more about different type or variations of lighting or environments. Okay. So in general you can use this technique to run multiple prompts at once okay. So that was all about this lesson. If you have any question, please do not hesitate to ask me and I will be waiting for you on the next part.
+
+================================================================================
+FILE: S46_L483_Remix.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Advanced
+Lecture 483: Remix
+======================================================
+
+Welcome to the next lesson. In this part we are going to learn more about remix. So let's come. To the settings. And at the bottom line we have several options. Let me quickly explain the first two. The first one, which is public mode. If you have free account, or the first type of paid account that I have.
+
+The only way that you can use this is on public mode. Okay, but if you have a more expensive type of accounts, you will be able to have another option which is on stealth mode, which the content that you create will be hidden from public view. Okay. But all the contents that you create like this will be available for public.
+
+Okay. And we have fast mode, which I explained before. And here we have another option which is called remix. Right now it is on for me. You can click on it to turn it off. But in this lesson we are going to talk about this one. Okay. So come here inside the settings and turn remix mode on. Now let's. Generate an image.
+
+Let's write, for example, green watch. Let's wait for this image to be ready. All right, the image is ready. Let's open it in the browser. And these are the four examples that we have. For example, the right one is very good. We have another option here here. Okay. So let's select this one. Let's upscale it.
+
+It's number two. And when this image is ready. Let's say we want this type, but we don't want the material of the band, right? We can come here and click on Make Variations. Then the remix prompt will appear and we will be able to make changes in the original prompt that we made. Okay. We can come here and write down metal Band.
+
+And let's say we don't want to have any leather material inside our image. So I'm going to write down Dash dash. No. Letter K and let's. Increase the. Value of a stylized to 1000. Okay. And let's submit it. Now it will take the changes that we made here. Okay. But it will apply it only on this image. Okay. It will not generate new images.
+
+Okay. As you can see, we have the same image, but with the changes that we asked for. Now I will fast forward the process till the images are ready. All right. So the images are ready and let's open it in the browser. And if you pay attention, the band is changed now. Okay, we don't have the leather band that we had earlier.
+
+Okay. It's all metal, right? Using remix, you can make changes in the images that you like, but there are some small problems or small issues that you don't want and you want to change them. With remix, you can simply make those changes happen. All right. So that was how to use the remix option if you are ready let's go for the next part.
+
+================================================================================
+FILE: S46_L484_Camera keywords.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Advanced
+Lecture 484: Camera keywords
+======================================================
+
+Welcome to this lesson. During this and the next couple of lectures, I'm going to teach you a couple of keywords that will help you to generate good and better quality images specifically for your needs. Okay, so in this lesson we will focus on keywords connected to camera okay. So the first keyword that I want you to learn is closeup.
+
+So if you want to generate an image of something specifically you can use the keyword closeup. For example let's say. Let's write down. Imagine. Close up. Of a cat's face. Okay, let's try a couple of prompts. Let's say imagine. Close up. Okay. And we can. Use curly brackets to generate several prompts at the same time, so close up of an old man's face.
+
+Okay. We can say a green. Apple. Okay. And anything that you can imagine, if you just want to focus on a specific part of something, you can use close up, let's say of a wallet with cash. Okay. And so let's press enter and guess so it will generate all three. Prompts at the same time. All right. The image of the cat is ready.
+
+And as you can see, it's only the face, right? Even we don't see the ears. Okay, so if you just want to focus on some specific part of a body of something or a specific part of, for example, we can talk about car okay. Close up image of for example, car's windshield. Right. Car's door. Here. We suggested an old man's face.
+
+You see, it's just the face. Okay, so you can use the word close up. Here we have green apple and you see, it's just the apple. Okay? Even not the whole apple is appear in all four images. Right? And three of them is just part of the apple. So great image right. So you can use the word close up to just focus on a specific object.
+
+Okay, this is the best definition. Focus on the specific part of the object. The next keyword that I want you to learn is macro. Okay. So let me show you the effect. Let's write down imagine. Let's try with a similar examples that we had here. So I'm going to come here and write down macro photo of okay. And let's open curly brackets and write down bullet.
+
+With cash. Okay. Let's say green apple. An old man's. Face. Right and macro images. Usually it's good to demonstrate a product. Okay. So here I'm going to use for example. A gold watch as well. Okay. So let's press enter. Yes. Okay, let's wait for all the images to get ready. All right. Three of the images are ready.
+
+The gold watch is under process right now, but let's look at the images that we have and compare them with the previous examples. So if you pay attention here let me open both of them in the browser okay. This is the macro example. And this is the close up example. So let's focus on the image that we have here.
+
+Okay. If you pay attention on the example that had macro inside the keywords, it usually tries to show some specific small details. But also we will have a focus and blurry part inside the image. Okay. So the focus of the camera is here and we see some blurry part of the face right. It's the same way here.
+
+Okay. Only a small part of the. Object is focused. Okay, the rest of it will be blurry when we use the keyword macro. Okay, that's why I mentioned it is good for showing products. Okay. You can see here right. It's focused here. It's blurry here it's focused. Okay. Let me go to the left side or the mouth. It's blurry.
+
+Now let's compare it to the other example that we had. You see here we don't have. We have blurry areas, but it's not that much compared to the previous example. For example, here you see more or less the eyebrows are clear, the eyes are clear. The nose is more or less clear. Okay. Here is the same. Okay. The blurry part in macro it's more.
+
+Let's compare to other examples. Okay. Let's compare for example Apple. Of the macro version. Now this is the close up, okay? And. Let's go back. Scroll down to the Apple for macro version. So if you look at here let's zoom in. Can you see here it's focused. Here is blurry. Right here is focused here is blurry.
+
+But if we look at the version here you see most part of it is focused. Right here is mostly blurry. But in general when we are talking about macro usually tries to focus on very small details on that object. Okay, let's look at the gold watch example. Right. You see here it's focused on a very little part showing details.
+
+Right. You can see here. You can see even the jewelry worked on some specific part of the watch. So for these examples we can use macro. Even if you pay attention. Here we can see small details on the material used to create the swatch. You can see like something like dust or scratches on the body right. So for these things you can use the keyword macro.
+
+The next keyword that I want to tell you about is wide angle okay. And it is better to use it for environment okay. So if I come here and write down imagine. Let's describe an environment, for example. A beautiful. Garden in spring. Okay, then, let's add wide. Angle. Shot. Okay. I'm going to copy the same prompt and try it again.
+
+But this time even I can add another keyword to increase the wide angle. I can write down super wide angle. Okay, let's wait for these images to get ready. Right. The first one is ready, the wide angle shot. And if we look at it, let's open it inside the browser. So we can see all the details. If I zoom in, if you pay attention, it's like a little bit curvy, right?
+
+It's like that. We are seeing a lot of the items in our area. Okay. It's like a fisheye lens. For the environment it's in. It's a good idea to use this keyword, the wide angle. And let's see if the super wide angle is ready. Yeah, this is the super wide angle. And if we compare it with the previous example you see it's.
+
+Of much wider, right? It's much circular. Let's look at each of them individually. You see, if you want to generate images for environment, it's usually a good idea to use wide angle shot. But if you want to increase that, you can use super wide angle keyword. Okay, so that was all the keywords that I wanted to share with you about camera.
+
+Okay. About the way that we look at the objects. And the next lesson we are going to talk about keywords related to a style. Okay. So that was all about this lesson. I will see you on the next part.
+
+================================================================================
+FILE: S46_L485_Style keywords.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Advanced
+Lecture 485: Style keywords
+======================================================
+
+Welcome to the next lesson. In this part we are going to talk about keywords connected to a style. Okay so let's come here. And the first keyword that I want to point out is something that I talked about it earlier. And that is called minimal. Let's say for example a dog playing in a garden. Okay. Let's copy the prompt and do it with the keyword minimal as well.
+
+Minimal okay. So we can see the difference. Let's wait for both images to be ready so we can compare them together. All right, the images are ready. This is the first one without the keyword minimal. And as you can see, it's complete image of a dog playing in a garden with tons of details. And if we scroll down, you see.
+
+Let's open it inside the browser. For example, in this one, which it looks like an image we have, we don't have much details. Right. It's a wall. It's there are two small trees here with a dog. Okay. Here we have something like an icon or a logo. We can say with just a small number of details, small number of items.
+
+So the keyword minimal is really good if you want to create thumbnails. If you want to create icons or logos, you can use this keyword, right. Let's go for the next style which is ZBrush or blender. Okay. So if we want to create a 3D object, okay. And we want it to look 3D, okay, we can use this keyword.
+
+Let's use the same prompt. But this time let's add ZBrush okay. Or you can add blender as well. Both of them will create the same effect. And if you are not familiar, blender or ZBrush. Both of them are softwares to create 3D objects and if you use their name as a keyword inside your prompt, it creates the same effect inside our image.
+
+All right. So let's look at the images. So if you pay attention it's obvious that it looks three dimensional right. It's like that they build it for an animation movie. Right. So you can use these keywords for this specific purpose. The next keyword that I want you to learn is Minecraft. It may sound funny, but it creates cool images.
+
+So let's use the same prompt. But this time I'm going to add Minecraft to it. Okay? Now Minecraft is a game. If you're not familiar, it's a game, but the look and the design of it, it's like 3D pixels. Okay? And then the image is ready. You will see what do I mean by that. And we can combine this these keywords that I'm telling you together.
+
+For example we can say. A dog playing in garden. Minecraft. And also ZBrush. Okay, so let's create that as well and see what it's going to create for us. All right, the images are ready. And if we look at, for example, this one is only with the keyword Minecraft. Okay. And if you open it inside browser, you see it's very similar to the game Minecraft okay.
+
+It's using the same style okay, 3D pixels. And if we look at the other one. It's very similar. But we just pointed out that it should be more three dimensional. So you can see the trees like this, right? So anyway, you can combine these keywords together as well. Now the next and the last keyword for this lesson is isometric.
+
+So isometric is really good when you want to focus on a specific object or an environment. For example we can come and say imagine. Let's say. Garden. In fall. Okay. And then let's add isometric. Okay. And I'm going to copy this prompt and write it again. But this time I'm going to add Minecraft. To it as well.
+
+So let's wait for these two images to get ready. All right. The isometric Minecraft is ready, but the other one, the isometric alone, is still under process. Sometimes, as I said, it takes longer to just. Create a specific image. But anyway, let's look at isometric minecraft. Type. So let's open it in browser.
+
+And as you can see it's just showing the garden like three dimensional isometric images but like Minecraft with pixels. Okay, sometimes it's really a good idea to show something, especially some specific object or product or environment like this. Okay, so this is the way to show it. Let's see if the other image is not ready.
+
+Let's try to generate it again. All right. The image with the keyword isometric is ready as well. Let's look at it in the browser. So if we look at it we see the garden in fall. But it's not like pixel boxes right. It's not like that. But it is isometric okay. So you get the idea of what do we mean when we say isometric, right.
+
+So that was all about this lesson. Keywords related to the style of the image. And the next lesson we will talk more about some related keywords to lighting.
+
+================================================================================
+FILE: S46_L486_Lighting keywords.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Advanced
+Lecture 486: Lighting keywords
+======================================================
+
+Welcome to the next lesson. And in this part we are going to learn more keywords about lighting. So the first type of lighting that I want to introduce to you is volumetric lighting. So let's write a prompt. Imagine a young girl. Studying. In a. Dark Library. Okay, now I'm going to add the keyword about lighting, the type of lighting that I want.
+
+And that will be. Volumetric lighting. Okay. So I'm going to copy this prompt and let's wait for this image to get ready. Right. The image is ready. Let's open it in the browser. And when you look at volumetric lighting, usually we have lights. That in general shows the volume of the environment that we are in.
+
+Okay. Usually we don't have sharp for example lights or shadows on face. Okay. You see, it's very soft lights on the face. But again we can see the volume of the environment. Okay. It's a little bit dark because I added the word the keyword dark in my prompt. But anyway, when you use volumetric lighting it will show the environment much better.
+
+Okay. The next keyword that we are going to talk about will be sharp and strong. So let's write down strong sharp lighting okay, let's wait for this image to get generated. All right. So let's open it in the browser and analyze it together. So if you pay attention we see less of the environment okay. And we have strong lights and sharp shadows okay.
+
+Same here. You see we have a strong light in the girl's face. We have a strong light on the objects here. We see less of the environment okay. Here is the same. We have a strong light here. And it's only this light. You see, we don't have any other lights in our environment. It's only this light that. It's just showing us the rest of the room.
+
+Okay, so if you want to create images that has the feeling of sharp shadows, you can use this kind of lighting as well. Let's go for the next keyword and the last keyword here which is cinematic okay. So let's remove this part and write down. Cinematic lighting. And let's fast forward. All right, let's open this image in the browser as well and compare it with the previous examples.
+
+So as you can see, we have other lights inside our environment. And the image looks like a movie right. It's like very cinematic. It's the same way in this example. Same way here we have soft lights and soft shadows on the face. Right. They are not very strong or sharp lights. Okay. And if we compare it with previous example you see the difference, right?
+
+The feeling of the image is completely different. This is volumetric lighting okay. You see it's very different. This one was sharp and strong lighting okay. And this one is cinematic. And when we say cinematic even the color of the lights are different, okay. And it is like movies in movies, if you pay attention in good movies, the lightings, usually they try to use color, different colors of lightings to create different kind of feelings.
+
+For example, here in the background we have blue soft color, but in the face we have yellow warm color, right? It's more or less the same way in these images as well. So that was all about the keywords that I wanted you to learn about lighting. And the next lesson I will teach you how to use ChatGPT to write advanced prompts for Midjourney.
+
+So see you on the next part.
+
+================================================================================
+FILE: S46_L487_ChatGPT for Midjourney.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Advanced
+Lecture 487: ChatGPT for Midjourney
+======================================================
+
+Welcome to the next lesson. And in this part we are going to learn something very advanced and that is using ChatGPT to generate advanced and complicated prompts for us to use in Mid-journey. So this is my ChatGPT. And the first thing that you should know at this version of ChatGPT that I'm using right now, the knowledge of ChatGPT stopped at September of 2021.
+
+Okay, so back then at that time there was no Midjourney. So ChatGPT is not aware of this AI tool. So the first thing that we have to do in the prompt that we want to write for ChatGPT, we have to inform ChatGPT of this AI tool. Now don't worry about this prompt. On the next lesson. There is an article that I put this prompt exactly, and you can copy and paste it for your own ChatGPT.
+
+So in this prompt, I explained that there is an AI image generator called Midjourney, and the way it works is to write a prompt and describe the image we want. I want your help to with writing the prompt with all the details like camera shots, lightings, surrounding objects, feeling characters and so on. Okay, so every topic that I provide, I want you to write a super complete prompt describing everything in the scene. Okay?
+
+So you can just copy and paste this from the next article inside your ChatGPT then ChatGPT will be waiting for you to write the topics. So here I tried different topics and let's go for the first one. One of my friends is a photographer for dentists and he shoots images of the patient's teeth. Okay. And he told me to ask Midjourney if Midjourney can create images close up of teeth, for example, of different people.
+
+So I came here inside ChatGPT and I wrote down, I want this AI tool, meaning midjourney, to generate images for teeth. Advertisement. Okay. It should be. It should be close up of female mouth showing all the teeth clean and straight. Okay with white background and soft lights. Okay, so when I wrote this, ChatGPT provided this prompt.
+
+Okay. This long and detailed prompt, and I'm going to copy this prompt inside our mid-journey and write down margin and then paste this super long prompt. Okay. Press enter and let's wait for it to get ready until Midjourney is generating this image. Let's go back to ChatGPT, and we can write down other prompts here and describing other topics and media and ChatGPT will create prompts for that.
+
+Let's say we got an offer from a restaurant, okay, from a fast food and they, for example, cook burgers. And they asked us if we can provide some images of burgers for their menu. Right. So let's say I want this AI tool to generate. Images of burger for a fast food. Restaurant. I want you to write a complete.
+
+And detailed prompt. Of tasty and eye catching burger. With details. Like cheese. And. ET cetera. Okay, so until ChatGPT is writing this prompt, let's go back and let's look at the images that Midjourney generated for us. So these are the images that Midjourney generated for us. And as you can see it's very clear.
+
+It's focused on the teeth and the smile. There are a lot of details. We can see even small details on the face and the skin. Right here is the same. And it's really good if you want to use this, these images for advertisement. Sometimes, as you can see, for example the teeth here, it's not looking correct okay.
+
+The size of these teeth, it's longer than the other one. But that's okay. It happens sometimes. But as you can see the almost I can say the anatomy of teeth here in these three images are more or less correct. Okay. So if it's not okay, if you feel it's not correct, you can come here and regenerate the image.
+
+So let's come into ChatGPT. And here is the prompt that ChatGPT provided. Let's copy this okay. And let's come here and write down imagine and paste it. And let's fast forward the process. Right? I don't know about you, but I'm getting super hungry here, so let's open it inside the browser. And as you can see, it's an amazing image, right?
+
+We can see a small details. The cheese melted. Okay. We have everything that you must have inside the burger. Even the ground. It's really perfect, right? Same way. Here. Let's scroll to the right. Right. It's really. It's really looking tasty. You can see the cheese melted here and came on the floor. And even the bread is toasted on the sides.
+
+Right. So. Uh, it's really good. And we can use macro keyword here as well. But anyway, if you are not satisfied with the result, you can simply go back to ChatGPT and edit your prompt the way you want the changes to happen. Then save and submit it again. Copy the prompt ChatGPT provides and come here and paste it inside Midjourney to generate images for you.
+
+Okay, so that was all about using ChatGPT to generate images in Midjourney. If you have any question, write it down for me. If not, I will see you in the next part.
+
+================================================================================
+FILE: S46_L488_ChatGPT prompt for midjourney.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Advanced
+Lecture 488: ChatGPT prompt for midjourney
+======================================================
+
+No Transcript Available
+
+================================================================================
+FILE: S46_L489_Midjourney 5.2 features.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Advanced
+Lecture 489: Midjourney 5.2 features
+======================================================
+
+Welcome to the next lesson. In this part, we are going to talk about the new features of Midjourney 5.2. Okay. It's really great. And the quality of the designs that it can do, it's impressive. So they also added some features for it that right now I'm going to show you. Now earlier today I was working on the cover image of this course.
+
+Okay. Here are some of the samples as you can see. And I'm going to show you how to build this images using Midjourney 5.2. So let's come back to our AI generator channel. And here let's write down imagine. And here is the prompt that I used for this specific image. A powerful modern futuristic armored suit.
+
+Superhero orange, black light, etcetera. Okay, 3D render realistic black hole and the ratio of it is 16.9. Okay, so I'm going to run this and the new features that right now I'm going to show you are really helpful, especially when you find a when you create an image that you really like but you want to make some changes on it okay. It's really helpful.
+
+And in a moment I'm going to show you how it works. But remember before you come here and use it, go back to your settings okay. And. Inside the setting. Make sure that you select Midjourney 5.2 and also it has raw mode as well. Okay, so you can turn it on right now that I submitted this image, it wasn't on raw mode, but I can try it again with the raw mode as well so you can see the difference.
+
+Okay so let's run it. So it is version 5.2 with raw style. Okay. All right. The first image is ready. As you can see it looks impressive. Okay. And let's say for example I like let's say number three. Okay. So I upscale it. And. When it is upscaled. We have some additional features here. The first two options is it will make some other variations.
+
+The first one will create some variations, but the result will be very different. Okay. And the second one will also create variations. But the difference wouldn't be much. So let's try the. Version with low difference. First came and then is ready. I will run the other one which will create a lot of difference.
+
+So here is the one with raw style. Okay, so as I said on raw style we have less uh, we have less effects on our images. So let me open. Let's say open this one on the browser. Okay. And let's open the other one. On the browser as well. So this is on raw mode. If I zoom in okay, we see more details and it is a little bit more realistic okay.
+
+And it really looks amazing. Okay. I'm fascinated by what they have done on Mid-journey. 5.2. Okay, but here you see, it's more like 3D. Okay. Here it's a little bit more realistic. Okay. We can see a small details. Scratches, noises on the suit. Right. And it looks great. I really like this one anyway. Let's go back to my journey and.
+
+All right. So this is the one with little difference okay. So here is the image that we upscaled. And then we submitted a request for Midjourney to create other variants of this image but with little differences. And and as you can see there are very close to each other. For example the eyes are a little bit different.
+
+Okay. For example, here on the head we see some small differences in the detail. Look at the chest okay. It's very similar to each other but there are small differences okay. Let's try the other one with a strong variation okay. And the other tool that I really like is here. Okay, on this line, which in a moment I'm going to show you after this image is ready.
+
+All right, the image is ready. And if we look at what we have here, they are more or less in the same style, but with more variations. Okay. The differences are more not. It's not only in the small details, but for example, the way it looks. Okay. More other things have changed in this part. Okay. So let's say let's come here on this version.
+
+Which we made it with the raw style. I'm going to upscale number two. Okay. So let's upscale it. Let's say you create an image, you really like it. But the problem is that you don't have the full, um, object that you want. Okay. Maybe you want more of it. For example, here, maybe I want to have the head of the robot as well.
+
+What should they do then? So here they added three other options about zooming out. So the first one is zoom out two times okay. So if I click on it it will go back two times. This one will go back a little okay. Like one and a half. And here we can. Click on Custom Zoom. And here, as you can see, there is an option.
+
+Dash, dash, zoom. It is on to now the number that here we can select is from one up to two. So for example if I want to go back very little I can come here and write down for example one point let's say two okay. This will zoom back, but not much. Okay. You see, it is building the image. It is creating the image.
+
+And now we have the head. We have more space around it. Okay. Compared to what we had here. It is zooming back, so let's wait for these variations to get ready. Now here. Pay attention. This is the original image. It's gone. Okay. It was. There was a frame, right? That was the original image. And we came back just a little right.
+
+This. Okay. It's ready. This is the version with zoom back on two times. Okay. You see, we have the top of the head. We have. Let me open it in the browser okay. Look it here. We have a bigger space. The one that we had before. It was until here. Okay. Before the head ends. But here, as you can see, it went back further.
+
+You see here. So let's come here and. Right. This is almost ready. Now, this is the one with custom zoom of 1.2, as you can see here. And let me open it. And if we compare it with this one, you see, it's it's exactly the same thing, right? The same object. But the part that it created has some variations. For example, here, this main part that we had it before is exactly the same on all four versions.
+
+Right. But the rest of it will be different. Let's try it on another object or item that looks much better. For example, let me come to what I was practicing today. Right. Let's calm down. Okay. Was creating some funny avatars of myself. I will explain it on the upcoming chapters. We have a great tool to create this kind of avatars as a video.
+
+It's really amazing. So let's make one of them. For example, this one I think I upscaled that one right here it is. Okay, so let me for example, come here and try zoom out two times okay. And when the result is ready let's scroll down. Let's wait for the result to get ready. All right, it's almost ready. Let me open the image so we can compare it.
+
+Where is it? Right. I think it was somewhere around here. Here it is. So let's open it and the browser, and let's scroll down to the new image that was created a moment ago. Now look at what we have here. So. As you can see, we had two shelves here. We had part of some creature like a dog here, some books here.
+
+Okay. And we see part of the table and the above. The space above my head wasn't much. Now let's look at these variations. So. The first image. The original image that we had is here. Okay. In all variations that we have, it's exactly the same. It's only the differences is only for the rest of the area that it just generated.
+
+Okay. So we can look at and see that. All right. Like this one or like that one more okay. So for the new environment. So this is the main use of zoom out. And it's really really amazing okay. It is really helpful. And today it helped me a lot as well. Now we have another option here make a square okay. So if we click on it okay it will regenerate the same image that we had.
+
+But it will jump on the square aspect ratio. Okay. So let's wait for this image to get ready. All right. You see, here is what we had in the previous image. You see the frame now the frame is gone and now it is throwing. To generate the rest of the image, but making it as a square. Okay, so let's wait for it to get complete.
+
+All right. The image is ready. And this way you can, with a simple click, make the image that you liked before. You can make it a square. Okay. So these were the new updates that we had on Midjourney 5.2. And of course the quality of the images in different variations was increased in different styles, different types was increased and you can practice it.
+
+It's really helpful. And for if we have more updates on Midjourney, I will record new lectures and add it to the course. So that was all for this lesson. See you on the next.

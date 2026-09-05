@@ -88,7 +88,7 @@ class SubtitleParser:
 
             # Parent folder for section info
             parent_name = file_path.parent.name
-            if parent_name and parent_name not in (".", "", "raw_subtitles", "data", "course data"):
+            if parent_name and parent_name not in (".", "", "raw_subtitles", "data", "course data", "sections"):
                 sec_match = re.match(
                     r"^(?:section\s*)?(\d+)[\s\.\-_:]+(.+)$",
                     parent_name,
@@ -107,6 +107,100 @@ class SubtitleParser:
         section_name = re.sub(r"[\-_]+", " ", section_name).strip()
 
         return self.default_course_title, section_number, section_name, lecture_number, lecture_title
+
+    def parse_section_file(self, file_path: Path) -> List[ParsedSubtitle]:
+        """
+        Parses an aggregated clean section file (from sections/*.txt) which contains
+        multiple structured lectures demarcated by:
+        ================================================================================
+        FILE: S{sec}_L{lec}_{title}.txt
+        ================================================================================
+        Course: ...
+        Section: ...
+        Lecture X: ...
+        ======================================================
+        """
+        content = ""
+        for encoding in ("utf-8-sig", "utf-8", "cp1252", "latin-1"):
+            try:
+                content = file_path.read_text(encoding=encoding)
+                break
+            except UnicodeDecodeError:
+                continue
+
+        if not content:
+            return []
+
+        parts = re.split(r"(?=(?:^|\n)={20,}\r?\nFILE:\s*(?:MBA_)?S\d+_L\d+)", content)
+        if len(parts) <= 1:
+            single = self.parse_file(file_path)
+            return [single] if single.raw_lines else []
+
+        sec_header_match = re.search(r"#\s*((?:MBA_)?S\d+):\s*([^\r\n]+)\r?\n#\s*Course:\s*([^\r\n]+)", parts[0])
+        default_sec_name = sec_header_match.group(2).strip() if sec_header_match else file_path.stem
+        default_course_name = sec_header_match.group(3).strip() if sec_header_match else self.default_course_title
+
+        parsed_lectures: List[ParsedSubtitle] = []
+
+        for part in parts[1:]:
+            header_match = re.search(
+                r"FILE:\s*((?:MBA_)?S(\d+)_L(\d+)_[^\r\n]+)\r?\n={20,}\r?\n\s*Course:\s*([^\r\n]+)\r?\nSection:\s*([^\r\n]+)\r?\nLecture\s*(\d+):\s*([^\r\n]+)\r?\n={20,}\r?\n(.*)",
+                part,
+                re.DOTALL
+            )
+            if not header_match:
+                continue
+
+            sec_num = int(header_match.group(2))
+            lec_num = int(header_match.group(3))
+            course_name = header_match.group(4).strip() or default_course_name
+            sec_name = header_match.group(5).strip() or default_sec_name
+            lec_title = header_match.group(7).strip()
+            body = header_match.group(8).strip()
+
+            if not body or body.lower() == "no transcript available":
+                continue
+
+            lines = [l.strip() for l in body.splitlines() if l.strip()]
+            if not lines:
+                continue
+
+            raw_text = " ".join(lines)
+
+            parsed_lectures.append(
+                ParsedSubtitle(
+                    file_path=file_path,
+                    course_title=course_name,
+                    section_number=sec_num,
+                    section_name=sec_name,
+                    lecture_number=lec_num,
+                    lecture_title=lec_title,
+                    raw_lines=lines,
+                    raw_text=raw_text
+                )
+            )
+
+        return parsed_lectures
+
+    def parse_file_all(self, file_path: Path, root_dir: Optional[Path] = None) -> List[ParsedSubtitle]:
+        """
+        Parses a file which may either be an aggregated multi-lecture section file
+        or an individual lecture subtitle file (.vtt/.srt/.txt).
+        """
+        is_section_format = False
+        try:
+            with open(file_path, "r", encoding="utf-8", errors="ignore") as f:
+                header_snippet = f.read(1024)
+                if (("FILE: S" in header_snippet or "FILE: MBA_S" in header_snippet) and "Course:" in header_snippet) or header_snippet.startswith("####"):
+                    is_section_format = True
+        except Exception:
+            pass
+
+        if is_section_format:
+            return self.parse_section_file(file_path)
+        else:
+            single = self.parse_file(file_path, root_dir)
+            return [single] if single.raw_lines else []
 
     def parse_file(self, file_path: Path, root_dir: Optional[Path] = None) -> ParsedSubtitle:
         """Parses a .vtt, .srt, or .txt file into a ParsedSubtitle object."""

@@ -1,0 +1,396 @@
+################################################################################
+# S39: Funnels
+# Course: Digital Marketing Strategy
+# Total Lectures: 13
+################################################################################
+
+================================================================================
+FILE: S39_L420_Introduction to funnels.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 420: Introduction to funnels
+======================================================
+
+Welcome to this section where we are going to talk about sales funnels. In this part ... We are going to focus on what is a sales funnel. Some of you, I'm sure you have heard of this term or you know a little about sales funnels. But anyway, during this section, we are going to learn what our sales funnels, the different type of them, how we can create them, how we can analyze them and design a good sales funnel for our business to increase the sales.
+
+OK, so that was all for the introduction. Also, we have the documents for this section. For those of you who prefer to read rather than watch or both, you want to take summaries, you can take a look at it and at the next article. And after that, we are going to begin talking about sales funnel, what they are and what are the types.
+
+================================================================================
+FILE: S39_L421_What is sales funnel.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 421: What is sales funnel
+======================================================
+
+All right, so first of all, let's talk about sales funnels, what they are before we get there. Well, in English, what is the meaning of funnel? This is a funnel. OK, so you put something in it that the other side is narrower and give you the same thing, but sometimes it filters depending on the funnel.
+
+And so anyway, this is the funnel that we have now. A sales funnel is when you create a system. You design a system to get the traffic, a lot of traffic right at the beginning and then give you a smaller amount. But customers. OK, so you put people, users, viewers, subscribers, followers into a sales funnel.
+
+And from the other side, you get customers. For example, if you direct, let's say, 10,000 users into a sales funnel, maybe from the other end you get, for example, 50 customers who bought your product, depending on the product, depending on the funnel itself. And every funnel right now we mention it sales funnel, but we have different type of funnel. Like, for example, we have funnel that capture only emails or let's say phone number.
+
+We have funnels that is going to sell the product that you have. So it is a sales funnel. We're going to talk about each type as we go forward. There are different types and in each category. Again, we have different versions of each funnel with different purposes and goals. OK, so before we want to design a sales funnel, we need to understand what is our goal.
+
+Okay, this is important. I'm going to mention these things right now. And on the other lecture's as we go on, we just focus on each funnel. So the very important thing before you think about creating a funnel is the "goal". Why do you want this funnel? What is the main goal out of this funnel? For example, you want to sell the product, what product you want to sell?
+
+How much is the price? Depending on the price, depending on the type of the product, you should select different funnels. OK, so most people in marketing, most marketers don't know about it or they don't pay attention to these things. But now we are going to learn all of them. So the first the very first important is to know what is your goal?
+
+Do you want to just capture email leads? And again, you must have these things in your mind, these plans in your mind or in your marketing plan, that or I'm going to create a funnel that I'm going to drive a lot of traffic to it from, for example, Instagram, from Facebook or maybe from Facebook ads and YouTube other places. And I drive the traffic in this funnel. And so here you have the funnel.
+
+And from here, I'm going to capture emails leads. And what I'm going to do then I'm going to do email marketing, email marketing and put these people into another funnel where I'm going to sell my product. Okay. So as we go forward, the more you learn about sales funnel, you will be able to design a funnel like this, design different funnels in a row that they complete each other to the final goal that you have.
+
+So in general, that's all about the definition of sales funnel. Okay, you drive a lot of traffic to our system and that system will have a conversion rate, for example. It depends, but usually a conversion rate between for for example, let's say five. To 15 percent is a good conversion rate, but there are a lot of theories about it, depending on the product, depending on the price, if your product's price is two dollars well, five percent, that's not going to be enough depending on the amount of the people whom you are going to drive or if it is 15 percent.
+
+OK, so there are different theories, but I usually do my work around these numbers. Usually if I have, for example, 12, 13, 14 or 15 percent conversion rate, it means that I'm making money and this is good. OK, so that was all about the sales funnel. What is sales funnel? On the next lecture? We are going to talk about the different categories that we have and after that we are going to learn each type of funnels very deep and focused.
+
+Okay, so that was all. And if you're ready, let's go for the next lecture.
+
+================================================================================
+FILE: S39_L422_Funnel types.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 422: Funnel types
+======================================================
+
+All right, so in this part, we are going to take a look at different categories of funnels that we have and again, inside each of these categories, we have different types but right now, let's just talk about the categories. So we have the first one, which is the most famous one, I'm sure you have seen these funnels thousands of times if you have used the Internet. So the first one is lead Ok, lead funnels and the inside lead funnel. I'm just going to mention the types.
+
+So inside lead funnel, we have squeeze page funnel then we have application funnel Ok, this is lead. Let me just explain quickly what is lead. It's for a time that you don't want to sell a product, but you want to capture information. As I mentioned, it can be, for example, email. It can be phone number and so on or other information which is valuable for your business and later you are going to use it.
+
+OK, so when you want to do one of these things, when you want to capture one of these information, you must use lead funnels. OK, let's go for the next one. OK, this was number one. This is number two here. We have sales funnels and other sales funnels we have 3 different types. Number one is trip wire funnel.
+
+OK, then we have a sales letter funnel and finally, we have PLF or product lunch funnel Ok, product lunch funnel. So these are the three different type of sales funnels, we are going to have one lecture about each of them. For example, the trip wire funnel is for cheaper products. This one as well, for example, within 10 dollars to 100 dollars in the next one is for more expensive products.
+
+Anyway, don't worry about it. We will get to these but the second type is sales funnels, when you want to sell a product directly, you are driving traffic from a source and you want to sell them a product and well you will capture the information. For example, you will capture the email, you capture the phone, for example, but you are also going to make money out of it. Okay, because you are selling something here.
+
+The conversion rate will be lower, here the conversion rate will be higher. In a moment, I'm going to explain more about each of these and connect them together for you to understand it better but before that, let's go on with the third type, which is event funnel and event funnels. It has two version and one of them is webinars and the other one is auto webinars, OK? So why do we need these...
+
+Why do we need these three type of funnels, how we can use them, where we should use them? I'm just going to give you some general information, so you get a better image from all these three together. So let's say in the previous lecture I mentioned that generally when you want to sell a product, a conversion rate of five percent, up to 15 percent is OK and the closer you are to 15 percent is good. Okay, so let me write that again.
+
+5 percent to. 15 percent. Okay, so. Why we need to use lead funnels when you can use sales funnels and make money out of it. If you remember in other sections I have mentioned that some users are cold we have cold traffic we have warm traffic and we have hot traffic, cold traffic are the users who don't know you, who don't know your product.
+
+They have no information about it. Warm traffic are the people who have some information about you know who you are. Either they know who you are or either they know your product and hot traffic are the people who really know you, they know your product, they want to buy your product, are very much interested in buying your product. So here we have 5 to 15 percent conversion rate usually but when we usea lead page funnels, we can have a higher conversion rate, for example, 20, 30, 50 percent conversion rate, depending on which one you use and how you design it.
+
+When we get to, for example, squeeze page funnels, I'm going to explain how you can design your squeeze page funnel to increase the conversion rate but anyway, here you have more conversion rate in the lead. Okay, so when you get, for example, when you drive cold traffic into lead funnel, you get for example, you drive, let's say fifty thousand users. Into the funnel. Right and by the end, you get, for example, let's say, for example, 20,000 emails, OK, and when you have these 20,000 emails.
+
+These are the people who subscribe to your e-mail lists, more or less. So they have heard about you. They saw problem, they saw your product or they are in touch with you right now. OK, so you have converted from 50,000. You have converted 20,000 people from cold traffic to warm traffic. Now you can put them into, for example, sales funnel or other different funnels, for example, from here, depending on your product, even funnels, is going to be very helpful.
+
+So if you put warm traffic into a webinar or into an even funnel, you are going to convert them from warm to hot and you can sell them and wheb you can put them into sales funnel and it can make a lot of money. So from lead, this is a good practice from lead. OK, you can direct to event and from event you can direct to sales funnels, OK, I'm not sure if you see so this is a general image of the funnel that we have of different type of funnel that we have and as we go forward on the next lecture, for example, I'm going to talk about just the squeeze page funnel and I'm going to talk about every detail about it to show you how it's been done and when you're done learning all of these. We are going to have different assignments and practices and also after that, I'm going to show you how you can build these funnels.
+
+Okay, so by now, if you know how to use, for example, a tool like WordPress or other page builder or web builders out there, you would be able to create funnel yourself but also, there are some good tools out there that will they will charge you some amount of price monthly and will give you this ability to design a funnel much easier. Okay, so anyway, that was all about the different types. Let's go real quickly. Let's go over it.
+
+You can write these down as well. You have lead for capturing some information. You have to squeeze page funnel. You have application funnel. Then we have sales funnel as category number two, on their sales funnel we have trip wire funnel, we have sales funnel and we have PLF or product lunch funnel and category number three is event funnel, which we have webinars and auto webinars.
+
+Okay, so that was all for this part and if you're ready, let's go for the next lecture where we are going to talk about squeeze page funnel.
+
+================================================================================
+FILE: S39_L423_Squeeze page.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 423: Squeeze page
+======================================================
+
+OK, so in this part, we are going to talk about the squeeze page funnel, so I'm sure you have seen these hundreds or thousands of times because it's very common and very popular. Everybody use it so let me write it here. Squeeze the page funnel. OK, so what are they? Well, generally the goal of a squeeze page funnels are to capture leads, email leads, phone number and usually, let's say if there is a page Ok, usually it's completely blank and the middle.
+
+You see, for example, there is a window or something like that or a container. We can say there is usually a title, maybe one or two line description, a part that you write the information that they want and usually a submit button. OK, so there is one important thing here that matters a lot and you need to master it and that is reward, why people should subscribe to your email list. OK, put yourself in your customers and your subscribers shoes and try to look at it from the other view, why they should come here into this page, write down their email, Ok why they have to do it or phone number.
+
+You need to give them a reward. OK, this is important. I have an example of this squeeze page on my website. It is not a separate landing page, but it is, for example, squeeze page funnels. They are not just a single page. They have different types. For example, they have a single page landing pages. We have others as for example, Pop up, for example, you see something in a website somewhere and there is a button.
+
+You click on it and a pop up will appear that it has the same thing inside it, but it will make the background a bit darker. So your main focus will be on this window that will capture your email and give you the stuff. We also have it, for example, as a banner. OK, I have this one on my website. OK, there is a title as far as I remember there is some description and image here and on the other side, it's the part that you can write email and a button.
+
+So there are different types to create this squeeze page funnel, but the main system is similar. You need to think about a reward on my web site. I have a part that I mentioned. All right. I'm going to tell you a secret to increase your engagement on your Instagram post if you want to learn that write down your email address here and click on Sign Up, join or subscribe or whatever it is, then I will send you the email, to your email list.
+
+I will send you the link of that video. OK, so this is one of the ways I am teaching something. I am promising a reward to my users and if they want to learn it, they can write it, write the email down, most web sites, for example, we have another type. For example, as a pop up, you are in a website and you are just going around scrolling and boom, suddenly a pop up comes Ok and tell you that you can write down your email.
+
+I hope you can see these things. You can write down your email and you get a discount, for example, 20 percent discount by just writing your e-mail. OK, this is a great reward, especially if they are interested in your product or in your website. So they are in your website probably they are a little bit interested.
+
+So you can take advantage here and capture the emails. Okay. Now I'm going to go a little bit deeper here. Okay. I'm going to mention a couple of important things that matters here. First of all, let's talk about the title that you should have here. Here we have the title. Here we have the title, the title, if you remember where we talked about hook, story and offer.
+
+This is the part you've got to hook them. OK, so it must be interesting. It must create curiosity in your users. OK, for example, how to do this. For example, 7 ways to get something or as I mentioned, how to, for example, increase your Instagram post engagement by 20 percent and one thing, when I have something like that, for example, I have a squeeze page funnel about Instagram and people who subscribe into that email list, it's list of the people.
+
+I know that these people like to learn more about Instagram. So if I have an Instagram marketing course, I can easily sell to these people. Why? because from cold they are warmer. OK, what I can do to make it even better is to direct these people into a webinar about Instagram and then sell it to them.
+
+All right. So in general, you have to be innovative here. Now, I'm making an example of all my courses because I do this all the time, over and over, almost every day. You can do it for other things. You're selling, for example, clothes, right? Women clothes, for example. one of my mentors, he has an online store for selling, let's say women clothes and he is pretty much successful in that.
+
+He has this pop up thing here to give discount. He captured a lot a ton of e-mail leads from there and then he doesn't have the webinar thing from here. He converts them to, for example, for selling clothes. It's difficult to put a webinar. You can be innovative. You can come up with some good webinars that people are interested in, but.
+
+Most people don't do them, they directly sell them. So let's go deeper and talk about the other stuff. So right now, I mentioned just the titles Ok, so and also the reward must be clear. OK, so you can put the reward inside the title, inside the description, inside the button here. Now, let's talk about the button.
+
+The button. Most people in general use, for example, sign up, subscribe and so on but the thing is people don't like these things. People do not like to sign up or subscribe and so on, unless they are sure about it, unless they have to but in general, they don't want to. For example, here in this discount pop up.
+
+You can write subscribe to our e-mail list to get 20 percent discount, but instead of that on the button, you can write down, for example, get your 20 percent discount coupon Ok and the button you can write down, get your 20 percent discount coupon. OK, now it's a little bit long, but you get the idea right? Just a second. Let me take a look at this website and see what my mentor wrote there, just a second...
+
+So let's go to... All right, now, if I just go around, move around, I must get the pop up and pop ups have different triggers. I get that unlike 50 percent off, I'm going to screenshot this and show it to you. As you can see, somewhere around here, on like 50 percent of.. This is a title in the description he wrote then take 50 percent of your first order when you sign up for hours for our newsletter and then there is a place for writing the emails and under it they didn't write, sign up or subscribe, even though that they mentioned you have to subscribe to our newsletter.
+
+To our newsletter. Right but they wrote down claim your coupon. What I have mentioned, claim your coupon. OK, so this is really these things are really advanced Ok most people think. All right. I'm going to make it pop up. OK, I'm going to capture email leads and I'm going to make a lot of money out of it.
+
+Usually they make some mistakes that I mentioned Ok they use sign up because people hate to sign up People hate to subscribe, do not use those words, but just try to rotate it and talk about the reward that they are going to get out of it. OK, claim your coupon. This is very interesting and very amazing. So there is another thing that I want to mention.
+
+I'm going to go out of paper soon. Right now, we just talked about e-mail right, now there is another thing that you can do is to capture phone number. Now, this is different. This is SMS marketing, short message system marketing, you can call it. The reason that I am saying this, if you can and if it is connected to your topic, to your business, if your business is not that global ands you can do SMS marketing, capture phones as well, OK?
+
+Now, of course, when you put to action at the same time, for example, there is let's say this is the pop up. There is the button here ok and you want to capture email and phone number and then give them the reward and you may say that, all right, if I do something like this, people usually get people when want to a step is a little bit more difficult comparing to one step right, here For example, if they only need to write email, it is easier for them. So most people will do it but if they want to put two things right, two things there, it's going to be more difficult so most people. So a lot of them won't do it.
+
+Okay, so what you can do to change that? OK, first of all, you can let me increase the reward. For example, here on this website, which I showed you, there was no phone, but you can do it. You can increase the reward. For example, he was saying, 50 percent. You can do it more or you can add other things.
+
+For example, free shipping, OK, 50 percent are on your first order and get free shipping if you like these two when you increase the reward while you're giving some motivation to users to complete both of them. Now, why you need to get the phone Ok, emails depending on where you live, depending on which country you are. Emails has mostly people opened the emails less because either they don't usually check their emails or if they do, they receive a lot of emails. For example, I myself, I have different emails and in each of them, every day I receive more than 100, 200 emails.
+
+Okay, so it is very difficult for me to check all of them but on my phone I get some, for example, SMS marketing, some messages. I check my phone every day and that message will appear right on my phone screens. So I see that notification that all right something is happening. This is a message from that company.
+
+They want doing this. They're doing that. They have a webinar they're having. They will have sales, for example, next month at this time. So most people check their phones. So here on phones, if you captured their phone number, you will have higher conversion rate comparing to emails. So that's why I wanted to mention this as well.
+
+If you can if it is possible for you, if it is connected to your business, if you can use phone number later, capture phone number, Ok, this is important. So that was all for the squeeze page funnel and on the next part, we are going to talk about the application funnel. It's pretty simple. It's more or less connected to what we talked about right now, but a little bit different.
+
+I'm going to mention it on the next part and try to practice. Go out there right now on your favorite websites, try to find these examples that we talk about. OK, so right now we're talking about squeeze page funnel Go out there spend 20 minutes, 30 minutes check different type of websites. You can, for example, go on Google, search about a topic, check the first, for example, two pages of Google.
+
+Go to each website and see if you can find squeeze page funnel. It is a great exercise. This is a great practice and besides that practicing, you are going to learn a lot of new things from it. Okay. So you can see, okay, this website, they have this problem on their squeeze page funnel Ok they wrote the word subscribe people hate it so if they change it, they will have higher conversion rate.
+
+Right. So don't go to the next lecture right now. Practice for 10 minutes, 20 minutes. It's not going to take your time a lot and when you are done, just learn a little bit more. when you found some examples online, then go for the next lecture where we are going to talk about application funnels. OK, so that was all and I will see you on the next lecture.
+
+================================================================================
+FILE: S39_L424_Application funnel.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 424: Application funnel
+======================================================
+
+So in this part, we are going to talk about application funnels, if you have bought something online, usually expensive stuff not like, for example, some equipment's that you can buy from Amazon, not like that. some expensive stuff from the firm or from maybe expensive services, usually over 500, over one thousand dollar. They usually use application funnel and the way it works is that you go to a website and you are looking for a service. OK, so you are not usually cold traffic. You are warm traffic.
+
+You go to a website, you want to do something, they will direct you to application. Application. Now, the thing that happens is that you come here there are a lot of stuff to write down a lot of information they ask from you and from there they will contact you later. Which means that later they are going to sell that, let's say, one thousand dollar product to you.
+
+OK, so, for example, I had this experience before. I have contacted different, for example, law firms. I wanted them to do something for me and for example, an evaluation or some other stuff. There was a form I filled the form. It took, for example, usually 10, 20 minutes to fill these forms and after that they will contact you through email or they will call you and try to convince you to buy this one thousand dollars product.
+
+Meaning if you have one thousand, two thousand and ten thousand dollar product, if you just put it right there in the store on your website and people come and say, right, this is 2000, let's pay 2000, usually that doesn't work. You need an application funnel. You need to capture information and then later you contact them over email, usually emails. It's not very successful in this case.
+
+Usually they will call you and during the call you have to convince them to buy the product. So during that call, you have to create a Lollapalooza effect using different marketing cognitive biases to convince them. So I'm not going to get really deep into it because an e-commerce, usually we don't use it that much. As I said, it's for expensive products and for some specific type of businesses out there but you can search more about it to see how you can create a funnel like this, what information you should ask, for example, same as the previous lecture, which we had a practice and I told you, go out there and find a squeeze page funnels, right now you can go out there and find application funnels, but it would be more difficult because a lot of businesses don't use it and you can search about law firms in different countries and usually law firms have application funnels.
+
+So we can go there and check it out and more or less that would be all for the application funnel. On the next part, we are going to start the sales funnel, the three different sales funnels, which are trip wire funnels, sales letter funnels funnels and product lunch funnel Ok. So that was all for this lecture and I will see you in the next one.
+
+================================================================================
+FILE: S39_L425_Trip wire funnel.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 425: Trip wire funnel
+======================================================
+
+All right, so welcome to the next lecture where we are going to talk about the first type of sales funnel, which we call it trip wire funnel. Now, this one is one of my favorites, so I really like it because it gives the ability to sell products will usually cheap products. Let me just write it down here. So in this part, you're going to talk about trip wire funnels.
+
+So this funnel is usually for the products between less than, for example, write here 10 dollars. OK, so if you have a product usually around this, if you product is from, for example, 5 to 15 dollars, you can use trip wire funnel and let's get into it. It's really interesting and so what do we have here? We have started trip wire funnels with the landing page.
+
+There aren't much at the top. For example, you have the logo, maybe you have a contact of button and here you generally you have, for example, it's one of the most common forms out there on the left side. For example, you have some information about the product info but here it's usually like this there are two step . For example, step one and two, and on the step one, you add, for example, your personal information, email, name and so on, then you have button here, go to the next step and then the next step when you are here and the second step, you have to add your credit card and usually, for example, select the shipping type and so on and buy the product.
+
+OK, so this is how a trip wire final works, but we can go deeper into it. We can make more money with it. So you drive the traffic here. This is traffic and it is better to be warm traffic at least, so the warm traffic comes here and let's say you have a 10 dollar product and if you have let's say if you direct, for example, 100 people and you have a 15 percent conversion rate, meaning 15 people will buy the product out of it, you're going to make how much?
+
+150 dollars. OK, 150 dollars. You're going to make from it. Now, how we can increase this now, the things that I am telling you right now. It's a little bit more advanced and usually it is much more difficult to find these strategies anywhere else. So anyway, pay more attention to this, these parts. So. You are driving 100 people, 15 percent conversion rate, you get 150 dollar, how we can increase that to this.
+
+For example, you have one product, it is 10 dollars to this we call Average card value. Average card value. Now, how we can increase the average card value right now with the system that I just mentioned, it's not going to be less or more than ten dollars. There is no other option here and let's say you run ads and for every single person you drive here, you're spending.
+
+Let's do this for every user who buy your product, you're spending, let's say twenty five dollar, twenty five dollars. You are running ad, you spend twenty five dollars so you can sell a ten dollar product. Now, in this way, you're losing money, right? Everything else says you have you are losing 15 dollar.
+
+How you can do that, how you can fix it with increasing the average card value. You must increase that average card value. How you can do it. Usually if you have seen different trip wire funnels, you will see that there is something here. OK, this is called order bump and besides that, it is an order bump.
+
+It is one other thing, which is a very famous O.T.O, so which stands for one time offer. So the user come here, you're going to sell 10 dollar product and then here you mentioned that. We have another product which is cost, for example, 50 dollars, and it is one time offer only, you can only buy it right now, right here. There's no other place and all you have to do is to check this box.
+
+OK, so this is how you are going to increase your average card value. This is one of the ways. Now, what will happen is that from that 15 percent, meaning, for example, 15 people, maybe three of them, four of them, five of them buy this fifty dollar product and this way you are going to have you're going to increase your average car value. Now, this is one of the things, the other thing is that instead of going from here to the thank you page, we go to another page, which is called upsell. upsell, for example one, we go to another page and it's a sell, we have another product.
+
+This is like this, like this, like this, and there's a buy button and more information come down buy button and more information and so on, the same thing. So this one should be more expensive than ten dollars. For example, let's say 70 dollars and if you know how to do the pricing, well, it does not good to put it as 70 dollars product because that to put it as 67, OK, this will have more conversion than psychological pricing perspective. Anyway, you go you direct the users to up sell one, OK, if they buy it or if they don't buy it, then you can also direct them to page to another pages, upsell numbers 2 Ok and go on.
+
+Usually some businesses have only one upsell, they don't want to annoy the customer. You just some businesses have up to three or four upsells. I usually stick around 2 upsells. Okay. Now, if I make another examples from upsells, when you go, for example, to a fast food, you buy a burger, you order a burger They ask you that all right do you want a cola?
+
+Yes. If you want to call, for example, the burger itself may cost, for example, two dollar Ok. You buy a Cola, which is, for example, for example, big glass of cola, which sometimes may cost to another two dollar. Also, do you want, for example, barbecue sauce or cheese sauce? Do you want that? OK, another for example, three dollars, let's say, and so on.
+
+These are all upsells, OK, but in the traditional way, in a classic way right now on the Internet, you have to do it this way. Okay, so the important thing here is order bump if you have it these are the ways that you are going to make profit out of it. Okay. Without usually order bump, without upsells, the money that you spend their customers, acquisition costs will be high and the money that you will make from selling the product will be low.
+
+So that is why your business is not going to make a lot of money and you're going to fail but if you considered these options, if you pay attention on Amazon, it also exist Ok, you want to buy a product and it is like this that, for example, you go on Amazon. This is the page. This is the, for example, product emails, some description, for example, by button and then under it, it just shows you that usually people buy this product with this one, with this one, which is cost this much dollar. Ok, this is upsell, but in another way.
+
+Okay and you can be innovative. You can create different style but these are the style that right now exist out there on the Internet and if you are smart enough, if you just use the same system, you're going to be successful in it. Okay, so I'm not going to go deeper than we are right now. I think we have talked about a lot of things and again, go out there, go on Amazon, go on other platforms, try to find these things, try to find trip wire funnels examples out there.
+
+Okay, so that was all for this lecture, on the next part we are gonna talk about sales letter funnel, that one is also interesting and I myself have used it a lot of times. Okay, so that was all for this lecture and I will see you on the next one.
+
+================================================================================
+FILE: S39_L426_Sales letter.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 426: Sales letter
+======================================================
+
+In this lecture, we are going to talk about sales Letter funnel. It is more or less very close to trip wire final, but let's talk about Ok. So in trip wire funnel, it was very simple. We had a simple form here and some information about the product that would be all, It wouldn't be a long page that wouldn't be others, but sales letter funnel is usually for the product between 10 dollars up to, for example, 100 dollars.
+
+I have seen some people use funnel, for example, 500 dollar product, 200 dollar product, and it's working. OK, it depends on the business. It depends on the marketing It depends on your niche and the rest of the other elements around it, but usually around this number. OK, so if you have a product which works, for example, 67 dollars or 97 dollars you can use sales letter funnel.
+
+So how it will look, this is your page and for example, you have a title here, you have usually video here, you have some more information and some images maybe about the product. You have a buy button. OK, but not buy for example, you can have receiver your like The other example that we have. Get your coupon, claim your coupon.
+
+This can be the same it ok. You need to be innovative here and come up with good sentences or text or phrases, which works better than by. OK, so you have another image more information then you have. For example, maybe some features about your product. Then you may have, for example, some testimonials Ok, people said these about product, OK, maybe some videos that customers made from using your product Ok,every single information that help users to make a decision to buy the product.
+
+You must add it here. OK, that is why I didn't close it. It's a sales letter. OK, you can go as long as you want. You can go very deep, right? Many things about it. This is one of the places that you can use to Twaddell tendency. You can write a lot about your product, about the features, about the advantages, about the disadvantages of other products in the market, about you can use different cognitive biases, people testimonials, people are using their products.
+
+For example, when I want to buy a product on Amazon, I usually go down. I take a look at the reviews and then take a look at the images or videos that other customers upload. Like these are the info. These are the useful information. So if you want to be successful at this part, take a look at some successful websites who are selling really good.
+
+Okay, some more or less I can say on Amazon, every single product page is somehow a sales letter funnel, even though that the prices are different but they are giving a lot, a huge ton of information about it. We have customer review, product features, product description about weight, about the dimensions, about many things, everything that a customer and a user may need to make this decision that challenged by this product or not, you have to provide it here. Okay, so the rest is similar as before they buy it, you direct them to upsell one Okay and from here you will continue again, one, two and so on and finally to thank you page. OK, so does it make sense that clear for you again, you can go out there, find some examples and practice before we go to the next part Ok, on the next lecture, we are going to talk about product lunch funnel.
+
+That one is also interesting, but it is for more expensive products. OK, usually above one five hundred one thousand dollar products. Okay, so that was all for this lecture and if you are ready, let's go for the next one.
+
+================================================================================
+FILE: S39_L427_Product lunch funnel.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 427: Product lunch funnel
+======================================================
+
+So in this lecture, we are going to talk about product lunch funnel. Now it's you know, in general, all of these funnels are very close to each other, but they have some differences. So here usually you have to do product lunch funnel through email marketing. So you have PLF, product lunch funnel. OK, So you have the e-mail of your user or potential customer.
+
+OK, so what you do is to every day you will send them an email and every day, for example, on day one, day one you will direct these people to a landing page, which includes, for example, video and talks about your product, some features, some of the needs of the customers, for example, you can start with a story. We talked about it before in hook, story and offer. This is the part that you need to talk to about this story. OK, so this is video one and from here again, day to you go for the next one and also on your e-mails, you can a little talk about it.
+
+If you want to learn more, click on this page or view the video and so on. So this is video number two. It is on day 2 and you go this way, for days three, and usually after day three, you have the lunch day, product lunch day and here you need to direct your traffic toward the sales page. OK, you need to direct them to the checkout page that all right .
+
+This is a product. These are all the information and here you can write down your credit cards, shipping and buy. OK, so from here again, same as before. What upsell one. So two and so on. OK, so this is how you're going to use a product lunch funnel. you got to capture their email is using, for example, squeeze page funnel and from there you can start doing email marketing every day, send them a video about the product, build a story.
+
+I was like this, this happened to me and try to make it more emotional. People respond good to emotions. OK, I'm not saying to fake some story, but in all of our lives we have some stories that end up using something or doing something and inside it, if you pay attention, you will find emotions there all right, I was doing this. I was so frustrated.
+
+It was so tough for me. I couldn't figure it out. I went there, I did this, I did that and finally, suddenly after some time after this thing happened, I get it. I found my answer and boom, right now I'm OK. So this is how you have to do it, right? I'm not going to go deeper into each of these pages. You already know this stuff, OK? and more or less that's all about the product lunch funnel.
+
+You have to start it right before lunching the product, obviously and when the product is really when the product is out, you can have a lot of sales. OK, so that was all for this lecture and on the next part, we are going to talk about the next category of funnels, which are events very, very important. I know a lot of people out there making a ton of money from event funnels. OK, so that was all and if you're ready, let's go for the next lecture.
+
+================================================================================
+FILE: S39_L428_Webinar funnel.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 428: Webinar funnel
+======================================================
+
+All right, so welcome to the next part, where we are going to talk about the event funnel and event funnel. We have two types. The first type is webinar and the second type is auto webinar. I'm going to mention them in different and in separate lectures. So right now, let's talk about the webinar funnel, Now, the webinar funnel, as I said, I know a lot of people making a ton of money from so when you should use a webinar funnel, OK, it's better to drive the warm traffic to warm webinar funnel and usually, let's say this is your traffic, OK, drive this traffic to a landing page.
+
+In this landing page, you are going to capture some information and give them a reservation for your funnel. OK, so for example, this webinar is free and you want to talk about how to blah, blah. OK, that's up to you. Give a reward there and also by the end, we are going to give this reward, that reward and so on.
+
+OK, so the higher the reward, the more conversion rate you will have on your traffic, signing up for your webinar. So what do you do here? You will capture the email, their name and so on, e-mail, name and you tell them that tomorrow at this hour, at this time, or for example, at this date this hour, we are going to have the webinar and what will happen the day after webinar comes. You send a couple of emails before the webinar begins and for example, when the webinar itself starts, you send another email that the webinar has just started.
+
+Don't miss out. So a lot of people, because sometimes, for example, you have one thousand subscribers and this email list that they want to see the webinar, but only, for example, 50 percent of them will show up if you are lucky and I will tell you how you can fix that as well. So people come to your webinars, they start watching it. So you start the story. you talk about the stuff, the problems, and go on and go on and go on.
+
+Finally, you get to the sales part at the end of it, at the beginning, you mentioned that by the end, I'm going to give you something very valuable, something like this, something like that and so they wait for it and also one of the things that you can motivate people to watch the webinar till the end, you can give other rewards as well, Ok for those people who watch the webinar till the end, at the end we are going to randomly give, for example, this prize to three people to motivate them. So I'm going to ask a question from what they have said during the webinar and to the people who can answer. They give, for example, one hundred dollar, OK, to the first 3 people, for example. Anyway, at the end you say that.
+
+All right, I have a product and this is the link. For example, you can click on the link or go to this link and buy the product. Okay, so during this story, you need to warm them up. You need to show them the value of your product that, OK, this thing that I'm selling it to you is very valuable. It's like this, it is like that.
+
+You have to master this by practicing, OK, by doing a lot of webinars over and over and also you can join other websites, webinars, see what they are doing, how they are doing, especially connected to your own niche and after that you will sell the product and again, what you must know the answer right now. OK, the next step is what always upsells. OK, so this is how webinars work and on the next lecture and I'm gonna tell you auto webinar, it's very similar to this one, but with some small differences and actually this webinar is live. Okay, so you have to do it all over and over.
+
+If you have, for example, 10 webinar event in the month, you have to go in front of camera or whoever want to do the, for example, webinar. They must go in front of a camera like I am right now and speak about it, talk about it, warm up the users and sell them the product. OK, so that was all for this part and on the next lecture, I'm going to talk about the auto webinars OK, so that would be all and I will see you in the next one.
+
+================================================================================
+FILE: S39_L429_Auto webinar funnel.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 429: Auto webinar funnel
+======================================================
+
+All right, so during the previous lecture, we have talked about the webinar, the event funnel and we talked about the webinar type and now let's talk about the auto webinar. So I'm going to start with an example. It's almost exactly the same thing. You drive the traffic, you capture their email leads, Ok.
+
+Then you show them a webinar and during that webinar you sell the product and upsells , is exactly the same but you have to do it another way. Now, there was someone selling some type of courses and she was making something around, if I'm not mistaken, something around 2 million dollars per year and only 2 million dollars and the only way she was doing that, she had one product Ok, one of these, she didn't have any upsell, one product and also, she had a very good Pinterest profile, so a lot of traffic from there. So this is, for example, Pinterest, OK, from Pinterest. she had a lot of posts. OK, lots of posts with each of them, had a lot of call to action and from here she drove them to different landing pages or same landing pages on her website, Ok but these landing pages, all of them had one thing in common right at the top.
+
+Let me throw it here right at the top. She had a form OK, form that she was talking about the problem and if you want to solve that problem, fill out your e-mail and so on and join this webinar and after you click here, it will ask you for different times that we have this webinar. We have it, for example, in two hours. We have it tomorrow at this hour and tomorrow at that hour.
+
+So you select the one which is more convenient for you and you will wait and also, for example, this post was about Instagram marketing after the user come to this landing page after this part, which captures the email of the user, then it was talking about that topic. Anyway you select the time which is better for you and you get emails, that all right you have reserved your spots for this webinar and before that webinar starts, you receive another email and then the webinar starts, you receive another e-mail and all of this is automated, different tools out there for auto webinars. You can search on Google and find them out. I don't remember them right now but anyway, so and when you get here to this video, it was recorded before.
+
+Okay, so it is a, for example, 30 minutes, 45 minutes video recorded before, which usually in these type of auto webinars, you are, for example, talking about three secrets of something Ok, how to do this, how to do that. Ok, you are sharing something. So you start from the beginning, the same system you talk about. We are trying to deliver a value that all right.
+
+You can do this. You can do that this is way 1, this is way 2, this is way 3 but this is not the whole, this is not all of it. OK, if you want all of it, I have another product which includes not only these, but hundreds of other stuff inside. It will have this one, that one and only it is available. I'm going to just open the sales right now during the next 15 minutes that we are on the live call, you can start buying the product.
+
+OK, so the time is passing and during the last, for example, 10 or 15 minutes of the webinar, he or she starts to sell you the product and this is done all automatically. You need to set it once. You need to set it right only for one time and it's going to work for you for some time. It's going to generate lots of money for you.
+
+Okay. This was how that person which I mentioned, she was making 2 million dollars every year. Okay, you may look at it. Oh, it's so simple. Yes, it's simple. Usually most people don't know about these secrets. These strategies and that is why it is hard for them to get to these numbers. Anyway, this was what I wanted to share about auto webinars.
+
+It's the same thing as webinars, but with some tweaks and that would be all for this lecture and on the next part, let's talk about the winning offer, OK, let's talk about that and after that, we are going to have other lectures connected to the funnels and then we are going to have some practices and exercises. OK, so that was all for this lecture and if you are ready, let's go for the next one.
+
+================================================================================
+FILE: S39_L430_Winning offer.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 430: Winning offer
+======================================================
+
+OK, so how are you doing? Have you learned new things till now? I hope that you did and I also hope you have practiced what we have talked about till now anyway, as I promised in this part I'm going to talk about the winning offer now, you know, out there, you know, there are a lot of competitors out there, high competitions, it's difficult to make money. It's difficult to build a business and become successful and right now, I'm going to give you some tips that will help you making more money, becoming more successful, selling your product, prepaying a better offer for your users.
+
+Okay, so what is a winning offer? Have you thought about that before? What is a winning offer? A winning offer.. Well, it's an offer that convince users to buy your product, comparing to the other products out there in the market. This is a winning offer. Now how you can create a winning offer. Usually we call this unboxing as well.
+
+Okay. Usually you have. The main product, OK, this is what you have and you want to sell it, now when you want to sell, your products, they are usually mre but right now, I'm going to focus on two of these areas that you can work on to be more successful. One of them is price and the other one is value.
+
+Now, you can either lower your price and offer the same thing. I'm, for example, offering this marker to you , for example, 1 dollar and this guy here is doing the same thing, offering the same product to you, but not one dollar, for example, 80 cents. OK, so you see these two offer side by side. Of course, you're going to buy this one usually.
+
+OK, so you can decrease the price to provide a better offer to your customers or you can increase the value. This is the part that I really like. You can make your offer very more valuable that people cannot compete with you. So you have the main product and you need to think about it. What else I can provide besides this product.
+
+Okay. For example, a couple of years ago, I bought a camera Ok, so it was the camera itself. I could buy it, for example, for a price like I don't remember exactly, but let's say 500 dollars and there was other offers in the market with, for example, 519 dollars but it wasn't only the camera, it was a small bag. It was some other, for example, lens cleaning stuff.
+
+There were other stuff in the package only for 19 dollars more. Okay, so what was happening there is that I was telling that all right I buy a camera I need to buy a bag for it to I need to buy all of this stuff on my own and it's going to be more expensive. So I bought this partly what was happening is that this guy here was selling the camera, but this guy wasn't selling the camera. OK, so this is the difference.
+
+This is very you can provide a better offer to users and convince them to buy your product, comparing to your competitors. So you have to come up with other stuff. Think about it. That how you can make your product more valuable. In my case, for example, I'm not going to suggest a single course about, for example, sales funnels or about Facebook marketing.
+
+I'm not going to do that. I'm going to put it in a nice, bigger package that not only includes that product, but other products connected to that one. Instagram marketing, advertising and sales funnels, marketing cognitive biases, web site, web design, web persuasion and a lot of other things. Okay. All right.
+
+Yeah, I'm delivering value. I'm giving a good product to my users, but also I'm offering a better deal, OK? My offer is better comparing to the other offers, so why not people take it and both maybe have the the same price. Right. So for example, in my case I can give the product, I can give a PDF that many people may want it.
+
+I can give, for example, live calls, OK and a lot of other things, OK, now this way I can design a better and good looking offer which compete with my competitors and usually being OK, so this is a winning offer. This is how you have to. This is the mindset that you must have to design a winning offer. So next time that you want to sell something.
+
+Take a look at what your competitors are doing, OK? For example, you can work on the shipping, one day shipping, free shipping. Right. There are a lot of areas that you can focus on and improve your offer, OK? It's not just one or two. The things that I just talked about, this was the only one or two examples here.
+
+OK, so again, I want you to spend some time here, go out there, make a research about your competitors and try to understand that. All right. What are they doing exactly? Okay. What is their offer and where I can improve my offer on which spots. They have some weaknesses that I can provide a better offer.
+
+Okay, so think about that. It's very helpful to have a successful business, to have a successful sales and get to the goals that you have for your business. Okay, so that was all about the winning offer, on the next part I'm going to talk about something which is connected to the theory of hook, story and offer and it's interesting. I think you're going to like it.
+
+Okay, so that was all for this part and I will see in the next lecture.
+
+================================================================================
+FILE: S39_L431_Reverse engineer.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 431: Reverse engineer
+======================================================
+
+All right, so in this part, we are going to talk about how you can design a better hook, story and offer and connected it to the funnels that you have so well, it's we're going to call this a reverse engineer, how you can, because most people have problems and they struggle a lot with how they should design. For example, they know their offer , at least in the previous lecture we talked about it. They know their offer. It's hard for them to come up with a good story and come up with a good hook.
+
+Now we're going to do a reverse engineer, meaning we are going to instead of here, they're going to start from the offer. Now, we have designed our offer. OK, we have a winning offer in our hand. How we can get back to this story. You have to think back and see how yourself get to this offer. For example, why did I right now I'm teaching marketing and creating marketing, business and self development courses.
+
+How did I get to these products? How did I get to these offers myself? So, for example, for marketing, the story that I had was that back then, a couple of years ago, I started my own company, video gaming company, and we started to create our product and we published that game and we didn't have sales and our first game, we didn't have any sales. It was really difficult.
+
+We didn't know where we are going wrong and somehow I knew that there should be a problem with marketing because we weren't doing anything about that and I started to dig the search from here, from there, finding mentors, finding people who can teach me how I can fix this problem. I learned a little and on our second game when we released it, well, we didn't make a lot of money, but we made some money from advertisements. So it was well, we got better at that but still it wasn't enough. So I knew that I was on the right track and on the third game we released, I know mostly what I had to do.
+
+So we had a lot more sales, Ok we had, for example, sales from our shop. We had made a lot of money from showing ads and so on. So that was how I learned marketing and I found out my mistakes in selling my digital product and I fixed it. Okay, so this was the story for me behind creating these marketing courses.
+
+Now, if you go back yourself and think about the product that you want to sell, you can more or less come up with a good story about it. Either you, for example, even you may say that. All right, I'm an affiliate and I'm going to sell someone else's product. That's OK. You can come up with a good story connected to that as well.
+
+For example, I was back then, I wanted to learn marketing, so I was searching for. A good mentor, a good course and then I found this product and then I used it and made a lot of money. So this is a story. It's not your product. You're just talking about a story that how you found that product and now you are selling the same product to other people.
+
+So there is no excuse here that. All right, I'm not a product owner or I'm a product. No, I'm not an affiliate. There is no excuse here. It's all the same. Okay, so from here you can come up with the good story and from story you can come up with a good hook. That's all right. So the main topic, it was that my case that I was having problems selling my video games.
+
+So what did I do? I went there. I did this. Okay. So I can find some interesting this part that create curiosity and write it down. Curiosity and I can use that curiosity in my hook. So this is how you should go back from your offer to find out about this story and find out about the hook. The reverse engineer that will help you fix this problem.
+
+OK, so that was all for this lecture. I hope that you have enjoyed and learned a lot of new things about what we have talked about till now. Doing this section, which it was about, funnels different type of different strategies and tweaks, which can help you a lot to have an online, to have a successful e-commerce system. So that was all and if you're ready, let's go for the next one.
+
+================================================================================
+FILE: S39_L432_Funnel article.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Funnels
+Lecture 432: Funnel article
+======================================================
+
+No Transcript Available

@@ -12,6 +12,8 @@ import {
   Layers,
   Calendar,
   Dna,
+  Briefcase,
+  Radio,
   X
 } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
@@ -33,15 +35,15 @@ export function MobileBottomNav() {
       icon: Compass
     },
     {
-      label: language === 'ar' ? 'ريلز 7ث' : 'Reels',
-      href: '/reels',
-      icon: Video,
-      badge: 'Viral'
-    },
-    {
       label: language === 'ar' ? 'المستشار' : 'AI Consultant',
       href: '/consultant',
       icon: Sparkles
+    },
+    {
+      label: language === 'ar' ? 'التقويم' : 'Calendar',
+      href: '/calendar',
+      icon: Calendar,
+      badge: '21d'
     },
     {
       label: language === 'ar' ? 'المعرفة' : 'Knowledge',
@@ -89,12 +91,12 @@ export function MobileDrawer({ isOpen, onClose }: { isOpen: boolean; onClose: ()
   const allNavItems = [
     { label: t('nav_dashboard'), href: '/', icon: LayoutDashboard },
     { label: t('nav_strategy'), href: '/strategy', icon: Compass, badge: 'AI' },
-    { label: t('nav_reels'), href: '/reels', icon: Video, badge: '7s Viral' },
-    { label: t('nav_consultant'), href: '/consultant', icon: Sparkles, badge: '5 Personas' },
-    { label: t('nav_carousel'), href: '/carousel', icon: Layers },
+    { label: language === 'ar' ? 'الشركات التي أعمل معها' : 'Client Companies', href: '/companies', icon: Briefcase },
+    { label: language === 'ar' ? 'رادار السوشيال والمنافسين' : 'Social Radar & Spy', href: '/social-radar', icon: Radio, badge: 'Agent-Reach' },
+    { label: t('nav_consultant'), href: '/consultant', icon: Sparkles, badge: 'Economics' },
     { label: t('nav_calendar'), href: '/calendar', icon: Calendar, badge: '21d' },
     { label: t('nav_brand_dna'), href: '/brand-dna', icon: Dna },
-    { label: t('nav_knowledge'), href: '/knowledge', icon: BookOpen, badge: '1,796' }
+    { label: t('nav_knowledge'), href: '/knowledge', icon: BookOpen, badge: '1,755' }
   ];
 
   return (

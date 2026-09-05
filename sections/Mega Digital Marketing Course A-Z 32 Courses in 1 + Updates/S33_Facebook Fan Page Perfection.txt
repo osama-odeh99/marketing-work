@@ -1,0 +1,325 @@
+################################################################################
+# S33: Facebook Fan Page Perfection
+# Course: Digital Marketing Strategy
+# Total Lectures: 10
+################################################################################
+
+================================================================================
+FILE: S33_L384_Introduction to Facebook Fan Page.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Fan Page Perfection
+Lecture 384: Introduction to Facebook Fan Page
+======================================================
+
+All right, so Facebook pages, first of all, if you know everything, if you are master of creating a Facebook page and you know every fundamental thing about it, you can skip this section. Otherwise, I suggest you to stick to this section and we are going to go over how we can create a Facebook page and how we can complete all of the fundamental stuff we need to take care of before we think of marketing our page and learning the marketing strategies. Right. So let's begin with creating our first Facebook page.
+
+================================================================================
+FILE: S33_L385_Establish Your Facebook Page.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Fan Page Perfection
+Lecture 385: Establish Your Facebook Page
+======================================================
+
+All right, so let's begin, first of all, when you want to create anything on Facebook, if you pay attention to the left side bar at the bottom, you can see, for example, there's a create, create ad, create page, create group and even, we are going to get to each of these, specifically learn everything about it from foundation and then after that, we'll go to the marketing strategies of each of these parts but for now, we are just going to focus on create page. So click on Create Page and if you just follow the steps, it's very simple, very easy, and you can do it in a couple of minutes according to the business that you have, if your page is about your business or brands, select business or brand or if your page is about community or public figure, select the second one. Another thing is that Facebook changes their UI, their design all the time, every month, every couple of months. So if you are here watching this and you see some other design, don't panic.
+
+Everything is the same. Just Facebook just change some of the places maybe or some of the text or some of the design. Right. So we are going to click on Get Started with business or brand here. You can select your name. For example. Pouya's bakery, right. I'm just coming up with 1 example and here you can select your category, for example.
+
+This is. Um, bakery. Just write down the category that you think it is connected with your business and you will have the suggestion here. For example, here we have a bakery, donut shop, cafe, bagel shop. There are a lot of things here suggested for us. Ok, so.. when you're done with the category. Depending on what you have selected, Facebook will find out what you need to add more to your page.
+
+So Facebook will suggest some other options. For example, here for me, because I wrote bakery, Facebook understood that this is a local business, so there should be an address and a zip code, location, phone number, etc.. OK, so if you have other type of business, Facebook will consider that and give you other suggestions. Anyway, I think we can skip this or not.
+
+I'm just going to write, something for now. Phone number is optional, and the next option is don't show my address, only show that this business is in the city, state, region. Right. So depending on what you need, you can select or deselect it, anyway, continue and more or less that's all the step you need to take to create your Facebook page.
+
+Now Facebook will ask you to upload a profile picture, a cover photo, but for now, skip them, because later in the next couple of lectures, we're going to talk about them very deep. They're going to practice together, right? So skip them and when you get to your page, Facebook will give you some information, if it is your first time that you are creating a page, you can just take a look at them where you can post what each sidebar means, etc, etc. Also, there are some other steps here, as you can see.
+
+For example, send people to your website at cover photo. These are some steps that Facebook suggest but don't worry. As I said before, we're going to get to each of them. Right. So more or less, that was all about creating a Facebook page on the next part. We are going to talk about keywords. It's important to pay attention to the next one.
+
+Right, so.. see you on the next lecture.
+
+================================================================================
+FILE: S33_L386_Golden Keywords For Business.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Fan Page Perfection
+Lecture 386: Golden Keywords For Business
+======================================================
+
+All right, so keywords, first of all, why do we need to know about keywords, in Facebook there are a lot of parts that if we use the right words, if we use the right keywords, our Facebook page will show up in Google search and this way you can attract more people. You can inform more people about your page and it's pretty much useful. Right. So before, I tell you where we can use these keywords, I'm going to talk about how you can find the right keywords for your business and what tools you can use.
+
+Right. So the first tool that I want you to know about it is keyword planner, which is a tool from Google. So if you just come to Google and search for keyword planner, the first results that show up is the Google keyword planner. So if you click on it, you will jump to a page like this and Google will ask you to sign up.
+
+If you don't have any account or if you have any account, you can just come here, sign in. For example, if you have a Gmail, it worked the same way. You can just use your Gmail to sign in here. Right and after you sign in or sign up, you come to another page. You may go to a different page, but, uh, to get access to Google keyword planner at the top right side, you see here it is written tools.
+
+So just click on that and as you can see, these are all the tools that you can use here but the one we are looking for is in the planning section. Keyword planner. Right. Click on it and you'll come to a page like this, What we need is to find keywords, so click on find keywords and according to what niche you have, what type of business you have just here, write down any word connected to it.
+
+For example, for our situation, we can write cake, we can write bakery or anything close to our business or our products. Right. I'm going to write bakery and I'm going to click and get started. All right. So on the next page, as you can see at the top, we have our keyword, which is bakery and at the bottom, there are some suggestion, right.
+
+Some good ideas that you can use as a keyword. First of all, beside that, you should pay attention to the word to the keywords themselves. For example, we have a bakery, we have birthday cake. We have bakery near me cake. These are the things that people search about and you can see the volume of them. For example, 1 million, 2 million, 600000, 1 million and 500000 about cakes.
+
+All right. So this is pretty much good and you can get an idea that which of these is better according to their volume for your business. Also here at the center of screen, as you can see, it's written competition. Ok, for example, for bakery. It is low, for birthday cake, It is high. What does it mean? It means that to get in high rank on bakery, it is much, much easier than getting, for example, in the first page and the high rank in bakery, in birthday cake keyword.
+
+All right. So you should consider these to write anyway. From here you can get some ideas and write these words down because later you can use it in your post. You can use it in your description, story and other places on your Facebook page. This is the first tool, maybe this tool, because this tool is for Google AdWords and it can be a little bit complicated.
+
+I also will introduce another tool to you so you can choose to work with each of them, which is easier for you. Come to Google and search for chrome extension keyword everywhere. OK, this is the name of the extension and you can see here I have it. The logo of it is a red K and when you search for it, the first link is going to be the extension.
+
+So if you click on it on the next page, you will see this extension. It is, of course, for Chrome. So you should install it on your Chrome browser. I already have this plug in and when you add this extension at the top right site, it will appear but you have to activate, the way you should activate. It's completely free, but you have to come here, just click on it and when it opens at the bottom of this new window, it will ask you to get your API code.
+
+OK, just click on it. It will jump to another page there. You should write down your email and they will send a link to your email. You can click on it and on that link, it will open another page. As far as I remember there you can find your API key, you can come here, come to update settings and here, as you can see at the time, it is an API key and you should just paste that key here, click on Validate and it will work fine.
+
+Right. So how does this tool, this extension will help you to find the right keyword, Ok? If you come to Google and search for anything at the bottom of the search bar, you will see some information which more or less are close to the information which we had here. Right. So here we have cake, right. OK, here we have cake.
+
+As you can see, the search volume for it is 1500000 per month and here also I did a search for cake. You see the same number, cost per click and competition. OK, so this way you can easily, you can find the information much faster and also if you come down at the right side of the screen, it will give you some related keywords. For example, I use the word cake, here we have cake birthday, cakes recipe, chocolate cake, how to make, you see, according to the volume of the search, they will put it here for you.
+
+Also on the next row, you can see people also search for these are another ideas, Ok that you can that can be useful for your page and your keyword list, too. OK, so when you find the right keywords more or less something between 5 to 10 keywords, just write them down or either write them down or create a text file and keep them there and when you come back to your Facebook, there are some parts that you have to use these keywords and we are going to talk about that on the next lecture.
+
+================================================================================
+FILE: S33_L387_Appear in Search Result.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Fan Page Perfection
+Lecture 387: Appear in Search Result
+======================================================
+
+All right, so here we are in our Facebook page, the test, one that we have created so where you can use these keywords, the first step that you should take on the left side here, you see some tabs and one of them is about so click on about and here are some general information that people can find out about our page and some of these information are also visible on Google Search. OK, for example, if you come down, first of all, if you have an e-mail for your business, add the e-mail if you have a website. add the website here, just go through this and the information here and if you have any of them, just add them but the important ones that we are going to talk about here is about and the story, so about is the description of your page. OK, so you have to try to use those keywords and just write down a couple of sentences about it. OK, this way your page has will have a better chance to appear on Google search through the keywords.
+
+Right. So in the long run, more or less, your page will be more successful. The next part that I want you to pay attention is our story. OK, so here we can talk about the story of your business, right? You can. I think there is no limit to write about it. You can write as much as you want. First of all, at the top, you can add an image about the image and how you can find, if you have a good image, you can add it.
+
+If not, and it is hard for you, you don't have any knowledge about design software as we are going to get to that in the next...yeah, We are going to get to that in the next lecture and the next lecture, we're going to talk about profile picture and cover photo. Right. So there I'm going to introduce a couple of tools to you. You can use those tools here to create a good story image.
+
+Now, don't mix these two. This is a story also, there is another type of story which you see it as a just short video or short image that exists on both Facebook and Instagram. Don't mix these two things. I will show you in a moment what this story is about. Right. So you can just select the right image for your for this post here.
+
+Write a title for it, test, for example, and start writing about the story. Also try to use those keywords, OK? This is our test story, right, when you're done. Also, you can add some images here if you pay attention on the left side, there is an icon for images. You can click on it and add images between your text.
+
+When you are done, just click on save and publish it. OK. So where these things will appear, OK, where people will see. Let's go to one of my pages here. This is my other page for which it is about my courses and here this is the view that I see. If you just come on this, click on these 3 dots here and come down view as a page visitor.
+
+If you click on that, you will see your own page, the way your followers and your fans will see it. OK, so as you can see at the right side, this is my story. If I click on it, this is the image that I have selected. This is my title and this is a story that I have wrote. OK, so people will see your story here and I think your... that's not visible here, if they come to about section, they also will be able to see your description.
+
+You are also there is a biography here. For example, I have the biography. I'm not sure here exists. No. Here it doesn't exist. The reason is because this is a bakery shop. This is a page for a bakery shop for local business and my page is about public figure. That's why I have a biography and in the other one, the biography doesn't exist.
+
+OK, another important thing here is, as you can see at the first line, you have categories, so for any reason, if you change your mind and you don't want to use the category that you have selected before, you can come here, click on edit and change that. Or also, if you want to change the name, you can come here and change it but the other important thing here is your username. So pay attention on the top. OK, let me just go back to the page and uh.. we didn't click on View as page visitor here.
+
+So we are fine. Let's go back to about section. All right. So you see, this is at the top. This is our URL for our Facebook page. As you can see, if you want to just give this to other people, it is extremely hard and no one will even remember it unless you send it to them but what you can do here, here, you can create a username.
+
+Let's just try it. Pouyas .Bakery, for example, OK, it will check that if this username is available or not, if it is not, there will be a red text here, but if it is available, you will see this green mark here. So create username and you're all set. Click on OK, refresh the page and as you can see at the top now, our page is Facebook/pg/Pouyas Bakery.
+
+Right. So this way, this is an easier way for you to just talk about your page and when people ask you, all right, what is your the link address for your page, you can just say go to Facebook Pouyas .Bakary . Right. This is you should try to create it as connected as you can to your business and also, it should be short.
+
+If it is too complicated, it doesn't make sense. You can just go with the original one. Right. Also, if later you change them before it wasn't like that. Before it was like if you just select the user name, it will be always that user name but recently Facebook changed this option and now you can also edit that username if you don't want it or you don't like it to be right.
+
+So more or less, that's all about adding the description, stories and username. On the next part, you are going to spend our time to talk about profile picture. I'm going to introduce a tool to you how you can create a good profile picture, how you can create a good color photo and also a photo for your story. Right.
+
+So if you're very good at doing the design for these parts for profile picture and cover photo, you can skip the next couple of lectures. Just take a look at them. One of them is about profile picture and the other one is about a cover photo. Just skip them. If not, it's going to be a very useful tool for you.
+
+Right more or less that was all, see you on the next one.
+
+================================================================================
+FILE: S33_L388_Profile Picture Perfection.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Fan Page Perfection
+Lecture 388: Profile Picture Perfection
+======================================================
+
+So we get to creating our profile picture, first of all, if your business, if your page is about yourself as a public figure, for example, like my page, you can use your own photo but if it is about your business, I suggest you to go with your business logo. OK, if you have a logo, you can just upload it here. If not, as you can see, Facebook itself try to create some profile photo for our page too. As you can see, he choose the letter p, in most businesses, if you pay attention, they try to create their logo using the first, for example, the first letter of their business name.
+
+So the tool that I want to introduce to you that you can easily use it any time you want it and it has a lot of people sample, sample is Canva. So just simply go to Canva.com and you have to sign up, register there. It's completely free. To do the registration and at the left side, you will have a menu here, OK, select the last one which is written, find templates, right?
+
+Then you will come to a page like this and again, at the left side, you will see a lot of, uh, topics as you can come down. You see a lot of them here but the ones that we are looking for, the one that we are looking for is Logos. You can click on the logo, then it will open the next page and it will give you another list under it. So according to your business, you can it according to the niche, the topic of your page, you can select, for example, here it has computer, DJ, Cafe, Beauty, Band, etc.
+
+So in our case we can come and click on cafe. Maybe it's not 100 percent connected, but it can be something close. For example, also has a restaurant which may be connected to what we have. OK, we can come down and as you can see, there are a lot of samples here. For example, this one doesn't look so bad for our topic.
+
+So I'm going to click on it and it will open another page at the top right side. It is written using this template. So click on that and it will jump into a page where we can edit our, um, logo, our design. OK, first of all, everything here is editable. If you want to add an image from your computer, it is possible if you want to change the text, if you want to change the font, it is possible.
+
+If you want to change some colors, it is possible. OK, so you can easily do that. You can add elements to it, etc, etc.. It's a very simple tool and sometimes it's very useful for mostly for people who are not familiar with design. Software is like, for example, Photoshop. So here we are going to write down our name, let's say.
+
+OK. So as you can see, it is a little big, I'm going to make it a bit smaller, more and I'm gonna just.. for a second, put it here, I for example, I don't want to have this on my logo. I'm going to delete it. I'm going to bring this one down. As you can see, it will snap to the middle of the page itself.
+
+So this is very cool and useful, right. I can move this element to I can, for example, add another takes. For example, if I come to text here, I can just drag and drop this one here and for example, use the letter P and then come here and select, um, a better font, for example, this one doesn't look so bad or it's look for another one. Great vibe is a good fun, too.
+
+OK, so we can select it. If you want to just use your use the first letter of your name, you can use that. If you find a good template here, which has a good icon for your business, you can use that too, right? So there are a lot of things here but anyway, I think what we have here, it's good for our bakery and when you're done, just come up here and click on download, Ok, you can download it as a PDF, JPG and PNG.
+
+I'm going to select JPG and I'm going to click on download. Right. So, as you can see, it was as easy as that and we have it here. I'm Going to go and show the folder to me, I'm gonna paste it on my desktop to access it simpler and let's go back to our Facebook page. Click on choose from photos or upload a photo.
+
+Now, case, upload a photo. Here it is and here you can also crop it, if you don't want some part of the image that you have uploaded but anyway, when you're done, click on Save. Successfully saved and there we go, here we have our profile picture completely ready, and on the next part, we are going to use the same technique to create our cover photo but I'm going to also introduce to other tools or to other website, too, which is really useful for creating this kind of stuff and also creating good posts. Right.
+
+So more or less that was all, see you on the next part.
+
+================================================================================
+FILE: S33_L389_Cover Photo Perfection.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Fan Page Perfection
+Lecture 389: Cover Photo Perfection
+======================================================
+
+So cover photos, till now, we have learned how to use Canva.com to create our profile picture. Now we are going to use Canva again to create our cover photo. So if you come back to Canva, in this page, which you have access to find templates, if you come down here, we have web banners. All right. There are other things, too.
+
+For example, social graphics. If you have time, just go through them and see what's inside each of these in social graphics. As you can see, for example, here we have Instagram posts, Facebook posts. If we click on, for example, Facebook posts, it will give you some templates, some samples that you can use them for... for example, this one here.
+
+Let me open it on another page. This one here is a good sample for our topic. You see, it's very good. It has, for example, we can use this photo to create an event on our Facebook page. So there are a lot of cool stuff here, cool templates that you can use but anyway, for our cover photo, just come here, go to web banners and again, come down here, select Facebook cover.
+
+So here are the templates, as you can see and the good thing about it is that, the template here has the exact size that we need for our cover for our Facebook cover. OK, so we can come select the one which is connected to what you are doing. I can just go page to page until you find the right one. Sadly, if you just come and search here, it will come out of the topic.
+
+The title that you are in the category, for example, Facebook covers we are in right now. It will come out of that and it will show you some other examples from any other type and it is not so good but if you just go one by one, maybe you find something good or connected to what you want to do but anyway, even if you don't find something with the right image for your business, that's OK. Don't worry about it. I'm going to tell you another thing.
+
+For example, select this one. There is the image of 3 types of fruit and there is a text on the right side. So I'm going to use this template now. First of all, not all of the templates here are free. Some of them, for example, you see at the left side, these are free, but some of them are paid and you should pay for it but there are some other ways to use them without paying.
+
+OK, because in these templates, maybe most of the things are free, but there is 1 or 2 elements that are paid and you should pay for it. Sadly, I cannot find any paid one here. Anyway, if it is paid, you will know it for sure, because it will have some tags on it, some cross tags on the image, and it will show you that this one is pay, anyway.. For example, this image is not good or useful for us.
+
+I'm going to select it and at the top right side, I'm going to delete the image. There are 3 images here, so I'm going to delete the elements so everything get removed. Now, I want to add, I want to bring another image here. If you have some other some other good image on your computer, you can do that but here I'm going to introduce 2 other tools to other websites to you.
+
+The first one is unsplash.com . It has free royalty images and you can use them anywhere you want. Even if you want to do advertisements, you can use these photos and have an amazing quality large sizes. So it's going to be very useful. So let's search for bakery and see what we can find here. This one is not so bad, this one is good to.
+
+Like this one, let's select one of them, let's, for example, select this one, just click on it and at the top right side and download free, click on download and it will start to download itself. Let me open it. OK, let's go back to Canva, where were we.. right here at the left side on this menu, at the bottom, there's upload, so click on upload and here you will have the chance to upload your photo when it is completed. Just drag and drop the photo into your file here.
+
+All right, so our photo is uploaded here and I'm just drag and drop it into our screen, just resize it till it covers all of your templates and when you do that, it will just understand that. The Canva itself, this website, we understand that you want it to be as a background and it will bring it back. OK, I'm going to bring it a little higher and the thing that I want to do, I want to delete this and bring a text to the left side and I want to change the color of these ones and I want to make it white. Have another takes here.
+
+I'm going to make it light gray. OK. So. We can also change it to whatever we want it to be, for example, Pouya's bakery, right? Again, we have the ability to change the font and etc, etc. Anyway, when you're done, click on download, select a type of your file download, so it is downloaded. I'm going to go to the folder and paste the photo on my desktop to have access to easier.
+
+Come to your Facebook page at the top side, the top left side of your cover photo. There's a button click on it. If you have some photos on your Facebook right now, you can choose from photos or choose from videos but if you don't have, you can just simply come here and upload photo. All right, if the size is not right, you can just move it till you find the best position but anyway, when you are done with the position, just click on Save and it will be ready.
+
+So as you can see, it's pretty much look good. Also, there is another website that I want to introduce to you. It's same as unsplash, but it has other photos under, I think it's from Adobe, if I'm not mistaken but anyway, the name is Pexels, OK, Pexels.com, as you can see at the top site here, so you can find a good photo for your business from Pexels or unsplash. Also, there are some other websites with the same function, but I mostly use these 2, anyway, more or less everything here is complete.
+
+Another thing I want to point out, if you have the ability to create a video for your cover photo, because here you can do it. As you can see here, we have to choose from videos or upload photo or video. If you have the ability also you can upload a slide shows, you can upload a couple of photos and it will show them in a row, if you have the ability to upload videos, it's going to be very useful. Why?
+
+Because videos have movement in it and these movements will grab more attention. For example, on my page, if you pay attention, I have just I've just created these simple videos some time ago. I'm not sure when, which in this video not only there is some motion and it will grab attention, but also I'm trying to direct my followers to click on the sign up. So this way I direct them to where I want them to go.
+
+So this is very useful if you have the ability to create videos. This is also good, too, right? So more or less that was all about this lecture on the next part. We are going to have our first assignment. OK, so see you on the next one.
+
+================================================================================
+FILE: S33_L390_Call To Action!.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Fan Page Perfection
+Lecture 390: Call To Action!
+======================================================
+
+So call to actions when you come to your page under your cover photo at the right side, you see there is a button here which by default it is written. Send a message. If you just hover your mouse on it, another menu will open. The first one is text button. The second one is get message, edit button or delete button.
+
+You can delete it, but my suggestion is for you to keep it and change the function according to a need. So click on the edit button and here, as you can see, there are some options here. For example, book with you and if you click on it, some of them has more options. For example, on contact you, it has 5 other options and let's go back to book now.
+
+Click on book now and go to next and here you can create an appointment on Facebook Messenger or direct them to a link on your website or use other tools, Ok. Just pay attention. What is your need here, for example? for my own page here I have signed up and when people come and click on sign up button, it will direct them to another page, which I'm going to gather their email and their name and provide them two of my courses, two of my paid courses to them for free. Next one is contacting you, which there is an option that people can contact.
+
+You, send messages or call. Now, for example, if you have a local business like what we have here as a bakery shop, you can put the call now here, or for example, in my case, I selected sign up and when you go to each, if you select each of them and go to the next page, it will have a different option. The next one is, for example, learn more about your business, which you can direct them to a video, for example, a YouTube video or learn more, which I think you can direct them to. For example, about section on your, about page on your website.
+
+Right or if you have a shop or a place that people can donate, you can also put that here and also the last one is download your app or play your game if you have a page about apps and games. All right. So I suggest you to think about your own business, find what you exactly need and come here, select the right one and if you have any challenge setting up the one that you are looking for, just send me a message and I will help you to get along the way. I'm not going to talk about each of them because as you can see, there are a lot and I don't want to spend so much time on.
+
+OK, so again, try the one that you need according to your business. If you have any problem, just send me message in the question and answer section. OK, that was all about the call to action button here and on the next part, we're going to talk about tabs and insights, so see in the next one.
+
+================================================================================
+FILE: S33_L391_Modify Tabs & Learn From Insights.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Fan Page Perfection
+Lecture 391: Modify Tabs & Learn From Insights
+======================================================
+
+All right, so let's talk about tabs here now, as you can see on the left side of the screen, under your profile photo here, we have home post review and if you click on see more video, photos, about, community, groups, info and ads. Right. So these are the tabs that by default exist on my page, on this page, depending on the type of your page, some of them may be different, but how you can manage them, for example, maybe you want reviews to be up, posts come down or groups come up, OK, or maybe you don't want the groups to be here at all. How you can manage that, at the top you have a bar, page, inbox, notification, insights, which we will talk about it in the moment, publishing tools and promotion and on the right side, you have settings and help, click on settings and here there are a lot of options.
+
+We will talk about some of them here, but we will not get to all of them because as you can see, there are a lot of options here but for tabs, come to the third one, edit page and here, the first line, as you can see, it is on standard now you can click on edit and Facebook itself will suggest you some templates. For example, here they have business, they have venues, movies, nonprofits, politicians, services, etc, etc, restaurants and cafes. OK, let's select, for example, the restaurant. It will give some information, apply template and click on.
+
+OK, so it will change the tabs there according to what we may need. Right. OK, so I think community is added here for some reason, but anyway, for example, offer is a good thing. It wasn't here before, but it is now and if you want to change the place of any of them, just select them to hold and drag and drop it where that you want it to be but if you come to my page, for example, here I have these tabs and also I have some other tabs.
+
+For example, the second one is get 2 free courses, which more or less is the same thing that you have here but I have tried to bring the same page, which was in my sign up call to action button here, I also get receive a lot of emails this way, so you can do the same because this part is not connected to Facebook. It's about a matter of email marketing. So I may add another lecture at the end of this course about how you can add this sign up pages for your email marketing here too, OK but anyway, for example, here I have another one, which is Instagram to be able to have your Instagram. OK, this is my Instagram page here.
+
+How did I bring it here? People also can come here, see my post can follow me, do a lot of things here. How did I do that? Simply come here at the top side, write down, if I'm not mistaken, write down install tab. OK, come to apps, and here it is, this is install tab and if you come here and click on use now.
+
+It will jump to a page where you can install the application, click on install application, and after that you should select your page. I already have on my page, my main Facebook page, but let's try it on Pouya's bakery, add page tab. It will take a couple of seconds and then it will add that tab to your Facebook page and the same way if you go to Facebook apps, there are a lot of other things here which you can use. So click on see All and as you can see, Instagram is here and all you have to do, it should just come here and add your Instagram username.
+
+So I'm going to add my Instagram username here and safe settings. OK, it will think and as you can see, it was that simple. I brought my Instagram tab here and again, I'm going to go to settings. I'm going to come to edit page and I will bring my Instagram tab, for example, here and put it at the second.
+
+I'm going to go back to the page and as you can see, home offers Instagram. So this way you will have the ability to edit the tabs. For example, if you come on settings, some of them has the ability. For example, this is reviews. OK, so you can come here and turn it off and remove the tab from your page or turn it on or you can come here at some other tabs, there are some other suggestion here.
+
+For example, live videos, if you use live streaming, a lot notes, services, shop, etc.. Right. So this is a good way to improve your page and the second thing that I want to talk about here is insights, so here at the top bar, you see we have an option inside. Click on it. This is more or less the analytic part of your Facebook page.
+
+OK, what is happening? What how many, for example, promotions you have, followers, likes, reach, page venues, etc. There are some information here that can be very useful. For example, let's go to my... my page here, let's go to insights and as you can see, there are a lot of information here, overview, promotions, the ads that I have, for example, this ad is reaching.
+
+This is active now and it's reached 2000 people, 2700 people. I will teach you how to do that with, for example, with such a small budget, for example, follower's likes, reach. These are good information that later, especially in the advertisement and promotional part, we can use them and be more successful at what we want to accomplish. For example, one of the good ones here is people, as you can see on my page, I have 24 percent women and 75 percent men.
+
+For example, for me, if I want to invest in ads on Facebook, as you can see, I had some promotions here right now, I will invest on the ones that are more likely to follow my page and follow my, for example, courses or buy my products. All right. So as you can see, for example, between the age of 18 to 24, we have only 9 percent women there. Right but we have 35 percent men.
+
+So generally, if I want to do as based on these information, I'm going to leave out the age 35 till more and 13 to 17 and I'm just going to focus mostly on these age range between 18 to 34 and also at the bottom, you can see the countries, you can see the cities. You can see the language, later in creating ads. We can use this information a lot to have more successful promotion on Facebook or even Instagram. OK, so more or less that was all about this lecture.
+
+We talked about tabs, how to add new tabs, how to change them and what our insights and how we can use them. On the next lecture, we are going to talk about posts. I'm going to give you some good ideas of what type of posts you can use on your Facebook page. OK, so that was all and see you in the next one.
+
+================================================================================
+FILE: S33_L392_Post Types to Use.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Fan Page Perfection
+Lecture 392: Post Types to Use
+======================================================
+
+So what type of post you can use on your Facebook page, I suggest you to write this down on a piece of paper or, for example, on your phone and take notes of these things that we are going to talk about in this lecture. The first type of posts that you can use, our native posts, which are especially about your own niche, about your own business. For example, I have a product or for example, right now I'm recording. I can take a photo of myself or what I'm doing and upload it on my Facebook.
+
+OK, these are native posts. It's good to use them because it will create a good connection between you and your followers. The next type is to share other's posts now, in whatever you are doing, in whatever niche you are in. I'm sure there are 100 of good Facebook pages out there. For example, on bakery, I can just simply come here and go to Facebook search and just search for bakery, right, and I will be able to find a lot of good pages here, I can just go to their page and take a look at their posts, what they have post, and I can select the good ones that I like the most, or I think my followers would like it and just share them on my page.
+
+Right. That's completely fine and it's going to help you a lot because creating content is a little bit.. maybe not difficult, but it will take time. Right and if you are a person who don't have time, this list will help you a lot in creating your content. The other thing that you can do, for example, sometimes you upload a post and after we see a good feedback about it, people like it and after 1 or 2 months, we can go back and repost that the same post again and according to the experience that I had during all these years on Facebook and also on Instagram, people love it, love to see that post again, and they will like it.
+
+They will engage, they will leave comments and etc, etc. Right. The other type of posts that you can use or contest Ok, start to run a contest, write about the award that you have selected and what is your contest about how people can enter? What are the rules, etc.. but the thing is that we are going to talk about contests or competitions on them.
+
+Marketing strategies for Facebook pages. So I just mentioned it here as a type of post but later we are going to go very deep in it and we are going to practice together how we can accomplish it. Right. So don't worry about it, the next type of post or event. So on your Facebook page, you can come and simply create an event.
+
+I think here we had. All right, here we have a tab of events. Come here, create an event from your Facebook page. Oh, we have a complete section about events, because the purpose of event is to get more interactions and attract people to your, for example, business and in this case, for example, in our bakery shop, events are going to be very, very useful and we're using them.
+
+You can win a huge success in whatever you are doing. Right but we are going to talk about events later because it's a huge topic and right now we are just focusing on the type of posts and how we should do it. Right. The other type is people's story. Now, I'm sure whatever you're doing, you may have, for example, some friends or some customers that have something to say about what you are doing.
+
+If you are a musician, if you are a person, for example, a public figure, if you have a business that people can use your product, for example, a bakery or anything else, you can speak with your customers, ask about their story, what they think about your business, what they have in their mind about your product. Do They like it or do they have any suggestions? This kind of stuff Ok, these are also both interesting for people and helpful for your business. All right.
+
+So you can use these stories to, another thing, There are 2 things that I want to point out here. These 2 things are not about post types. These are the things that you should try to have on some of your posts or most of your posts. One of them is providing value, now the post that you, the things that you want to post must provide some value to your followers if you want them to get engaged, if you want them to, for example, share it, all right, When I say value, I'm not specifically talking about, for example, discount or price or stuff.
+
+I'm talking about generally any reward. For example, if you pay attention, people respond to emotional videos. Very good. OK, that is a good reward for them because they start to feel great. Right? That is a reward. For example, here on this test page that you have about bakery, what's going to be a good reward for our followers, a great image of our new product that just came out of baking.
+
+It's going to be an amazing reward for them. It's going to attract them a lot and they are going to feel great. That feeling is going to be a value that we are providing. It's going to be a reward for them. Right. So when I say reward, I don't mean exactly. Just something about price. Something about discount Or a physical product.
+
+OK, so just try to go deep in it, think what your customers love in this field. For example, let's say let me make another example for you to make it more understandable. Let's say you have a travel agency. Right. So what's going to be a good reward for that? Let's say your travel agency is located in Australia, and a good reward that you can provide in your post is to share a beautiful picture about the good places that exist in that city.
+
+Right. Or some good information about the tours that you have for tourists. Right. So there are a lot of things that you can do here to create value, to create reward but if you just upload some post that doesn't deliver any reward or deliver any value, people will not like it and you will not get results from your page in the long run.
+
+Right. So that is the first thing that I want to talk about. The other thing that I want to point out is the rule of 20, 80 percent. Now, if you have a product, do not always promote your product. 80 percent of your post must be about other things, about creating value for your followers, delivering reward to your followers and the other 20 percent can be about your products.
+
+Right. For example, let's say, let's come here to my page. Here I have. My page is about online courses, about marketing, business, this kind of stuff, right? So, as you can see, not all of my posts are about me making money, about me selling my products. Some of them and some of them. I'm just trying to provide reward.
+
+I'm just trying to provide value. For example, this one, these 2, which are more or less the same. One of them, I think, is YouTube video and the other one is a course, these 2 are completely free videos, for example. This one is a free YouTube video with almost 2 hours content. So I'm delivering value to my followers all right, you can just simply come here.
+
+I don't receive any money from it and I'm not promoting anything and if I come down, for example, this one here I am promoting my product. I'm promoting my course. So as you can see what I'm trying to say, for example, another video, which is 17 minutes and it's completely free and I'm just giving information, free information to my followers. So you should try to keep the 80, 20 percent, 80 percent of your post must be delivering reward and value and the other 20 percent, you can use it to deliver to promote your products and this rule, you can use this rule in any other social media.
+
+You can use it on, let's say, Instagram, e-mail marketing or anywhere else. Right. So this is a very important thing that I wanted to mention. So that was all about posts and on the next part, we are going to have our second assignment on this part. So see you on the next one.
+
+================================================================================
+FILE: S33_L393_!!! Golden Bonus - Business Advice !!!.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Fan Page Perfection
+Lecture 393: !!! Golden Bonus - Business Advice !!!
+======================================================
+
+Before we go to the next assignment, there was something that I want to tell you about, and it is not about Facebook, it is about improving your business. All right. So if you are not interested in that and you are just focused on learning about Facebook, you can simply skip this lecture because we are not going to talk about Facebook. It's just about how you can be more successful at your own business.
+
+OK, so this is something that I learned from my mentor over the past couple of years and I since then, I tried to apply it in all of my businesses, in everything that I did. Right and that is when you want to do something instead of experiencing and testing everything yourself, making 100 of mistakes yourself. Just making research. You will find 100 of people, 100 of companies that are doing exactly the same thing that you want to do and they just went the way they spent the money.
+
+They spend the time and energy and instead of you going the same way and spend all of those moneys and maybe along the way you get failed and discouraged and leave everything behind and leave your business and go after something else. Instead of doing that, you can just learn from this and jump to a couple of steps higher. For example, in this case, in Facebook marketing whatever your niche is, just go in Facebook, search for 10, 20, 100 top pages about the niche that you are working on. Right.
+
+Find them, see what they are doing, what type of post they are creating for the page, what are they talking about, what type of rewards they're providing and you can also go deeper, search about their business, search about their company, find their co-founders, read their biography and their stories. Right, this way you can solve a lot of problems before you even face them. OK, for example, we have another business which there we wanted to create an online market for designers and people who need design. OK, so it was of creating something like that, creating a market that has 2 ends, which none of them is us, is very hard, in this case, one and was designers who wanted to sell their designs and the other end was people who needed design, who wanted to buy this design.
+
+Right. Finding these to bring them all at the same time to the table is very hard. Right and if you don't know the way, mostly it's not possible to accomplish it. In our case, I tried to find a companies who did the same thing. OK, even maybe don't, Maybe you come and tell me that, hey Pouya, what I'm doing is so unique that nobody does the exact same thing?
+
+You may be right, but if you just pay attention out there, I'm sure you will find some companies with the same structure. In our case, for example, what how did I find the solution to our problem? I find it from udemy, how they started, which ways they went and how they fixed their problems, etc, etc and finally, I remember it was in a video that there was a seminar and the co-founder of Udemy was speaking there and in the middle of his speech, I found the exact solution which I was looking for. In this way, I tried to save a lot of time, money and energy resources in our own business and accomplish what was so hard for us to do in the first place.
+
+Right. So this way you can save a lot of things. Now, my advice to you is to just go out there, find the best straight, just straight, go to the top and find the top ones, find the best ones in your niche and just study them. Right and by study, I mean find everything about them, read them, understand them.
+
+Right. You can even contact them and ask them questions, OK? There is no harm in that. Just saving yourself. Saving your business. Right. So this is my advice to you. If you are trying to accomplish something to get to higher levels in your business, just find the best one. Understand what they have done. Right.
+
+So that was all. Let's go for the assignment. We talked about it before.

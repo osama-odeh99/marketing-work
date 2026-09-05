@@ -87,19 +87,6 @@ html.light h6 {
   font-weight: 800 !important;
 }
 
-html.light p,
-html.light span,
-html.light label,
-html.light li,
-html.light td,
-html.light th,
-html.light div,
-html.light strong,
-html.light b,
-html.light em {
-  /* Ensure no element inherits faint white in light mode unless it has explicit white gradient button text */
-}
-
 html.light .text-slate-200,
 html.light .text-slate-300,
 html.light .text-slate-400 {
@@ -149,12 +136,14 @@ html.light ::-webkit-scrollbar-thumb {
 .gradient-text-primary {
   background: linear-gradient(135deg, #a855f7 0%, #7c3aed 50%, #06b6d4 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .gradient-text-accent {
   background: linear-gradient(135deg, #f472b6 0%, #ec4899 50%, #a855f7 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 

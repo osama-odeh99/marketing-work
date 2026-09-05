@@ -1,0 +1,314 @@
+################################################################################
+# S14: Web Persuasion
+# Course: Digital Marketing Strategy
+# Total Lectures: 5
+################################################################################
+
+================================================================================
+FILE: S14_L156_Turkish airline vs Austrian airline.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Web Persuasion
+Lecture 156: Turkish airline vs Austrian airline
+======================================================
+
+Welcome to the first exercise of this section. Finally, we got to the interesting part, so in this lesson and then in the next couple of lessons, we are going to spend our time to practice and review whatever we have talked about, whatever we have learned. So what we are going to do is to take a look at different websites from different companies and review and analyze whatever they use in their website from business. And they just view from persuasion, view and so on.
+
+OK, we'll find we'll find out if they did it good. We'll find their mistakes and we will look for solutions, how to improve them. OK, so in this lesson we are going to talk about Turkish Airline. Very, very interesting exercise and also Austrian Airline. OK, both of them are very interesting. Now, the thing about Turkish Airline, about their website is that, um, I don't know how to say it.
+
+Over the past three years, I'm told that I have been speaking about this subject, Turkish whenever I want to make a bad example. Of dystopic Turkish airline always is the best. OK, and I can't understand why they haven't changed this website yet. Right. So if you go online, you can try it right now for yourself.
+
+If you go online and write down Turkish Airlines dot com, you will see something like this. All right. So let's take a look at every single element exists in this page. So the first thing that we see is this navigation bar at the top. It is written Americas, Africa, Europe, Asia, Australia, International, Turkey.
+
+Now, the first thing that you should pay attention always is that whatever you put in your website, it must be understandable. They always put yourself in your customers position. OK, let's say we are a customer and we want to know why we call, why we even come to these kind of websites, why we come and visit airline's website. The main reason is mostly the main reason mostly is to check the tickets, to buy tickets, to check the timing, check the price.
+
+Right. So now let's say, for example, I'm right now in Africa, OK? And I want to go to Europe now. Where should I should I click on Africa? And then a lot of countries will be I will appear here or should I click on Europe? OK, this is a problem. This is not understandable. And I have no idea why they put it here.
+
+Anyway, under this navigation bar, we see an image, right? It's a woman standing on the shore and birds are flying and there is a weird text in the middle with a weird font size. And the last part it is written. Widen your walk. OK, so for now we have two elements here. Two main elements. One of them is navigation bar and the other one is this image.
+
+So from the business energy view, what is a navigation bar here? The navigation bar is practical and it will effect on practical people. But the thing here is that they did it very bad because practical people who come to these websites, these kind of websites, they are not looking for continent or countries. They are looking for for a place to write down where they are right now and where they should go.
+
+So how it should be? It should be. First of all, the good thing that they can do is the website should immediately understand where I am. It must check my IP address and understand where I am and write down, for example, Pooya is in this city, in this country, in the city. And next to it, there should be a from and next to it.
+
+It should be to where I want to go and I can fill it out that. All right. I want to go to London. I want to go to Paris. I want to go to Australia. Sydney. OK, so practical. People who come to these websites are looking for something like that, but not this. But anyway, the effect of this navigation bar is practical.
+
+You should know what next. This image is a second element that we have here. Um, for me for you to get better at this stuff, it is better to take a look at this website, pause the video for a second and think about it. And guess what is the effect of this image here? OK, so you can go ahead and pause. Now, I assume that you have paused.
+
+So I'm going to explain the effect that this image has right now on people is emotional. OK, so if you are an emotional person and you come to this website, it's going to hit you. It's going to affect on you. You are going to you come here and see a very beautiful sunset. A girl, a woman standing in the shore.
+
+Very beautiful place. All right. So the thing here is that the lead energy of this website, we can assume that is emotional, right? Very small part for practical and very huge part for emotional. Right. It doesn't have any action here. And social. We can say it's almost zero because there is nothing social here except there's a person standing here, but it doesn't have that much effect anyway.
+
+So the lead energy of this web page is emotional. Now, the next thing that we should check is what is the energy of customers? All right. So let's together think about what kind of people go to a website. OK, let's say if you are social, will you go to another airline website or you prefer to go to a line?
+
+Agencies write social people mostly go to airline agencies because there they can talk with someone, they can speak with someone and buy their tickets from an actual person. Emotional and action, people, action. People usually buy their ticket at the last minute, so it doesn't matter for them. They buy it online or go to a LAN agency and so on.
+
+Emotional people are also social. They may come to the website. They may go to the, um. A UN agency, but most of the people, the lead energy of the customers for this kind of business is practical. Practical people want to reserve their ticket from a week ago or 10 days ago, three weeks ago. Uh, practical people want to know everything about every single detail, about about their ticket any time they want to.
+
+OK, so the way they have to design it, it should be for practical people, not for emotional people. And sadly, let's speak about the second element, this image here. Here we see birds are flying, but there is a problem. These birds, instead of giving people, instead of giving an emotional, uh, giving emotional people good emotion, they are transferring chaos.
+
+You look at these birds, you see every bird is going to some direction and somehow you will remember chaos. OK, let's if we go in Google and search for, for example, birds flying, these are some images that you will see. You see here. These birds are flying in a theme park. There is some image, some kind, some image like this will have a good effect on both on practical and both on emotional people.
+
+OK, but images that, for example, birds are or another one is here, OK, or another one is here. All of them are going to one direction. But the one that they put in Turkish Airline, mostly it is showing chaos. Another thing is that before I have talked about this in cognitive bias section in availability, cognitive bias, we said everything that you want to use in your website, in your store, in your social media or in your marketing everywhere, it must be available to people's brain.
+
+Now, it means that people has to understand it. It means if you use complicated words, complicated sentence, complicated shapes come, for example, here, the font size is very weird and very, very hard to read. OK, so this thing here is not available to people's brain. So I'm sure most of the people should and should not read this text.
+
+They will come here. They will see some. Continents and countries here, and I'm sure they will feel lost anyway, I am assuming that the people who designed this website is the page. They were emotional themselves, so they decided to design an emotional Web page for Turkish Airline. And I am very, very much surprised that why they have they didn't change it.
+
+There are several companies, as I said before, I am talking about I was speaking about this subject for almost three years. And I every time I try to check the website that I talk about them now, some of them, they had problems and they checked. They fixed it, for example, on the next exercise on the next day. And we are going to talk about Dave DeLay.
+
+It's a private gym now. Before they had a problem on their website from exactly. Business energies view. And right now they fixed it. OK, we will talk about that. I'm going to tell you what was their problem, what was their mistakes and how they fixed it. OK, but here I am surprised I can say anything. OK, so that was all about Turkish Airline.
+
+OK, let's take a look at Austrian Airline. Right. So you come to Austrian Airline, first of all, are let's. Divide the elements, like one of the elements is this navigation bar with these buttons here, one of them is this one. We are not going to talk about this at the top. The other one is this a slider show that shows images.
+
+And the other part is, uh, some info at the bottom. OK, so we have three elements. The first one, the first thing that we see, the first thing that will grab our attention is the navigation bar here. And in the middle we see from and to they are doing it the right way, even though it was better to that website.
+
+Yes. What is my IP address and what in which city I am right now? OK, but anyway, right now it is fine. So when you click on it, when you click on from, you can simply write, for example. Let's go for, for example, Sydney, right, or this is from or and to go, the two can be London, for example. Right. Simple.
+
+You can write down. Yeah, you will easily you can easily search for your ticket. You can easily choose it if you want it round trip or one way the dates, the amount of people and so on. OK, this is exactly for practical people and it is, it should be like this, OK, because people who come the energy of customers who come to these kind of websites, as we spoke about it, is practical.
+
+So they are doing it almost right away. OK, anyway, if you close this, there are some other info, some other Fleitas that you can check again for practical people. OK, Web checking for practical. My booking, it's for practical people. So next one, uh, again inside this. Navigation bar and inside their logo at the top.
+
+We see red color and as we said before, red color effects on action people. So one of the things that you have to consider always every all of the people, every single one of us, we all have all we all have these four energies inside us. OK, so let's say I am and I'm an emotional person. My emotional is very high.
+
+Then it is more practical than action and social. So they hit on a practical joke and they can convince me, convince me, be practical. They also hit me from action. They also hit me from social. They also hit me from emotional. So this way you can work on the customer mind to convince them to do what you want them to do.
+
+Right. So the caller here is hitting action, people. Next thing is the next element. Is this a slide show? Now, if you notice this, a slide show is moving. A lot of people struggle with this idea that with a slide shows. But anyway, it is effective on people. It is moving. It is hitting action. People like it is everything that has motion will hit action, people.
+
+So another thing inside these images, we see people, we see a couple who went on a trip and they are having fun and are enjoying their time there. So it's both it is both social and both emotional. We see a person, a tourist, went to a new place, a new city in the country, and he is having fun. He has his camera.
+
+So and he some other people are playing musical instrument in the back. It is emotional, right? Again, we see people. It is also social. Another thing, a woman having fun, enjoying the time, enjoying the flight, it's emotional. Another thing, another person inside, they're playing, having fun, emotional, OK, so they are doing it the right way, even though I have a suggestion here, something that can make this site a lot better.
+
+Now, in design, there is a phrase that is called white spaces, not white spaces. They don't call it because it is white, they call it because it is empty space. When people use white spaces in the design, they will help the customer to see what they have to see. OK, you can direct your customer with white spaces.
+
+Now, the thing is that here at the bottom, we see some other elements here, which is not very much necessarily. It would be better that they have they put some space on whitespace here or put these in other page. It would be very helpful to just try to grab the customer attention to this part of the gate, to the main part in the website. OK, somehow these things can distract the customer anyway.
+
+They are doing it much, much, much better than Turkish Airline Gate. Another thing that I have to say. Austrian Airlines website is much better than Turkish Airline website, but this can not be the only reason for success. OK, there are thousands of other reasons. Maybe Turkish Airline is more successful than Austrian, maybe otherwise.
+
+I don't know about that. But anyway, this is one of the effective things in business which you must consider. OK, so more or less that was all about these two websites. And as we go along, as you practice, what you should do is to pause the video before I will give you some time, pause the video and try to guess yourself.
+
+So this way you will get will you will start to get good at these things, these business energies. And on the next one, on the next list, we are going to talk about the private Jeem, Dave Dulé, which is a very interesting website. As I said before, they had problems in their website, especially exactly from the business, energy views, business and view. But they fixed it.
+
+Booya we should tell about this to Turkish Airline anyway. We are going to talk about this in the next. Listen, don't miss it and see you later.
+
+================================================================================
+FILE: S14_L157_Dave dolle.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Web Persuasion
+Lecture 157: Dave dolle
+======================================================
+
+Welcome to the second exercise of this section, as we talked about it before, in this part we are going to talk about we are going to learn more and analyze a new website, which is for Dave Dulé. It's a private gym. OK, so this is their website. If you go before they had another website, they change it.
+
+And in a moment, I'm going to tell you what was their Web site, how was it and what was the problem and how they changed it. It was really interesting for me because this thing that I'm talking about, most of the people don't know about it. I have learned it from my mentor and my mentor with his business partners. They themselves developed the system.
+
+So I was surprised that they've delayed fix. Their website was very good. They had several problems, but right now it's working perfect anyway. So what do we have here? The first thing that we have is this navigation bar plus their logo language and so on. OK, so this is a navigation bar at the top, as we talked about it before in the previous lesson, navigation bars are practical, OK?
+
+They will effect on practical people. The next thing that we see, we see an image from the gym, some menu here. And beside all that, one of the important things that will grab our attention is this window here. Jim, is up, is now open. And at the beginning, if you go to this website and refresh it yourself, you will see that this window will come from right.
+
+And what it does, as we said, every motion will effect on action people. But beside that, every motion will grab attention. You see, there's a good example why a snake can see if you are standing against next to a snake. And if you don't move, the snake doesn't see you. It's the same thing here if you don't use motion.
+
+People are more likely not to see it. But if something is moving or changing the color or appearing, fading or so on, people will start to see it. So this thing is the main thing here in this Web page, right? It's more. But as we see as we see the website, the first window that we see this is the highlight, the highlighted part.
+
+This is the thing that will create the lead energy. So go ahead, pause the video and guess for yourself. What is the lead energy of this website? OK, you can understand it from this simple page, right? So I will assume that you have paused and I hope you do it because practicing this is very important. And if you don't do it, you are more likely to forget these things and you it won't be useful for you.
+
+Anyway, this window here is practical. It will affect it will heal practical people because they did it. And the most perfect way possible, DMN is now open 365 days per year from five until, uh, twenty two o'clock. So they are giving a specific information that is mostly needed for it. OK. Put yourself in the customer's position when you want to go to the gym.
+
+What are the questions that you will ask them? OK, one of them is about time that when they will open and when they will close, are they open at Sunday's at Saturdays or not? And about the prices. OK, so one of the most important question is about timing, that they are giving the information here right now.
+
+Under it you will see the email or the telephone. OK, very practical. They give almost all the information that a person need to go to private. Now, before we continue, I want to talk about the lead energy in the customers. OK, so. I'm going to give you a hint before I say pause the video and think for yourself.
+
+This is a private gym. Ask yourself what kind of people will go to the private gym? Ask yourself, think about it, pause the video and say, and then I'm going to tell you. All right. I'm going to assume that you did that. So if you're social, you're not going to a private gym. You're more likely to go to a public gym.
+
+Right. Private gyms are for practical people. They have some amount of time. They want to go to the gym with their mentor, with the coach, do the practicing, do the exercise done. Take a shower, go back to work or home or anywhere, anywhere that they have planned to anyway. The leading edge of customers is practical now, so what they have to do in this website, this in this in the first page, they did it right.
+
+But we should take a look at what they have done on the next couple of as we go below what how they have done it. Are they are they still focused on practical side or they have changed or switched to other emotional energy or other business energies? So anyway, let's go down. The thing that we see next is coaching personal trainer Dave Dulé.
+
+Right. Some information and you see a video. Guys are standing there. It's a coach, obviously. So, again, exactly. For practical people, OK. Next part, we some other information for practical people in all of these are practical. The next part we see the gallery, the images from the gym. OK, you see one guy is standing there practicing.
+
+You see the Jean, Jean, Jean, you see two person in the image. But the thing the good if this two person, for example, if we see here, we see two person who are exercising, they are two customers, is going to have bad effect on practical people because practical people want to go to places that is not crowded and it will have a good effect on social people because social people want to go to places that is crowded. But here what we see on the right, we see a customer with the coach. OK, so this is not going to have bad effect on practical people.
+
+In fact, it has a positive effect on practical people. So let's go on, Jim. Jim, the coach is speaking about something very positive effect. Jim, Jim, a customer is exercising and so on. It will continue now. Here they will talk about membership and call to action solo membership Sulla membership nine to five.
+
+And they gave all the information. We come down book sessions again and other information for Practical People chart. Do you remember that during the lesson? During the section we have talked about it, that people who are practical, they like charts, they want to spend their time about them around them.
+
+So as we see here, they put an exact chart for practical people. Priceless, right? So they put the team what are the coach, who are the coaches here? And news and address on the map, contact info and so on. So more or less, we can say that the social energy in this website is almost zero. The action is round two because at some point at the beginning, it had some motions and they had a call to action.
+
+They are also action. Consider action and also for from emotional view. Now, one thing that you should know, design is all about emotional. The logo of the delayed sale itself at the top is emotional, like the combination of the colors. If they are beautiful, if they are nice, if it is working, it's emotional.
+
+OK, if when you look at the images of the game, you feel that. All right. Oh, it's a great gym, right? It sounds nice there. So it has an emotional effect on people. So the energy here is practical. After that we can say it's emotional and after that, very low is action and there is absolutely no social work.
+
+So they are doing it exactly the right way. It has to be. Now, before we start this lesson, I told you that before they had problems with their website, they did it wrong before and they fixed it. Now, how was it before? Couple of years back, one or two years back when I visit their website, when you came here, it wasn't like this.
+
+It was on a slide show, its leader that was showing several images. And in those images, in almost all of those images, there were several customers exercising in the very first page. Hey, it had social it had social energy there. And it would be a negative and a negative effect. Unpractical people, they took it out.
+
+Also, when you in the previous in their previous website, when you go down, you would see several other social stuff. But as you saw here, they removed every single social element that they had before. OK, so this is a good thing here. We can say from. Ten, they are more likely and nine like they did it, they did great job on this website and I'm sure it had a huge effect on their sales in their business, in their marketing.
+
+All right. So more or less, that was all about Dave DeLay. And I hope you're getting good at this on the next. Listen, it's going to be interesting. We are going to talk about Apple and we're going to talk about Microsoft. We're going to analyze them. What are the lead energies in each of their website and what is the lead energy in their customers?
+
+So it's going to be interesting. Listen, it's going to be an interesting exercise, and I hope to see you soon there.
+
+================================================================================
+FILE: S14_L158_Apple vs Microsoft.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Web Persuasion
+Lecture 158: Apple vs Microsoft
+======================================================
+
+All right, another exercise of this section, as we said before, here in this part, we are going to talk about Apple and Microsoft. So let's begin. In the first thing, in the first view of this website of Apple website, there are several elements. The first one is a navigation bar, which inside it has a logo and the elements, the titles.
+
+Right. The other thing is the images. OK, so let's talk about this. Well, as we said before, the menu, the navigation bar is practical. It has effect on practical people and the logo itself, you see a beautiful logo of Apple. It's emotional. Everything about design is emotional. Now, the next thing that we see is going to be the image of iPhone eight right now.
+
+I don't know when you are watching this website because they changed a lot. For example, one month ago, as far as I remember, they had an A slider here, which it was showing three or four images from Apple's product. But now they change it. They put images like this here. So anyway, they are changing it over and over.
+
+But right now we are practicing on this thing, which exists right now, today. So anyway, pause the video. Think about what is the lead energy of this time. Don't only think about the website, also think about the customers. So what is the lead energy of the website of Apple and what is the lead energy in their customers?
+
+OK, so it's very important to understand to find out both of them support the video and think about it. Right. So let's talk about it. I will assume that you did that. All right. This image here. Take a look at it. They are showing the beauty of iPhone eight, right? The color, the reflection. It's so clean, so neat.
+
+So the lines are amazing. It's about design, right? Even the text here, a new generation of iPhone, they are talking about something good, something new. Right. A new generation of iPhone. It's all emotional. The lead energy of the first view of this website is emotional. And as we go down iPhone X, say hello to the future.
+
+The text here is itself emotional. We see the beautiful design of iPhone X, so again, emotional. We come down here with the Apple Watch water around them and is written freedom calls. Freedom calls again, emotional. They are doing it the best way possible. I can say in all the websites that we see, Apple is ten out of ten.
+
+OK, if you want to give rates, Apple is ten out of ten. They are doing it the right way. And I suggest you every I come to Apple's website because they are doing it the right way. You can check it out and learn from them. OK, so we come down with the TV for OK and iOS eleven available now calm down and other information about their products.
+
+A Futer and that's it. Right. One side note that I want to add that is very useful and you should know about it. Maybe you should maybe know it. But anyway, I'm going to say you see here they wrote down iPhone eight. They put the image they could make an image full screen to the bottom, but they didn't lie because when they put something, some part of the next image here, you will easily understand that this site is not just this view that I see here.
+
+I have to go down. OK, this is a trick that you have to use to tell your customer that there are other information below. OK, go check it out, put some part of the next section in your website, put some part of it in the first page in the first view. Right. It's very useful. Very important. It's just a side note.
+
+Right. So anyway, the leading edge of this website is emotional. Now, people, what kind of people buy Apple? More or less, we can say delete. And almost all of the energy is built by Apple right now, today. But those the energy of the customer, the more the people who buy their product most is emotional people is about the people who care about the design, who care about the beauty, who care about the quality, the material.
+
+Right. People don't go and people buy for it. What? Of course, but the first reason is about beauty, design material and so on. OK, even as Steve Jobs himself, he was an emotional person, he was always talking about changing the world, the beauty of the product. If you remember, he has he had a sentence when he wanted to present Macintosh.
+
+You are saying the future of Macintosh as they do it here right now, say hello to the future. Right. So it is all emotional. The bar here is practical. They don't have almost any action here. And again, no social, no social, no action, just practical and emotional. Let's go further. Let's click on one of these and what we see.
+
+If we click on Mac, for example, not only we see the text that agame MacBook, MacBook Air, MacBook Pro, iMac, iMac, Pro and so on. But also we see the images, the shape, the icons. Right. And these, again, are hitting emotional people. They simply could, for example, do like Austrian Airline or what was it, Dave Dolev, for example?
+
+I don't know which one was it? Oh, for example, this one here in Turkish Airline. When you hover your mouse point on each continent, you see the countries coming down simply with some arrows behind them. Right. They could do that, too, but they didn't. You click on it. You come to the next page, you see the icons there, you see the images.
+
+We can compare them all together. And it is very effective on emotional people. Again, you come down, you see a great image from Emek, right? Great image from Imake, great image from MacBook Air and so on. You see. So most of the most of their focus is on emotion. All we can say they are doing emotional. Ten out of ten.
+
+Now after that we can say they're practical, it is almost five and there is almost no action. And there are some parts of the website they have use some emotional some social images like this, not very social, but something like this. You can even in this image like this, they are not hanging out, right? They are not having fun.
+
+It's business. You can see it's about business. So it's more likely practical than social. But anyway, this is how they are doing more or less. Even if we go on, for example, let's go to iPhone. I'm checking out other tabs because they are doing it right. And I want to talk about what they are doing. Good.
+
+So it will be a good example. I remember they had used an image here which it was useful. For example, here, take a look at this image. They are showing a person using the iPhone. Defocus is the product. But you see there's a person using it. It has a small amount of social effect. But the main thing here is the product.
+
+The main focus is the product. These are some small tricks that you can use in your business, in your website. Again, you see the main target is the phone, but you see some hands around it. Some person is. Taking an image, some person, they simply could just only show the product, right? They could do that, but they didn't.
+
+They put someone taking these airports and. Using them, right? So more or less. As we saw, this is emotional website and their customers. Now that's all about Apple. Let's take a look at Microsoft. So I'm not going to start talking about this right now. I want you to take a look at this website. You can go to Microsoft yourself right now or if they change it, it's not this.
+
+You can take a look at this image which in this video and try to guess what is the lead energy. I'm going to click on some of these for you to see what is the lead energy of this website and what is the lead energy of their customers. All right. So again, pause the video, think about it, write it down.
+
+Then again, we will start. OK, so let's begin Microsoft. All right. The first thing that we see is a small navigational bar, Microsoft, Microsoft logo. And we see some people, OK, we see an image of a woman using the product. Next one, first of all, this is a slider. It has an actual effect, next one we see meet the new surface now just simply informing people it's comparing to Apple sentences.
+
+For example, say hello to the future, which is completely emotional. Here it is, more about information like meet the new surface pro. It's not something so emotional. OK, the new generation of Surface Pro is emotional, for example, but these are not. We come down, we see some other products from Microsoft.
+
+We see people somehow having a fun time hanging out and so on and so on. It will go down anyway. So the reason that I clicked on these tabs for you to see, to compare it with Apple, Apple was an emotional website. But here we see a very, very ugly and very simple navigation bar. Right. It's very simple. It has no almost no design inside it.
+
+It's just simple colors and takes. Right. Take a look at the Microsoft logo itself. It's just four right here compared to Apple logo, like Apple logo is designed beautifully. But here it's just nothing is more practical than a straight line. OK, straight lines, simple, easy. No design. No, it's all practical.
+
+OK, this website, the leading edge of this website is all practical. And people who use Microsoft are more or less mostly are practical people. But it can be different because they have different kind of products. But anyway, mostly, for example, people who use windows are more likely practical, emotional people or mostly emotional people try to use Mac, but practical people use mostly windows and so on.
+
+OK, so more or less they are doing it right, but not very powerful, even from a practical view. Later, I'm going to show you a practical site. I'm not I wanted I was this close to tell you the website, but I'm not going to say because you're going to practice that and I want you to find it out later. I'm going to show you a practical website and you will see what what we can mean from practical.
+
+This is practical, but not so much. We see, for example, here the image in the background, the image of this mountain in the background is emotional, OK? The person here can have some effect of social and she is using the product, some information about the product pre order now. So practical, it's moving.
+
+It's action they used from each of these a little, but mostly it's practical. I. Yeah, it keeps going the same and the same way they used people. This is social. They use this this is practical. There's no beauty in this image. It's just a product of Windows 10 enterprise. So someone is using a product or doing something I'm not so sure timeless design or social and a very not very much, but a social emotional sentence.
+
+So as you can see, they they didn't do a very good job comparing to Apple and it is understandable they are Apple. So more or less that is all about Apple and Microsoft. So on the next lecture on the next exercise, it's going to be very interesting. They're going to talk about three different websites and I'm not going to say which one you will see for yourself in the next lesson.
+
+Right. So that's all. And I hope it was useful for you see in the next lesson.
+
+================================================================================
+FILE: S14_L159_Mcdonalds, Subway & KFC.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Web Persuasion
+Lecture 159: Mcdonalds, Subway & KFC
+======================================================
+
+Welcome back to another exercise of the section, as I said, in this part, we are going to talk about three different websites, very interesting websites. That's going to be so the first one that we are going to talk about is McDonald's. And the next one the second one is going to be Subway and the third one is going to be KFC. So, again, before we start, take a look at this website or because they change it, try to take a look at what we have here.
+
+Or if it is the same, we can go online for yourself and search for McDonald's. All right. So take a look at this part, this website, and try to guess what is the lead energy of this website? And again, what is the lead energy of people who go and buy McDonald's the video. Think about it and again, come back.
+
+All right. So let's talk about it. Let's see what is a lead energy here. So at the top, we have the menu, the navigation bar. We have the we have the logo of McDonald's here and the next bar we see and a slideshow. But the slideshow, it's not going left and right. It's everything is almost coming from middle.
+
+The images is fading out to the other image, but the text is just jumping to the screen from the center. Now, what does it have? It has action and a lot of it it just bump, bump. It's just coming to the page. And the speed of changing the sliders, the images is fast. It's quick. All right. So what they are trying to create here is obviously action.
+
+And did you remember I gave you a tip about to put some part of the other, uh, section of the website in the first view. So customers understand users understand that the right there is more at the bottom. So I have to go down. This is what I was talking about. We see again here. Right. So. Obviously, the lead energy of the website is action, but what kind of people will go to McDonald's?
+
+What kind of people will go fast to buy fast food? OK, probably people who just want to do something quickly, right? Because it's fast. But you go there, you spend five minutes, two minutes, you get your food, you come out. That's the maximum. That's the top of it. Right. So practical people usually don't.
+
+They are pretty practical. People also go to McDonald's. But the lead energy is a civil action. Social people, a lot less emotional people, mostly emotional people want go to McDonald's because emotional people are caring about health and they usually don't go to these places. But anyway, the energy is action here, so they are doing it the right way.
+
+We can give them. Before it wasn't like this. They changed, I think since last year they changed it. Before it wasn't as action and as it is right now. But till now, we can give it a nine, for example. They are doing a good job really. We come down the next part. We see four deals here like any one just can't simply understand what the hell's going on here.
+
+See, join our email list. OK, they want to just take take your information. There is an action here, OK? Deals are waiting for you in the app. OK, download our app and you see when the thing is that when you hover your most button on the button on this call to action button here, you see the image in the back will have some effect.
+
+They are creating action in every single part of their website. Right. So again, other deals, other deals call to action. You see tons of it. And some videos, some posts here and futer anyway, the leading edge of the Web site is action, it's obviously no doubt. OK, so they are doing a good job till now. And other thing that I wanted to tell you.
+
+Take a look at their logo, the colors that they have used. They use red and yellow. It's action. Now, I'm sure that at the time that make not broader they use this color in their logo. They were they didn't know this and they didn't have this knowledge about the effect of colors. They didn't have the knowledge about practical action, social, emotional aspects.
+
+But anyway, they did it the right way. OK, nothing is more action than red button combining with yellow. It's completely action. And if you take a look back at Apple, you see the logo. The logo before was colorful several years ago. But right now it's either white or either black. So it doesn't have that action effect.
+
+If it was, for example, red apple, it would be action. Also action and emotional because of the design. But anyway, that is about Apple. Let's go to Subway now in subway. What we see is something like this. OK, first of all, they have used some white spaces here to focus your attention in the middle, but yet it is crowded.
+
+Uh, it is it is much harder to understand comparing to McDonald's when you see McDonald's here, it's simple. We have five, six buttons at the top, a huge slider show at the middle. OK, it's obvious. But here there are a lot of things that you can click on. And as you can see, they put it just. Simple and with no not much design here, again, because the topic are the same, the customers need energy and all of these three website is action.
+
+But again, here, the lead energy is also action. But it's not so much OK. It's not very much it. First of all, let's take a look here. They have a practical thing, practical navigation bar. And you can see this is the subway is a fast food website. It's a fast food product. You don't need all. There are more than hundred buttons here that you can click on and go.
+
+I don't know why they have put so many buttons here. Anyway, we have arrows here, like arrows are implementing action, like we have an A slider here. But for example, comparing to McDonald's, McDonald's was something the takes were coming, jumping to the screen from the center right, boom, boom, boom. They were just coming to to customers view.
+
+But here, images are just slowly changing, right? Slowly changing. And the time, if I refresh at the time, between each slider change fate to the next one is a lot. You can see. I'm just waiting to see when the next slide show will appear. You see, it will take at least ten seconds at least. But here, if you wait, you see it's a lot faster.
+
+Probably six, it should be. Yeah, five or six tops. Anyway, it's a little crowded, they didn't use so much social, there's isn't much social here, very, very little emotional. And that is because just the colors and design here, maybe, too, we can give two to it. Emotional, the practical for the bar here is it's done much.
+
+It's maybe for and here order now action. Their website, it's moving, it's action. A real feast for example. A real feast is talking is heating emotional people. OK, but in fact they have to heat action. People are doing it wrong way anyway. Comparing to McDonald's, McDonald's. We're doing it doing a lot. A better job really.
+
+Anyway, that was all about their website. Let's take a look at KFC. So when you come to KFC, the thing that you see here, there is a red navigation bar at the top and a slideshow which changes every five seconds. It's good. It's not. Enough, it's not as McDonald's used, but it's way better than Subway right in this what we saw in this lesson, we can give McDonald's as No one second will be KFC and a third will be Subway.
+
+Anyway, for example, they put the images here. This is both. This is emotional mostly. That you can't come here and you can scroll to right or left. That's not somehow working. You can scroll to right or left to see the menu. But anyway, you can't go. Can we go down or not? Uh, no, we can't go down. So the whole website is this.
+
+It's not very action, but it is really the energy here is action. They have a red color at the top. They have a red color at the bottom, which shows you I think they're find a KFC store near you. Anyway, the lead energy is action, but it's not enough. They could do a way better job comparing to McDonald's.
+
+You can learn from all of this. Right. So anyway, that was all about these three websites. Obviously, McDonald's was the best in these three. And you can come back, take a lot, try to read the text or whatever they wrote here to find out what they used, how they used it. So it can be useful for your business, too.
+
+I hope it was useful for you and you have learned something. And then the next lesson you are going to talk about and interesting, another interesting I promise you, the next one is the most interesting website you have ever seen in your life. You will see it for yourself. So that's all. See in the next one.
+
+================================================================================
+FILE: S14_L160_berkshire hathaway.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Web Persuasion
+Lecture 160: berkshire hathaway
+======================================================
+
+So as I promised in this exercise, we are going to talk about one of the most interesting websites, one of the most interesting companies in this subject, it's going to be your I'm sure you will be surprised when you see the website itself and when you see the result. OK, so let's take a look at it. The Web site that you're going to talk about is Berkshire Hathaway. OK, Berkshire Hathaway is a company, is an investment company, OK?
+
+They invest in different other companies. And as far as I remember, let me see if it is written here. The CEO must be Warren Buffett, if I'm not mistaken. They own a lot of companies like Geico. I think it was Coca-Cola incited violence and so on. There are a lot. So anyway, this is a Web site. You see, it's not fancy.
+
+It's it doesn't have any design. So what is this website? Pause the video. Think about it. Right. Young waiting. Oh, you did. All right, so I assume you did you pause the video you thought about this website is a complete, complete, complete practical joke. There is no almost no social edit. There is no design, which means no emotional.
+
+There is no motion, nothing, almost no call to action. So there is no action. What we see here, we see the name of the company, the address, official homepage information, a message from Warren Buffett. OK, annual reports linked to see. It's hard for me to retire from here. There are a lot of lights right now in my face, so it's hard for me to see that takes.
+
+Anyway, whatever you see in this page is practical. It's a simple, simple e-mail website with no design. The only reason that I said there is almost a little social is because here they wrote the name Warren Buffett, Warren Buffett letters to make sure shareholders. So there is very, very tiny amount of social, but the rest is completely action.
+
+Uh, sorry. The rest is completely practical. OK, so what is the lead energy of people, people who are the customers of Berkshire Hathaway, Berkshire Hathaway, take money from people and invest them in other companies. So basically they are dealing with investors like investor people. Right. And as I told you before, investors are mostly, mostly practical people, so they are dealing with a whole bunch of practical customers, OK, and practical costs.
+
+They have practical customers. Their website is completely practical. They're killing. It's just the most practical website you can see ever, I think. But as I told you, you will be surprised. I want to show you the result of the company. Just simply, if you go to Wikipedia and search for Berkshire Hathaway, you will see that here.
+
+You will see their revenue, OK? You will see their total equity. It's almost two hundred billion dollars. Their total their net income is twenty four billion dollars, right? Oh, I'm sure no one can guess. Most of the people these days. They don't. They can guess from a website like this, you can have a business this way with this much revenue, net revenue.
+
+So of course, it's not all about their website. The business itself is very powerful. But anyway, if you show this website to anyone and say, OK, this is a website of a company, what do you think? Do you think if I have a website like this, I'm going to be successful or not? Or if you see this website using the company itself is successful or not?
+
+Mostly I'm sure of it. Most of the people will guess that. All right. This company itself might must be failing. This website is very bad. They are billionaires and they didn't change their website because it is working for them. OK, they have practical customers, the information, the website, everything is practical.
+
+OK, so. They also have the number of their employees is almost around three hundred sixty thousand employees, it was in 2016 anyway. It was a really interesting example among all of the examples that we have worked that practice. And I hope all of these examples that we went through, it was useful for you.
+
+And you have practice and you have learned good things inside them. And I hope that in the future, when you want to do your business, work on your business, when you want to start your own website, when you want to create your own brochure, your own social media, for your business, for yourself, remember what we have talked about. Remember what we have practiced today and use these in your business or so more or less. That was all about this exercise and see you in the next one.

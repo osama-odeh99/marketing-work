@@ -1,0 +1,350 @@
+################################################################################
+# S05: Website Creation - WordPress (Beginner)
+# Course: Digital Marketing Strategy
+# Total Lectures: 11
+################################################################################
+
+================================================================================
+FILE: S05_L35_Introduction to WP Beginner.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Beginner)
+Lecture 35: Introduction to WP Beginner
+======================================================
+
+All right. So welcome to WordPress the beginner level. So during this chapter we will learn more about host domain what they are. What is WordPress. How we can use it. How we can install WordPress on our computer. So we can practice WordPress for free as long as we want. And I will share some basics and fundamental information about WordPress.
+
+So if you are familiar with WordPress host or domain or whatever that I just mentioned, if you are familiar with all of these subjects, you can go ahead right now to double check it. You can go ahead into the curriculum of this chapter. Look at each of the lectures that we have. If you know those topics 100%, you can skip this chapter, mark it as complete and go for the next part.
+
+Go for the next chapter, which is WordPress intermediate. If not, let's begin this chapter together.
+
+================================================================================
+FILE: S05_L36_The Goal.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Beginner)
+Lecture 36: The Goal
+======================================================
+
+Welcome to the first lesson. In this part, we are going to talk about the general goal that we have, and I will show you some of the resources that you need to have for this chapter. So first of all, let's begin with the resources. You can click on the resources of this lesson and come to this page. It's one of the pages on my website I built, especially for this couple of chapters about WordPress and all the things that you require to know and require to have exist on this web page.
+
+And as we go forward inside the course, I will point out to each of them, right? So here at the top we have a content list. Then we have some general information. It's a long page okay. It has everything you need to have about WordPress and all the other tools that may come handy for you. So I suggest you to pin this page to your browser so you don't lose it.
+
+And the first thing that I'm going to talk about here is the plan that we have. So first of all, why do we need to have a website? The topic of this course is digital marketing and the digital part defines it right. We need to have a place, something like a store, somewhere, that we can engage with users or customers to increase sales, right?
+
+To have sales and website is that location. Now there are many tools out there that you can use like Wix, like WordPress, like Squarespace. There are many others that every day new tools also come out, that some of them are good, some of them has their own weaknesses. But why do we use WordPress for this course?
+
+Now WordPress is something in the middle. First of all, you have the ability to do almost anything on WordPress. Okay, almost anything that comes to your mind. You can accomplish it on WordPress, but on some other websites like Wix, like Squarespace, there are some limitations there. Okay, your hands are not open to do anything you want.
+
+On the other hand, WordPress is very simple and easy to use. Okay, I will show you how to use it and I'm sure when you learn it, it will be a piece of cake for you. You can create any websites in even minutes. Okay, so this is the whole plan that we have. In this chapter. We will learn about the basics of WordPress.
+
+Then we will get to the intermediate and advanced level where we are going to learn some advanced strategies or advanced tricks or advanced tools that we can use on WordPress. Also, we have some other chapters that it's about website. And also I will point out to all the marketing strategies that you need to know along the way. Okay, so keep this in mind.
+
+This is our goal. And right now you can click on the resources of this lesson. Come to this page, have a look around. And on the next lecture we will talk about domain. So if you're ready let's go for domain.
+
+================================================================================
+FILE: S05_L37_Website Domain.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Beginner)
+Lecture 37: Website Domain
+======================================================
+
+So let's talk about domain. First of all, what is a domain. When we want to create a website this is one of the requirements. There are two main requirements. One of them is domain and the other one is host which I will talk about in the next lesson. But when we are talking about a domain we are referring to an address.
+
+Okay. Imagine for example, you have bought a new house, right? And you want to invite friends to your house. How do you invite them? You have to give them an address, right, so they can find your house. Now domain is exactly the same thing, but for websites. So you must have an address to give to people to find your website, to find your information, right?
+
+Domain is exactly the same thing. And here on this web page, I've put down some information and some of the domain providers that I thought may be useful for you. And here, for example, the first one is Namecheap. We have GoDaddy and we have Google domains. Google. I have used all three of them. Some of them, most of them regarding domain.
+
+Most of them are very similar to each other. Okay, but of course with Google domains I had the best experience. But don't purchase any domain right now. Watch the next lesson about host, then decide okay, or you can just avoid purchasing any domain for now until you're ready to create your own or your company's website.
+
+Then you can purchase it. But let me quickly show you how you can purchase it on Namecheap. So I'm going to come on this page. Just click on Namecheap or you can go on Google and search for Namecheap. And at the top. As you can see, there are many pages. Here. We have domains hosting, WordPress, email and etcetera.
+
+Right now I'm under domains. Okay. And here you can just let me zoom in. Here you can search for any name that you want. For example. Marketing. Courses. Okay. And I'm going to search for it and see if it is available. And here we have marketing courses.com and. It is somehow available, but it's not very cheap.
+
+It's one. The cost of it is $100,000. So there are some domains that are very expensive based on their name. But here, for example, we have other domains here with other endings like.org dot jpg, dot dev okay. And as you can see in general when you want to purchase a domain, usually the price of it is around 10 to $15.
+
+For example, let me show you another domain. Okay. For example, my test. Website. Okay. And it's not available. But if we come down, for example, for.io it is $40. For dot bio, it's $2. Okay. So there are very also there are very cheap domains okay that you can find. Also there are some expensive ones based on your needs.
+
+You can go through it. And when you're happy with the domain that you have selected just add to cart check out and you will have access to your domain. Now the reason that I told you do not purchase a domain right now and wait till you see the next lecture is because it's much better to have your domain in the same place that you have your host. Now what is host?
+
+Let's jump into the next part so we can learn it.
+
+================================================================================
+FILE: S05_L38_Website Host.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Beginner)
+Lecture 38: Website Host
+======================================================
+
+In this part we are going to talk about host. What is host, how we can use it, what kind of host we can have, and etcetera. So here we are on our page on our documents page. And here I explained, I provided some general information about host and some tools. Now what is host. Remember that example that you purchased a house and for the address you needed a domain, right?
+
+The place of your house, the place that you want to build your house and have, for example, all the rooms and etcetera there. Okay. To that place, that land. Okay. In. Website. We call it host. It's the place that you keep all of your information, all of your data. Right. So in that example, it was the land where you could have your house and all the other property.
+
+But here on a website you need a host to simplify it. A host is like a hard drive. It's like a computer, but it's not locally on your desk. It's on the internet. And what we do is that we go out there and we rent these computers or these storages. Okay. So here we have some options. I have placed Namecheap, GoDaddy and AWS now is very advanced and very complicated.
+
+So if you have no idea if you haven't worked with it, don't go there. GoDaddy and Namecheap. I can say both of them are very good. Okay, in some ways Namecheap is much better. But on the other hand, Namecheap is much easier to work with. GoDaddy has a lot of details inside it and it is a little bit complicated, so I suggest if it is your first time, you can go for Namecheap, but if you don't want any of these examples, you are free.
+
+You can just go on Google search for web hosting and there are many, many options out there. But to show you how you can purchase a host again, you can come here, click on Namecheap. And here, since we are building a WordPress website, if you come on WordPress. Okay, here we have managed WordPress hosting.
+
+Also the link that I provided bring you to the same page. So here you can purchase a WordPress hosting. And it's very cheap, but you can try it for 30 days for free. Okay, you can start your free trial here. Let's see the planning and the prices. So. If you are billed monthly each month, you need to pay something around $7 for the host.
+
+It's very cheap, okay? And if you want something much faster and stronger, you can see the information below. As you can see, it's very similar to a computer, right? For example, on this on the last plan we have two more CPUs, two more Rams. That will help you to load everything faster for you and some other information that you can go through it.
+
+Anyway, this is how you can purchase a host. Now, if you are ready and you want to build your website right now and you want it to be live and you don't mind paying for it right now, you can come. My suggestion to you is that you can come on Namecheap, purchase your domain, purchase your host WordPress host. There are many.
+
+There are other host hosting as well here. Okay. For example, if you pay attention we have here under hosting, we have shared hosting WordPress hosting. It was the same thing that we talked about and hosting dedicated servers. These are some complicated stuff about other things. We don't need it okay. The WordPress hosting will do the job for us so you can purchase your host, you can purchase your domain and just follow the steps.
+
+It's very simple and straightforward. Okay. You can follow these steps and run your website okay. But I have another option for you as well. So if you are not ready to have your website live on the internet, you just want to practice. This option is much better. In the next lesson, I will show you a tool that will help you to install WordPress on your computer.
+
+Okay. And you can use it for free as long as you want. You can install plugins whatever you want for free, no cost as long as you want. You can use that. Okay, so if you are not ready to have your website live, go for the next lesson where I show you how to install WordPress on your computer.
+
+================================================================================
+FILE: S05_L39_EasyWP - Wordpress Hosting FREE.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Beginner)
+Lecture 39: EasyWP - Wordpress Hosting FREE
+======================================================
+
+Welcome to this lecture. During this part and the next lecture, we are going to talk about how we can set up our website, our WordPress website so we can practice. Okay, before we would just go for the next lecture where we only talk about an app that you can install it on your computer. And then from there you can set up your WordPress website locally on your own computer so you can use it forever.
+
+But because some students had some issues, uh, especially on windows, okay, on Mac, it was working much easier. But on windows, some students faced a lot of different errors. And I decided to record this lecture to give you another option. So in case if you couldn't install the application on the next lecture, local WP okay, if you couldn't install that and if you had some problems and errors along the way, you can use this way as well.
+
+It will give you 30 days to practice, uh, WordPress. And it's very simple, very easy. And this way it's a little bit I think it's a little bit better if you want to convert what you have practiced on to the real project. Now I will show you. So here we are on Namecheap.com. Okay. You can go to the resources of this lesson and come to this website.
+
+Or you can go on Google and just write down Namecheap and it will bring this website. Now this website provides domain hosting and a lot and a lot of other tools. But today we are going to talk about hosting especially WordPress hosting okay. So I, I'm going to come here on WordPress hosting okay. And here, if you pay attention to the ten, try for free for 30 days.
+
+Okay, so you have time to practice for 30 days with one account. Okay. Using, uh, this easy WP on Namecheap.com you can come here, click on try for free. Okay. It will ask for your credit card so they can charge you after your trial is over. Okay, I'm just going to select one of my credit cards. And when it's done just click on Confirm payment okay.
+
+Right now it will not charge you anything okay. And on the next step you can select a name for your website. And you don't need a domain. Okay. Uh, Namecheap will provide a sample domain for you so you can practice. And later if you wanted a domain, you can purchase it and then connect it with your WordPress website.
+
+But here I'm just going to name it. Practice website okay. And then I'm going to click on continue. So this is the sample domain that Namecheap is going to give me. If I don't want it I can change it. But that's fine. If you already have a domain and you purchase the domain on Namecheap, you can click on your domain on Namecheap.
+
+Or if you have a domain on other platforms, you can select the third option. But I'm going to go with the first option here. Click on continue. And then you can select a theme. It doesn't matter. Let it be on what it is. Click on continue. Here we can select some apps so it install it for you. Again you don't need it.
+
+Some plugins. And that's all. Click on continue. And it is creating our website here. Okay, it will take some time. Okay. Like a couple of minutes. Then it will be ready. Oh, it took even less than 30s. All right so it's ready and I can come here. Click on this URL at the top which is the address of my website okay.
+
+And if I want to have access to the admin panel I can come here, click on WP admin and it will open the admin panel of WordPress for my website. Okay. So I can come here practice for 30 days for free okay. So this is one of the options. Now let me tell you one thing. Um on if you do this on Namecheap you will not have any errors, any issues along the way.
+
+But the downside is that after 30 days you have to pay for it. But if you select the second option, which I'm going to talk about on the next lecture, right, if you select that option, then um, you may face some errors along the way. But the good thing about that is you have access to that, uh, for example, your practice website for as long as you want. Okay.
+
+But as I heard from my students, they have some problems using local WP, which I'm going to explain in the next lecture on windows. So I suggest you watch both of these lectures. Okay. Then decide which one is best for you. Okay. So that was all about this lecture. If you have any question, don't forget to contact me.
+
+If not, let's jump into the next part where we are going to talk about local WP software to install to install WordPress on our computer. So see you in the next part.
+
+================================================================================
+FILE: S05_L40_LocalWP - Wordpress Hosting FREE.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Beginner)
+Lecture 40: LocalWP - Wordpress Hosting FREE
+======================================================
+
+So let's learn how we can install WordPress on our computer. To practice in the resources of this lesson, I have put down the link to this page. Okay, it's called to this website. It's called local.com okay. They also provide WordPress hosting but we are not going there okay. This local gay is a software that you can install on your computer and then run an offline WordPress on your computer to practice.
+
+Okay. So all you need to do is to come to this web page from the resources, either click here, download for free or download here I'm going to click here, download for free right. And please choose your platform. For example, right now I'm using a mac Intel okay. Based on your computer, if you're using windows, Linux or Mac, Apple Silicon okay, you can select the right option.
+
+I'm going to select Mac Intel. And here I need to provide my information. So my name is Puyo. ETA and the type of organization. For example, I'm a freelancer agency, or I'm going to just put it on other email right now. Yeah, yeah. etsy.com. Okay. And let's get it now right after you provide your information the download begin.
+
+Just save it on your computer. Here it is. As you can see it is downloading. And when it is ready, just run this installation and this is how it looks on Mac. I'm just going to drag it and drop it on application. And if I open applications here come to applications. Here we have it local. Okay. When you install it it's very simple.
+
+It's very straightforward as you. So just click on local and open it. All right. So it is ready. And all you need to do next is to click on create a new site. Right. Now here we have two options. Select the first one. Create a new site. Okay. And then continue. And here I think we need to select a name for it.
+
+So I'm going to just name it my agency. Okay. My agency. There are some advanced options here. But you don't need to be worry about it. Just let it be as it is and click on continue. Okay. Again you can select some of the information about your servers. If you select custom okay you can change some information here.
+
+But again click on preferred. Now this part is important. Here you need to select a username and password to get access to your WordPress admin panel. Okay, I'm repeating myself because this is very important and I got a lot of messages from students that, oh, we don't know our username or password. If you don't remember your username or password, I cannot help.
+
+Okay. So this is really important. Keep these username and password somewhere so you don't lose it. So here for WordPress username I'm just going to write down my name. Yeah. And for password because it is locally on my computer. And it doesn't matter. No one else can have access to it. I'm just going to write down 123456 okay.
+
+Right. And here we can also provide an email. It doesn't matter. There are some advanced options. Again don't go there. So that's all. Click on Add Site. It will take a couple of seconds for the local. Software, the local app to process our information and create our website. Here it is asking me for the username, the password for my computer, because it's going to create that folder on my computer.
+
+It requires the permission. So it is installing WordPress. It will set up everything required for my website. Okay. Now it's ready. Okay. And as you can see at the top here there is a button stop site. Okay I can stop my site and it wouldn't be available. But right now if I select my agency here we have two buttons WP which is which stands for WordPress.
+
+WordPress admin and Open Site. First I'm going to click on Open Site okay. So this is the site that we have right now. It's empty. It's just some sample. And if you want to go to the WordPress admin panel I'm going to click on this one. And here is the part that you need to write down your username and password.
+
+So I'm going to write down Puyo 123456. Don't tell my password to anyone. And here it is. This is our. WordPress admin panel. Let me zoom in and on the next upcoming lectures, I will explain what these are and I will give you a complete tour. But that's all you need to do to install WordPress on your computer and begin using it.
+
+So if you have any question, write it down for me. If not, let's go for the next part.
+
+================================================================================
+FILE: S05_L41_WordPress Tour.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Beginner)
+Lecture 41: WordPress Tour
+======================================================
+
+Welcome to the next lesson. In this part, I'm going to give you a tour about WordPress and provide some general information so you get familiar with the environment. So here we are on our WordPress admin panel. If you don't know how to get here okay. All you need to do is to select your website, my agency, click on WordPress admin button and it will jump here after you write down your username and password if you don't, forget it.
+
+So here we are on the left side. The first thing that we have is dashboard. That will give us some general information about our website and what's going on on our website. For example, how many posts, how many pages, how many comments we have, etcetera. Okay. Under it. We have updates. So as we go forward, when you install plugins and some stuff on your website, if you want to update them, you can come here and see all of the updates here.
+
+Okay, but since we don't have anything installed, we only have WordPress here. If you want to update your WordPress as we go forward. For example, from time to time they will release an update for WordPress. You can come here and update it. Okay. Then here we have posts. Okay. These posts are like blog posts.
+
+Okay, so here we have one sample post here. Okay, if we go to our website. Here it is our sample post hello world. Okay, here we have it. And if I click on it, this is the title of our blog post. This is the the content of our blog post, this one line and it has some tags and etcetera. So on your website you can.
+
+If you want to work with blog posts, you have to come here and create them. For example, at the top, as you can see, we have Add New where you can add a new blog post, but I'm not going to get into details right now in this lesson because I just want to give you a quick tour, and later we will have some lectures that I will go deep into each of these elements, if you're not familiar with them. Then we have media and media. You can add images or videos.
+
+Okay, so you want to have an image on your website here or your home page. You can come here, click on Add New and add your image. Then we have pages. Now pages. Are a little different when we look at the structure. There are a little different from posts. Okay. So you can come here if you want to create a new page.
+
+For example, you want to create home page. You want to create a landing page for landing page, landing page for some product. You can come here and create that landing page. For example here we have a privacy policy page. Later we'll talk about this topic as well. Anyway here you can create your pages. Then we have comments.
+
+Here you will see the comments from your user, the users of your website. They can leave comments on some posts or some pages. Here you can see all the comments. Then we have appearance. Okay, where in this place right now we have only two subheadings themes and editor. Okay. About editor in general. If you are not familiar with coding, if you don't know coding languages, don't go to editor at all okay.
+
+So on their themes. We can add some themes to our website to change the look of our website again on the next upcoming lectures, I will talk about it. Then we have plugins where we can add different plugins that each of them do something different for our website. For example, I want to create a website about a restaurant and I want that website to have a booking option.
+
+Okay. For example, if I come on Google and write down WordPress plugin for. Booking table. Restaurant table. Okay if I just search for it? There are some ads here. Now there are some plugins. For example, five star restaurant reservation. Okay. There are different plugins here that you can go through. For example this is one of the plugins.
+
+So it's you see it makes your work much easier with WordPress. There are many plugins out there and based on your needs you can just come here, download it. Install it on your website okay. And use it right. It's very simple. That's why I added WordPress in this course because I'm sure you are going to enjoy it.
+
+So. The next one is users. Right now we have only one user for this website, which is me, the admin. But as you go forward, if you set up a system for users to be able to sign up on your website, they will appear here. Then we have tools and later I will talk more about it as I think it should. We should talk about it more in the intermediate section for WordPress.
+
+Then we have settings okay. Which here we have we will have the settings of our website. One quick warning do not play with WordPress address URL or site address URL. If you are not. If you don't know what you are doing, okay, so if you don't know what you are doing, do not touch them. Because if I just right now it is this WordPress website is on my computer only.
+
+Okay, but if I purchase a host and a domain and I come here under settings and I just change something here, boom, the site will not open and either you have to contact the support for your host so they fix it from the back end. Or if you have access to the back end, you have to go to the files and somewhere there you have to fix it. So don't touch it if you don't know what you are doing, especially with these two. So that was a quick tour of WordPress.
+
+And on the next lesson we will talk more about the WordPress themes. Okay, I pointed out to it, but it's very important. And on the next lesson, I will show you some great themes that can help you to build your website much faster and much easier. So let's go for the next lesson.
+
+================================================================================
+FILE: S05_L42_WordPress Theme.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Beginner)
+Lecture 42: WordPress Theme
+======================================================
+
+All right. So let's talk about WordPress themes. So I'm going to jump into appearance and themes. Now here we have we already have some themes installed okay. This is 2223. These are some default themes added by WordPress okay 2021 2022. So if you just want to activate them, meaning if you just want to use them because they are already installed, you can just come here and click on activate.
+
+Okay, let me show you how it will look for example 2022 if I activate it. Okay, now it is active and if I come to my home page and refresh it, the look of it will be different. Okay. Now here at the top, as you can see, there is a button called Add New. If I click on it. I have two ways. Either I can search on the store that they have here, or I can upload the files for a theme.
+
+Okay, so we are not talking about we are not going to talk about uploading. Okay. So as you can see here we have about 6000 themes right. These three are installed and you can look at each of them. Okay. If you are interested for example you can come here click on preview okay. And it will show you the website how it will look, the items that they have on their website.
+
+And the reason, the main reason that we want to use themes is that they made some stuff, some elements on their website, okay, that we can just use it. Quickly it is prepared. Okay. So if you, for example, like one of these things based on your needs, you can use it. Okay. And one thing, let me tell you, the settings and the way to work with themes is a little bit different from each other.
+
+Okay. For example, if you download this theme, the settings for this theme will be different from the other ones. Okay, now for a couple of years I was telling my students to use this theme. Okay, but right now I want to talk about another WordPress theme, this one Royal Elementor Kit. If you cannot find it here, you can just simply come to the search bar and write down Royal Elementor theme.
+
+Okay. And it will bring it for you. Here it is. I'm just going to install this. And remember, whenever you install a theme or a plugin after installation, if you want to use it, you need to activate it. Some students forget that part. So I'm going to come here on themes again. And here it is. It's been added.
+
+But what we need to do right now we need to activate it. So I'm going to click on activate. Now it is activate. Here there is some general information about this theme. And here I'm going to click on Get Started with template Kit. Okay. Now when I click on it, it will jump to another page where we are going to have some.
+
+Tools and some settings for this specific theme. A few moments later. All right. It took about ten 15 seconds and then it jumped into this page, which is telling me about not missing an update. I'm just going to click on allow and continue. Okay. And here it is. So this is the template kit that we have. And if you pay attention to the left side of the screen here we have royal add ons added to this menu.
+
+Templates added to this menu and also Elementor added to this menu. And if I come to plugins okay here we have Elementor and Royal Elementor add ons added as the plugins. And don't worry about them in the next upcoming lectures I will talk about them in this lesson. I just wanted you to see how you can find new themes, how you can install them and activate them.
+
+Okay, so on the next lesson, we will talk more about the starter kit for Royal Elementor theme that we just installed and learn how we can import amazing and great demos to our website. So see you on the next lesson!
+
+================================================================================
+FILE: S05_L43_Theme Starter Kit.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Beginner)
+Lecture 43: Theme Starter Kit
+======================================================
+
+During the previous lesson, we have installed our theme Royal Elementor theme. We installed that and here in this part, I'm going to show you how you can use the starter kit. So I'm going to come here to royal add ons and go to templates kit. Okay. So when we come here as you can see there are some websites, some pre-built websites available here.
+
+Okay. Some of them are premium as you can see the tag up here. And some of them are free and some of them are premium and expert. Okay. Now based on your needs, you can select a theme that has all the things that you want to have on your website and just make some changes in the content changes, change the products, change the text titles, colors and so on.
+
+Okay. That will make your work much easier and you can build your website much faster. Now at the top here there's a filter we can filter and see only premium or free versions. I'm going to select free for now. Okay. And for example the first one here is a landing page for a business. Okay. This is personal blog nature.
+
+And again nature digital agency. For example, if you want to start a digital marketing agency you can just come here and install this theme. Right. Here we have um rule shop. Okay. We'll talk more about it in a moment. And there are a lot of other themes. So let's just. Select one of them. Okay. This one. And you can preview this website.
+
+Click on preview. And before importing all the data, it's. I suggest you. It's much better to preview the demo. Okay. For example, I came here after a couple of seconds. This pop up appeared to capture emails. You can have all of these in seconds. Okay. And here we have some stuff. Some other information, some services.
+
+Okay. You can have all of these in seconds and just change the titles, change the text, the information images and so on. Okay. So this is one of the options that we have here. Let's go back to the library. Here we have another option. If you want to sell a product or some products on your website, this is another kit that you can use another demo.
+
+Okay. For example, here at the top we have the menu. Okay. And you can see for example some of these menus. When I hover on it it shows other stuff, different products. If I scroll down here there are some products. If I click on them. Okay. Let me just. Yeah. Uh, it opens the product page for each of them. Okay.
+
+I can, for example, purchase two of these. Add to my cart. Okay. Right. So it's pretty useful if you want to have a website to sell products on it. This is one of the good free templates that is available. Okay. But one of the things that I want you to see as well here, if you go to premium. Here we have premium themes.
+
+Okay. For example let me scroll down. Here we have digital marketing agency premium. Let's look at it. As you can see, it's. I think it's perfect for a marketing agency. Here we have pricings. Okay. We can book an appointment. Everything is ready for you, right? Based on your needs, you can select what you want.
+
+So I'm not going to get into these kits, these demos anymore. I just wanted you to know there are some prepared kits here with premium and expert um, license. Okay. For example here, if you want to create a website that has a lot of different products on it and you want to sell them, they have this option here for you, just open it.
+
+But as I said these are premium okay. So you need to purchase the premium license to be able to use these templates on your website. You see, there are a lot of products here, a lot of different options. For example, a pop up to capture your email. And here we have some mega menus. Right? And for example, I'm going to click on video games.
+
+Let's see what they have inside it. Okay. So you see the products on the left side you have the filters option. Let's select one of them, for example. This is a product page. It's more complete. We have description, additional information and reviews. Right. It's way more complete. That's why it is paid okay.
+
+So if you want to upgrade your account okay just come here. Click on upgrade. And yeah, here it is on their website. If you just scroll down. Here they have the plans. The free version we are using is this one right now. Then we have pro version and expert version. Okay. And let's just look at the pricing. For Pro version.
+
+For provision for provision is $30 total one time purchase, which if you ask me, it's extremely cheap. You get a lot of value out of it. And for expert it is 13. It's $40 okay. It's nothing compared to what you receive. Okay. So I just wanted you to know that this thing exists here. Let's go back and let's select one of the themes.
+
+And I'm going to show you how you can import it. So I'm going to go on free and let's say. Let's say we want to have a website that we want to sell some, not a lot of products, but a couple of products. Okay, I'm just going to select this one, since this is the only shop for the free version that we have.
+
+When you open it here at the bottom right side you see it's written import template kit. Now one thing you have to know when you import it. It will take some time to install all the plugins that exist for this specific. Um, template. It will take some time to install that. It will create all the pages that they have here with all the contents.
+
+It will import all the images, videos, whatever they have. Okay. So the website you will have after importing all this content will be much different and just refresh the page. So this is how it looks right now before importing the template kit. Okay. So it is the way it looks after installation. The template, the theme.
+
+Right? So let's wait for the installation to get complete. A few moments later. All right, it is complete. And here we have a message. Navigate to Theme Builder page two edit header footer Et-cetera. We'll get to this in a moment. Okay so I'm just going to close it. Come here to our website and just refresh it.
+
+Everything is different now. Yay. As you can see, it is exactly the same way in the demo. Okay. For example, here we have a slider. Okay. And here we have some products. I can add to cart or open one of these products. Okay I can click on Add to Cart view my cart. Okay so here it is. I can proceed to checkout.
+
+But here because we need to set up a payment system. And we didn't do that here. It is giving us an error that we don't have any payment method right now because of that, the checkout process is not working right at this moment. But as you can see, we have a lot of information here, a lot of pages. Okay.
+
+All we need to do is to just edit these information. Okay. We have single products. We have about page okay which has some information about our company. We have contact page. Where users can come here, write down their email, their subject and their message and just send. Okay, so this is how you can import a demo into your website.
+
+Now for the next lesson. I have a great practice for you. As I said, the system works different with each of these websites. That's why I want you to practice on the next lesson. So that was all for this part. If you have any question, write it down for me. If not, let's jump into the first practice of this chapter.
+
+================================================================================
+FILE: S05_L44_[Practice] WordPress Theme.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Beginner)
+Lecture 44: [Practice] WordPress Theme
+======================================================
+
+Welcome to the first practice of this chapter. So till now we have learned how we can install WordPress on our computer, how we can create a new website, how we can import themes and import demos. Now it's time to practice because as much as I speak here, your skills won't get improved because you need to practice. So here is the task that I want you to complete.
+
+Go to local app. Okay. This app here. Create a new website. Hint you can create new website by clicking on this plus sign here. Create a new website here. Open your WordPress website. Import Neve theme. The name is Neve. Okay. Import it, install it, activate it. And after that, I want you to import one of the demos on that.
+
+The key. I want you to practice this because in the future, maybe you try to use other WordPress themes. And for each of them, the the settings and the way to import demos are a little bit different. But when you practice it more or less, you get the idea. So pause the video right now, practice. After that I will show you as well how you can do it.
+
+All right, so I hope you have completed this task. It was easy. So all you have to do for the beginning, you have to come here. Click on add local site, create a new site. Continue I'm going to just name it my site. Okay. Continue. Continue and username and password. Don't forget we are 123456. Okay. It will take a couple of seconds to set up the website.
+
+All right. The website is ready. Now I'm just going to click on Repeat admin. Okay. It's opened on another browser. Let's bring it here. And one question. You may have that. All right. One of my sites is running right now. This one okay. And this one is running as well. They don't have any conflict with each other.
+
+The thing is that the address is different. Here we have my site dot local. Here we have my agency dot local. So the names that we selected for our website appears here as well. So let's log in to your 123456. Remember me always. So this is our website. Now let's go to. Appearance, themes and new. And as I said, you can come here, write down in the search bar, write down Neve, or you can scroll down and find it.
+
+Since it is one of the popular themes, it's almost always available here. It's similar to this one was not that one. So let's write it. Leave. And here it is. There are two versions of it. FC I don't know what it is. I haven't used it, but this one I have used. So I'm going to select install. Now this was just a suggestion.
+
+You can install any other theme, but the point was for you to practice it. Okay? Okay. It was installed. Now I have to activate it. This step that most people forget about it. Okay, so here a pop up will appear. Try one of our ready to use a starter site kits. Okay. Also, if you don't see this pop up, you can come to.
+
+Neve here. Just open it in another page. All right. When you come here under Neve Neve options here you can see go to a starter sites. Now before it was for example, somewhere at the top. They just move things around but it is always there. So go to starter sites. Install and activate. Now it will ask us a couple of questions.
+
+Let's say we want to set up a website for our marketing agency. So I'm going to select business and it will bring the business templates that exist here. Now some of them are pro same as previous part and some of them are free. Let's see if we can search. I'm going to write down for example agency. And here we have a web agency, Pro web agency, web developer.
+
+Okay. You can go through, for example, the agency, travel agency, finance blog, lawyers and etcetera. Okay. I'm just going to select this one and import this prepared template from my website. As you can see, as I said, each WordPress theme is different. For example, here we can. Select some basic colors for it to begin.
+
+Okay? For example, if you want dark mode, you can select this. I'm just going to go with this one. I like it more. There are some additional information. You can select the fonts. However you want it to be. Okay. I am more happy with this one. So I'm going to click on continue. Now this is. Oh, now this is a premium starter site.
+
+Oh, so this was a premium site I didn't okay, it was pro. I didn't pay attention. Let's select this one. Okay, let's select dark and continue. Here we can write down our business name and upload the logo. For example I'm going to just write down my. Agency. Okay and import website. Again, same as previous theme that we imported the demo.
+
+It will take a couple of seconds for it to get ready. All right, the import is complete here. We can some just add some information about yourself, but it's not necessary. Skip and view the site and here is our site. Okay, everything is ready and all we need to do is to just change the information and the content for our website.
+
+Okay, so that was the practice. If you have any question about it, you can just ask me. If not, let's complete this chapter together.
+
+================================================================================
+FILE: S05_L45_The Big Step.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Beginner)
+Lecture 45: The Big Step
+======================================================
+
+All right, so you have taken a big step here. You have completed the WordPress beginner chapter. I know it may not sound much, but trust me, based on my experience and what I have seen over the years, people learning and learning in different courses. You just made a big step. Okay. The reason that I'm telling you this is that I want you to take a moment and appreciate the hard work that you did to complete this chapter and learn all this information.
+
+Okay. The thing is that all the hard work that we do in our life, we think it's not much. But when we look back at all of these small steps that we took, we see that, all right. We have came a long way. And I want you to pay attention to these small steps that you take every single day to grow, to become better.
+
+And for example, completing each lecture day by day before you know, you have completed the whole course and you gained a massive amount of knowledge. So take a moment. Appreciate the hard work that you did. Congratulations! I'm so proud of you. And if you're ready, let's go for the next chapter. WordPress intermediate.

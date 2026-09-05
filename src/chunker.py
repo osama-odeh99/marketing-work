@@ -154,8 +154,8 @@ class RecursiveChunker:
 
     def _split_into_sentences(self, text: str) -> List[str]:
         """Splits text cleanly into sentences using punctuation boundaries."""
-        # Split on sentence ending punctuation followed by whitespace
-        parts = re.split(r"(?<=[.!?])\s+", text)
+        # Split on sentence ending punctuation followed by whitespace (including Arabic ?)
+        parts = re.split(r"(?<=[.!?؟\n])\s+", text)
         return [p.strip() for p in parts if p.strip()]
 
     def _split_long_sentence(self, sentence: str, max_tokens: int) -> List[str]:

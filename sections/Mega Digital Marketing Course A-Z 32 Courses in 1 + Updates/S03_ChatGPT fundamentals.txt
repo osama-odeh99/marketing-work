@@ -1,0 +1,155 @@
+################################################################################
+# S03: ChatGPT fundamentals
+# Course: Digital Marketing Strategy
+# Total Lectures: 6
+################################################################################
+
+================================================================================
+FILE: S03_L18_Intro to ChatGPT.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: ChatGPT fundamentals
+Lecture 18: Intro to ChatGPT
+======================================================
+
+Welcome to the next part. During this chapter, I'm going to teach you how to use ChatGPT to get the most out of it. Some advanced strategies prompt engineering and much more. So if you are very professional using ChatGPT, you can skip this chapter, but I strongly suggest you to complete it. It's very short, but along the way I teach you some tips and strategies that will help you along the way in marketing.
+
+And the reason that I put this chapter here at the beginning of the course is because I want you to learn how to use AI specifically ChatGPT. So later in the other topics that we have about marketing, for example, on topics like creating a website, doing SEO, creating ads, doing email marketing, In each of these chapters, we will have a specific lectures about using AI for marketing purposes. For example, how to create a great copy that convinced the user to purchase your product. Okay, At that point we will learn all the strategies and structures.
+
+Then we will use the help of ChatGPT and other AI tools to complete our task in marketing with higher quality. Okay, so that's the main reason that I put it here, and I strongly suggest you to complete this chapter. And when we get to other topics, we will learn that topic. Then we will have some other lectures about using AI for that specific topic.
+
+So that was all about the introduction. If you're ready, let's begin.
+
+================================================================================
+FILE: S03_L19_Use cases.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: ChatGPT fundamentals
+Lecture 19: Use cases
+======================================================
+
+Welcome to ChatGPT Fundamentals. When ChatGPT came out, a lot of people afraid of it and they were against it. But today I'm going to show you how you can use it to grow in your business and in your life. So let's say here we have ChatGPT and on the other hand, we have you. So the thing about ChatGPT is that ChatGPT almost knows everything that exists on internet.
+
+Okay? Massive amount of knowledge. But the problem with ChatGPT is that it cannot use this knowledge. It cannot execute the knowledge on its own. For example, ChatGPT cannot decide to build a website for itself and for example, put some products there and start selling them. Right. On the other hand, you don't know all the information and all the knowledge that ChatGPT has, but you have the advantage to execute.
+
+So our goal here is to use your execution plus the knowledge of ChatGPT. Our goal here in this course is to combine these two together so we have the ability to order ChatGPT to prepare something for us to do some task for us or to explain something to us. All right. And ChatGPT has all the knowledge, so it's going to work, right?
+
+We will be able to use ChatGPT in two main cases. The first way is to use ChatGPT as an assistant. Right? It will be like an employee. For example, you have an employee and you give some task to the employee. You tell that person to, for example, write a blog post about a specific topic or write a sales letter email and send it to customers or build a website or build a store for a specific product.
+
+Right? ChatGPT can do the same and work as an assistant for you. The second way that we can use ChatGPT is for educational purposes, like a teacher. So we can ask ChatGPT to pass on the knowledge that it has to our brain. But of course we cannot pass on all the information, but we can do our best to learn the important information that we need for our business and for life from ChatGPT.
+
+So along the course I'm going to teach you how you can use ChatGPT as an assistant and also how you can use ChatGPT as a teacher for you. Right? So that was all about the use cases and our plan for ChatGPT. On the next lesson, we are going to use the platform and learn some basic stuff about it. So see you in the next one.
+
+================================================================================
+FILE: S03_L20_Setup & tour.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: ChatGPT fundamentals
+Lecture 20: Setup & tour
+======================================================
+
+In this lesson, we are going to set up our ChatGPT account and get familiar with the environment around there. So if you click on the link in the resources of this lesson or go to ChatGPT Openai.com, you will be able to set up your account if you don't have or if you have an account, you will be able to log in there. The process of setting up your account is extremely simple. All you need to do is to click on setup, add your email, select a password, provide a phone number, and that's all.
+
+After you created your account, this is what you will have. Okay, On the left side, we have the area for the chats that we had over time with ChatGPT at the bottom of the screen we have upgrade to plus membership and the settings for our account. Okay. Which I will talk about it later in the upcoming lectures.
+
+And on the right side in the middle of the screen we see some examples or some information about ChatGPT and at the bottom of the screen, as you can see, there is a the place for writing our questions. For example, write a short title about personal finance. Okay? And then ChatGPT will provide us. Now, right now that I'm recording this lesson, if you are not a plus member and you are using ChatGPT for free, you will have access to ChatGPT 3.5.
+
+Okay. Now the ChatGPT 3.5 is fast, but the quality of answers are a little bit low. Comparing to ChatGPT four and more or less I can say the results have less logics. Okay, so as you can see on the left side, we have our chat and then I can click on a new chat and open a new chat and discuss something else with ChatGPT.
+
+Okay, so this is how it looks if you are not a plus member, but if you upgrade your account, this is how it will look. Again. Still on the left side, we have our chat history at the bottom. We have our settings for our account. Okay. But on the right side, as you can see at the top, we have two options. We can select ChatGPT 3.5 or GPT four.
+
+Okay. As you can see, GPT four is way stronger and it is a little bit slower right now that I'm recording this descent. There is a limit for chat GPT four and it is 25 messages every three hours. Okay. But I have used it over the past couple of months and I once it happened to me that I have completed this limit.
+
+So this is how it look if you convert your account to a plus membership. And as we go forward on the next lesson, I will give you more information about how you can use ChatGPT and about tips and tricks about it. Okay. So that was all about the environment and creating our account. So if you are ready, let's go for the next one.
+
+================================================================================
+FILE: S03_L21_Prompt basics.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: ChatGPT fundamentals
+Lecture 21: Prompt basics
+======================================================
+
+All right. So let's learn more about ChatGPT and how we can use it. So here we are and I'm using ChatGPT for and let's use the previous example that we had write a short title about personal finance. Okay? So I'm using ChatGPT for and as I said, ChatGPT for is a little bit slower comparing to ChatGPT 3.5, but the quality of answer is much better.
+
+So when I ask my question, as you can see on the left side, it will create a chat history for it and it gives it selects a name for it. You can come here and click on this icon and edit the name. Okay, For example, title for. Finance game or if you want to delete it, you can click on this trash icon to delete it, right?
+
+So to the question that we write here, we call it prompt. And as we go forward in the course, I will teach you formulas on how you can write a better prompt to get a higher quality response from ChatGPT. Now, if you don't like the answer that ChatGPT provided, you can come here, click on regenerate response. Okay.
+
+And then ChatGPT will regenerate. Another response for you. Okay. And one thing, let me tell you, every time that you ask this question from ChatGPT, the response will be different. If you right now, just write the same thing that I wrote here. Probably you will get the different answer, and when you regenerate the answer, it will ask you another question that is this answer better or worse?
+
+Or it's the same. This is simply for ChatGPT itself to analyze and understand which answers are better for the users. Okay. And you can go back and forth to each of the answers that ChatGPT provided by clicking on the numbers here on the left side of the answer. One thing that you should know is that GPT is context aware.
+
+It means that if I ask a question about the title that it provided, for example, make it a bit shorter. Okay? ChatGPT is context aware. It means that it already knows. When I say make it a bit shorter, it already knows. I'm talking about the title that GPT provided. Okay, so whatever you write here, it's a chat.
+
+Okay. GPT will go back and forth and look at the chat and give you the proper answer. So as you can see, I told GPT to make the title shorter. I didn't write the title, I just referred to it as it. But GPT itself understand that I'm talking about the title and it made it easier. Path to Finance Mystery. Okay, Now another thing that you can do here is that you can go to the prompt that you wrote and you can click on edit for example, I can come here, click on edit, and instead of shorter, I can replace it and say, Make it longer, okay?
+
+And then save it. And then it will provide a different response to my prompt. Okay. And again, I can go back and forth, as you can see, to the prompt, to the previous prompt that I wrote. Okay. It was shorter and now it was longer. Okay, so this way you can change your prompt as well. And if you ask a question, for example, let's say provide two more titles, okay?
+
+If I press enter now that it's generating, I can if I don't like the response or if I find that I made a mistake, I can click on stop Generating and then it will stop. Okay? And I can go back and make some changes in my prompt or again click on Regenerate response to receive another response. Okay, so these are the ways that you can use ChatGPT to edit and submit the prompt that you already wrote, or to regenerate the answer or to stop the answer of ChatGPT and make some other requests.
+
+So these were some of the basics of ChatGPT that you could do. And when you are done, and if you don't want to have your chat on your history, you can simply click on Delete Icon and approve it and it's gone. Okay, so that was all about this lesson. On the next part, we will learn more about the limit of ChatGPT.
+
+================================================================================
+FILE: S03_L22_GPT token limit.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: ChatGPT fundamentals
+Lecture 22: GPT token limit
+======================================================
+
+All right. So in this lesson, we are going to talk about the limit of ChatGPT. Right now I'm using GPT 3.5 and I'm going to come here and write down. Right. Uh, for example, 3000 words. Blog post. About. Starting a business in, for example, 2023 with its challenges. Okay, so if I press enter ChatGPT start to prepare this blog post for us and I'm going to fast forward until the blog post is ready.
+
+All right. As you can see, it gets to a point that we know there is a continue for that, but it is stopped. You see, it started the sentence starting a business and then it is stopped. Okay. And if I scroll up, okay, if I take all of these texts and copy it into this website, it's a word count website. And if you just search on Google, you can find different websites that count the word, the number of words in your text.
+
+If I paste it here, if we look at it, it is 592 words. Okay? So if I come here, there are two ways to tell ChatGPT to continue. The first way, which most people use it, is to come here and write down Continue. Okay. And if you press enter, it will continue writing the rest of the sentence. But recently GPT added a new button here, as you can see, continue generating.
+
+If you click on this, it will keep writing the rest of the sentence there stuff the text. Okay, so this is one of the ways that you can overcome the limit of word count of ChatGPT. But I have to tell you something ChatGPT doesn't count words. It counts tokens. What does that mean? Tokens we can say more or less are like word counts, but sometimes it can be a single word or it can be a single sign.
+
+Okay. For example. The text that we have here. If I select all of it, as you can see, it is 592 words, 4420 characters. Okay. Here there is a tool from OpenAI that count the token inside a text. I will put the link of both of these websites in the resources of this lesson as well so you can have access easier.
+
+If I paste the text here, it will count the number of tokens. As you can see, the number of tokens is 781 even though that we have 592 words. So if we look at the highlights here, that shows every token, as you can see, for example, here we have introduction. This is one token. We have colon, this is one token.
+
+For example, here Dot is one token in one token 21, token 23, one token comma, one token. Okay, so this is how ChatGPT calculate the number of tokens. And based on the version of GPT that you are using, the number of tokens, the limit for the number of tokens will be different. Okay? ChatGPT 3 or 3 point 5 or 4 has each of them has different limit for the number of tokens.
+
+Now, this was the limit about the response of the ChatGPT. What if we want to paste along a prompt here? Right, so let me remove this. So let's go to GPT four and if I come here, write down I have a code and I want you to debug it. Okay? So let me tell you one thing. If you are using computer and you want to go to the next line, the way to do it is to hold shift and press enter.
+
+And without submitting the prompt, it will go to the next line. So under this line I will paste my long code. So if I come here and this is the code that I have. As you can see, it is 522 lines. So I will copy this code and come here and paste it. Okay. And if I press enter. Then it will give me an error. And it is telling me the message you submitted was too long.
+
+Okay, please reload it and make it shorter so we can overcome this challenge here. As I said, the number of tokens in chat GPT four and chat GPT 3.5 are different. So if I paste the same thing in chat GPT 3.5 it will work okay. Because the number of tokens, the limit for each of them, each version is different.
+
+So how we should overcome this challenge. I'm going to open a new chat here. Go to GPT four and here I'm going to write down I have a code and I want you to debug it. But because. It is long. I will paste it in two parts. You can start debugging. After you received all parts of the code. Okay, so this way I'm telling ChatGPT that the code is too long.
+
+I will send it in two parts into chunks and you can continue debugging it after you receive all the code. So here I'm going to come and write down part one. And. I'm going to take half of it, for example, which is 500 lines of code. I'm going to go around 250. Okay. Where is it? Here, for example. Yeah. From here, I'm going to select the top part.
+
+Okay. Copy it. And come here and paste the first part. Press enter. Now I don't receive the error. If I go down and it says, All right, I'm waiting for the second part of the code right now. I'm going to come and copy the rest of the code. And come here and just paste it. And now it will look at it, go through the codes and analyze it and debug it for me.
+
+Okay. So if you have a long text that you want to paste it here and if it gives you error, the way to overcome this challenge is to divide it into different chunks. Okay, so that was all about this lesson. On the next part, I will give you some quick information about the settings plugins and some other better features about ChatGPT.
+
+And after that we will start learning more about the prompt formula. So that was all about this lesson. I will see you in the next part.
+
+================================================================================
+FILE: S03_L23_GPT Settings and features.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: ChatGPT fundamentals
+Lecture 23: GPT Settings and features
+======================================================
+
+So let's talk about GPT settings. If I come here, click on my email. As you can see a menu will appear. The first option here is clear the conversations. So if I click on this, it will remove all the chat history that I had with GPT before. The second one is will show you the plan that you are in right now.
+
+And because I'm on plus membership, it will show me how it is and the next one is the settings. So if I click on settings right now that I'm recording this lecture, it has three options. The first one is general which I can select the theme of my chat GPT which I prefer dark. And the next one after that is beta features.
+
+This was the thing that I wanted to introduce here. So right now that I'm recording, web browsing and plugins are, um, inside the beta features, meaning, um, it is not available to public, but in the future, maybe right now that you are watching this lesson, it is available for public. Uh, but right now, the way that I have access to this is that I send a request. To OpenAI team, and they put me on a wait list.
+
+And after a while they provided access to web browsing and plugins. There are many different plugins, and in the ChatGPT advanced section of this course, I will talk more about web browsing and plugins. And since these two option is on right now, if I come here to ChatGPT four. As you can see here, I have the option to select the default version, browsing version and plugins version.
+
+So if I come here and select browsing, if I search something and if it doesn't have enough information about it, or if I ask ChatGPT to search online for it, it will go online and gather more information. And if I select plugins, I can select the plugin that I want to use, and I can use ChatGPT with that plugin to get the information and the content that I need. But don't worry about it if you don't see these, uh, options in your, uh, ChatGPT. I just wanted you to know and be aware of their existence.
+
+And, um, in the upcoming lectures in the ChatGPT advanced, I will talk more about them. Okay, so that was all about this lesson. Let's go for the next one.

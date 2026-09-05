@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.venv
+__pycache__
+scratch
+*.log
+*.pyc
+course data
+backup_mba_raw_lectures
+all_course_data.txt
+constraints.txt

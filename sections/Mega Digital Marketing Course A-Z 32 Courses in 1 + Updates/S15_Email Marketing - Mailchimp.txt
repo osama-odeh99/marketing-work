@@ -1,0 +1,856 @@
+################################################################################
+# S15: Email Marketing - Mailchimp
+# Course: Digital Marketing Strategy
+# Total Lectures: 21
+################################################################################
+
+================================================================================
+FILE: S15_L161_What you will learn in _Email Marketing_.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 161: What you will learn in "Email Marketing"
+======================================================
+
+Welcome to email marketing during this part. We are going to learn more about the four stages of email marketing. After that, we are going to have the cheapest way to capture email leads, and then we are going to learn two different platforms for marketing. One of them is MailChimp. We are going to learn everything that exists inside MailChimp and everything that will help you to grow your business and after that, we are going to learn another platform, which name is gets response.
+
+So if you are ready, let's start our first lecture.
+
+================================================================================
+FILE: S15_L162_Course Documents.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 162: Course Documents
+======================================================
+
+No Transcript Available
+
+================================================================================
+FILE: S15_L163_4 Stages of email marketing.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 163: 4 Stages of email marketing
+======================================================
+
+All right, so here we are in the first lecture of e-mail marketing and about email marketing, I can say, even though that right now there are a lot of social media platforms out there, but still email marketing is the most brutal way to sell something online or local. So. As we mentioned in during the introduction, we are going to learn several strategies about email marketing and after that we are going to focus on learning the platform itself, learning the tool, how you can use it and there are tons of information inside those parts. OK, so right now we will focus on the four stages of email marketing.
+
+Right. So first of all, there are four questions that we have to ask ourselves, there are four important questions and somehow we have to either be careful about them or solve them. OK, so the first question is that are you collecting emails with permission or not? So there are a lot of different ways to grab emails.
+
+You can find it. You can find it from different platforms, you can use. There are a lot of tools out there which help you to dig emails from Facebook, from other social medias but these days it is important for you to capture emails with the permission because of many reasons. One of them is that, if a lot of people report you, whatever you are going to do, it won't matter because most of your emails will go into spam.
+
+Most of your work will be for nothing. Right. So it is important to collect email yourself to people must opt in themselves. Right. So the next thing is that when you send email, do they receive it or it goes to spam? Right. The next question is that if they receive it, if your customers, your audience receive it, will they open it? after they opened it, Will they take action?
+
+So these are the four stages of email marketing that we are going to discuss right now. So let's talk about the first one. Right. So how we can fix it, how we can ... There are many ways to collect emails, but in general, the most public one is to create a good reward, like, for example, an e-book, a PDF, something valuable, something valuable for your audience, and ask people to subscribe so they can receive that reward.
+
+Right. So, for example, let's say I'm teaching marketing. I create a very good PDF about marketing, very, for example, short but very valuable PDF about marketing, something that has a huge demand and what they do, I can, for example, start on campaigns, share a campaign on my social media and ask people that. Right.
+
+I have a great PDF about, for example, marketing, and if you want to click on this link and sign up to receive it. So they will go to a landing page and they write down their email and name and they receive their reward. OK, so people must opt in themselves. The reward must be connected to your business.
+
+I mentioned again, do not use rewards which are not connected. For example, people do this in contests. Their business is about, for example, books. They give iPhones, their businesses about clothes, they give cash Right, don't do this kind of things. If my business is about, for example, marketing courses, I have to give marketing advice, marketing rewards.
+
+If your business is about clothing store, you have to give clothes. If your business is about food, you have to give food as a reward. Right. So share the sign up for every where that you have already and see if you have Instagram. Share it there. If you have, for example, members on your website, share it there, if you have YouTube subscribers share it there.
+
+So as every place that you have some number of audience, just share this so you can bring a huge traffic into your landing page and capture images. Right. So this was about the first stage, the second stage when you sent an email , do they receive it or it goes to spam so if you send spammy emails, you will lose your reputation. Email services have a list of spammy words like, for example, free and if they see a lot, they will suppress it.
+
+OK, so you have to be careful. Don't go after shortcuts because generally there is no shortcut in business in being an entrepreneur, in having social media marketing agency. There is no shortcut. You have to go the way, Right. You can go smarter, but you have to go the way that exists, so don't try to spam people, don't try to trick it Ok, do your best to deliver value.
+
+Don't look for a shortcut. Deliver value. Right. The next one was about if they receive your email, will they open it, now these two parts are extremely important. So you can push people to open your email with the subject line. Must be intriguing. Usually it should be between 5 to 10 words. Pay attention to the e-mail preview.
+
+It is important, it will push people to open your email. Now, the thing is that when you want to send an email, normally when you go, for example, if you have a Gmail or if you have Yahoo mail, when you want to send an email to a friend, something like this doesn't exist. You cannot change it. You have a subject line.
+
+You write down your subject and then you write down your copy. Ok hey there. I wanted to see how are you doing? How is everything? For example, let me know when you get this message. Now, the thing is that the email preview, if you don't add yourself, email services will show the first, for example, 20 words of your email itself.
+
+OK, so when people receive your email, they see a subject line and in front of it there is another text that is a preview. So if you don't write anything exactly for the preview, it will take it from your copy but in email services like for example MailChimp or other services, there is a place that you can write down a preview, different preview Ok, something to increase the curiosity of your readers and push them toward opening your email. Right. This is about that.
+
+I will show it to you when we get to MailChimp part from is also important they must know the sender better to be friendly. Now, for example, you are doing marketing for a company. You can use the name that will appear. For example, Pouya send you this email subject line preview. The name is important from whom they received it.
+
+Now, when some people are doing marketing for other companies, they use the company name but this is really important. Do not use a company name, use a person name. The more friendly your email is, the more result you will receive from sending those emails. OK, so you can say, for example, when I send email, I don't use the name of any company.
+
+I use my own name Pouya, because people know me as Pouya. Right and it's friendly and but I see some other companies, even though that even if they want to use the company name, they use a name beside it. For example, Jim, from this company, Ok Mary from this company, right this way, they try to make it more friendly and also help you to recognize from where this email is coming. The next thing is that after people open it, will they take action?
+
+Now, this is important. As we go forward, you will learn more about these strategies. So give them ask. Now, most people, when they want to do marketing, using different channels like email marketing, immediately they start asking, all right, buy this product, do this. Click here, go there. Right. It doesn't work that way.
+
+You have to create trust. You have to work on your audience and give them deliver value and after that, you can ask for something. Click here, buy this product and so give a tip inside your email, something that they value. Right. If you want to do all this inside one email because as we go forward during the next upcoming lecture, we will learn how to build a sequence of emails.
+
+Right. Sales , things like that. There we are going to apply all of these into several emails but let's say we are not going to create a sequence of emails. We are going to have only one email right inside it during the first three sentence. Deliver value, give something to your audience. Right. Then we can say, for example, by the way, if you want this, click here.
+
+Right. First of all, you gave something and then you're asking them to do something for you have at least two up to four call to actions all over your email from top to bottom. Now, the thing is that when people start to read, even especially if the email is long, when they start to read, they missed the call to action. That is why it is important.
+
+To have one call to action right at the top, not the first thing in your e-mail, but for example, you can write the subject, you can write two, three lines, one or two paragraph, small, short paragraphs, and then have a call to action, write something, have an image, for example, another call to action, write another thing, come down to the end of the email. I have another call to action. Right. So these were the four stages of e-mail marketing that you have to pay attention and as we go forward, we are going to practice.
+
+We are going to learn more about these stages and how we can use some strategies to rank better in each of these areas, especially in the subject line and they are taking actions. All right. So that was all about this lecture. If you have any questions, do not forget to ask me and I will see you in the next one.
+
+================================================================================
+FILE: S15_L164_Cheapest ways to capture email leads.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 164: Cheapest ways to capture email leads
+======================================================
+
+Welcome to the next lecture here, we are going to learn the cheapest way to capture email leads, All right, so. here we are, the cheapest way to capture email leads, now in this strategy. We are going to use live streaming because during live streaming you will have a lot of effect on your audience and little by little you can push them, you can direct them toward your email, toward your landing page or capture email leads and from there to buy your product and besides that, while you're doing live streaming, you create a good connection with your audience. There are a lot of benefits there. One of them is to create a good connection.
+
+You have a lot of time to convince them that, hey, what I'm giving you is valuable, Right and a lot more benefits inside that. So livestream about the topic connected to your business. Right. So you want to do marketing for a business. It's, for example, a dental clinic. Right. You can go there, have a meeting with one of them.
+
+For example, have meetings with one of the dentists there and go live. Right, speak with people. One important tip before we go very deep inside. These strategies before going live, inform people, for example, in one hour, in 10 minutes in, for example, tomorrow. At this time, we are going to be live with this person and beside that we are going to talk about this important topic.
+
+We are going to have, for example, some valuable rewards by the end. Right. So you can use Facebook live, Instagram, YouTube, Periscope, and there are a lot of other platforms. So prepare a show with a valuable information. Now, the valuable information part is important. It's the same as when you want to ask people to sign up on your email leads and you want to give them a valuable reward. this information here is a same, right?
+
+It's like that we have two steps. We are giving something valuable to them and ask them to go to the landing page, sign up to receive another valuable reward All right, so speak about something useful connected to your business and you can bring a call to action right at the beginning or right at the end. I suggest it to do it at the end because you can let people that all right. At the end of this live call, we are going to have a great reward for you so they know that something is coming but the difference between the beginning and at the end is that at the end, people who stayed on your call, people who were watching you for the last 10, 20 minutes, they are interested in what you are offering.
+
+They like your topic. Probably they like your product, your company and things like that. That is why they stayed, for example, 20 minutes watching you speaking about something. Right. So it is much easier to convert them right at the beginning. Right at the end, comparing to the beginning. Right and at the beginning, it will sound a little bit too easy.
+
+So people want to value it much, right. So give people free stuff like free template, PDF, 10 strategies to do something like that. discount coupon and so on. Right. Then send them to a landing page and from their capture emails. So create a landing page to capture emails list provide the reward, you can create your landing page with many different platforms like MailChimp, itself has a tool to create a landing page, your own website, which for me it is more suitable to create a landing page on my own website.
+
+You can use different platforms like InstaPage, Squarespace and so on. Right. There are many other platforms which help you do this, which help you to create a landing page without any coding knowledge. All right. So that was one strategy to capture email. You can do it as much as you can. You don't need to pay for it.
+
+You don't need to run ads on it and you can get real results from live streaming but on the other hand, live streaming can seem a little bit difficult for some people because you have to speak in front of camera and speaking in front of a camera. Sometimes it can be a little bit challenging, especially if you never tried that, especially if you didn't have any practice. Right. The very good tip that I can give you regarding live streaming is to feel completely relaxed and the more you do it, you will get better at that.
+
+Try to imagine that you sit down and you're talking with your friend, right? You are drinking a cup of coffee, you're having fun. You are yourself. You are not trying to accomplish something massive here. You are just trying to create a connection with one person, 10 person, one thousand people who are watching you.
+
+Right. Be yourself. Be relaxed and speak about your topic. Ask questions and ask people, for example, from where they are. The more questions you ask from people, the more engaged they will get and they will enjoy your live streaming and they will stay to the end. Mentioned the reward that you will give by the end of the live streaming.
+
+So you can create an incentive for them to stay online watching your stream and more or less that was all about this strategy and live streaming. As I said, it's not just the tips that they gave you right now, but these were the main ones and the more you practice, the better you will get at it. Right beside that building a sales funnel with email marketing. This is a side note.
+
+So the process of selling your product is not one to step. Some people think, all right, I'm going to create an ad on Facebook. I'm going to send an email to this one thousand people and I'm going to sell my product. It's not like that. If you go that direction, your result will be more or less very bad.
+
+Right. You need to build a sequence of 5 to 10 steps to convince your potential customer to buy from you. During the next upcoming lectures, we are going to learn more about how we can build the sequence of emails and how which direction your customers can go according to the decisions that they make. This is really important and generally how you should build your sales funnel.
+
+So at the end of this funnel, at the end of this sequence, you convert most of your audience into your customers. Right. So that was all about this lecture. Again, do not forget to ask me if you have any question, on the next part. We are going to start MailChimp. So if you are ready, let's go for the next one.
+
+================================================================================
+FILE: S15_L165_Introduction to Mailchimp.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 165: Introduction to Mailchimp
+======================================================
+
+Welcome to the first lesson on MailChimp. Let me introduce the tool to you. So the first thing you need to do is to click on the link in the resources of this lesson and go to MailChimp website. Create an account for yourself, click on Sign up, create an account for yourself. It's pretty simple. Just follow the steps and create your account.
+
+Okay, I'm going to skip that part because it's very obvious, right? So the next page is what you see right now, and this is how it looks right now. Let me make it bigger. This is how it looks right now that I'm recording. Let me tell you one thing, because I have this experience a lot. And this is I think this is the third time that I'm recording MailChimp, MailChimp chapter.
+
+And over the years they have changed it a lot. For example, the menu that you see on the left a year ago, it was at the top here, like side by side each other. Okay, so maybe right now that you are watching this lecture, the design of the elements inside MailChimp changed and it looked a little different. That's okay, because all the things that we are going to talk about will stay the same.
+
+Okay, so let me give you a quick tour of what we have here on the left side. As you can see, it is our menu and on the right column we have the general information about our MailChimp account. Okay. So let's talk about the left menu here. The first thing that we have is create. You can use it to create emails.
+
+The next one is campaigns for doing email marketing. The second one is automations. You create automated emails that will be triggered based on some conditions and will send email to your email list on, as I said, based on an a specific condition that you will define. Okay. I will talk about each of them in a separate lesson in a separate chapter.
+
+Okay. So don't worry about it. Right now I'm just giving you a tour. So the third one, the fourth one here is audience. This is the place that you keep the information about your users. Okay, Then we have analytics, which is obvious. Website will give you the ability to create website or landing pages, which we don't need it because we already have our website and then we have content that we can keep some kind of content on our MailChimp account like logo or some other similar stuff.
+
+Integrations will give you the ability to connect your MailChimp account to other tools out there. Okay. And then we have help and search and so on. And if you want to, right now my account is on free version and some of the abilities are closed for me, but we are not going to need it right now because we are going to practice.
+
+Right. And later, as you go forward, if you grow your email list, if you have if you get to more than, I think 1000 emails, you need to upgrade your account. Right? So this is how it looks right now. And on the next lesson, we are going to talk about audience as a first topic on this chapter, we are going to talk about audiences and I'm going to introduce each of the tabs here and show you how they work.
+
+Okay, so that was all about the introduction to MailChimp. Let's go for the next one.
+
+================================================================================
+FILE: S15_L166_Required links.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 166: Required links
+======================================================
+
+No Transcript Available
+
+================================================================================
+FILE: S15_L167_Adding a single user.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 167: Adding a single user
+======================================================
+
+So in this lesson, we are going to talk about audience Here we are on our MailChimp account and by default, when you click on audience, it will directly go to Audience Dashboard, which gives you a general information about the audiences, the users that you have on your mailing list. The next one is all contacts, which show you all the users that you already have, which right now I have zero. And then we have sign up forms. We create some kind of forms where users can write their information and then it will be added.
+
+Here we have tags, segments, surveys and inboxes. So first of all, let me show you how you can add a single user to your mailing list by yourself. So if you pay attention in the middle of the screen, we have a menu overview, manage contacts, add contacts and subscriber preferences settings and search. So I'm going to click on Add Contacts.
+
+If the design of the page looks different, you should look for this keyword, add contacts. So I'm going to click on it and you see there are two ways. Now I'm going to explain the first way right now and the second way I'm going to introduce it to you later on the next upcoming lessons. So the first one is add a subscriber, I'm going to click on it and here we are.
+
+So you can by default, add an email here. I'm going to write down, for example. tom@gmail.com. Okay. And the first name is Tom for example and about tags I'm going to talk about it on the next lesson because it requires more explanation and it's a separate topic. So for now, leave it be. Okay. So the in order for you to be able to add this user to your mailing list, you have to check this part.
+
+This person gave me permission to email them. So click on it. And if you want to update an a mailing list that you already have or a user that you already have, you want to make some changes. You can click, you can check the second option as well. If this person is already in my audience, update their profile.
+
+Okay. But because we don't have anyone, I'm just going to leave it be unchecked and I'm going to click on Subscribe. And it will create this user, this audience, the first contact here. Okay. So if I go to all contacts. Right now we have one contact here. The email is Tom at gmail.com. First name. Tom There is no tags on the next part.
+
+I'm going to tell you what tag is about and the status of this which is subscribed right now. We have other we have different statuses like unsubscribed subscribed and so on, and the source is that the admin added, I did right now and here we have contact rating. So this will be increased or decreased based on the reaction that your user will have. So for example, if I send ten emails and Tom here open all of them, the rating will get to five.
+
+This way I will understand that Tom is one of my big fans or one of my great customers that is very interested in what I'm sending to him. Okay. On the other hand, if Tom doesn't have any reaction, if he doesn't open the emails and so on, this number will be decreased to one. Okay. And the next tab, the next column is the added date and last changed.
+
+Okay. When we modified it. So this is how you can add a single user to your contact list. On the next lesson, I'm going to talk about tags, and after that we are going to learn the different ways that we can add a higher amount of users to our contacts. Okay, so that was all about this part. I strongly suggest you that step by step do these things that I teach you with me.
+
+So, for example, pause the video right now before you go to the next lesson. Go on your MailChimp account and add a single user to your account. You ready to do this? Yes, sir. This way you will practice and with practicing you will absorb all of these knowledge and it will stay in your mind longer. Okay, so that was all for this part.
+
+See you on the next one.
+
+================================================================================
+FILE: S15_L168_Mailchimp tags.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 168: Mailchimp tags
+======================================================
+
+Welcome to the next part. During this lesson, we are going to learn more about tags. So let's say we have a website and are on our website. We have six users, so here is our website users list. And the first one is Sarina. Kiyan Nikalje, Riro, Darrius and Naveed. So we have these six users on our website.
+
+Now let's say on our website we have a product. So product one list and let's say from these six users, three of them, the first three purchase our product one. So sorry. Now Kiyan and Nika purchased product one. So we have them both here as our website users and we also have them here as a user who purchased product one.
+
+Now let's say we have another product as well. product two, and for product two, only zero and Darrius purchase it. Okay, So under product two, we have the name of our users or our customers who purchased product two, which is zero. And Darrius and Naveed here, he doesn't purchase anything. Right. So this is how our website looks like right now to each of these names that we have here, website users or product one or product two, we call them tag.
+
+Now, this way we can add tags to each of our users and it will help us to target those users more efficient. Meaning, for example, I can write an email and send it only to the users who purchased product one or I can write an email and send it to the users who didn't purchase any product. Naveed So what we are going to have here is that for each of these users, we have a specific profile, right? We saw it in the previous lesson.
+
+For example, for Sarina, we have a profile and Sarina on his profile. She has a section which is about tags. And on that list we write down the tags that Sarina has, which in this case is website users and product one. It goes the same way for Kiyan as well, and the same way for Nika and for Rita. We have website users and product two because rerun their use purchase product two same way it goes for Darrius, but for navigate we only have web users website users tag.
+
+Okay, so let me show you how it will work on MailChimp. Here we are in our MailChimp account and let's click on tags. And in this part we have the ability to create different tags for our website based on our needs. So I'm going to come here and click on Create Tag, and here I can write the name that I want, for example, website.
+
+User. Okay, So I'm going to click on Create and it will take a couple of seconds and it will create that specific tag. Now you can create other tags that we talked about it right now. Let's click on Create Tag. Let's write down product one. Okay. And then next, let's create product to. Now I'm writing just numbers here.
+
+Product one, two, three. But in real project you should write down the name of your product. For example, if you have a lot of different products, you can specify it by writing down the category for it or create different tags for each category. You get the idea, right? The reason that we create this tags is that it will give us this ability to target our users much easier.
+
+Okay, so you have to think about how your website is and what do you have on your website and based on the things that you have, create different tags. As I said, for example, you can create the name of the product or the ID of the product. If you have a lot of different products, you can create tags for each of the categories that you have on your website. You can create tags for the conditions.
+
+For example, customer or not customer. Okay, and so on. For example, refunded customer can have another tag. So later you can target them another way. So this is the tag for product two. I'm just making examples so you get the idea better, right? So here we have three products. Let's create another product.
+
+Here we have three tags. Let's create another tag which is called customer. Okay, Let's say we give this tag only to the users who purchased a product. Okay, so these are more or less we can call them paid users, right? So we have four tags right now. Now if we go back to all contacts and click on Tom. This is Tom's profile.
+
+Here we have his email, location is unknown and email engagement, the open rate, the click rate and so on. If you scroll down, we see more about his activities and here we have the ability to add tags. Or when you are creating this contact, this specific contact, you can add the tags there as well. I'm going to click on Add Tag, so I'm going to click on website user.
+
+Okay. And that's all You don't need to save it. It is saved. Okay. So if I go back to all contacts, if we look at the tags that Tom has here, we see website user. Now that was all about tags. Again, I encourage you to practice it right now. Go to your MailChimp before you watch the next video and create different tags and after you created them, try to assign it to 1 or 2 of your users.
+
+Okay, so that was all about this lesson. And the next part I'm going to show you how you can add a different number of contacts at the same time from different sources. Okay, So that was all about this lesson. I will see you in the next part.
+
+================================================================================
+FILE: S15_L169_Import contacts.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 169: Import contacts
+======================================================
+
+Welcome to the next part. In this lesson, we are going to learn how we can add different number of emails at once to our contacts list. Okay, so here we are on our MailChimp account and click on Add Contacts and then click on import contacts. Now here, as you can see, there are three different ways import from another service which it requires integration, which later we will talk about it.
+
+Right now we are going to only talk about the second and the third option now because I zoomed its look it looks like this in general. Okay, so upload file or copy and paste. So I'm going to click on upload file and then click on continue. And here I need to add a CSV file. Now on the resources of this lesson, I added a CSV file which includes the first three email that you see here.
+
+Okay. So it's a file which look like this. Okay. It's a CSV file and as you can see on it, it's very small. Maybe it's hard for you to see it, but in general, on this CSV file we have Sarina Qian and Nyca. Okay, As you can see here, we only have these three users on this CSV file. Okay? So you can go to the resources of this lesson, download that file and then come here and upload it.
+
+So I'm going to click on Browse and this is my CSV file. I'm going to select it and click on open and click on, Continue to Organize. And here I need to select the status of the users on this CSV file. And as you can see here, we have these options subscribed, unsubscribed, non subscribed and cleaned. So let's say these are the people who signed up on our website and we have their information from our website.
+
+So they are subscribed. Okay. And you can again select this option which if you already have any of these contacts on your contacts list, it will not add a second one. It will update it. Okay. So since this is our first file, I'm not going to select it. Click on continue to tag and here you need to select tags for these users.
+
+Now here there are some suggestions, for example, the year that you are in staff, influencer member and so on. But if you click on this dropdown menu, it will show you the tags that you already have and you or you can write it down and it will bring it for you. I'm going to select website user and these three purchased product one. Okay, so I'm going to select product one as well, continue to match.
+
+And here if you pay attention, these are the columns that we have on our CSV file. As you can see here, we have ID, email and then first name. Now email is clear and understandable for MailChimp. First name is clear and understandable for MailChimp, but ID it's not clear. I put it here because I wanted you to practice what you should do if you have some column that is that it's not defined on MailChimp and how what you have to do to fix it.
+
+First of all, these IDs here are representing the ID of our users on our website. Okay, you can have it or you can remove it. It depends on your own needs. And here I need to define what this column is about. Okay? So I can come here inside this list that MailChimp already have and select, for example. Is it a language or what is it?
+
+Is it an IP address? Okay. If it is not in the list, I have to create a new field and here I need to select a name for this, a label for this column, which is ID. Okay. Or I can write it with capital letters ID and it's a number. Right? So click on confirm and now it is solved. So finalize import and then complete import.
+
+Okay. Usually after you import it, it will send you an email and it will tell you if it was successful or unsuccessful. Let me see if I received an email like this. Yes, I received it here. I'm not sure if you can see it, but the email it says, I'm not sure if it is clear or not. The email says it said it is failed.
+
+Okay. So inside the email it will tell you why it is failed and it will give you a link and you can click on it and it will show you the problem or the issue with it. Okay. So the reason that it has failed right now is because before I recorded this lecture, I already added these users and then I removed them permanently.
+
+And based on the way MailChimp works, if you remove a user permanently, you cannot add them again. So I'm going to make some changes to their emails so I can add them again. Okay, I'm just going to add a number to each of them. Okay. At the end of. Their emails. Okay. So I won't face failure when I when I import them to my machine.
+
+So I'm going to remove the second part. Okay. And I'm going to export this. Come here and download it as a where is it? CSV file. All right, so this is the updated one. So I'm going to go back to. My contacts. And right now I have one. Let's come here and do it again. Import users, upload a file. Let's click on Browse, add this file here, continue to organize.
+
+And they are subscribed continue to tag. These are website users and product one and also they are customers. Okay, so they purchase a product. I forgot to add this one continue to match. Now we already defined ID column. Now it's okay. And finalize. Import and complete import and let's see what happened. Let me check my emails here.
+
+And audience import completed. Okay, so right now there is no issue. And on my email it is showing me that I have imported a total of three emails successfully. I can click on view Imported Contacts. And it will come to all contacts here and it will show me only the ones that I just imported. So here we have Nika, we have Kian and Sarina, and here we see their tags, they're subscribed and so on.
+
+Now, the thing is that you may say that, all right, what happened to the first email that we created right now we must have for email. Right. What happened to Tom? If you pay attention here at the top, there is a message three contacts matched your conditions. Edit segment or save segment. Okay. About segments I'm going to talk about on the next lesson.
+
+But here, for example, I can tell you that it added a filter and this is the result of that filter. If I click on this cross here, we will see all of our users, which we will have Tom as well as our website user. Okay, so this was the first way to add email contacts. Let's try the second one. Copy and paste.
+
+This is really easy, so let's come here, click on, continue and we have to copy and paste the list of the emails with all of those columns here. Okay, so I'm going to press Ctrl Z here and let's remove these because we already imported them. I'm going to cut this and bring it here. You can download this second list from the resources of this lesson.
+
+Let me save it for you and as a CSV file. Okay, all you need to do is to open that file. If you have Microsoft Excel, you can open it with that. Or same as me, I'm using Google sheets. Okay, You can just go to Google, write down Google sheet, right? Go there, create your account. It's very simple and easy and it will give you something, a page like Excel.
+
+But it is online and it is free and you can use it as much as you want. Okay, so all you need to do is to select all of them, press Ctrl, C or command and C, depending if you're using Mac or Windows, come here and paste it. Okay, So we have on the first line, we have ID, email, first name, Then on the second line we have their ID, for example, for email and first name. Okay, So continue to organize.
+
+And again, there are subscribed. And let's add the tags. I'm going to add website user, customer and oh, I forgot. Um, product to let's go back at the top. You see, we have all the steps. You can go back again product to continue to match, finalize the import and complete the import. Let's check our email.
+
+I'm going to click on View Imported contacts And. Also check my email and it is complete. Right? So here it is. Rewrote our use. And Naveed. Now Naveed didn't purchase the second product, so I'm going to go inside his profile and remove product two. And because he didn't purchase product two, he is not a customer.
+
+Okay. And let's go back to all contacts here and let's remove the filter. And these are the users that we have right now. We have Tom, sorry, Nokia, Nico and so on. And you can see the tags. And if we scroll here, the source here for these three is the list imported from copy and paste files. For these three it is list imported from CSV file and this one the first one Tom added by admin.
+
+Okay, so that's how you can add different amount of users at the same time with different kind of information. For example, you can have more columns, you can have less name, you can have birth date, you can have a lot of different things, okay, depending on your website. Okay. So that was all about this lesson.
+
+On the next part, we are going to talk about segments.
+
+================================================================================
+FILE: S15_L170_Form builder.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 170: Form builder
+======================================================
+
+Welcome to the next lesson. Till now, we have learned about how to add contact to our contact list and also how to create tags for each of them. Now it's time to have a look at sign up forms. So here we are in our MailChimp dashboard and under audience tab. Here we see signup forms. I'm going to click on it and on the next page we have five options form Builder embedded forms, subscriber pop up, contact form and form integrations.
+
+I'm going to start with Form Builder, so I'm going to open it and let's come here and let me collapse the left menu. So this is what we have here. The first thing that we can edit here is the type of form that you want to edit or make changes. So the first thing that is selected is sign up form. So if I click on it, there's a drop down menu that we can select from.
+
+For example, we have unsubscribe form and there are other forms like for what to a friend form, update, profile, sample form and so on. But also if you pay attention, there are some other things like email, final, welcome, email, goodbye, email profile, update, email. So here not only we can edit forms, but we also have the ability to edit the emails that you want to send to our users based on some specific tasks. Okay, so I'm going to stay on signup form and the next option, it's not important.
+
+It gives the ability to the users to just look at the forms with a simple style or not. Okay, so it's something useless and I'm not going to talk about it. And the next option here is the signup form URL. There's an address here, so if I take this address, copy it and paste it in a new page, we should be able to see the signup form that we are working on right now.
+
+So if I come here, you see, this is the signup form that we have and here we see it. Okay, so let's look at what we have here. There is three tabs here. Build it as a first one, design it, translate it. So right now we are on build it on Build It tab. We have the ability to add different kind of fields to our form or make some changes in the content or text or title.
+
+So for example, here we have the title is Priya. Priya is, Priya is the name of my audiences, the list name. Okay. If you have a pro account, you can have several lists on your MailChimp account. But right now, because I'm using free version of it, I only have the ability to have only one list. So this is that.
+
+But I can click on Remove and remove it from here. And if I come here and refresh it, we don't have the title anymore, but we have the ability to add a header, an image or another kind of title, use text or change the image. You can add some banners here as well, right? So under it we have a message. You can add any text here.
+
+You can explain something about this form or for example, if it is a subscriber form, you can usually people write down that you can always unsubscribe if you want, or we just use this, we just use your contact to send you, for example, promotional offer. You can explain whatever you want in this part. So I'm going to just write down this is just. As.
+
+A sample. Text. Okay. I'm going to save it. And again, if we come here and refresh it, we'll have our text here. Now, the next thing right now, I have two fields here. So if I click on one of them on the right side, if you pay attention, we have a sidebar which has two tabs, add a field or field settings.
+
+So if I select a field here, it will jump on that field settings. So it is the field type is email, this is the label for it. I can change the email. For example, write down address, okay, email address and then click on Save. And if you refresh here we have email address. Okay, but I prefer email. I think it's better.
+
+So I'm going to go back to that one. And under it we have a field tag which it's not editable. We have required field which is not editable as well, but it is checked because anyway, we are our main purpose here on MailChimp is to capture emails right? So this is not changeable and it is required. Then we have the visibility of the field and we can change the help text here as well.
+
+For example, right now it is written write your email here. So where we see the help text, if I click on this field and I want to write something under it, it will show me the help text. Okay, so you can change it here as well. If I click on full name. Now here, those options that were locked on the previous field, now it's unlocked and we can change it.
+
+For example, we have field tag, which is name and later I will talk more about it. But right now I'm just explaining it very quickly. This phrase here, this tag, we can use it later to mention in our emails. For example, you send an email to your email list and you want to mention the user's name on the email subject.
+
+So every person who is receiving the email, their subject will be different to others. My name is Pooja. When I receive the email in, the subject is written for example. Hey Pooja, you want this discount? For example, if you receive it, you will have your name for example. Hey, your name. Do you want a discount?
+
+Okay, you get the idea, right? So this is for that this field tag. But anyway, later when we get to that, I will explain more. We have the required field. You can turn it on. So the user must fill both of these fields. You can make it visible or hidden. You can add the help text. And the last one is the default value.
+
+You can write a default value here. So every time that the user want to write something, complete this form, there is already an answer for it. But for firstname, it's not reasonable. But there are some other fields that you can use default value for them, right? So this was the field settings. If I come to add a field, you see we have a number of options here.
+
+We have text number, radio buttons, checkboxes, drop dropdown, date, birthday address, zip code, phone website and image. Okay, so if I, for example, click on website, it will add website here, right? And you see it's selected right now and we are in the field settings. We have for example, the label is website, the tag is this word here, this keyword, and there are some other options for it.
+
+For example, here I can add a default value to it. And every time that a user want to complete this form and create their account, for example, on our website, they will already have a default value. But it's not necessary. I'm going to delete this field and to delete it I need to write down the word delete in all capital letter so it delete it.
+
+Okay, so this was all about the first part. Okay, build it. The second part is about design. Okay, so you see, there is a bug here right now. Maybe later that you're using this platform, it is fixed. But anyway, when you come to this page and you move around between tabs on design it tab, it doesn't show you the settings to design, so you have to refresh it once.
+
+J when it is refreshed and you come to the design tab. Now we have the settings. So here we can change the design, you can change the color of the background to whatever you want. Okay? I'm to put it on something like this. Okay. So this was all about page background. And now under page we have header as well.
+
+If you add a text to your header, you can change the font size, the line height, the margin bottom margin bottom is the distance from the header till the form. For example, if I put 300. And if I press enter, you see the distance grew, right? So let's go back to 30, which it was before, but right now we don't have any header.
+
+That's why here we have an empty space. Okay. And we have a margin from top. This is the distance from top of the page to the bottom. For example, if I write down 100 and you have to write down the unit for it. P stands for Pixel. Okay. If I press enter, you see now the space here grow. Right? So let's go back to zero.
+
+Right. So we have outer wrapper right now. We don't have anything, but we can add, for example, color here. And this will, um, this is the background color for our header. You see, this is the part for our header and that background color just covered it. So if I just let it be and come here and refresh it, we should see the new design, but we don't see the background for the header because we don't have a header.
+
+Right. So these are some details that you need to pay attention and along the way you may face it. Okay. You may for example, add a background color here, but because you don't have any header, it will not show it. If I use text here and write down, this is my header. Okay, save it. Now we have a header and if I come here and refresh it now we see the background, right?
+
+Okay, we see the header and the background, but since I don't want it, I'm going to remove it. And here you can let it be. Whatever it is, it doesn't matter because we don't have a header. It will not show it in the final result. The next thing that we can change is the body. Okay? And when we say body, we are referring to the whole form that we have here under body.
+
+We have the background. Okay, which is white right now. Let me change it for you so you can see what we are talking about, this background. Okay, so let it be on white. Okay, Let me change it by writing. Okay, then the colour or the style of the default text here. Okay. I'm going to change the colour so you see the changes easier.
+
+Okay. I'm going to put it on red so it will change the colour or the style of this text here. So let's go back to. 333333 and press enter. It's a dark gray. And then we have a link style. If we have any link in our text here, we can change the color for it. Then we have forms, right? And under forms we have number of options to edit and here we have the button.
+
+Okay, it's gray. And one thing let me tell you, when you're designing a form, the color of the button should not be gray. This is a mistake. I don't know why. On default, they put it on gray because when it is gray, it will indicate it will deliver this message to the user that. There's something wrong and this button is not clickable.
+
+Okay. That's why you should not put it on gray. So I suggest you to put it on a main color of your page, whatever it is. Okay. The primary color of your page, for example. Like this. Let me show you right now. It looks like this. Okay? When I hover, it will be dark gray. But if I refresh it now, it is, um, purple, something like that.
+
+Okay. So it shows me that. All right, this is clickable, okay? This is not locked. But when I hover on it, you see the color changes to dark gray. Here we have another option text color, which is white right now. But the next option is button hover that. Let me take this. Let me copy this color code. Okay? And when I come here instead of dark gray, I'm going to use the color that we had earlier.
+
+But here it's not showing it. This is not working so well. Anyway, I have to select it myself. Okay. So I'm going to select a similar color, but a bit darker. Okay. So when I come here, you see it gets a little bit darker, right? Then we have field labels. This is the label email or full name. Okay? You can change the color, you can change the style, font and so on.
+
+You have field text what we write inside the fields. Okay, the color, the font for it, the required, um, icon. Right now you see the visibility is on hide. If I put it on show, we should be able to see this right. Here it is. You see, there is a star here. Let me refresh it for you. J. It indicates that this field is required.
+
+K can have that. Usually the color for this is something close to red. Okay, so I'm going to put it somewhere around here. Maybe it works much better than the brown color that they had. Maybe a little bit darker. Like this. Right. This is on your own. It's based on your taste and the way you want to design your form.
+
+Okay. Then we have a required legend. It's on hide. Let me show you. Put it on show. When we put it on show, it shows another part here. It shows the star. And in front of it, it's written down that this sign means it is required. So if I refresh it, we'll have it here. Okay. But this is so common. I think everybody use internet already knows about this, so I'm going to hide it.
+
+Then we have the help text. Okay. The help text. I mentioned it. When you click on the form, it appears under it and you see the color is gray. You can change that color here and error. You can change the font weight of the error and the color. So if you make a mistake, for example, if I come here and click on subscribe, it gives me an error.
+
+We can change that error by changing the color here, right? So this was the design it for the forms. And then we have the referral badge which is here. Okay, this referral badge is the badge for MailChimp that appears under your form. Here it is at the bottom of the page. And when you are using the free version of MailChimp, you cannot remove it.
+
+Okay, There are two types of it. Um, the white one. Okay. Or the black one depending on your choice, you can choose the one that you want. Okay, but it doesn't matter. I think as long as you're using the free version of MailChimp, it is there and you cannot do anything about it. Okay, so this was all about the build tab and the design tab.
+
+Now let's quickly talk about translate it. Okay. This lecture, I'm sorry it took so long, but I wanted to keep all of the information about form builder here. So anytime that you want to access it, you have it all in one package. Okay. So we have the translated here. In this part, you can change the content that you have.
+
+For example, if you want to use, for example, Persian font or Arabic fonts. Okay, you can change right to left, left to right here, you can change, select the language that you prefer and add the translation here and that will translate all the content that you have here according to what you wrote in this form. Okay, so that was more or less all about the form builder. Okay.
+
+And let me show you one thing. If I come here and if I just add some information, for example, I'm going to add priority@gmail.com. Okay. As the email and for full name, I'm going to write down, for example, I'm just going to write down my name, Pooja. And if I click on subscribe and check this part and again click on subscribe.
+
+Okay, it's done. And now if I come to all contacts, let me open it in a new window. Right now. We must have eight subscribers right here. We have eight. And if you pay attention. This was added to a to our list, to our contact. And if I just scroll, you see the source of it is hosted sign up form. Okay. So this way by only sharing this page with your users or your target audience, you can capture their information directly into your MailChimp account.
+
+Okay, so that was all about this lesson. On the next part, I'm going to talk about, um, where is it here? I'm going to talk about embedded forms and little by little we will have a look at each of them and I will show you how you can use it and where you can use it. Right? So that was all for this lesson.
+
+I will see you in the next part.
+
+================================================================================
+FILE: S15_L171_Embedded form.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 171: Embedded form
+======================================================
+
+All right. In the previous lesson, we learned all about Form Builder. Now let's talk about embedded form, which is the second option on signup forms here. Okay, So this is where we are right now, and I'm going to keep this page open and I'm going to close this one and then I'm going to open embedded forms.
+
+Okay, So embedded forms is for when you want to use the form that you just built in the form builder, but you want to just copy that form and paste it inside your website. Okay. Not hosted on MailChimp URL. Okay. Let me show you again. If we come here, where is it? Here, you see this address? Okay. You may not want your form to be on this specific address.
+
+Okay? You may want it. You see here, this is my account. But it is, um. It is hosted on MailChimp, Right. MailChimp is providing this address to me, but if I want to have this form, this form on my own website, on my own address, then I have to come here and use embedded form. Now embedded form, the way we use it, when we come here, we have four items on the left menu.
+
+The first one is form Fields. If you click on it right now, we have only two. Now, if you want to have other fields here, you have to go back to the form builder. Okay. Here, form builder. Open it then. Here. If you want to have other fields in the embedded form, for example, let's say birthdate. Okay, I'm going to add it here.
+
+But let's say I want to have it on my embedded form. What I have to do when I add a field here, if I go back to the embedded forms, if I refresh it. Now inside form fields. I have the option to add birthday as well. Okay. But you may say that. All right, I want it to be here, but I don't want it to be here.
+
+How I have to do it. Simple. Just click on Hidden Save the Field. Okay. And don't put it on required. Okay. Just hide it. And if you come here, if you refresh it, you don't see the birthday field here, but you have it on your embedded form, right? So this way you can add different. You can add different fields to your embedded form.
+
+Okay. And if you go back, the next option is settings. So I'm going to click on it. And here is the form title, the width of the form, which is 600 pixel. If I change this, for example, to 400, this is how it looks. Okay, So you can make these changes here the way you want it to be changed. The title and for example, disable all JavaScript, all the functions that for example, when you click on a menu, the drop down menu appear.
+
+I usually don't don't suggest you to disable them here unless you know what you're doing, unless you're comfortable writing the codes yourself. Otherwise just leave them be the way it is. Okay, so that's all about the settings. Let's come here to tags and here you can define if the user use this form to sign up on this page.
+
+What tag we should give them. Website user customer product. Okay. How it should be. So I use website user here as my tag. And now any time that a user wants to subscribe to our mailing list, they will have this tag in their information in our contact list. Okay, so let's go back. This was about tag and then we have the referral badge, which is the MailChimp.
+
+Here we have the light or dark option and you can remove it, but you have to upgrade your account. Okay, so I'm going to let it be like this and then I'm going to click on Continue and then it will give me the code. Okay. The code for this for. And all I have to do, I have to copy this code and paste it in the codes of my website.
+
+Let me show you quickly. Okay, here we are. And I'm going to copy all of these, right? And I'm going to open one of my websites, for example. Darren. And I'm going to come inside the coats here. Now, basically, you shouldn't do it this way that I'm doing it, but I'm just doing it this way to show you how it will look.
+
+Okay. But in general, you have to paste this code in the source code of your website. Okay. What I'm doing here is just I'm manipulating the code that I look at them. Okay, This will not have any effect on the website, so I'm going to come here to the body, for example, under. Um. Here, let me just change it.
+
+Bring it. Make it like this. There. Is this. Okay? I'm going to add it somewhere around here. I'm going to add it under the section. Where is it? Let me see. This is the home intro, right? Okay. Yes, I'm going to add the form under this one. So we have the header and then we have a button here. And under the button I'm going to add my code.
+
+So I'm going to right click on this section and click on edit as HTML. I'm not sure if you see this. Maybe it's too small. Okay, let's make it bigger. Okay, I'm going to come here. And I'm going to paste all the code that I received. Okay. And then I'm going to save it. As you can see, that embedded form appeared here.
+
+But you see some of the content. For example, the let me make it bigger, the color of the title change, the color of the label changed. This is because I already have some codes on my website that is affecting this specific content. Let me show you what this is. For example, this is H2. Okay, I already have a code on my website that changed the color of H2 title, right?
+
+This is why this is happening, right? So if you know what you are doing, if you have access to the codes of your website, this should be really simple. Either way, if you're using whatever tool you're using to build your website, if you're hard coded it yourself or if you're using other platforms like WordPress, it should be very simple to make some changes and make it the way you look you want it to look like, right? So this is how you can add embedded form to your website.
+
+But as I said, what we see here is just the changes that I made for myself. And if I refresh this page, all of these will be gone, right? So that was all for this part. Let me come here. Yeah, that was all about the embedded forms. Okay. And on the next lesson, we are going to talk about subscriber pop up.
+
+Okay, so that was all about this lesson. If you have any question, write it down for me. If not, let's go for the next one.
+
+================================================================================
+FILE: S15_L172_Subscriber popup.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 172: Subscriber popup
+======================================================
+
+All right. On this part, we are going to talk about the next option on sign up forms, which is subscriber pop up. Okay. The name is obvious. It's about to pop up. Right? So I'm going to open it here. And what we have inside subscriber pop up, we will be able to create a pop up on our website and show it at a specific moment.
+
+For example, you can show this immediately. You can show this pop up when the user want to leave the page, leave the website, or you can show this to your user when the user scroll till the middle of the page, right? So when you come here for the first time, as you can see at the top, it's showing me an error and it's written. Connect your website to publish your pop up on your site.
+
+Okay. So the way you should do it is you can just come here and click on it and mention the name of your website. Okay? Then accept the terms. Then it will give you a code and you have to paste it on the head tag of the page that you want to show this pop up. Okay. You will need to add some code to the head tag of your website to get it connected.
+
+Okay. Then it will be connected to your website and then you will be able to show this pop up on your website. Okay. But because I don't want to do that right now because we don't have a specific example for the website I'm going to click on. I will do this later. Okay. And there are two options here. Either we will show a form or a success message.
+
+Okay. So both of them, you can edit them here. You can change the text here. Okay. Or on form, for example, you can add an image here. You can change the text, subscribe to our newsletter, you can change the text here, you can change the fields. Or if you want to add other fields from the fields that you already added in the form builder.
+
+You can add them through this part and then we will have. The subscribe button, you can click on it. You can make all kinds of changes that you want. For example, if you want it to be on the center. We're on the right or stretched all the way. Can do it right. And you can add a text at the bottom as well.
+
+On the left side, we have two, three options. The first one is the style of the fonts of the colors for the font for the texts. Okay. The size of them. Right. Okay. You can make these changes here. And if we go back, then we have the layout there. There are some suggestion layouts here, for example. You can select the one that you want.
+
+These are some, I think. Yeah. By default, the first one. The third one was selected, right? We have this one without an image or this one. Okay. So you can select the one you feel comfortable with. Right? And the last item here is settings. Okay, So here we have the opacity, the overlay opacity of the background.
+
+Okay. So you want it to make it completely dark. Okay. When it is on 100%, you don't see anything on the background from your website. Okay. It's a pop up. It will appear with a dark background behind it. If you do it this way, you will see some part of your website in the background. And like this you will see completely your website in the background.
+
+Now here is the condition. How do you want to display it? Right now? It is on immediately. Okay. So immediately when we load the page, this pop up will appear, which is not fine if you ask me. From marketing perspective, we have after five second after 20 seconds, scroll to the middle of the page, scroll to the end of the page and exit.
+
+Okay. I usually suggest between these three. Okay. Between these three and in some cases, after a couple of seconds, usually 20 seconds sounds fine, but immediately or after five seconds, I myself will not go after it. Okay. And the reason my reason is because, um, in some specific cases it works, but in most cases it doesn't have a positive effect.
+
+Besides that, it annoys the user. Right. We can change the position. Okay. You can put it on side or not. But anyway, here we have also the option of removing the MailChimp badge. But because we are on free version, we cannot do it. Okay. And when you are done designing your form, if you click on preview, you will see the form and how it looks here.
+
+Okay? And this is how it looks on phone. Right. So let's exit the preview and when you are done, you can just click on Save and publish. Then you get to the part that you have to add your website and connect your website to MailChimp and then add the code that MailChimp gives you to the head tag of your website.
+
+And when I say head tag, let me show you. Every website has this part. Every web page, for example, these are the codes for this page that we are in right now. If I zoom in, if I come here, every web page is built by two main tags, the head tag and the body tag. The body tag. Everything that we see in a website exists inside the body tag.
+
+But the head tag has the information about the web page. Okay. The name the title of the webpage that we see here at the top, the icon for it. Okay. And so on. Many other stuff that you can see here. Right. So you have to add the code that MailChimp gives you inside the head tag. For example, this is a head tag.
+
+It doesn't matter at the top or at the bottom or at the middle, wherever you want. You can add that head, that piece of code there, right? So that was all about the the subscriber pop up and how you can edit it on the next part. Quickly, I'm going to point out to contact form and form integrations all at once.
+
+Okay. So that was all about this lesson. Let's go for the next part.
+
+================================================================================
+FILE: S15_L173_Contact form.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 173: Contact form
+======================================================
+
+Till now, we have learned the first three items on the subscriber forms. And now it's time to have a look at the remaining two, which is contact, form and form integration. So here we are under subscriber forms. We have contact form and form integrations. Let's talk about contact form first. Here, you will be able to create.
+
+Let me come here. This is what you see from the beginning here. You will be able to create a form so your user, the users of your website, can contact you. Okay. It's a contact form and it is hosted on MailChimp, right? So you can make some changes here, add images, change the title, change the fields the way you want it to be changed, a position, subject, email message and so on.
+
+Then you can put a checkbox here to push them to subscribe to your email list. Also, you will be able to add other fields here depending on your needs. Okay. And if you want to edit each of these fields, just click on them and you will be able to change the fields as well. Okay. Even the submit button. Anyway, you can style it the way you want it to be.
+
+You can change the color of background here, and this is the first part. When you are done, click on next. Okay, This is the message that your users will receive after they submit the form. Thanks for contacting us. Okay, you can change that as well the way you want it to be. Click on next, then you will be able to add a tag to the users who submitted this form, which is optional.
+
+You can do it or you can skip it. I'm going to skip it for now and by the end. Okay, this is our form, the way it looks. Okay. And here right now, it is unpublished. I can click on publish form and this is the URL for this because it's not published yet. It's not showing me anything. But if I click on publish, okay, then the status changed to publish and if I open this link.
+
+Now we see this contact form so we can put this link in your website. You can, for example, have an item on your menu. Contact us and anytime that someone click on it, they will jump on this page and they can contact you. Okay. And then let me show you how it would work. For example, my email is pooja at gmail.com.
+
+Um, for example, I have I'm I'm contacting regarding a refund. And I'm asking, how can I get a refund? On my. Recent request. I don't see the buttons on the keyboard because of the microphone is a little bit hard. So question mark. Submit it. Okay. Now, when it is submitted. Okay, what will happen on our MailChimp account?
+
+The message that the user sent us will come here. If I come to the dashboard of my MailChimp under audience here we have inbox. Okay, if I open it. The messages that we receive through contact Us form will appear here. Okay, so you see we have a new message from Puyo, Puyo gmail.com. And the title is The subject is Refund, and then the text of it, the time and so on.
+
+It's here. Okay, I can add comment. I can mark it as done. Okay. If I add comment, it will send an email to this user. Okay. So here you will be able to communicate with the people who use the contact form. Okay, so that's how you use contact form. I'm going to close it here. And the next item that we have on our list is form integrations.
+
+Now, form integrations is for when you want to connect your MailChimp forms to some other platforms that you are using. For example, let me close this part. For example, these are some integrations that is suggested by MailChimp. Okay. You can come here. You see, we have Squarespace, we have a convert flow and some other platforms.
+
+Typeform, if you are using these platforms, you can come here, click on each of these items that you are using and then connect MailChimp to that platform. And this way you can, for example, use MailChimp in that platform depending on what you are doing. So I'm not going to go there. But if you have any question about them, you can always ask me and I will explain for your specific case, okay, but since it's not very much connected to what we want to do and our goal here, I'm not going to explain it here inside this lecture.
+
+Okay. But in general, I wanted to have you to have a general overview, right? So more or less that was all about the. Sign up forms. On the next lesson, I'm going to talk about segments, and after that we'll have surveys and then we will close audience tab for good, and then we will continue with learning the rest of the MailChimp platform.
+
+So let's go for the next part.
+
+================================================================================
+FILE: S15_L174_Segments.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 174: Segments
+======================================================
+
+Welcome to the next lesson. Till now, we have learned about all contacts, tags and subscriber forms. Now it's time to have a look at segments. We already seen it before, once. So here we are in our MailChimp dashboard and this is segments under audience, so I'm going to select it and segments give us this ability to somehow filter our contacts.
+
+So I'm going to come here. There are some pre-built segments, as you can see, for example, new subscribers and under there's a description and it will target the subscribers that joined our contacts during the past seven days. Active subscribers. Okay. And inactive subscribers. These are some pre-built segments, but you can come here and click on Create and create your own segments.
+
+Now, the first thing that you need to do is to select a title for it, for example. Recent dash? 30 days. Okay. Right. And then you will be able to add conditions to it. So click on add condition. Then here we will have a list of different conditions. For example, target the audiences that has this specific tag.
+
+For example, I'm going to select Tag. Okay. And I want to send, for example, email to website users. Okay. So I will I will do that. But based on the title that I selected, this is not the right condition, so I'm going to remove it and click on add condition. And if you scroll down here, we have a condition that is called date added, so I'm going to select it.
+
+And we can select after a specific date. Okay. Or before a specific date or it's within a specific date. So I'm going to say it's within the last 30 days. Okay. That's all you have to do. Then when you're done with the conditions, you can add more than one condition. You can click on, add another condition and do that as well.
+
+Okay. When you're done, click on review segment and then it will show you the conditions that you have. And based on that condition, it will show you the users that you can target and the number of users. For example, right now, it will target eight contact lists. Okay. So I'm going to save the segment. And when we are done later, we can use this segment.
+
+First of all, we already have it here inside segments page. We can see it here. And also when later we want to do something, for example, we want to send an email to our users. We can target a specific segment. Okay. So generally, if I want to summarize it, what it does is that it will filter through your contact list.
+
+Okay? It will select a specific number of people based on the condition that you define, and then you can do whatever you want with it, right? So that was all about segments and later on other sections like automation or campaigns, we will use segments more. Okay. So that was all about this part. And on the next lesson, quickly we will talk about surveys because I just want you to know how it works.
+
+But in general, it's not very connected to email marketing that we have here. Right? So that was all about this lesson. Let's go for surveys.
+
+================================================================================
+FILE: S15_L175_Survey.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 175: Survey
+======================================================
+
+All right. So on this lesson, we are going to talk about surveys under audience tab. So here we are and I'm going to click on surveys. Okay. Now it's really similar to Google Forms where you want to create a survey and send it to a couple of people and they just filled some forms for you. And then you use the answers to analyze your business or your product or whatever you want to do it.
+
+But in this case, you will create a survey, but you have the ability to send it to your subscribers. Okay, to your email subscribers. So here we are. You can select the audience that you have, but because I'm using I'm repeating this again, I have mentioned it before because I'm using a free MailChimp account.
+
+I only am able to have one list of audiences, but if you have a pro account paid version, you can have other audiences here as well and you can select it. So I'm going to click Create Survey. Right. And then when we are here, we can click on this plus sign and then add whatever we want based on the survey that we want to create and provide to our users.
+
+For example, I can come here and add an introduction. It can be a video, it can be a text, it can be an image. I'm going to select, text and write down. This is just an introduction. Okay. And I can preview it by clicking on preview. This is how it looks right now. We have a submit button and an intro. Okay.
+
+All right. So let's go back. Okay. And then under it, I can add, for example, email. Okay. Or let's say if you have the email address of the user, we can add other things. We can ask questions. For example, open text. Okay. I can ask a question, for example. Question one. Okay. And the answer goes here, I can make some changes.
+
+For example, the type of the field is here on the right side. You can change it. You can make it required or not, you can duplicate it and so on. I can add other fields like checkbox. Okay, which product you like the most? Okay. And then we have, for example, product one. Let's add more options product to and for example, product three.
+
+Okay, so in general, this is how you can add different types of fields, create your survey and when you are done, let me click on preview so you can see how it looks right now. Okay? When you're done, you can click on Continue to Design, and now you will be able to design it. You can add a logo to it, your brand, you can add some custom messages.
+
+Okay. For example, the survey title. This is the title. Okay. And we will be able to see it here. Then we have the Submit button label. Right now it's submit. You can change it. The configuration messages, for example, here we can have we can edit the thank you message. After the user click on submit, they will receive a message.
+
+Okay, we can configure that closed server message. This survey is no longer accepted. Response. Okay. The survey is closed and required response error and so on. Then we have a style here. We can change the color of the background of the button, the primary button here and the background text color here. You can change this colors and when we are done okay with the branding, custom message and the style, when we are done, click on review.
+
+Okay, You can add you can turn on the notification. So when someone fills your survey, you receive a notification and email and also you can receive daily summary from it and you can do this based on your needs. And when you are done, click on continue. Then select a name for it. You could you could select the name on the first tab of the previous page.
+
+Okay. And when you are done. Okay, share your survey with your contact list. Okay. We have our survey. It's ready. Now we can, for example, email the survey to our audiences. Okay? Create a new email and send it. Now, I'm not going to talk about this part because we already we didn't talk about campaigns and sending emails or automations.
+
+Okay. But we will talk about it later. Anyway. You can come here and create a new email and send your survey survey there. You can just copy the URL. This is the URL of the survey and if I open a new page and paste it here. We will have the survey here. Let me make it bigger. And you can just share this URL with some other people so they will fill out.
+
+Okay. And more or less that's all about the survey. As I said, I'm not going to get into surveys a lot because this is some additional tool that you can use on MailChimp. The main goal of MailChimp is to do email marketing and connect it to your website, right? So when you want to do email marketing, you will be doing it, you will be doing it easier, you will have all the necessary tools, you will have automation and everything is available, right?
+
+This is the survey tool is an additional tool here for you. There are other tools out there, like as I said, Google Forms, if I'm not mistaken, we have Survey Monkey, right? So you can use these platforms to create survey. And send it to your users and then analyze the result. But when you do it here, it's everything in one place.
+
+Okay. It's based on your own decision. All right. So that was all about this part. We already covered everything inside the audience tab. And the next lesson we are going to talk about campaigns. Then we are going to talk about automations and analytics and so on. Okay, so that was all about this part. If you have any question, don't forget to reach me and I will see you on the next one.
+
+================================================================================
+FILE: S15_L176_Email campaign.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 176: Email campaign
+======================================================
+
+Welcome to the next part. Till now, we have learned everything about the audience tab. And in this part we are going to focus on campaign. So here we are in our MailChimp dashboard and as I mentioned, we already talked about Audience Okay, We learned about audience dashboard contacts, signup forms, tags, segments, surveys and inbox.
+
+Now it's time to have a look at campaigns. So when I click on campaigns, it will go to all campaigns. And if we already have some campaigns, some emails that we send or some automations, it will show us here. Okay, so when we are here, we can come and click on Create campaign on the right side, as you can see.
+
+Here on the left side. On the next page, we have a menu. We can create email, we can create automations, website landing page and creative assistant. Now, I'm not going to talk about these three because it's not really related to email marketing. Right. And we don't need it. We already have our own website and I'm going to focus on these two.
+
+Now, if you pay attention in the middle of the screen, we also have similar options. I don't know why they put ones on the left side and ones in the middle of the screen. But anyway. We can send a regular email automation or create a landing page. If I click here on email, we will have three options regular, which is the same thing as we have here in the middle of the screen.
+
+Then we have plain text and templates for the emails. Okay. About automation, I will talk about it on the next upcoming lessons. So I'm going to come here, click on regular or you can come here, click on regular email, doesn't matter. And on the next page you have to select a name for your campaign. Okay, what your email is about.
+
+Okay, just select a name for it. Is it a new product or it's a for example, welcome email or whatever it is, you should select a name for it. Right now I'm going to just select a random name. I'm going to just mention test two. Okay, I'm going to click on Begin. And. On the next page. Right now that I'm recording, they have two options to build your email.
+
+Okay. They have a new builder which is on beta version and and a classic builder since I think they will take down classic builder and replace it with New Builder soon. I'm going to talk about new builder, but they are similar. Okay. Even if you want to select Classic Builder, it's very obvious you can understand it.
+
+Anyway, I'm going to select the new builder, which right now is on beta version, and on the next page I will be able to select my template. Okay. I can start from scratch or select some of these templates that already have some structure in the email. Right. You see, here are some of the email templates that are already okay.
+
+For example, I can select this one and just change the text, the title and the images and replace it with my own. Okay. And if you upload your content, your for example, logo, your images of the products that you have on MailChimp, there is a part you can upload them there. It will also suggest something based on the content that you have.
+
+But anyway, here you will be able to select a template or you can create a template for yourself and save it. So later you can come to save templates and use that draft emails. We have recent send emails code your own template. You can write the codes for it as well. But anyway, I'm going to stay on MailChimp templates and select a start from scratch.
+
+Okay, so here we are inside our email builder and you can make some changes. You can for example, here we have the logo if you don't want to have it here or if you want to change its position, you can do it. Okay, that's up to you. But anyway, I'm going to delete it. I don't want to have the logo here. I don't want to have this top header here.
+
+Okay. I want to start with my title and a text under it and for example, an image and so on. Okay. If you want to add something, it's very simple. All you need to do, you can just click on it and drag and drop where you want to add it. For example, let's say on Under the button, I want to add a heading, right?
+
+It's this way or I can come here. If I want to change the content, I can just select the title or whatever I want to change and replace it with my own content. This is the new title. Okay. And when you select an element here on the left side, as you can see, you can make some changes, you can edit it. Okay, For example, the background color, the paddings, right?
+
+You can make some changes. For example, the top padding if I add it. Okay, you see the distance from the. Um, title till the top of the email will be increased. All right. And if in case. If you want to change. And in case if you want to change the look of it using code, you can just select code here. And here we have, for example, H1, we have P, okay.
+
+And you can make some changes here as well. Anyway, this is how you can edit an element. This is for example, an image. I can come here, add my image or change its position. Right. Add the link to it. So when someone click on this image, it jump into a link, right? And then we have the rest of the settings that we already met Here we have a button.
+
+It's the same way, right? You get the idea. It's very obvious and very simple. We can change the color of the button. Okay. For example, let's make it purple to be set with my background color. That's amazing. Right. If something like this. And for example, here we can change the text color. Okay. Or we can, for example, right now it has a border.
+
+Okay. We can decrease it or increase it the way you want it. Okay. Make the button. Change the button size to medium, large and small. Right. You get the idea. For example, it can be rounded. Okay. Or like this. Or where you want it. Or you can give a specific number for, for example, this part which is rounding the corners.
+
+Okay. So this was about editing the button. And anyway, you can add whatever you want here. You can add a survey. If you add already added your product to MailChimp and connected MailChimp to your store, you will be able to add products here. If I drag and drop it here, it will tell me that products, unlike new ways to reach out to customers online, but in order to use it, we have to connect our store with to MailChimp so we can select our product.
+
+Okay. There are some other elements here that you may find interesting. The social and logo Divider Spacer. Okay, so it's very obvious. And at the bottom of this email we have some interesting tags that based on your account and based on your based on the user who receives it, the information here may change based on the date.
+
+For example, here we have current year, Okay, let's company and etcetera. For example, if a user wants to unsubscribe from your mailing list, the buttons or the links are available here, they can just simply click on it and do the task. All right. So this was all about the elements that we can add to our email and how we can edit the content of it.
+
+But if you want to change the style, for example, let's say here we have the button, right? I'm going to come on style and I'm on button. We have some of the similar settings, but for example, here we have the font setting as well. Okay, let's say I want the text to be bold. Okay, I can do it here or other elements that we have inside the page.
+
+For example, if we have links, how do we want the links to look like? For example, here we have links right at the bottom of our email. We have unsubscribe or update your preferences and so on. I can come here and change the color. You see the color for that changes. Okay. Can come here and change them to the color that I want.
+
+Right. So here you can change the style both on desktop and mobile. Right. You can see how your email would look like on mobile and change the style for that. And then we have optimize where we can turn on the links, tracking or tags, tracking or errors. And later, when we look at the analytics of our campaign, we will receive the information.
+
+All right, so that was all about building our email. And when you are done, click on Save, right? And it will. Right now it is asking me if you want to set this new builder as your default or not. So I'm going to click on maybe later. On the next page, we need to set the subject and to whom we want to send our email and from where we want to send it.
+
+So the first thing that we have here is the campaign name we set earlier. If you want to change it, you can edit it here. And the first option on this part, on this section is to whom we want to send our email, right? And right now it is on all subscribed contacts. Okay, We have eight recipients. I can change this.
+
+The first option is to select which audience. Since my account is free, I only have one audience here which is selected and then we can narrow it down and select a specific number of contacts. Right now it is on all subscribers in the audience. I can create a new segment here or I can use the segments that I already created.
+
+This is why I talked about segments earlier before we get to campaigns, because here we may need it, right? Or you can select a specific tag. For example, send this email only to the people who purchased product one, right? Or you can use some pre-built segments like new subscribers or active subscribers or inactive subscribers.
+
+Okay. For example, here I'm going to select website users. Okay? And I'm going to save it. The next option here is from where you want to send it. Okay. You already have connected your email to this MailChimp and you verified it. So when you come here, you write down the email that you want to send these campaigns from, and then what name do you want to be appear when you want, when you send your emails, when your users, your contacts receive your email, it will show a name.
+
+Okay, What name do you want it to be? You can make changes here and then you can select a subject for your email. For example, my. New product. Okay, just some sample and preview text. It is a short text. After the subject it will show inside the emails and you can write it. If you don't write it, it will.
+
+It will take some of the text from your email content. Okay, I'm going to save it the way it is. And here, because we didn't add content to our email and we have some problems, it is showing us some errors. So to fix that again, I'm going to come here to edit design. Okay, I'm going to remove the image or I'm going to remove the button.
+
+I'm going to remove the social. I just want it to be. The simple email. Okay. This is let's replace all this content. Okay, here is my new product. And for the text under it. I'm going to write down. I'm happy to inform you that our. Right in our online shop. So I'm happy to inform you that our new product is ready to purchase in our online shop.
+
+Right. I'm going to save and exit and we shouldn't have any problem here. Right. And as you can see, the errors are gone. Here we have a suggestion which is telling us if you want to remove the badge, upgrade your account. But anyway, our email is ready and we can click on send or we can schedule it for a specific time or we can click on finish later and let it be as a draft here.
+
+Okay. So when we come to all campaigns, we will see our email here as well. Draft It is on draft version and the name of it is Test two. So that was all about creating an email and creating a campaign to send email to your contact list based on your needs, based on your situation. Right? So that was all about this part.
+
+If you have any question, don't forget to contact me. If not, let's go for the next part where we are going to talk about automations. See you in the next one.
+
+================================================================================
+FILE: S15_L177_Automation.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 177: Automation
+======================================================
+
+Welcome to the next part. Till now, we have learned about audiences and campaigns how to create an email and send it to our specific number of contacts based on our needs. So here we are in our MailChimp dashboard, and in this part we are going to talk about automations. But before we get to the automations, I want to just tell you about two other items that we have inside campaigns right now.
+
+And the first one is campaign manager. Okay. Which you need to upgrade your account in order to use it. You can schedule campaigns and emails to be sent in a specific date or time. Okay. As you can see here, you can set them. And as I said, unfortunately, it's not available in the free version. Okay. So the next thing here that we have here is email templates that you can create your own template.
+
+Okay? You can come here, create your own email template. So anytime that you want to create an email, use that template. Or you can come here to purchase. Okay. You can browse the marketplace and purchase the templates that are interesting for you and you can use those templates. So that was all about the campaigns.
+
+Let's go to automations. So on Automations overview, we have some general information about automation, how it works and some pre-built, they call it journeys here. Okay. To these automations here they call journeys. So. There are some prebuilt journeys. Okay. For example, welcome new contacts, recover abandoned carts.
+
+Okay. Email tagged customers. There are some popular. You can see all of the journeys that they have, the pre-built journeys here. And also you will have the ability to create your own journey. Okay. You can come here to choose a pre-built journey or build from scratch. I'm going to click on Build from Scratch because I want you to learn it from the beginning.
+
+Here you can select a name for your journey. And I'm going to call it automation one, for example, but you can name it based on the work that it does. For example, welcome email, right? I'm going to click on Start Building, and here we need to choose an starting point. Okay? And when I click on Starting Point, it gives me some options here.
+
+There are some very popular starting points which, for example, we can add a tag. We start from that tag, right? Or we start from signup. When the user sign up on our mailing list, this process will start or if they if it is their birthday, this process will start. Okay. There are these are the popular ones, but you can go through each of them.
+
+For example, contact activity. Again, we have signup, we have tag added, we have, for example, audience field changes. Okay, there are some others as well, but you have to go to paid version. We have date and special events like birth date, like signup date. Okay. Specific date. Right. Shopping activity again.
+
+First of all, you need to connect your MailChimp account to some of these platforms like Shopify and also you should have a paid version account. Okay. Then we have marketing activities, right? Send an email, opens an email, for example. If the users open this email, then start this process. Okay. Anyway, I'm going to go back to the popular and let's say I'm going to select sign up.
+
+Okay, here we have the option to select if we want this journey to be affected on the users that we already have or no, it is just for the new users. So since it is for sign up, okay, I'm not going to select it, so I don't want this journey for the users that I already have. I want it for the people who. Become our users, right?
+
+We can get more specific here by clicking and adding more filters. Okay. So right now I don't want to add any filter and I'm going to just save the starting point. Okay. So here it is. The starting point is sign up to my email list. Then after that, what will happen? We need to build the steps in this journey.
+
+So I'm going to click on Add a Journey Point, and here we can send an email or we can create an if for example, we can create a trigger that, for example, send another weight, for example, for one hour, then send an email. Okay, let's do that. I'm going to come here and select time delay and is asking me, How long do you want to wait? Right now this is for one week.
+
+I can change it, for example, to one hour. I'm going to save this. So when users sign up to my email list, then it will this process will start. Okay. And it will wait for one hour. And after that one hour we can add another journey. We can come here, for example, and click on send email right here. We can set some of the settings regarding our email.
+
+For example, from where do you want to send it? What is the subject of the email when it should be a schedule? For example, right now it is on every day as soon as possible. Okay. But I can change this to, for example, a specific day, but since it should be on every day as soon as possible. It's a it's a great option for our specific journey that we are building.
+
+So anytime a user sign up to our mailing list, it will send it will wait for an hour and then it will send this email, right? We can enable the tracking and connect our MailChimp to Google Analytics. It's very simple. In the integration, I will show you we can connect our MailChimp to Google Analytics.
+
+So when users receive this email, if they open it, if they click on a specific link, we will, we would know that, right? So that was all for the email settings and we can here we can come and select for example. Which type of builder do you want to select? Then we can start from scratch. We can build our email.
+
+I'm going to remove all of these. Okay. Here. Remove the logo. Social bonds. Okay. This is my title. Okay. Good news. We have a new product. Okay. Save this and return to the journey. So till now, these are the steps that we have. When a user sign up to our mailing list, it will wait for one hour. Then it will send this email.
+
+We can continue that. For example, here I can come and add another time delay and say right now, wait for one day and then send another email. And again when wait for one day and then send another email. Okay. So this way, for example, I can set emails for one week and when a new user join my mailing list for seven days after that, they will receive new emails from my business, from my website.
+
+And this way I can engage them. I can get them interacted with a story about my business or about my products that will be interesting and engage them. And after all this, for example, seven emails that they are that the users are engaged and ready, for example, to purchase a product and set another email. And inside that email I direct my users who get to that email.
+
+I send them to our online shop to purchase a product. There is something else here. For example, I can come here. Right now. We wait for one hour. We send an email, then here, before we wait for one day, I can add an if else statement here. Okay. And add a condition so I can say. Campaign interaction. Okay. Then I can say if the camp the email was opened or if it was clicked on something or if it was sent or if the user didn't open it or etcetera.
+
+Okay. Right now it is on open. So if the user who received this email, if that person opened the email here, we can select the specific campaign that we want to interact with. For example, in this journey we created a campaign, we created an email. I'm going to select that. So here I'm saying if the users received this email, open that email right, then do something.
+
+Now here we have an IF statement, then wait for one day and send another email, or then wait for example, for one hour and send another email. Okay, you can do this as you want. You can continue the way you want it and create the structure of your journey. Okay, so that was all about the journey. And right now, since we didn't upgraded our account and it is on free version, I cannot use journey.
+
+I can create them but I cannot activate them. That's why here it is telling me upgrade to continue. So I'm going to let it be and close it. Okay. So that was how you create a journey and when you are done you can come to all journeys and you will have your journey here. As you can see, Automation one it is on draft mode.
+
+So that was all about the automations. On the next part, quickly I will point out to analytics and integrations. Okay, so that was all about this lesson. If you have any question, write it down for me. I strongly suggest you to practice at the same time that I'm teaching you. For example, before going to the next lesson, pause the video right now, play with journeys here and create a structure from scratch or look at the pre-built journeys that MailChimp already has and look how they designed it.
+
+Okay? That way you can understand the structure of journeys much better. So that was all about this part. See you in the next one.
+
+================================================================================
+FILE: S15_L178_Integrations and analytics.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 178: Integrations and analytics
+======================================================
+
+Welcome to the next part. Till now, we almost learned everything about MailChimp that will give us this ability to do email marketing. So here we are. We talked about campaigns, we talked about automations, audiences. And quickly I want to talk about integrations and analytics before we get there. Here we have website which I've already mentioned.
+
+I'm not going to talk about it because we already have a website and we don't need to use MailChimp to create a website and under it we have content. Under content you can add your own media like images, logos and etcetera. And when you want to create an email, a campaign, a journey, whatever you have, you can use those contents. So before we go to analytics, let's come here to integrations.
+
+And here there are some integrations already suggested here. For example, if you have a Shopify store, you can click on Shopify, follow the steps and connect. You will be able to connect your MailChimp account to Shopify. It's very simple. Usually they give you a code or a number that you can add to your, for example, store, and then it will be connected to MailChimp.
+
+For example, here if you come down, we have Google Analytics, okay, you can follow these steps. Usually there is a code in your Google Analytics property. If you know how to use Google Analytics and you are familiar with it, it will give you that code. You can place it here, right? MailChimp itself, it will show you all the steps and tell you what you have to do on every step.
+
+Okay, so I'm not going to go there. And if you have a custom website, for example, you can. It will give you a code and you have to paste that code inside the head tag of your pages. So that way your website will be connected to MailChimp, right? We have other options like WooCommerce, like Squarespace, Commerce Stripe, right?
+
+Or Squarespace itself, WordPress. Okay. If you have a WordPress website, you can come here, click on WordPress again, it will give you a piece of code. Okay. It has three steps. It will give you a code. You should copy that code, paste it into the head tag of your website, all the pages, and then it will be connected to your WordPress website.
+
+Okay, so this was about the integrations. Let's go to analytics. After you connected your website to, for example, Google Analytics here. It will work. Right now it is just showing us some custom data. Okay? For example, it is showing us that how much money we made, how many orders we had, what was the click rate and so on.
+
+This is the engagement, for example, how it looks. This is a sample. And when you connect your first when you upgrade to a standard plan and connect your MailChimp to Google Analytics, this section will work based on the information of your campaigns and your business. Okay, So I'm not going to get into it.
+
+It's very obvious. For example, here we have the campaigns or the journeys. It will show, for example, how many people opened it, what was the percentage, how much money you made from this, for example, campaign. Okay. You get all the information here, right? So it's very obvious and very clear. More or less.
+
+That was all about MailChimp, right? And I hope you can use it to do email marketing for your business. Again, if you have any questions, you can contact me and please practice. Okay. No matter how much I speak here and how much I show you the steps, if you don't practice, it doesn't matter. You will forget it in a week.
+
+Right? So that was all about this lesson. I hope you enjoyed it. And I will see you on the next part.
+
+================================================================================
+FILE: S15_L179_Claude 3.5 Sonnet introduction.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 179: Claude 3.5 Sonnet introduction
+======================================================
+
+No Transcript Available
+
+================================================================================
+FILE: S15_L180_Using Claude 3.5 Sonnet for Email marketing campaigns.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 180: Using Claude 3.5 Sonnet for Email marketing campaigns
+======================================================
+
+In today's video, we are going to learn how we can use cloud 3.5 sonnet for marketing purposes, specifically for email marketing campaigns. So I have been thinking about this for a couple of days. And the main difference that cloud 3.5 sonnet has with other AI models out there is artifacts. Beside that it is much smarter.
+
+But I was thinking how we can benefit from this for marketing purposes and how we can use it, for example, in email marketing campaigns. So I came up with a great way, and the result was so amazing that I'm sure after this, any time that you want to create email marketing campaigns, you are going to do it this way. So or at least you're going to use cloud 3.5 to create the basis, right? So here I have created a blog post for you specifically for this video, and I have put down all the prompts that you are going to use and all the results that we got here.
+
+So anytime that you want to review it or if you want to use prompts along the way, you can just come here, copy paste the prompt, change it for your own case and for your own scenario, and use it, uh, in your business. Okay, so I will put the link to this blog post down in the description of this video so you can go there and open this page. So let's begin. The first thing that we have to do is to create an email marketing campaign flow.
+
+Okay. Meaning that right now we are talking about a sequence of emails, right? We are not talking about just one email. We are talking about, for example, you are going to launch a product or it is, for example, an a specific date like Black Friday or New Year, and you want to do some marketing campaigns, uh, for email marketing, you want to do it from a couple of weeks ahead and each day, or maybe, um, some dates during the month.
+
+You want to send an a specific email to your email list and create a system for it. So as I mentioned, the first step is to create the email marketing flow. So here I have put down for you a prompt structure where you can change it based on your own needs. So the first step is to provide some information to cloud 3.5.
+
+So here I have written down that I want to create an email marketing campaign flow for a new product that we are going to launch. So here I'm going to mention the product name okay. What is our product and what is the product name. The product description. And then campaign start date product publish date, and campaign end date.
+
+Now if, for example, it is not, uh, a product, uh, publish. Okay, you can remove this date based on your own needs. You can change this prompt. Okay. And finally here we have campaign description where we can add all the information about our campaign and what exactly we need from cloud to do. So here is my sample.
+
+Let's say I'm going to publish a new digital marketing course and this is the name for it. This is the description for it. That's for example how many hours it is and on what topic uh, we are going to talk about in this course. And then this is the publish date. Let's say it is five of August 2024, and the product publish date is 20 of August, and the campaign date that will end is 23 of August.
+
+Okay. And then here I added some description about our campaign. So I'm just going to copy and paste this right into the cloud. Now till this part, almost other um, AI models can do the same. Okay. For example, if you go on ChatGPT and paste the same thing, ChatGPT will be able to create more or less the same thing.
+
+Of course not inside the artifact because it doesn't have the artifact, but here on the left side. And let me remind you that you have to turn on the artifact and to do so. It's very simple. All you have to do is to come here, click on your account and click on Feature Preview and turn on the artifacts.
+
+Okay, so here um cloud created a flow for us a structure for this, these email sequences. Right. So this is campaign overview. The purpose that we have. And this is the beginning date from August 5th. Right. And here it didn't write the whole emails, but it wrote down the subject of the email and the structure of the content inside it.
+
+Now, this is the part that we have to build the structure. And if you don't like any part of this flow, you can change it. For example, on 20 of August we are going to publish our product, right? And after that it is talking about success stories. Okay, maybe I don't like it. And on 22 of August it is talking about frequently asked questions.
+
+I don't like it. And then the last chance. Okay, so if I want to make some changes I have to do it right now. So I'm going to come back here. And here I also added another prompt that for example for the last couple of days, especially after the product launch, I don't want to talk about surveys or frequently asked questions.
+
+I just want to push my subscribers to make the purchase. Okay, create urgency, scarcity, stuff like that. Okay, so I ask Lord to make some changes on this email marketing campaign flow so it will redo the flow and let's wait for it to get complete. And let's have a look at the last part, the last couple of days and see if we like it.
+
+Okay. So um, this is here August 5th. Okay. And then we have Earlybird reminder. Okay. So we have a discount command. Command purchase this product and then we have exclusive bonus. another push for our subscribers. And then finally the last chance. Okay, so we are going to boost our sales at the beginning of our product launch.
+
+So I'm happy with this flow okay. And when you get to this point that you are happy we can go to the next step. Now from here, we're going to get to the good part and have fun with cloud 3.5 Sonnet Artifact. So we are going to come here to email marketing campaign diagram. So here I wrote some explanation and I also add the prompt that I suggested here.
+
+So I'm just going to copy the prompt here and paste it. Now here I'm asking cloud to create a very deep and complete diagram for this flow. And consider every case scenario. Now, the important thing in email marketing campaigns, especially in sequences, is that you have to also consider what will happen if the user do not open your email.
+
+If the user opens your email but don't click on your. For example, call to action button or didn't get engaged with your email. You have to consider all of these cases, right? So you can prepare the whole structure of your email marketing. And when you launch this email marketing campaign based on different things that users will do, they will receive different kind of emails.
+
+Okay. Or maybe the dates would be different, right? So right now, as you can see it is creating a very complete diagram. And sometimes after it is done, wow, this is super complete. It's even more complete that than the other version that I did myself. So here I have put down the result of what I got in the trial run.
+
+So this was the trial run that I went through And this one is way more complete. So let me close this. Let's have a look. So we can zoom in here. So we have here we start the campaign and we send the first email. Now two things will happen. Either the user open it and the other option is that they didn't even open it.
+
+So we will put a reminder and send the email again. And if they opened it, it will go here. If it didn't work, it will go to the other way. Okay. So it have written all case scenarios that for example, if the user clicked on it, if the user didn't click on it, send this one ad, for example, this specific tag to this um user, or add the user to this specific list.
+
+All right. And it looks super complicated right. But it's super complete as well. Now if you don't like, um, if you don't like the diagram or the structure, you can change it. You can ask cloud to make it simpler or to make it easier to understand. So here I have written another prompt for the diagram. I want you to make the tags look different, maybe different color or shape or icon.
+
+So I'm going to copy this prompt and I'm going to paste it here. So as you can see right now everything is very similar to each other. The actions are similar. The emails are similar. The tags are similar. Everything is. They just look similar to each other. Now to make it easier to understand, we can make some changes to the design and the style.
+
+So right now clod is writing the code for the same diagram, but with a better look. More understandable I can say. So always remember that at any point, if you don't like the result that you are receiving, you can try again. You can just, um, when this, uh, process is done, at the bottom of it, there is a retry option that you can do it again.
+
+So now it so now it's over. As you can see here, I if I don't like this result I can retry. And when you click on retry cloud try to approach this problem from another angle. Try to do it another way. So let's look at it again. And here we have the start campaign. The emails. They will look like this okay.
+
+And here we have the tracking option. Now there's one thing missing here that in the other version we didn't uh have this issue. So for example right now I don't understand. What is this? Is it email? Is it a tag? Is it a list? For example, here we have social media at one. What is this okay. So I'm going to write down.
+
+So I had written down that at the beginning of this diagram. Okay, add a part that helped me understand. Okay, that helped me understand all the elements that we have inside this diagram. So I'm going to submit this again and wait for the response. So let's wait for a couple of seconds for cloud to complete this task.
+
+All right. The diagram is now complete. So if we zoom in here at the beginning, it created an explanation of each of these elements. So these, um, dark yellow. I can say more to orange is our emails. These are SMSes. These are social media ad. Wow. This is way more complete than the first version that I created.
+
+These are actions. These are decisions lists and start and end point. So for example we come here we send the first email. Then we need to make a decision okay. So the uh from here we will either. If the user decided to click, we will go here to add to engage list. This is a list, as you can see. And if not it will go to another list which opened the email but didn't engage with it.
+
+So we are going to add the user to the add uh to the warm list. Right. And again we go from here to the second email. And then if not opened, we will send a reminder and keep going like this. And here we have social media ads. Here we have some, uh, SMS ads. Right. So it's very more complete than the version that I created.
+
+Now sometimes when plot complete the process you will not see anything here. All you need to do is to either come here, click on this and it will open it. Let me close it. It will open it okay. Right now as you can see it is a little bit heavy and takes some time as this way you can fix it. Also when you close it and you click on this chat controls on the right side, you will see all the files that cloud created for you.
+
+So we have a flow here right? And we also have our diagram. Now I'm very happy with this diagram okay. Now what I want to do is to create a calendar. For example. Maybe I'm not alone. I'm working with a couple of other, uh, colleagues of mine. We have a team, maybe, and I want to share, uh, all this process on a calendar where everyone can, um, for example, see at which date we have to do what and what is the structure of our emails there.
+
+So I'm going to come back to our blog post and on the step three. Okay. I made some explanations. And here, uh, is the prompt that I added. So I'm just going to copy this prompt. And here I explain create a calendar and add the structure of our each emails that we are going to write for each date. Okay. Again, I'm repeating myself now, if you don't like what you have right now, for example, you may not want to have SMS marketing here.
+
+You may not want to have, um, social media ads here. You can ask cloud to remove those steps. Okay, I don't want to do SMS marketing. Remove it. Okay. Make it simpler. Make it this way, make it that way. Okay. So make those changes until you are happy. So I'm going to paste the next prompt here and press enter.
+
+All right. So it is creating the calendar. I'm just going to wait for it to get complete. All right. So the calendar is complete and it's more or less not bad okay. But it is functional. So I'm going to click for example on 5th of August. And when I click on it under it the structure will appear. So this is our email title and this is the structure that we need to follow.
+
+So for example I'm the person that I have to prepare the content of each email okay. You, as the team leader or team manager, have created this calendar and send it to me by clicking on publish. You can share it with others. So if I click on publish. And come here and paste the URL, I now have access to the calendar.
+
+Okay. And this calendar goes all the way to every month that exists. So, for example, I am responsible for writing the content of the email. I'm just going to come here click on for example this date. And here is the title and the structure. And now based on this information I'm going to either write the email myself or I'm going to ask cloud to help me with it okay.
+
+So I can click on each of these dates. And as you can see, the content is ready. And in just a couple of minutes we have created a great structure for email marketing campaign. And as I said, based on your own needs, you can improve it. You can make the changes that you want. So, um, it's, uh, the result that I got here in this video was a little bit different from the result that I had before.
+
+For example, for the first part, it was similar for the flow and then for the diagram I got this result. Okay. As I said, it was a bit simpler. Okay. So the campaign will start first email, then a reminder. Then we come here and keep going the same way. And the font It's much better the color of the text in here.
+
+It's much better. So you can make all these changes the way that you want it to be. Okay, until the last part where we pushed our user to make the purchase. Okay. And let's go for the calendar. Now the calendar that I made before looked a bit better, but it was the same, right. So it looks pretty much the same.
+
+So this way you can use cloud 3.5 sonnet. You can create three files that can help you with the process of uh producing email marketing campaign. Okay. So here if I close this and click on this chat control here I have all the files. Either I can download them at the bottom here or I can copy the content, or I can publish it okay and easily without doing anything difficult.
+
+I can publish this result with my colleague, and we all can move faster to the goal that we are seeking, right? So that was all I wanted to share with you today on how to use cloud 3.5 sonnet for email marketing purposes.
+
+================================================================================
+FILE: S15_L181_Section documents.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Email Marketing - Mailchimp
+Lecture 181: Section documents
+======================================================
+
+No Transcript Available

@@ -1,0 +1,620 @@
+################################################################################
+# S49: Elementor Elements in details
+# Course: Digital Marketing Strategy
+# Total Lectures: 13
+################################################################################
+
+================================================================================
+FILE: S49_L607_Headline & text.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 607: Headline & text
+======================================================
+
+Welcome to another lecture on elementor, where we are going to talk about headline and text, so let's get back to work and here we are and let me remove this inner section. Let's just completely remove everything and start from scratch it, now when I go to elements here. Here we have the headline. All right, and let me just add the text as well.
+
+All right, so I want to edit the headline, either I can come here and just click on it or I can come here on the edit part, on the blue border here and this way I'm going to select the headline now here, as I mentioned it before, is the part that you have to write. This is my headline one, for example, and then you can add a link to it, for example, pouyaeti.com and when you add the link, the headline will be clickable. Ok, people can click on it and jump to the link that you have now on the link part in front of it, there is setting, Right. If I click on it, there are two options, open in new window and add no follow.
+
+So when I check this one, people who come here and click on my headline, it will open the link on a new window. Right, on a new page and add no follow when you mark this one from SEO perspective, from search engine perspective, people when come here and click on the link. Search engine will not count this, will not consider this because links and website has values for search engines. If there are, for example, 100 links from 10 different websites to your website, your website ranked will go higher.
+
+Search engines will value this more. All right and when you add the no follow. It will not add the value to the other page. OK, about this. We will talk more in the SEO part I'm just in generally explaining everything that exists here. Right. So I'm going to remove the link since we don't want our headline to have a link, then under it we have size, which is default.
+
+It can be small, even though that it is h one or h two or h six or XXL OK, so you can change it to any type that you want. Then we have the tag for it. We have h one up to h six and we have even P and so on. OK, I'm going to put it on h one. Then we have the alignment by default. It is on the left. It can be center, right or justified as consider its right.
+
+OK, so I'm going to put it at left. That's all about the content part for any headline. Let's go for the next part, style.. here we can change the color. I usually select this color for my headlines. I'm not too black, not to grey something in middle and you can write the code if you have the color and here you can change the color here.
+
+This is the opacity of your object, of your text, whatever it is, all of the colors usually have this. So in general you can put it on one hundred percent. Then we have typography. When I click on typography, you see it turns blue and an icon will appear here. So if you make some changes, you didn't like it.
+
+You want to go back to the default, you can click on it and it will jump back. Right. So. The first thing on typography, we have font family which if you click on it, all of the other font families come here, you can change it to whatever font style that you want, then we have size. Don't pay attention to the right part.
+
+Normally it is on pixel scale. There are other versions to calculate the sizes, but just keep it on pixel. It is easier for now. OK, we have the size on desktop. You can click on it and change the size for tablet and mobile as well. Later on the responsive section we will talk about it, by default It shows no number and it is at the beginning of the bar but if you change, it just starts to change.
+
+OK, so if you don't like it, reset it. There reset the headline size, Oh, since I have changed it, every time that I come here, it will go back to what I have made until I removed a number. Here we have the font weight, you can change the weight. Usually this is also good for headlines and then we have transform all letters if you want it to be upper case, lower case and so on.
+
+The style, if you want it to be italic or not, decoration. Do you remember when we were talking about html and CSS there was a part that we... it is here. Even though after all these lectures, I kept it open. So do you remember I wrote down remove the line under the link html and we wrote down style in the style part.
+
+We wrote down text dash decoration, equal none. It's the same thing here, right? We have the decoration. We want to have the underline, overline or through it or none. You can change it here. After that we have the line height which is the distance between each line and again, I'm going to remove it and letter spacing if you want to change it.
+
+If you know what you are doing here from design perspective, touch these things. If not, usually keep them as they are. OK, so then we have text shadow. If you want to add a shadow to your headline, you can do it here. As you see, this is the opacity and I change it. It will increase, it will become darker and this is the horizontal.
+
+It will move the shadow in the horizontal access and zero and also vertical Ok. Usually you don't need these things but anyway, I'm telling you to know where you can find it. Now this is the blend mode. You can blend, you can add filters on your headline and depending on the for example, the color of the background, the color of itself, you can make some changes here.
+
+The same thing we have in Photoshop. If you are familiar with Photoshop and you have worked with it, you can add these mood to different layers and they have different reactions according to the layer under them or above them. Right. So keep them on normal. If you don't know what you are doing, let's go to the next part and here on advance again, we have margin.
+
+You are familiar with that? Let's put it on fifty, for example. You see it changed this way and let's change the padding to, for example, one hundred right now. As you can see here, it doesn't show that box but anyway, you know what it is, right? We have practiced this before. Again, in front of each of these, you see a desktop icon.
+
+You click on it, it will go on tablets, for example, maybe on desktop. You want it to have one hundred margin, but on tablet you want it. If you don't write anything, it will take the numbers from desktop but maybe here you want to have fifty. OK, so this is how you change it, how you make it responsive for different platforms, for different devices.
+
+Anyway, about responsive. We will talk about it in the upcoming lectures. So. All right. Here we have Z index. Z index is the number for the layers that you have. For example, you may have an image. Let's try it. OK, let's try it right now. Let's keep this, let's add an image here. So here we have the image. Now I want to overlap them, right?
+
+I want to bring the image behind the headline what I have to do. I'm going to unlink this and I'm going to decrease the margin but the thing is that it's right now over the headline but I want the headline to be on it and the thing is that I cannot select the headline anymore. So I'm going to come here into navigator. I'm going to select the headline from here and on z-index, I'm just going to increase the number if I give this one, number two and this one number one, my headline will be able but if I add it to number two or three, this one will be above it.
+
+Right. So usually don't use... let me remove the image. Usually don't use z-index unless you need to, unless you want to overlap something being something above and so on. OK, then we have CSS idea. You don't need to think about this right now. It's a little bit advance stuff. Then we have motion effects on their motion effects.
+
+We have animation, animation that when the page is loading, these animations will be loaded as well. So to make an example, if we come here and if I refresh this page and when it is loaded completely, if I come down, pay attention to the images here at the bottom, you see this is the animate. This is the same thing. OK, they are loading, so how you can do this, you can do this using the motion effects, you select your element, you come to advance motion effects and put it on, for example, fade in up and it will fade in up.
+
+You have seen these kind of animations thousands of times in different websites and I myself, before I knew all these things, I was very curious. OK, oh, this is interesting. It looks interesting. I wish I could do something like that but as you can see here, it's just piece of cake, right? You can slow it, you can make it fast or put it on normal and you can add delay to it.
+
+You see here again, let me show you when I refresh the page, the three images, they come on, they will appear one after each other Ok, they want all of them appear at the same time. I did it with the same technique here. So pay attention to the images you see. First name, name cheap, GoDaddy, then Google domains again.
+
+Pay attention. Name cheap, Go daddy, Aws? So the way you can do it, is to add timing. For example, if I add this one, add 400 to this one and come to the setting of my text and the motion effect, at the same thing but let's add this 800. OK, if I update it and go to my home page and refresh it. First, we should see headline and then the text let's take a look at it again.
+
+You see, it's that simple and enjoyable. So let's go back to our headline here we have background if you want to have a background color for your headline or background image or background gradient on normal and both and hover when you hover your mouse. OK, let's clear it and let's say for example, I want it to be blue, Ok when I hover my mouse on it. It will show the background color.
+
+Right or the image or also here again, we have this transition duration. To make it take longer, to show it and to fade it right, you see. You can change these settings from here. Anyway, I'm going to clear it and go back here. We talked about everything. Then we have border. You may say that all right, these are style stuff why we have it here.
+
+Yes, sometimes they have moved some things. For example, we have border border. Usually it's about design, but it is under advance. I don't know why they instead of a style, they put it there but well, here we have border again. on normal. We can it's solid For example, change the width, change the color, change the border radius, for example, 10.
+
+OK, you see all of the size are rounded. Now, you have seen this here. You see all of my images, my containers, all of them are rounded. I didn't at the border. I added a background color. Let me show you. Let me remove this solid color and here on the background, I'm going to add a color, right? I'm going to add, for example, red and you see, because I have a border radius, the corners are rounded.
+
+Right. So I'm going to take it out and let's go back to border. I'm going to reset it to zero and for example, again and hover, you can have when you hover your mouse on something, you will have your border. It's the same thing, almost. OK, and again, you have here you have a box shadow. For example, you can add a shadow to your... before we had the shadow for our headline, for the text itself but now we have for the container of the text.
+
+It may sound a little bit complicated, but when you work with it, it gets easier, right? but the thing is that, all right, we have it here. That's good. So sometimes it's different. So we have it on normal mode and hover. So if we have it on, for example, hover, if we turn it on, on hover mode, when I hover my mouse over it and let's add some duration and you see.
+
+It Looks good, right? So you can add the shadow this way as well, and this was all about border, let's talk about positioning, don't touch positioning. It's a little bit advanced. I want to get to this maybe later when you get good at it. We will talk about it, we have responsive and on the responsive tab, we have options for hide on desktop, tablet and mobile.
+
+So if I turn it on, we won't see this title on desktop, but we will see it on tablet and mobile. OK, then we have customs CSS, which it is available on the pro version. The things that you have learned on the, for example, html and CSS, you can write it here, but since we are using it for free, this part is close. OK, let's quickly.
+
+This lecture became long. Let's quickly take a look at the options of text. Again, you can write your text here. This is the place to write your text. OK, you can write it here and one thing, we have seen this kind of setting almost in different places on WordPress. Now, here we have visual and text when it is on visual when we see that.
+
+Well, in general, we will see the text. Right but if I change it to text right now, it's not showing because we did not update it, but it would start to show us the code. Right. OK, so when you go on text, it is a code when it is on visual. you see, we don't have those p tags that I just added. OK, so you can change the color.
+
+You can change the settings somehow from this part as well. Right. Then we have the style, which is almost the similar thing. We have the alignment, we have the text color, typography and again, on advance, we almost have the same options. So in general, that was all for this part, this lecture about headlines and texts.
+
+They are very close. The settings are very close to each other and as we go forward, all the settings will be very close to each other. So we don't need to spend a lot of time on the settings over and over and we can just speak about the elements and where we can use it. Right. So what I want you to do right now, OK, this is serious.
+
+This is important and I'm not joking, right now go to your elementor and please spend some time and practicing Ok, test everything we did here on the video. You can go back, play the video again and with me step by step, make the changes. OK, if you just do it for one time, it will sit in your brain. OK, but if you just skip it and let' say .. oh ok.
+
+I don't have the mood right now. I will do it later and when they later come. You will forget everything. OK, when you engage yourself you will learn all these things. That's all I'm telling you. Right. So that was all for this lecture. If you needed my help any time, contact me on the question and answer section and I will see you in the next lecture.
+
+================================================================================
+FILE: S49_L608_Image and video.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 608: Image and video
+======================================================
+
+Hey there, everybody. I'm so glad to see you here again and on this part, we are going to talk about image and videos on how we can create them, how we can import them on elementor. OK, so let's come here and till now we have used, we have talked about headline, text, inner section and now let's start with image. All right.
+
+I'm going to add.. let's create a new container and make it with two columns and let's add an image inside one of them. So here we have the image. By default, it will show this sample image. You can click on Choose Image here. It will jump into your library and you can import any image that you want. For example, you can come here.
+
+Let's go to, for example, on my own website. Let's go down to. For example, what we can bring here, for example, this image. OK, I'm just going to save it. Where is it? Um, just a second, it's on download, save the PNG and Let me open a file here, so here we are on download, and this is the image, right? and now I'm going back to, uh, my page editor and just drag and drop this image here.
+
+Same as before, it will take a couple of seconds and I'll always write down the all texts and import your media OK, so here we are. This is the image. You can change the size, you can make it smaller and if you pay attention, because this image is not square. When I did this, part of it will be removed.
+
+Okay. So you can put it on full so it will show it as your image size is. You can align it to the sides, you can add caption to it which under it will write something. You can add a link to it, for example, pouyaeti.com and it will be clickable. OK, so let's test this. Open a new window. I'm going to update it and when we come here, here is our image and when I click on it.
+
+It won't go to my website, just a second, oh, since we are using this platform for free. I think the links are not working because of that. Just let me try it again. update, refresh it and Now it's working, OK, now if you pay attention at the bottom of the screen under my logo here, it shows the link and as you can see, it jumped into the documents for this course. So I thought maybe because it's free, it's not showing that.
+
+Anyway, that's the first part. The content part. Then we have style. We have width of it. If you want, you can change it. You can change it for different devices and you can, for example, put it as, for example, maximum this width, don't show this image bigger than the size that I have selected. Then under it, we have normal which how do you want the opacity to be a normal mode, and do you want to add any filter?
+
+Do you want to blur it, for example, do you want to increase or decrease the brightness, contrast, saturation black and white, for example, let's put it on black and light and when you hover your.. Let's increase. OK, I understand. First, let me just reset this and hover, let's put it as it is this way, and then go back here and put it and change the saturation to zero in this way when you hover your mouse on it, you have seen this before.
+
+For example, some buttons, some images when you hover your mouse, it's there black and white, and when you hover your mouse, you see the... It will be colorful and you can change it, increase the time to make it more smooth. You see, for example decrease it to half a second, right? It looks nice. Right.
+
+So you can change these things from here. You have hover animation. You can shrink it for example, I have used this a lot or you can put grow, increase it, if you pay attention here on the buttons that we have. This is the exact same thing I used, the same animation, right. So let's remove this and there are a lot of animations here.
+
+You can just practice, try and see how they are and which one you like the most, I'm going to remove these things. normal removed. OK, and then we have border again, same as before. It's the same thing. I'm not going to spend time talking about it. Let's go to the advance again. We have margin, we have padding, we have Z index ID.
+
+We have the motion effect fade in. we have for example, you see these are the loading animations that you can use it same as before, the background. you can change the color and hover, for example, you can add a background. let's add color You see, these are all similar to each other. So when you learn one of them, the rest will be very obvious. Again, we have border, we have border on hover. We pay attention.
+
+We have border on two places, literally there are the same thing. Let's see. Right. Yeah. I don't know why they have put in it, but it exists here. We have the position which we are not going to talk about it, responsive and so on. OK, so this was all about image, it is very simple practice and it's nothing complicated about it, I'm going to remove the image and let's talk about videos.
+
+So here we have a video option. So I'm going to drag and drop it here and by default, it will load a video and then I select the video, the setting here on the content, you have to select the source. You want it from YouTube, Vimeo and other places. It is on Vimeo, on YouTube and you can share the link, for example, here, this is one of my videos for one of my book reviews.
+
+So I'm going to just copy and paste the link. Right. So it changed, OK, and you can add a start time, add n time, not sure all of it. You can put it on auto play. So when someone come here, it starts loading, you can put it on mute loop and so on are the settings for the video player and then we have the image overlay.
+
+If you want to show some image over the video, for example, you can come here, let me show you, for example, you can select the image that you want and it will show it over the video. I'm not suggesting it, but if you just need it, you can do it. Let's come to style, you can select a ratio that you want. To show, OK, and again, here we have the same stuff, we can blur it, you can make it black and white and so on, we have advanced, which is margin, padding, motion effects, the same thing.
+
+OK and we have background, border position, responsive and all are the same. Now here I want to show you something else, now sometimes when you use the video element here and you import your video, sometimes it's not working, sometimes it's not showing, there are some bugs there. OK, now how we can fix this, there is another way to import the videos and it's I think it's better. I usually use this way.
+
+I almost never use this element. So here, if you just write down html, there are two elements here. Use the first one and drag and drop it here. Now, what it does any code that you write here, it will show it here. OK, for example. Hi, I am Pouya, OK and let's put it for example, in. OK. Put the tags and closing tags itself.
+
+OK, let's put it in, for example, h one, OK? and now I'm going to change the title of style is equal 2 quotation color, 2 dot red semicolon. OK, so it's the same thing as before. It's a html file. You can write codes in it. Now how we are going to use it in our advantage. There's a system called embed, Now with embed you can import codes, plugins, a lot of things same as videos into your website.
+
+So I'm going to come here and when you come down here, when you want to share the video here click on share and here you can share it on Facebook, Twitter, blogger and so on and also we have embed, so click on embed, It will give you a code, you can put the start at any number you can show the control play and other things and so on, when you're done, just click on copy , it will copy the code and come back here and paste it just in the html file. OK, and as you can see, we have the video here. We have two videos. Both of them looks fine, but usually on some browsers, this one have some weaknesses.
+
+That is why I suggest you most of the time use the html file to embed your videos. So let's take a look at it. OK, as you can see, both of them are right now working OK, but as I said, sometimes there is some problem with the first one, right? So that was all about the images and videos and let's see, what do we have next?
+
+We have buttons and buttons are interesting. We are going to talk about buttons next and keep going to the bottom of the screen. you will try at least test each element for one time. We will not go very deep in each element since the setting for them are all almost similar and again, if you have any question, contact me and I will see you on the next lecture.
+
+================================================================================
+FILE: S49_L609_Buttons.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 609: Buttons
+======================================================
+
+Welcome to the next part, where we are going to talk about buttons, so buttons are really important. We are going to use it a lot and when we are creating a website. So I'm just going to add a new column here to make it smaller and here I'm going to add just drag and drop the button here. OK, so this is how it normally looks.
+
+Let's take a look at the tree tabs that exist here for button at the first. The first option is the type of it. What do you want the type of your button to be? I usually don't select it but it's better to select it Ok, you want it to be just info, success, Warning, danger in which type lines your button.
+
+For example, when you want to grab emails, you can put the success when there is a problem, when if, for example, someone is removing something or leaving the page or something that you consider as warning, you can put it on warning. In general, I would suggest you touch it, let it be as it is on default. Then we have the text click here to visit the tool, for example, you can write whatever you want. Now, here you have to add the link.
+
+All right, let me OK, let me show you I'm going to copy and paste this link here, same as before and under it, we see we have the open the window and so on and one thing I want to tell you here, let's take a look at this page that I created for you. You see that, for example, when I click on theme setting, it will go to theme setting, OK? When I click on elementor, it will go to elementor part. Right.
+
+How you can do the same thing. Right. These are buttons as well. Right. So here when you want to write a link, you don't do that. You will write the ID of an element. So we have not talked about it before, but we have seen it. So to make this page a little bit longer, I'm going to add a couple of images here and one image, then I'm going to duplicate the image a couple of times, right and at the bottom of the screen, I'm going to add another one and here, let's just put a title Right, for the title when I select the title.
+
+When we come to advance here, we have CSS ID. Now, this is optional. You can name it whatever you want and I'm going to write down just my title. Don't add the spaces between it OK, my title. I'm going to copy this and we are going back to our button and here just right this time, this hashtag sign and then the ID of the element that you want.
+
+Right. So if I update it and if we come here and refresh our page, right, we have everything, and if I click on this, it will jump into the element that we have defined it before. Right. So it is as simple as that. Nothing complicated. I did the same thing on my own web page. All right. So let's remove this and this one as well, and let it be as it is, we have the alignment again, put it on center, we can make it bigger for usually for call to actions that are important, try to make it more visible.
+
+Don't use, for example, small or buttons that are not very visible. I usually use medium or large sometimes. Then you can add an icon, so click on. Adding the icon here, there is an icon library that you can just go through them and take a look at it or you can search, for example, book, these are the books.
+
+I'm going to select one and I'm going to insert and as you can see here, we have the icon. You can mention to bring show it before or after icon spacing the distance between the icon and the text, and as you can see, it's that simple here. You can add a button ID and later somewhere else use this button ID is the same as CSS ID but again, we are not going to use it in the level that we are learning in this course. All right.
+
+So let's go for a style on a style again. We have typography. You can change the sides. You can change the line height. Every setting for the fonts exist here. We have text shadow, same as before. It will add shadow to your text. Then we have the setting for the button on normal and hover mode. So our normal mode, we have the text, color and background.
+
+Let's say normal will put it on the screen and then we hover. I want it to be darker, so when I hover my mouse on it, it will be darker. We have the same thing right here. As you can see, not only it gets darker, but it will shrink. So when you are on a normal, you have text color and background color and then you go to hover mode, you have animation as well.
+
+So this will be the same thing that you see on my own web page, right. As simple as that. I'm going to remove it or let it be as it is. Then we have border again. You can make it solid and for example, add some length to it, also select a color what color do you want and... All right, let's take a look at the border, the corners of these buttons that I have created.
+
+Let's remove the border completely, clear the color and put it on none and here we have border radius. If you put it, for example on 10, it will build around it but if you bring it to the maximum level possible, it will be a complete circle. Right. It doesn't matter if you go higher after a maximum number.
+
+I don't know if it is 40 or 30 let's try 30. Yeah, on 40, I think it's completely rounded. Right. So if you want to create a round, complete rounded button, it's this way if you want to have shadow under it. It will be like this, but the shadow won't appear in the hover mode, OK? This shadow will be there no matter you hover your mouse on it or not.
+
+OK, we have padding, this padding is for inside the button, same as before. I don't know why they put it here as well, because we also have it here. It's almost the same thing. All right or not. Oh, OK. This is different. Yeah, this padding with the other padding is different. This is the padding that we had till now, and the other one is acting as the distance between inside the bottom with the text.
+
+OK, there are two padding here. Then we have the same thing, motion effects, which I have used it a lot in my website. So we have background, border position and responsible. OK, so you saw it's not very complicated with a little practice. You can get good at this and you can create good buttons, later on the upcoming lecture.
+
+After we complete all of these elements here, I'm going to suggest to some platforms that will help you with design and give you some ideas inspire you to create better designs for your website. Right. So that was all about buttons. If you have any questions, let me know on the next part we are going to talk about.
+
+Where is it, divider and spacer. It's very simple, it will take a couple of minutes to talk about. All right. So if you have any questions, let me know. If not, let's go for the next lecture.
+
+================================================================================
+FILE: S49_L610_Divider & spacer.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 610: Divider & spacer
+======================================================
+
+All right, so on this lecture, we are going to talk about two elements, divider and spacer. So let's see what they are. So here we have divider and spacer, let's drag and drop and see how it looks. Now, usually dividers are some, for example, line some elements, dash lines, dot lines that separate different elements from each other.
+
+OK. All right. As you can see, it took a couple of seconds to load. So this is how it is. For example, I can decrease the size and align it to the center. You have seen it in different websites. It can be solid. It can be double, It can be... For example, different styles, OK, you can practice. You can just test them and see which one you like the most and use it on your website according to the needs that you have.
+
+You can add elements, it can be on none , in can be a text, for example, you can put something in the middle and for example, you can write the title of the next topic. Right, or you can add an icon, Right now, which is star and change it to whatever you want. For example, a stamp. OK, let's go back to none, under a style you can change the color of your divider.
+
+Let's put the, Um... a text here and uh... This is the weight or somehow the thickness of the line. I'm going to put it on default. This is the gap between the other elements. You may not use this one. You have margin for that. Then we have text. The text appear to be on the previous page. We select the text.
+
+All right. So here you can change the color of the text as well. You can make it a little bit, uh, increase the size maybe and Let's increase the weight or not, yeah, let's make it OK and not, let's make it a little bit thick. All right. So this is in general all of these settings are similar to each other.
+
+Let's go to advance again. For example, here on margin, I'm going to add 50 pixels from above and 50 pixel from button. Right. It's usually shows the same thing as Gap that we had here. Right. Again, we have motion, background, border, position responsible and so on. One thing I tell you, do not add motion animations to the things that are not that important.
+
+A divider is not that important. A call to action button is important. All right. This will grab attention when you are going down and you see the buttons are loading. This will grab your attention. That's all right. There is something here that I can do with it, right? I can click on this button, but if I move everything like that, today is when you go to a lot of different websites, then you're coming down.
+
+Everything is moving. Texts are coming from right. Images are coming from left and this is not good from marketing perspective. Don't do that Ok, only add animation to the things that is important to the things that you want to say. All right, this is important. Hey, user pay attention to this element. Right?
+
+So that's all about divider. Let's take a look at a spacer. Let's go to the elements here. Now, spacer is same as divider, but there's nothing there. When you want to add just a simple space between two elements, you can add it and add the spacer there, right. It's like margin, but it's an element, empty elements almost with the same settings.
+
+All right. So as I said, there are not very complicated. Let me remove this one and also this one and you can practice, just try them at least for once, and that was all for the divider and the spacer. What do we have? on the next part, we are going to talk about Google Map icon and social sharing, do we have it here?
+
+I think the social sharing is not available here, it should be on the progress anyway, on the next part. We are going to talk about these two items. So if you have any question, do not forget to contact me and I will see you in the next lecture.
+
+================================================================================
+FILE: S49_L611_Google map & icon.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 611: Google map & icon
+======================================================
+
+So in this part, we are going to talk about Google Map and Icon, so it's very easy. Again, nothing complicated about it. So we have the Google map. Just drag and drop it here and as you can see here at the top, it's retail location and all you have to do is just write down your address or whatever address that you want.
+
+For example, I can write down the name of the city and separated with a comma and then, for example, street or a place that's like Opera House. Ok, I just wrote it down and Google will figure that out. OK. Right. It is here. Now, here there is a zoom. You can increase it that when users come to your website, when they get to this part, they see it more closer and also then we have height.
+
+If you want to change the height, you can change it. If not, put it on default. We have a style which you don't need to use it. Uh, there's nothing here, especially about Google Maps, that will help you. We have margin, padding and the rest of the settings, same as before. If you want to use it, you can motion effects, background, border, position and responsive and customs CSS.
+
+So everything about Google Maps is very simple. All you have to do is write down the address that you want. OK, so let me move it then, the next thing again, it's very simple. It's icon, same as before and the button that we have icon, you come here, select the icon that you like just inserted and at the link, for example, I want to link it to this web page and put it here.
+
+You can also import if you have a SVG files, you can come here, upload SVG and you can enable it and upload your own design logo icons or you can come here and upload libraries. You can go on Google and search for, for example, icon libraries here It has three libraries and you can import your own icon libraries here and use those icons if you want. For example, if you go to Apple Right, at the top on their menu, when, for example, you go to Mac. You see the icons here, right?
+
+These are their own icons, you can come here and edit them. For example, they have put them here. You can do the same for your own website, right. So you can add the icon that you want. You want it to be in a frame and the frame, you want it to be a square or circle. It's very simple. You can edit it or you want it to be like this.
+
+We have seen a lot of icons like this on different website. You've to pay attention. There are many examples. You can choose the alignment, come here, change the setting, the primary color, the secondary color. Usually it's better to put it on transparent, the size padding, rotation, OK, and rotate the icon, you can add the padding inside the icon.
+
+You can increase the size of your icon. Right and the border radius. Well, if it is on a square, it will be changed and you can add the radius since you put it on a circle. We don't need it, Right again and hover, we have the same thing, for example, when I'm going to hover, change it to this color. Right and let's add some.
+
+Do they have it here the time? I don't see it. OK, to increase the time, you can shrink it, for example. They don't have the time here, right? So that's all about the style, let's go to advance section, again here we have almost the same settings, we are not going to talk about it. So again, spend some time here, practice these things and on the next part, let's just take a look at here and go through everything, OK, image box and icon box, this is very useful.
+
+In some cases it will help you a lot, on the next part, we will start to talk about this, too, right. So, again, questions on, question and answer section. See you on the next lecture.
+
+================================================================================
+FILE: S49_L612_Image & icon box.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 612: Image & icon box
+======================================================
+
+Welcome to the next part, till now, we have learned many different tools on elementor and a lot more and some of them are really interesting and very helpful when you want to create a complete page. So let's continue and learn more about the next tools that we have here. One of them is image box and the other one is Icon Box. We are going to learn these two items on this lecture.
+
+So I'm going to create a new container with two column. First of all, I'm going to add the distance, something like, for example, one hundred to separate these things and on the first one, I'm going to just drag and drop the image box and on the second one, I'm going to drag and drop the icon box. So let's come to the image box. Now, this is really helpful.
+
+You can use it in different places, different purposes. It's for the places that you want to have an image, headline and some description about this and some text about it. All right. So as you can see, the first thing here is the image. We can use the page logo, for example or let's change it to something else for example, this one maybe and let's try this way even, let's try these things here.
+
+OK, so here it's something similar. You see, we have image, we have the title and we have the text. OK, so let's create something like this. Let me just save this image, save the image and the downloads, OK? and let's come here and let's upload our image here, let me go to download and drag and drop it.
+
+Don't forget to copy and paste the all text. All right, we have this one now, the title, which is dribble. This is the title and this is the text, right? So there are different ways to do that. First of all, image do you want it to full size or not? usually put it on full size, If you want to add a link, let's see how it works, for example, take this one and let's add a link.
+
+So now when I hover my mouse not on the text, but on the title or the logo, it will open the link that we have selected. Right. It has the same settings for opening in the new window or add no follow and here this is for the image position. As you can see, there are different ways to show it and as you can see under it, we have the title, html tag.
+
+It is on h 3. You can put it on each one to make it bigger and when you go to the next part. This is the spacing between the image and the title. This is the width of the for the image, which if we remove it, it will be on default. How do you want. This is just for image, as you can see, we are inside the image, you want to hover your mouse on it, what do you want, what kind of animation do you want it to have and remove it again, same as before.
+
+For example, we can change the opacity when you hover your mouse on it, increase opacity or decrease it. It's completely the same as before. Same as the other objects that we have here. Then we go to the content part and now here we have the alignment to which side you want it to be and since from vertical access, there are in the center.
+
+It doesn't matter which one you choose and here again, we have a spacing for the title and the text. Then we have color for the title and typography. For example, here you can use 300. I didn't I used 300 below, I think. No, I haven't. Right, anyway, you can change the typography, change the color of the description and so on, and again in the advanced section, it's almost the same stuff.
+
+Right and about the fact that let's go up here. You see here we have a box with a shadow around it with a button under it. So by now you must be able to create something like this. Right now, we learned how to create this before we learned about buttons and about this. We have talked about it, but I didn't exactly show you how you can create this.
+
+OK, I'm going to give you a couple of hints. You should select your column and give a background color and then give a shadow. OK, now try it for yourself. This can be as an assignment after this lecture. You can spend some time on it. You can spend some time on it and practice. OK, try to create this object that you saw here at the shadows, at the background color and put these elements there and try to improve yourself.
+
+All right. So let's go to the next part, which is almost a similar thing but here, instead of image, we are going to use an icon, it's same as before. You can click on the icon load some other icon here. I'm sure you have seen this stuff before on different websites, the rest of it is almost exactly similar here instead of image setting, we have icons setting, you can change the color of the icon and select the color that you feel is right for this place and so on.
+
+Right. So more or less that was all about the image box and the icon box and the next part, we are going to learn more about the ratings, image carousel and basic gallery, which there are really helpful, especially Image carousel and basic gallery can help you a lot in different places at different pages of any website that you will create in the future. Right. So don't forget to do the assignment.
+
+The practice that I just mentioned, let me show you, not to forget it. Come to this page. I'm sure you have access to this page. You know the link. Come here. Take a look at one of these or two of them and try to just copy and paste, save the image, copy the title, copy the text and try to create the same thing using what we have learned till Now, regarding that, if you tried over and over and you had problems you could not create it, send me a question and I will help you and as we go forward, when we are done with the elements here, we are going to have practice lectures that we are going to create complete landing pages.
+
+We are going to go out there on the Internet, find some good landing pages and we are just going to duplicate it. We are going to create it ourselves. All right. It's a great practice and will improve you. So that was all for this lecture. Again, if you have any questions, contact me. If not, I will see you in the next part.
+
+================================================================================
+FILE: S49_L613_Gallery.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 613: Gallery
+======================================================
+
+All right, so in this part, we are going to talk about rating, Image carousel and basic gallery. So let's get it started. Let me remove this first, delete them and let's just take a look at the ratings and it's very simple. It's just a couple of stars you can add it when you want to show the reviews or testimonials and so on.
+
+So it's pretty simple. You can have it from zero to five star or zero to 10 star. That's up to you and you can show the rating as you want but if you pay attention here, you see when I decrease it, the stars are also going away to the yellow stars and it start to show them empty. Now, there are two icons that you can use.
+
+One of them is from font awesome and the other one is unicode but anyway, that's up to you according to the design that you want. Also, you can make them to be the stars that are not rated. You can show them if they are empty or filled with great color. You can have a title. This is my title here, OK? and then again, alignment and general, that's all about it.
+
+You can change the style of the title, the typography, the gap between them and the color and also on the stars. You can change the size spacing and again, the color, for example, you can make them red or let's do it, for example, green and these can be, for example, dark grey or even light. OK, anyway, that's up to you and the design of your website. Again, in the advanced part, we almost have the similar thing that we had till now.
+
+So we are not getting into it. Let's get to the next part where we are going to talk about image carousel and basic gallery. So I'm going to just paste the image carousel here and let's have the basic gallery here as well. Now for these things, we need images. All right and I'm going to just use some of the images on my website, some of the blog post images that I have here.
+
+I'm going to just right click and save them, you can do the same if you want to practice. So to make your work easier, you can just not only from here on my Web site, you can do it from anywhere else. You can do it from Google or any other web site, or you can do it with products. For example, you can go to Amazon and look at some products, save the images and come back here and use it.
+
+Right. So I'm just going to try this. For example, six images and let's close this. All right, so here we are, let's come here to carousel image, Right. So I've just selected it at the top. You see, there is a part to select images. I'm going to click on the plus sign and go back to the upload files and download and let's just import all of these images.
+
+One, two, three, four, five... If I make it five only, it's six. I'm going to get this save image, save, All right, so let's get back here and I will select all of them and drag and drop all of them here to make my work easier and right. So as you can see, all of them are selected. If I click on this minus sign, it will be deselected and I have selected all of them and I'm going to click on create a new gallery Right, now under each of them, I can write a caption and later we can show this caption or remove this caption but I'm going to write it, for example, this one MailChimp, the next one, Instagram the next one SEO, the next one again Instagram, the next one Keywords, for example, and digital marketing, right?
+
+I wrote my captions and I'm going to insert a gallery here and as you can see, the gallery is here and I can click on the right arrow or the left arrow and it will jump itself and if I leave it be, usually I have to check it out. If it's active, it will rotate the images and show you the next one. So the first thing that we have here is the image size, which is on the thumbnail depending on your needs. You can change it.
+
+We have the slides to show how many slides we want to show here. For example, it's on defaults showing three, we can go on four and showing four but put it on default it's better and the next one is a slide to scroll again. Put this on default, but you can try other numbers and as you can see, it will change the way it works. So I'm going to put it in default, which works best, if you want to stretch the images, the navigation arrows and dots.
+
+For example, here we have both arrows on the sides and dots. If you want only arrows, it will remove the dots and none, you can have it but let's keep both of them. Now, here we have, we can have links. OK, we can have custom links. That whenever you click on these images, it open the link that you wrote here, or you can just put media file, right? and the good thing about media file, it is very useful for galleries.
+
+We will have it on the next part also. So when I click on any of these images, as you can see, the image will be visible with a bigger size and if it is very bigger, it will have some magnifying glass to zoom in the image and see it better. Right. So this way you can also see the image as well. All right, let's keep going.
+
+Here we have the caption. It is on none. We can show the caption. Remember, we have written them down. We can show the description or title, but we don't have description or titles for these images. So I'm just going to put the caption on. Then we have additional options. This is for auto play, if you want to pause it.
+
+If you want to pause on hover, when you hover your mouse, it will stop moving. OK. Pause on interactions, if for example, for one time, I touched this arrow, it will not move anymore but the general setting, I think is very good and you can keep it that way. We have autoplay speed We have the animation speed and direction is just going to the left side.
+
+You can turn it to the right side and now it will go the other way but again, my suggestion to you is to just keep the normal... why it's not moving? Yeah, it's started to move. Anyway, keep the normal settings, it is more helpful, then on the style part we have arrows, we have the position, you can have them inside or outside. You can have increased the size or decrease them.
+
+You can change the color to whatever you want and we also have the same setting for dots inside, outside, size, color. Then we have for image. You can align them to if the size of the images are different. For example, if this one is a smaller when you change this alignment, this one will stay at the top or middle or the bottom, OK, we will have the spacing, put it on default, borders if you want to have.
+
+If you want to... this way maybe, have some circles moving, that's up to you and again, here we have setting for caption the color and typography. You can change them. All right. After that, we will have the advanced setting again. It's exactly similar to other elements. So let's go for the next one. I'm going to come here, select this one, and I'm going to add the same images here as well and insert images.
+
+So let me just remove this, not to distract us, and I'm going to remove the column as well to have this one bigger. So we have six images by default. It is our gallery. It is on four columns. If I change it to three columns now, it will look better and here we have the image size, we can put it on medium, make them bigger, like, for example, Instagram, the way it looks there.
+
+Then again, the link will be the media file to open your images. As you can see here, we have them and also, you can scroll them with just swiping, don't touch this one. Let it be as it is, and the order can be default the way you added them or by random every time. Let's go to the style part here. We have a spacing.
+
+You can have it to be custom spacing, which again, the default is working just fine here. You can have the border. You can make them as circle as possible or just have some rounded parts around the corners up to your design. Again, we have the caption. We can hide the caption. Like we don't have on Instagram, we can change the alignment of the caption, but if you want to do it this way, you can work with the spacing and maybe increase the spacing a little bit because the tight to the captions are very are exactly between the two images and usually people won't understand that this caption is for this image or this image but right now, as you can see, since the caption is more closer to this image, anybody can understand that All right, this text is for this image.
+
+All right. So again, we have the caption setting and advance. All right. So that was all for this part. Again, spend some time practice the same thing that we did hear. It will help you to learn and master these things. One thing which is really important is that when you learn the tools at the beginning, well you have to practice the tools and when you start to get good at the tools.
+
+Then you can come up with other strategies. For example, you know, 10 tools here and from these ten tools, you can create thousands of different types of pages all right, different designs, different styles, we're knowing just 10 tools. Now, imagine we are going to learn all of these tools and by the end, I guarantee you can almost create any type of pages out there. Well, there are some pages which are very advanced.
+
+I'm not saying that they're useful. For example, there are some techniques for adding 3-D stuff in the background of your website. I don't recommend this, especially if you want to make money using your website, especially if you want to do marketing, avoid all of those complicated stuff just to stick to what we have here and with a good design and a good user experience, which later will learn more about it, you can create a fabulous and fantastic website. All right.
+
+So that was all for this part and on the next lecture, we are going to talk about icon list, counter and progress bar. All right. So if you have any questions, do not forget or hesitate to contact me and I will see you in the next lecture.
+
+================================================================================
+FILE: S49_L614_Counter & progress.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 614: Counter & progress
+======================================================
+
+Welcome to the next lecture. I hope till now you have enjoyed it, you have learned a lot of useful stuff and in this part we are going to talk about icon list, counter and progress bar, so I'm going to create a new container with three columns and let's come back here. Let's add the icon list. Let's add the counter and also, let's add the progress bar.
+
+All right, so the three elements that we are going to learn well, most all of them almost are very obvious. The first one the icon list, as you can see, you have an icon and in front of it, you have a text, add some point different in different situations. You may need something like this. If so, you know where you can find it.
+
+So here you write a text about it. You select the icon that you want and you can add the link and let's just try it and when someone hover the mouse over it, they can click and go to the selected URL. You can add more items. You can change the icon as well according to the way that you want it to be and so on.
+
+So the layout, as you can see, it's on default here. It's in line. All of them will come after each other but well, this one it looks more understandable, then we have the style, the spacing between each line and the alignment, the divider. If you want to have any divider here, you can just turn this one on and then you can change the style of the divider.
+
+You want it to be dash line, dots and so on. You can do it this way here. Increase the thickness, the width, maybe one hundred percent or not and also the color. Right. So we just decrease this one to one. Looks better then we have the icons, you can change the color to the color that you think it's the best fit.
+
+Then on hover, usually right now there is no reaction, but you can make some changes, maybe make them lighter or let's put it on some color that we can see. I change it to a dark color and when I hover the mouse on it. It's visible, you can change the size, you can increase or decrease, you can again change the alignment of the icons only and then we have the text. You can change the color of the text.
+
+Make them the color, the color that you need for the design again on hover. How do you like it to be? and again, the distance between the text and the icon. Right. Also here we have the typography, same as before. It's everything is the same. Right. So on the next part, on the advanced part, we have the same settings and it should be obvious for you till now what you have to do, the next item, which is the counter, so.
+
+First of all, you can write down the starting number and the ending number, for example, I'm sure you have seen this a lot in different websites when you're coming down. They want to show the stats that, all right, what they have done a number of projects, the number of money they have made also on the number of users that they have. I'm sure you have seen this, that when you're coming down these numbers start to count to get to the number. For example, let's write down.
+
+The big number here, OK? The next part here, we have number prefix and number suffix, so whatever you write here, it will come before and whatever you write on the next part, it will come after the number. OK, for example, I write A, it will show it this way. I write B at the end, It will show that way.
+
+You may need it in some situations. The animation duration it is on two thousand. I'm going to put it on one thousand and it will get there faster. Let's put on 5000 and you see it takes more time, five seconds to get there. Right. So I'm going to put on two seconds and this is the thousand separator you see right now, we don't have any comma here and when you turn it on, it is more understandable, Separator, you can use dot or space or on default, which was comma, then we have the title, which is cool number, for example, I write down number one.
+
+All right. For example, let's do it, let's write down user first Ok, for example, we have this much users, on styles, same as before. We have the text color. Which you can change it. We have the typography, we have the settings for title and again, an advance, it's the same. If you have any questions regarding these tools, you can just regarding these elements, you can just let me know in the question and answer section.
+
+Let's go for the progress bar and on the progress bar, well, you can use it in different places, different purposes, for example, right now I can add this progress bar to each lectures and when you go to the next lecture, It will show that you are completing the course. For example, there are many places that you can use progress bar. First of all, here's a title, as you can see above the progress bar you can remove the title, just have the progress bar, the type of the title, the type of the progress bar, now it's on default. It can be anything on info.
+
+It looks like this on success. For example, you are completing the course. It's good. It's successful. It's green, right. Warning, OK, for example, if you use some platforms that give you for example, storage online, drop box, vimeo when you are reaching the numbers that for example, you are just your storage will be completely full.
+
+You will see some progress was like this, this like orange, yellow thing that it is warning you that, alright, this is close and then danger, for example, your storage is completely full and you have to, for example, by mode. Right. So I'm going to put it on default or let's put it on success and the percentage, you can write it as you want it to be, display the percentage you can high the percentage, for example, right now it's on 68 and also the text here, you see web designer and you can just remove that and only show the progress bar. Right, on the style part, we have the color.
+
+You can change the color to whatever you want. You can change the background color to whatever you want according to your needs. Then we have the height. You can just make it very small or very thick. Very thin or very thick, that's up to you and border radius, right, for example, let me show you something.
+
+Pay attention to the top of this. Web page here in elementor every time that I click an update, you will see a green progress bar of course, it's different from what we have here but it looks almost the same. Just pay attention at the top part. You see, it's a green progress bar and it will load, Right.
+
+It's almost the same thing but they have other codes to just increase the number. Right. The next part we have the inner text colors since we remove the word, it's not necessary to use it then we have the title settings again, we remove the title and so on. The advanced part is also the same. So that was the three elements that we practice today in this lecture.
+
+On the next part, we are going to take a look at the testimonials, tabs and accordion is a little bit important. Let's talk about these two and later we'll get to the rest of it. All right. So that was all for this lecture. If you have any questions or need my help any time, don't feel that this is just a virtual course and I'm just watching some videos, I'm here.
+
+I spend part of my day helping my students so you can contact me and I am here for you. So that was all and let's go for the next lecture.
+
+================================================================================
+FILE: S49_L615_Tabs.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 615: Tabs
+======================================================
+
+All right, so on this part on this lecture, we are going to talk about testimonials and tabs, which are also interesting. So let's take a look at them. Here we are and again, let's open a container with two columns let's come down, bring a testimonial, and also let's bring tabs here. So, well, testimonial, as you can see, it's almost obvious till Now, you must be master at this.
+
+We have content. This is the review of the person who said something about the product or whatever, the service and so on. Here is the image of the person. You can use the image. Well, here we don't have person. I'm going to use this one. OK, it's just an example. Then you have the name and the title of the person who left this testimonial and also the link.
+
+You can again add the link to your destination and when you hover your mouse not on the text, but on the person. For example, you can add the profile of that person. Facebook profile, for example. You have some customers that they bought your product and they are very happy about it. They told you or they wrote down their own testimonials about using your product.
+
+You can come here edit it, write it down and to make it more trustable, you can connect this image and the name and title to that person's profile, for example, on Instagram, Facebook or other social media. This way, when people come here, read the review, they can click on the name, oh, this guy left this, OK? It's it's an actual human being. It's not just fake, right?
+
+Sometimes it make more trustable and remove doubt from your customers mind, the next part we have the image position. It can be a site. It can be on a side or top. You see the image above the name or and the title or it can be a side and you can change the alignment of it, on the next part, we have the style for content, the description here?
+
+We have the style for the image. As you can see, you can increase the style for border and so on. The style for the name, the style for the title. Again, you must be a master till now about these things. As we talked about it over and over, the advance section is again still the same thing and that was all for this part, for the testimonial part.
+
+Now let's take a look at tabs ,Right. So here we have tabs. Well, it is useful for different purposes. You want to, for example, show features or give more information about a product. You can write down the titles and here right now, we have two tabs. You can just add more tabs, for example, four tabs. The first one can be, for example, instructions, OK, the next one can be, for example, backgrounds of the product.
+
+The next one can be, for example, FAQ and the last one is, for example, comments, OK, and this way you can manage to add a lot of data in a small area and you can select each of these tabs, write down the title, write down the description, whatever it is here you have unordered list or ordered list let me show you, for example, step one step two, step three. OK, again, let me remind you that this is the same thing that I have here. This is unordered list, this is order list and one thing is that when you press enter, it will go to the next number but when you are here, just press tab and it will be... The first number for number one, OK, let me show you with as you can see here, you see this is number one for number one and again, if I press enter, I have to write something, for example, Hi and if I go number two, whatever I write right now here, it's not showing it very well but let me just change this to unordered list and see...
+
+Let me remove all, inside the tab section, It's not showing it very well and yeah, it's not good. Let me show you and in the text. This is a text here, and I'm going to remove everything in here, I'm going to write, for example, step one then step two, which is step two itself is for example, it has three other steps, Ok three parts, for example, part one, part two, part three. OK, so all you have to do and right now when you want to go to a step, for example, three, just press one enter and then again press one more enter, it will jump to the next part Ok, It will be the same, step three, It will be the same.
+
+If we go to now, it shows better. It's more understandable. Anyway, that's a side note. I wanted you to know what. So here, let's get back to our tabs. You can write about the description and you can show the tabs horizontally or vertically, you have seen this before in different places. Let's go on horizontal and then the next part we have the style.
+
+So here is the border with you can increase it and you see it changed here. The next thing here is the background color. You can change it. As you can see, it will change the color of the selected tab. Right, now one thing you may say, I want this one to be white, but these things, I want them to be darker.
+
+For example, I'm going to clear that or I'm going to select white and here we have in a second, I will show you here we have the setting for title, as you can see, active color, which is green right now. Let's change that to, for example, red and color for the other ones. Let's just put it on black, for example or let's put it on very light gray because I want to change the background to dark again, typography, content and let's come to advance part. Now, here we have the background.
+
+So let's change the background color to something darker right now. If I select each of them, you see, it looks much nicer with a better contrast. So that was all about the tabs. You can just practice for one time here and that will be enough and if you go out there on the Internet, you saw some tabs that looks beautiful or interesting.
+
+You can come back here and try to rebuild it again yourself. Right. So that was all for this part, for this lecture, on the next part, we are going to talk about accordion and toggle, which is helpful in some cases. I have used it, for example, in learning websites, we have the list of the lectures, the curriculum, on the right side, for example, right side of the screen in most websites and that is an accordion or a toggle.
+
+I will show you what they are and what's the difference in the next part. OK, so if you have any questions, contact me. If not, let's go for the next lecture.
+
+================================================================================
+FILE: S49_L616_Accordion & toggle.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 616: Accordion & toggle
+======================================================
+
+So what is accordion and toggle? Let's take a look at them. I'm going to come down again and create two new. 100. So let's come down and take a look at accordion and take a look at Toggle, so they are almost look very similar, but there is a very small differences between them. So I'm going to select accordion and as you can see, it's same as tabs.
+
+You can add elements here at items and write down the title, the text inside here and I have used this a lot for my.. when I want to create a curriculum of my courses inside my own website, I use this. For example, I write down each of these will be one section, one topic, one chapter under it here. I will have the lectures, for example, lecture 33 dot for example, elementor. Right.
+
+Lecture 34 dot for example, design, right, and you can write it this way, or you can remove the numbers and just make it on ordered list, for example, three sources and the thing is that when I do it this way, then I have to make each of them a separate link. So, for example, students when click on it. They go to the lecture page. So, for example, here, this chain icon is the link.
+
+Just click on it and write down... let me just get this way, write down the URL, whatever you want and here also we have options. when you click on the setting icon here, you have the open link in the new tab but regarding this situation, I'm not going to use it, so I'm just going to press enter and that's also when someone come here and I just do the same for this one thing, one mistake. When you just put it, don't click other place, you must click on apply, otherwise it won't work. So here and for example, this section, I have three lectures. There are many other situations that you can use these things, but I use it for, for example, the curriculum of my courses.
+
+So here we have the icon, active icon and the normal icon that we have here. This is the plus. So you can upload the SVG. If you have SVG file, you can remove it. If I go on upload, I have to upload the SVG file here to change this. If not, I can come back here and use, for example, the icon that is available.
+
+Right. The last one. You don't need to be worry about it and then we have style which is almost the same thing that we have learned over and over and different elements. Okay, there are some stuff that may look near to here. We have icon, we have the alignment. You can put them on the other side. You can change the color, change the active color, the spacing but since they are, for example, this is the spacing between the icon and the text here we have the setting for content and then tab advanced.
+
+Now, as I mentioned it before, it more or less looks very similar to toggle but as you can see, first of all, it's in a border, this one it's not but the other difference is that let me just select this one and add a couple of items here. OK, let's remove this one to make it so. On the left side, we have the accordion, on the right side we have toggle. So when I click on any element on the accordion, as you can see, the other tab will be closed.
+
+Right but here on toggle, I can have all of my tabs open at the same time. This is the main difference between using accordion and toggle. So on accordion, only one tab is open all the time, but on toggle you can open as many tabs as you want. So this is the main difference about the border. You can have the border on both of them.
+
+You can create it yourself if it doesn't have, for example, on toggle. That's very simple. Let's take a look at it here. So, again, let's try it here, you see the difference is obvious. So that was all about the accordion and the toggle on the next part. We are going to talk about social icons, alert and SoundCloud.
+
+Right. So that was all for this lecture. If you have any questions, contact me. If not, let's go for the next lecture.
+
+================================================================================
+FILE: S49_L617_Alert, sidebar & more.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 617: Alert, sidebar & more
+======================================================
+
+So let's get to the next part, which we are going to talk about social icons, alert and SoundCloud, so let's open another. Let's do it with two column first. OK, so. The social icons is for the time that you want to direct people from your website to your social media accounts, right? By default, it will bring Facebook, Twitter and YouTube.
+
+So here you can come. For example, right now it's on WordPress. You can come here and change the icon to whatever you want. For example, let's go with Instagram and select the icon and let's just write down the link and Instagram.com, Let's see if it figure out the color itself, It usually does, but Instagram.com OK, all right.
+
+He doesn't get the colors. You can set the color as it is. For example, let's here Instagram color, right? and I think in here we have the codes. For example, this purple color, do we have the code here? All right. Here it is, the code. So you can write down this color in the same place. where is it? OK, so as you can see it changed and the secondary color is for the icon itself.
+
+OK, so it's better to be on default and you can also select the shape to be square rounded or square or circle as you can see, it will effect on all of them, the alignment and also, let's try to add other items as well, for example, WordPress.com, you see itself on some platform itself will figure out the color, but on Instagram. I wasn't sure why it's not getting the color itself but anyway, you saw how you can set that color so you can add this at the bottom of your pages, at the bottom of your blogs, in the sidebar of your blogs or even at the footer, for example, here instead of this text, you can add the header. Sorry, instead of this text you can have this element later. I will show you how you can add it to the header.
+
+You should use customized header, which will learn more in the plugin section. Right. So let's go for the next element, which is alert. So this is for the time that you want to show a message, it's not very common. It depends on it's for some specific situations, right? So you can write down the title and the description.
+
+You can put it on. You can dismiss button, as you can see here. You can put it on show or hide the dismiss button the cross, it can be warning. It can be a success, it can be danger and so on. According to your needs, style is also the same. This is the left element on this box, you can change the background, color, the title and description as well.
+
+Same as before. So let's go for the next part. Next element, which is SoundCloud. Now, if you want to import some sound, music or whatever from SoundCloud, this tool is helpful. All you have to do is to just use the link that you have on SoundCloud and you can have a visual player and it will show it visually use the image, if or not, you can remove it and there are some settings for it and also the custom, the control color, for example, you can put it on red and you see the play color is changed.
+
+All right, this is the color for that and how you can do it, all you have to do is to go to SoundCloud.com and just copy and paste the link or come here to share. For example, this is one of my songs. I did it, before all of these marketing stuff, I have been active as a musician and composer. So this is one of small part of one of my musics.
+
+So all you have to do is to come and take the URL or click on Share and hear the URL is also available. All you have to do is to come here and paste the URL, Right and anybody who come to your website, let me just upload it and try it to see if it works from our page itself. Let me just turn on the sound here. all right, but anyway, it works this way and it's very simple. Again, if you want to work on a website which is connected, we need to have some audio on it you can use SoundCloud, it is a perfect platform for it.
+
+As you can see, it only has two sections. It doesn't have any style. The advanced part is almost the same, let's just complete the other parts. Let's see what we have here. So we have shortcode, well short cut. I just quickly explain it. There are some plugins that, for example, I have an accordion plugin separately that you go there and create your accordion and when it is ready, it will give you just a simple code.
+
+OK, and wherever you want to show that accordion, all you have to do is to just paste that code into a place. So here, for example, we have a short code You just bring it and you just paste that code here and it will show the element that you have, right? This is for short code. The next part we have the html.
+
+We talked about it before in the video section. If you remember, we brought this html file and we paste our html, embed code, so where is delete? it's here under. So the next element menu anchor, you don't need to go after it, read more, you don't need to go after it's for some specific pages and the sidebar you can import the sidebars that you have this way. Let me show you, come down sidebar and just put it here and here.
+
+You have to choose which side bar, for example. We have sidebar shops, sidebar, footer one, footer two up to footer four. So I'm going to say sidebar and as you can see, it came here and let's just make it, for example, a smaller and well, we are not in a blog post, but we can have our sidebar and have our documents. For example, I can just import these elements here as well.
+
+OK. So, again, using these elements, you can create a lot of good stuff on these pages, on your web site pages. The next thing that we have, which we are not going after, that usually it's.. sorry, usually is closed but if you open it, it's a WordPress section. There are a lot of things here like pages calendar, you can go through them, there are very simple, but we are not going to talk about them here in this course since they're almost very similar to what we have learned till now.
+
+Quickly, I will show some of them. For example, here you have video and it's the same as the other one, you have to add the title, this time you don't need to share the link or the embed code. You add the title and add the video to your own server, to your own website. OK, same as images. Right and it will load that way.
+
+So more or less, that was all about all the elements that we have here. Again, we have search, for example. There is search. You see, it was search. Start to search through your posts and tags and categories, which about tags and categories. Later, we will talk more about. In general that was all. I hope you have learned a lot and on the next part, we are going to talk about how to make a page responsive and some other elements which are extremely important if you want to be successful at creating websites.
+
+All right. So if you have any questions regarding what we had talked about till now, contact me. I am here for you and if not, let's go for the next lecture.
+
+================================================================================
+FILE: S49_L618_Shape divider.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 618: Shape divider
+======================================================
+
+All right, so welcome to the next part. There's something that I forgot to mention, which is also important. It can make your website look better and in this letter, we are going to talk about that. So here we are in our page elementor and let's say we want to have two different container, two different areas with two different backgrounds.
+
+OK, so let's say this is the first part and let's create the second part, which is this one and let's change the background color. Let's put something like, for example, something dark and inside it, I'm going to put just a headline, a text maybe let me quickly, set these colors, add some margin here, so let's make it 50 or 100, 100 or let's decrease it to 50, then let's add a text here. Again, style, color white and so on, let me just... Let's let's let's let's make it more interesting, add our inner section, let's have an image inside here.
+
+OK, so the thing that we are going to create is we are going to learn how I create how did I create this curved line here? Right. So the way that you can create it, you should select your container. Either this one or the one above it. This one. OK, let me just add little margin here. So how are we going to create, so I'm going to select this one and let's come here under style.
+
+As you can see, the name is shaped divider. I don't know how we forget about it. So shaped divider and right now it is on top. Well, it has two sides, the top one and the bottom one and on top one. You can select different styles as you want. OK, so it will try to use the color of the background of the container that it is and the color of the background color of the page itself.
+
+OK, in a moment I will try the bottom also to show you there is a small difference here. So as you can see, there is a list here. You can select the one that you like the most. For example, for the page that I have created, I think I have used the vapes, if I'm not mistaken. Right. So as you can see, it's the same thing.
+
+I have played with the numbers a little bit. I have changed the width a little bit with height. So you can change these things according. You can flip it if you need to, you can invert it. OK, bring to front. If you have something under there, you can use this one and that's all for the shape divider. Now let me add another thing here to show you what will be the difference for the bottom part.
+
+Oh, we need the container first, let me bring this title here, change the color and let me just duplicate this one and bring it down here. So now let's say we want to add the shape divider here as well. So if I select here and I go to the bottom and I add something, you see, the thing is that, first of all, right now it crossed. It is under my object right now and if I want to fix it, I have to come here in the margin part.
+
+I can write, for example, bottom, let's say 150 pixel. Sorry, I have to add padding to it, padding bottom on the fifty or two hundred, maybe. This is for the time that where you want to connect the a container with a different background color to another container with the page background color. OK, what we have to do is for example from here we don't want to go to white, we want to go to another color.
+
+For example, if I select this container, I know it sounds a little bit confusing, but I'm going to show it to you in a moment and let's say the background is, for example, something like this, for example. Right. What then how, as you can see here, it's going to white, so the color as it is here, we are going to select the color, the code, and then we are going up here, select a container and here in the shape divider the bottom. I'm going to change this color to the color that we are using at the bottom.
+
+OK, so as you can see right now, instead of going to white, it's going to the other color, just purple. So let me just quickly update it and see it on the other window and Now, these things are simple, but you have to practice. You have to play with them to get better at it, the shape divider is really easy and it can add a very good style to your web page. It's loading and I'm not sure why it's taking so long.
+
+Well, as you can see, so I have used it here that from this color from gradient color, I went to white and from white. Here my background color, usually the background color of my pages. I use gray here. As you can see. It helps me to focus more on the subject in the center of the screen but sometimes I also use white.
+
+That's optional. It's not something that everybody has to do. OK, as you can see, it looks really nice. It looks really different comparing to what we had at the top. As you can see, it's a little bit practical without any fancy elements. So let me just refresh the page here and there it is, as you can see, it looks really nice, not this in general, the shape to either this looks the combination of these two color looks awful.
+
+Anyway, that was the shaped divider that I wanted to mention and again, same as other previous lectures that we had spent some time and practicing. It will help you a lot to get better at this stuff on the next lecture. We are going to talk about something important, something which is extremely valuable in web design. OK, so let's go for the next lecture.
+
+================================================================================
+FILE: S49_L619_Responsive.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Elementor Elements in details
+Lecture 619: Responsive
+======================================================
+
+All right, so on this part, we are going to talk about how to make a website responsive, as I said in a previous lecture. It is extremely important that your website looks perfect on tablet and on mobile. There are many reasons, well a lot of people use mobile to visit your website. A lot of people use tablets and beside the users, search engines like Google will analyze your website and if it is not mobile friendly, then you are going to rank lower in the search engines.
+
+Google has a tool that you can just write down the URL of your webpage and it will analyze if and it will tell you if your Web page is mobile friendly or not. So let me quickly just show it to you, just you can come to Google and write down Google mobile friendly test. OK, I will also add the link of this website in the resources. So if you came on Google, well, actually it's impossible not to find it but anyway, if you came to Google, search for it and didn't find it, you can check out the resources of this lecture.
+
+So let's try this page, the page that you have created here and let's see if it is a mobile friendly and the thing is that when this tool analyze the page if for example, on your website, on your web page, you have a text that it is bigger and it is going out of the screen and part of the images, it's not in the screen and so on. If the page is like this, then it won't be mobile friendly but as you can see here, our page is mobile friendly and here it shows us that All right, everything that we have created is perfectly inside the main container for mobile. OK, that is good but still, we may need to work on it and this is the page that we have created. It's very simple, does not have any elements inside it and sometimes you create some elements that they look fine on desktop, but they are not readable on mobile or tablet.
+
+So let's practice, here... If we come down here, I have created four elements and these four elements, it's a little bit tricky. OK, when you go on tablet, they are a little bit compressed and the text, it doesn't look so good. OK, and now we are going to learn how we can fix that but first, I'm going to create these parts.
+
+It's simple. It take maybe two or three minutes. You can watch it or if you are not in the mood of seeing this process over and over again, you can skip this lecture into next two or three minutes and continue from the part that we are going to make it responsive. So, all right. I'm going to remove this and I'm going to remove this and this and this and almost everything, so.
+
+Here. I have four columns, but I'm not going to make the four columns, so I'm going to go with two right now and then here we have some images. Let's just use the same images and i'm gonna going to save them. You can do the same as a practice. You can just do it with me, save the images on your computer and let's practice them, as a practice. let's create this, uh, these elements on the web page.
+
+Right. So we have an image, we have a title and we have a text. Now, there are different ways to create it. Before we had learned there is an element that will help us image box. So I'm going to use image box right here. I'm going to choose the image and I'm going to come here. Let me open the file download and I'm going to drag and drop all four of them here and insert.
+
+So the headline is canva. In a couple of lectures from now we are going to talk about canva. It's a very good platform and what do we have here? We have a text for it. This is the text and then we have a button, let's add the button. All right. So you do not need to create all four of them separately, you can just create one of them and then duplicate it.
+
+OK, you get used to these tricks. It will make your work much easier. You can complete the task much faster. It's very useful. So right now, I'm going to fix everything. The style, the look of the for example, our button, the animations that it has, and then I'm going to duplicate it. So here, first of all, the headline doesn't look so good, right?
+
+So I'm going to style and here on the content. We have. We have the spacing, this is for title, I'm going to change the title and do we have here the tags, right? I'm going to make it, for example, h one maybe or h two is fine, OK and then we have the text, as you can see, the alignment is to the left.
+
+Let's change that. No, not here. The alignment is in the content part left. Huh? OK, so the way that I created this here, I didn't use image box, I used an image, a title and a text but here, when you use the alignment, OK, let's just keep everything in the middle or let me just quickly change this, OK?
+
+I want you to learn these things. So let's practice it. Let's create the exact same thing that I have created there, canva and then we have our title and then we have our text, Ok. So here you're going to have canva. Color is going to be like this, the alignment is to the left, it's on h 2 and the text here Right.
+
+So. Let's right now, now one thing, if you pay attention to the distance between the text and the headline is a little too much here, I decreased it, so the way to decrease it is just to select one of them, either the title or the text, go to advance on link the margin and margin top decrease a little bit. It will look nicer and it is more understandable this way. So let's edit the button.
+
+Click here to visit, I'm gonna write the same click here to visit, and I'm going to put it in the middle. We don't have any icon I think and the color, this is the text, the background color is something around purple, so I'm going to put it that way, the border radius, as you can see, the sides are completely circle. So I'm going to just put it on 50 and as you can see, if I hover my mouse on it, first of all, it gets darker. So I'm just going to take the color code here, copy and go to hover and background color.
+
+I'm going to paste it to have the exact color and then I'm going to select something darker. OK, we don't see it right now because I have to hover the mouse on it. OK, something like this, I think it's OK and then we want to have an animation here. It's shrink, so shrink. So it works nice and as you can see, the button here, it's a little bit bigger.
+
+So let's come back here and put it on medium. So this part is created. Now, as you can see, I have a container with Shadow, so let's create that. I'm going to select the column and on the style part, on the border, I'm going to select 10. We don't see it, but it's there. I'm going to add the shadow and as you can see, it's a little bit heavy.
+
+I'm going to decrease the opacity to make it looks a little bit nicer. Right. So as you can see, it's more or less the same thing. Right but it's wider since we have only two columns and now I'm going to delete this column and I'm going to duplicate the first column that you have created again duplicate and again duplicate.
+
+Now we have four column here at the middle, as you can see, it is somehow it doesn't look good. One thing. Let me just try this. I think I didn't add the background color, so I'm going to add white to see if it has any effect over this shadow, let's try this as well. It's just a guess. I'm not sure. Yeah, it has some effects.
+
+Oh, sorry. As you can see here, the shadow, this one, the Z Index, it's not written here, but the second column is above the first column. The third column is above the second column. So it's better to have the background color as well and this one here, all right, so it is almost ready and I think it's better to have a little space at the bottom.
+
+So not only that, if you pay attention, the text is so close to the sides, the button is so close to the bottom of the column, so what you are going to do is to add some padding. I'm going to add 20 padding. Right. So as you can see, it looks a little bit better comparing to the other columns. Right. So let's do the same for all of them.
+
+This is why you have to prepare everything for the first column, not to repeat the same task over and over on the others, but sometimes when you're doing it, you are not sure you do it. You duplicate everything and then change your mind. Oh, it's better to change it. Right. So it happens and you get used to it.
+
+So let me just change the images to make it look better and different, especially. So here we have freepik and it's ready. Now, the thing is that first of all, it is a still not look OK on website, on the desktop. The reason is because I didn't add the margin between them but that's my point here. This is the challenge for making this container responsive.
+
+If we go to tablet, you see it's very compact and right now there is no space between them and imagine if I add space, it would look horrible and we have to fix that and also on mobile, it doesn't look so good. Right. So let's try to fix it first on desktop, so the easy way is to add the same number to the left and right side. So I'm going to add, for example, 10 to the right and 10 to the left.
+
+Same goes here, left and right. Left, right. Left, right. OK, so it looks much better here, and if we go to tablet, it doesn't look so good. OK, there are so compact here and I don't think, it looks interesting, especially look at the buttons, look at the texts. If you have more text, it will be so long and it doesn't look so good.
+
+So how we can fix it. OK, now if we come here to each column, if we go to the layout also on the column width, we have a percentage and right now it is on tablets. So we can fix that. Now, this is the point of making your web page responsive. OK, everything must look perfect, even though if your web page is mobile friendly, you have to check everything.
+
+For example, the button. It's not good here, OK? It should look the same way on the desktop. Right. So you should change this. So we come here in the column with now the best way, even if I remove the gap between each of this column. It still doesn't look so good, Right. So the best way to design this on tablet is to have instead of having four columns in the same row.
+
+It's better to have two columns in the same row. So what we have to do right now, each column owns 25 percent of the column. Twenty five. Twenty five. Twenty five. Twenty five. Which the result is one hundred. Now what will happen if I increase that number. So it is twenty five right now. Let's say I want to make it 40.
+
+You see one of them will go to the bottom, to the next row OK, so I'm going to put it on 50. The second column again, I'm going to put this on fifty. So now we have 2 column here. They look nice. Let's do the same thing for the other two columns, sorry.. fifty and come here 50. Now as you can see, it looks nice.
+
+It looks much better, but still we can improve it, we can add more distance to the size of the screen so how you can do it, we can come on, we can select our container here and come to the padding and for the left and right side, we can add a padding here and this is only happening on tablets. So you don't need to be worry on other platforms. So as you can see, it's a little bit better now. Still the distance between these, it's not good.
+
+So I'm going to select each column and here on the margin part, when you unlink it for the first time, it will remove all the numbers that exist on the desktop. OK, so for the first time when you set some numbers on desktop, it will apply all those numbers on tablet and mobile too but when you come to tablet and unlink it for the first time, it will remove all those settings. So from the sides, we had 10 margin, right. Margin 10, margin 10.
+
+Right. Now, the thing is that I want to add some margin to the bottom of the screen but the thing is that to the bottom of this column but the thing is that it looks nicer if the distance is the same as here, as you can see. So for the bottom, since we are adding all the sides here, I'm going to instead of 10, I'm going to add 20. Right.
+
+The same goes for this one unlink it. Write down 10, 20 and 10. OK, so you don't need to change this as they are. They look fine right now. OK, so now we have edited our web page, this container just especially to look good on tablet. Let's take a look at mobile as well. So here we are on the mobile version.
+
+As you can see, it looks good for this part. Looks fine. It looks good for this part as well but here, as you can see, since we didn't add any margin to the bottom here, it doesn't look so good, So let's add that as well. From here to advance again unlink it, we have to add 10, 10 and 20, All right, now...
+
+It looks much better. You see, now we can say our web page is responsive. All right. So you have to play with these numbers over and over all the time when you're creating your web page, check the numbers. Let me update it. Check the numbers to make sure that everything that you are creating, it looks just completely perfect on all devices.
+
+This is really important. I cannot stress any more. OK, so don't say, all right, who cares who look at my website on my mobile, who look at my website on tablet. Let it be this way. OK, if you practice right now to make your websites, your web page responsive as you go forward, it becomes just easier for you and the work that you do.
+
+It's more professional. Right. So that was all for this part, practice this. As you can see, it's a little bit complicated. It's a bit confusing. It's simple, but for the first time it is confusing and you have to practice this until you get better at it. Right. So if you have any questions regarding this topic after you did the practice, you can contact me, write me a question in question and answer section, and I will respond to you as fast as I can.
+
+If not, let's go for the next lecture where we are going to talk about inspect element. OK, this is really important and extremely helpful. You cannot believe it, right? So let's go for the next lecture.

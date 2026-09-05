@@ -1,0 +1,207 @@
+################################################################################
+# S45: MidJourney AI - Content Production_ Intermediate
+# Course: Digital Marketing Strategy
+# Total Lectures: 8
+################################################################################
+
+================================================================================
+FILE: S45_L473_Describe.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Intermediate
+Lecture 473: Describe
+======================================================
+
+Welcome to the next lesson. In this part we are going to talk about the describe command. So let's say you have an image and you want to create an image similar to that one. How we can do that. It's very simple. We can come here to the Midjourney channel that you have in the messaging bar. Write down a slash.
+
+Describe okay. Then you will be able to add an image. Click on this icon here or drag and drop it. And here for example I'm going to just select this image and come here in the messaging bar and press enter. What will happen is that Mid-journey bot will look at the image and analyze it. Then it will it will write four different description for it.
+
+Okay. So this way if you want to create a similar image using Midjourney, you can try the descriptions that Midjourney bot itself created itself wrote for this image. Or if you think it's not very related or true, you can click on the refresh icon and Midjourney bot will do it again. So I can come here.
+
+For example, select number four and come to the messaging bar and write down imagine, slash, imagine, and then paste the description that Midjourney itself wrote for me. Press enter and let's see what image it comes up with. So I'm going to fast forward the process. All right, the images are ready. We can open it in the browser so we can look closely.
+
+It's not exactly or 100% the same image that we. Uh, just uploaded on Mid-journey, but it's very similar, especially. This one, I think is very similar to the image that we uploaded here, right? So in general, if you have an image and you want to build similar images like that one, you can use the describe option.
+
+So mid-journey itself, describe the image and write a prompt for you. And later as we go forward in this chapter, we will learn more settings about Mid-journey that will give you the ability to create more similar images to the image that you upload. For example, for this part I used Midjourney version 5.1 with raw style. Okay, but as we go forward, especially in this chapter, there are other options that will teach you that will help you to create similar images to the style that we have in this part.
+
+So that was all about the describe method. And the next lesson we are going to learn more about the aspect ratio. See you in the next part.
+
+================================================================================
+FILE: S45_L474_Aspect ratio.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Intermediate
+Lecture 474: Aspect ratio
+======================================================
+
+In this lesson, we are going to learn more about changing the aspect ratio of the images that we want Mid-journey to create for us. Now, if you pay attention till now, all the images that we have created were in a square size, as you can see, these previous examples, but especially about the example that we had in the previous lecture, the result wasn't a square, as you can see here, right? Each of them has the same aspect ratio, but it's not a square. Okay.
+
+How we can change that. There's a simple setting that we can write at the end of our prompt, which as you can see it's written here. Actually when we use the describe method on this image, Mid-journey itself created that setting for us. As you can see, it's written here dash dash a R space. Then the aspect ratio that we want.
+
+For example let's come here and write down imagine. And let's say I want to create images with full HD aspect ratio, which is 16 to 9. So I'm going to write, for example, blue cute monster. Okay. Then if I want to change the aspect ratio I have to write down dash dash a r standing for aspect ratio, then space, then the aspect ratio that I want in this case 16 colon nine.
+
+Okay press enter and then it will create a four images with this specific aspect ratio. Let's try again with another aspect ratio. Let's say I want an image for Instagram Stories. So I'm going to come here and write down imagine. The same prompt, let's say blue cute monster. But this time I'm going to use the aspect ratio for, um, let's say it's vertical for Instagram, which is vice versa of what we had earlier.
+
+So it will be nine colon 16. So press enter. The images that Midjourney will create will be vertical. So I'm going to fast forward till both of these images are ready. All right. Both of these examples are ready now. The first variant, as you can see it is on full HD 16 colon nine. And as you can see the aspect ratio is horizontal right.
+
+But if we come here this is the example that I mentioned. It can be used for example for Instagram Stories and if I open it in the browser. You can see it's all there. Each of them are vertical and we can, for example, upscale one of them. Let's try that. For example, let's upscale number, let's say three.
+
+And open it in the browser again to see this individual image separately. Right. So let me open it in the browser. And here it is. You can see it is all vertical. Okay. So this is how you can change the aspect ratio of an image. And if you have questions about the specific aspect ratio, you can search on Google to find the correct number based on your needs.
+
+All right. So that was all for this lesson. And the next part we are going to learn about another parameter in Mid-journey which is called stylize.
+
+================================================================================
+FILE: S45_L475_Stylize.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Intermediate
+Lecture 475: Stylize
+======================================================
+
+In this lesson, we are going to learn more about another parameter which is called stylize. The Midjourney bot has been trained to produce images that favor the artistic color, composition, and forms to control that. How strongly you want this training to be applied on your images or not. You can use this parameter to change it, and we write that by two dashes or stylize okay.
+
+And the number for Midjourney five starts from 0 to 1000 okay. So let's try it on the blue monster example. So I'm going to write down a slash. Imagine. Okay. And I'm going to write down. Cute. Blue. Monster. In jungle. Okay. And then I'm going to write down a dash. Dash s. And then put it on zero. Okay. Press enter and then again I'm going to change this.
+
+Write another prompt and the same prompt and change this to 1000. Okay. From minimum to maximum so you can see the difference okay. When it is on maximum on this one which is 1000 it, the Mid-journey bot will use its training to create more artistic composition forms and colors. Okay. So I'm going to fast forward the process so you can see the result.
+
+All right. The images are ready. And this is on a stylized zero. And as you can see, it's more or less very basic. And it designed the images very close to the prompt that we wrote. But here it tries to be innovative and favor that artistic training that they created for Midjourney bot. And as you can see, it is more detailed and more artistic compositions.
+
+Right. So you can either change this number by writing this parameter, or you can go to a slash settings. And here in the third row we have a style low style mid high and very high. And if you pay attention to the suffixes here on default it is on style mid okay. If I click on it you will see dash dash S100 will be added.
+
+If I go on low it will be 50, high will be 250 and very high will be 750. But manually you can change this up to 1000. The 1000 for Midjourney 5.1 is the maximum. Okay. So this is how you can change the stylize level. But let me tell you one thing. If you change it here and also you want to add it yourself at the end, it will take only one of them.
+
+Okay. So if you don't want to have it here, you can go back on what it was okay on medium or if it is visible here you can just click again on mid on style mid and it will go away okay. So pay attention not to set a specific style or setting two times one time from the suffixes here or on one time manually in your prompt. Okay, so that was all about stylize.
+
+On the next lesson we are going to talk about the chaos parameter.
+
+================================================================================
+FILE: S45_L476_Chaos.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Intermediate
+Lecture 476: Chaos
+======================================================
+
+All right. So in this lesson we are going to learn more about another parameter which is called chaos. So if we come up here for example in the blue monster example, as you can see these four images are very different from each other. But if I select one of them, for example, number three, and I say create four other variants from number three, if we look at the result, it will be very close.
+
+Each of these four images grid will be very similar to each other. I'm going to fast forward the process so you can see the final image. All right, the final image is ready. But as you can pay attention, these four images are different, but very close to each other. Comparing to the first image that we had, you see, the monsters itself are very different from each other.
+
+Now the chaos parameter is controlling the differences between each four images. So here, as you can see, because the chaos parameter is low, the images are very similar to each other. So if I get the same prompt okay. And let's write down imagine and paste the same prompt blue cute monster with the aspect ratio of HD.
+
+And then if I write down dash dash C or chaos okay, I can control the difference between four images. So the number starts from zero up to 100 okay. So 100. If I set it on 100 it will be very different. If I set it on zero they will be very close to each other. So I'm going to start with zero. And write another prompt and write 100 for chaos.
+
+So I'm going to fast forward the processing of these images. And then we will compare both images together. All right. So the final images are ready. And if you pay attention to the result this is on chaos zero. Still there are differences. It's not like what we had here. But you see the more or less the style of these four monsters are very similar to each other, right?
+
+The style of the image is very similar to each other. Okay. But here you can see this one is completely another style. This one, another style. This is like 3D with other kind of material. And this is like 3D but fluffy, right? So you can see how different they are. And you can just control that by writing down dash, dash C space then a number from 0 to 100.
+
+Okay. So this was the chaos parameter. You can control that based on your needs. So that was all about this lesson. On the next part we will learn how we can add image inside inside our prompt.
+
+================================================================================
+FILE: S45_L477_Image in prompt.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Intermediate
+Lecture 477: Image in prompt
+======================================================
+
+In this lesson, I will teach you how you can import an image inside your prompt, so Midjourney can use that image in the images that it will create. For example, I have this image here and I want to import this image inside my prompt. Okay, I have it on my computer. And what I'm going to do on the same channel that I am, I'm going to come and click on this plus sign beside the messaging bar, okay.
+
+And then select upload a file okay. Then I will select it from my computer. Okay and then press enter. It will upload this on discord server. Okay. Now this image has a URL for itself. Okay. This one also had because it was on Midjourney right? But let's say we don't have a URL for our image and it is only on our hard drive.
+
+This is the way you have to do it. You have to upload it on your channel okay. You have to come here. Use this plus sign and upload it on your channel. Then if you click on it and click on Open Browser. Now as you can see it is on discord server and it has a specific URL. Okay now I can copy this URL okay.
+
+Or I can come here and write down imagine okay, I can paste the URL or I can just. Select this image. Hold my mouse point. Drag and drop it inside the prompt. Okay, it will paste the URL of this image here. After that, I'm going to add a space. Then I can write my prompt that what I want mid-journey to do with this image.
+
+Okay, so I'm going to write down full face portrait. Okay I'm going to press enter. And let's let's fast forward the process and see the final image together. All right, finally, the image is ready. Sometimes it takes a couple of minutes for it to get ready, but I just fast forward it. So you didn't notice.
+
+But it takes, I think, about 4 or 5 minutes to. To process this image. Sometimes when you upload an image it will take a little bit longer to create the image because it needs it needs to analyze it first and then use the prompt that you wrote. So if you pay attention, I didn't write what type of face or what type of person, or let's say female or male person.
+
+I didn't mention any of it, or I only wrote full Face Portrait, but it combined it with the image that I uploaded earlier. And as you can see, here is the result. Okay. So itself it it understood that I want a woman with more or less similar because similar mouth close up. Right. In the example in the image that I sent, it's just the close up of the mouth and teeth.
+
+Okay, a smiley face itself. It understood and created the rest of the image. Right. So this way you can upload any kind of images that you want. But as I mentioned, it may take a little bit longer than usual to process the image. So you have to be a little bit more patient until the image is ready. Okay. So that was all about this lesson.
+
+If you have any question, write it down for me. If not, let's go for the next one.
+
+================================================================================
+FILE: S45_L478_Quality.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Intermediate
+Lecture 478: Quality
+======================================================
+
+In this lesson we are going to talk about the quality. Now, when I say quality, I don't mean the resolution or the size of the image. We are talking about the details inside the image and the time that Mid-journey requires to produce those images. Okay, let's go back to the examples that we had. For example, this blue cute monster gave it this aspect ratio.
+
+And we can come here inside our prompt. Let me write down a slash. Imagine first, then paste this prompt blue cute monster with the aspect ratio of 16 colon nine. And then to change the quality I have to write down dash dash q and there are only three numbers for this to control the quality. The first one is point 25.
+
+Okay. Then we have point five, which is half or one. The maximum number is one and by default it is on one. Okay. So I'm going to do this with the quality of one. And then let's write another prompt with the lowest number possible, which is point 25. Okay, I'm going to fast forward it until the images are ready.
+
+And then together we will compare the quality differences between two prompts. Right. It's not finished yet. As you can see, the one on quality one which is highest still it is processing it. But this one that I did it later, a couple of seconds later, it's already done. Okay, so this is what I'm talking about.
+
+When you decrease the final quality okay. So this is with max quality. This is with lowest quality okay. When you decrease the quality the images will be processed much faster. And of course this way you spend less time from your Mid-journey account so you can create more images. So the good thing about this quality when you decrease it is that you can try different prompt practice and find the right type of prompt that you want, then generate the highest quality version.
+
+Okay, so if I open this inside the browser and let's go to the other image with maximum quality. So this one is with low quality. You can see how it is right. It has less details. Um, as you can see, it is a little bit simpler comparing to this one. You can see here there are a lot of details. Okay. Right.
+
+So when you decrease the quality, the image will be ready much faster and there will be less detail. As I said, it mostly is good to practice okay because it will be ready faster and you spend less time from your Midjourney account. So that was all about this part. Let's go for the next one.
+
+================================================================================
+FILE: S45_L479_Cute, expressive, and scenic.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Intermediate
+Lecture 479: Cute, expressive, and scenic
+======================================================
+
+All right. In this lesson we are going to talk about different styles for model. So let's come here and write down slash settings. And if we come to the settings, if you pay attention here we had the Mid-journey version, which for this version we have raw mode, right. And we also have night G4 and G5. But when I select Niji okay the raw mode will be gone.
+
+Okay. And there is no other style here. But in fact there are other styles. But it doesn't just show you inside the settings. Okay, this is one of the things that you have to find it if you read the documentation and look for it. Anyway, I'm going to teach you three different styles that works for Niji, right?
+
+So let's come here. Inside the prompt we have selected the Niji version five okay. And I'm going to write down imagine and use the same prompt that we used earlier this cute. Blue monster. Okay. And now I'm going to change the style by writing down stash stash style space. The first one. The first type is cute.
+
+Okay, so I'm going to copy it. Press enter. Okay. And there is another type. Let's paste the same prompt. And the name is called expressive. Okay let's paste this one. Press enter. And there is another new style type and that is called scenic. Okay, let's press enter and let's wait until all of them are ready.
+
+Then I will show you the difference between each style. It's very useful, especially if you want to create cute stuff or more like cartoony stuff. Because if you remember, Niji specifically focuses on something like animation or cartoon cartoony stuff, right? And these are three types in that area which will help you a lot.
+
+Okay. So I'm going to fast forward until all the images are ready. All right. So all the three styles are ready. And if you pay attention this was the first type style cute. And if you look at the result, as you can see all the results are very cute. Like, um, Asian or Korean cartoons, right? All of them look like that.
+
+But if we go to expressive, okay, it focuses more on the expressions and showing the expressions. Okay, let's open it inside the browser and look at for example the first one. The second one you see we. Can understand and feel the expressions inside each of them, right? It's more clear. And finally, the last one, which is called cynic, which is try to create a scene to show and express a scene.
+
+So let me open it inside the browser as well. You can see we have the environment. We have some, for example, actions, something happening. Right? It's more about a scene creating a scene inside each of the images. Okay, so you can use each of these styles based on your needs. I just wanted you to know that these three styles exist right now.
+
+Okay. So that was all about the three styles for Nietzsche. Let's go back to the settings. That was before. Let's come here. Go to Midjourney 5.1 and the mode okay. Always when you use settings pay attention to the suffix that what you have. And if you don't want to have for example, a specific setting inside your suffix, you can simply click again on that option to remove it.
+
+Okay, so if I just click again on Midjourney version, it will remove it. So that was all about this lesson. If you are ready let's jump into the next one.
+
+================================================================================
+FILE: S45_L480_Tile.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Intermediate
+Lecture 480: Tile
+======================================================
+
+All right. So here we are at the final lecture of the Mid-journey intermediate chapter. And in this lesson we are going to learn about another parameter which will help you to create images for textures or patterns. Okay. And that parameter is called tile. So let's come here and use the. Example that we had earlier.
+
+Cute Blue monster came and as I mentioned in the previous lesson, right now our settings is on Midjourney version 5.1 in raw mode. Okay. And if I press space here and write down dash dash style okay. And press enter, it will create four images that it is possible to use it as a pattern or use it as textures.
+
+Okay. We can put those images side by side each other, and we can just paste it over and over from each side and it will work very well. It will fit, uh, to the design that it has. So I'm going to fast forward till the image is ready. All right, the image is ready. Let's open it inside the browser and look at it.
+
+So here we are. This is the first image. And if you look at the top left corner and bottom you see the rest of the head of this monster is here at the bottom. Okay. And for example here, the other hand of this monster, we can see it on the other side and it goes the same for the other ones. Let's look at the image on the right okay.
+
+This one. Okay. You see, half of this monster is here, the other half is here. So if we take this image and put it side by side each other, we can just use it as a tile and just produce a bigger images. That works very well. Let me show you. Let me open Photoshop here and let's just use for example, the second image.
+
+Let's upscale it and download it on our hard drive and then use it as a tile. So let's come here. Let's click on Save Image right. So the Photoshop is ready. Let's just bring the image here. Let me. Go to the downloads and drag and drop it here. So this is the image that we just created. I'm going to bring it here inside this larger image okay.
+
+Let me zoom in. And if I just. Duplicate this image and put it side by side. You see this? Monsters are complete. Now, if I get both of them and just duplicate them from the bottom side. Okay, you see, these monsters are ready, and they look awesome, right? We don't even see the lines. Okay, if I, for example, select this one.
+
+Okay, the lines are here, but we don't see them because it is working as a tile. Okay. Like a wallpaper or something. So this is how we can create images like this. It's very simple. All you need to do is to write a slash is to write dash dash tile inside your prompt. Okay, so that was all about this lesson.
+
+If you are ready, let's go for the next part.

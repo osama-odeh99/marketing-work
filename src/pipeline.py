@@ -36,7 +36,10 @@ class TranscriptETLPipeline:
 
         files: List[Path] = []
         for ext in self.config.supported_extensions:
-            files.extend(list(self.config.input_dir.rglob(f"*{ext}")))
+            for p in self.config.input_dir.rglob(f"*{ext}"):
+                if any(ignored in p.parts for ignored in ("raw_lectures", "node_modules", ".git", "temp", "cache")):
+                    continue
+                files.append(p)
         return sorted(files)
 
     def run(self) -> Dict[str, Any]:
@@ -60,67 +63,67 @@ class TranscriptETLPipeline:
         framework_chunks_count = 0
 
         # Processing loop with tqdm progress bar
-        with tqdm(total=len(files), desc="Processing Subtitles", unit="file") as pbar:
+        with tqdm(total=len(files), desc="Processing Course Files", unit="file") as pbar:
             for file_path in files:
-                # 1. Parse Subtitle
-                parsed: ParsedSubtitle = self.parser.parse_file(file_path, root_dir=self.config.input_dir)
+                # 1. Parse Subtitle(s) - handles both multi-lecture section files and single lecture files
+                parsed_list: List[ParsedSubtitle] = self.parser.parse_file_all(file_path, root_dir=self.config.input_dir)
 
-                if not parsed.raw_lines:
-                    pbar.update(1)
-                    continue
+                for parsed in parsed_list:
+                    if not parsed.raw_lines:
+                        continue
 
-                # 2. Domain Exclusion Filter (e.g. Technical WordPress hosting/server tutorials)
-                raw_preview = " ".join(parsed.raw_lines)
-                should_exclude, reason = self.classifier.should_exclude(
-                    section_name=parsed.section_name,
-                    lecture_title=parsed.lecture_title,
-                    text_content=raw_preview
-                )
+                    # 2. Domain Exclusion Filter (e.g. Technical WordPress hosting/server tutorials)
+                    raw_preview = " ".join(parsed.raw_lines)
+                    should_exclude, reason = self.classifier.should_exclude(
+                        section_name=parsed.section_name,
+                        lecture_title=parsed.lecture_title,
+                        text_content=raw_preview
+                    )
 
-                if should_exclude:
-                    excluded_lectures.append({
-                        "file": str(file_path.name),
-                        "section": parsed.section_name,
-                        "lecture": parsed.lecture_title,
-                        "reason": reason
-                    })
-                    pbar.update(1)
-                    continue
+                    if should_exclude:
+                        lec_id = f"S{parsed.section_number:02d}_L{parsed.lecture_number:02d}" if parsed.section_number and parsed.lecture_number else file_path.name
+                        excluded_lectures.append({
+                            "file": lec_id,
+                            "section": parsed.section_name,
+                            "lecture": parsed.lecture_title,
+                            "reason": reason
+                        })
+                        continue
 
-                # 3. Clean and Normalize Text
-                cleaned_text = self.normalizer.normalize(parsed.raw_lines)
-                if not cleaned_text:
-                    pbar.update(1)
-                    continue
+                    # 3. Clean and Normalize Text
+                    cleaned_text = self.normalizer.normalize(parsed.raw_lines)
+                    if not cleaned_text:
+                        continue
 
-                # 4. Classify Domain Category
-                category = self.classifier.classify_category(
-                    section_name=parsed.section_name,
-                    lecture_title=parsed.lecture_title,
-                    text_content=cleaned_text
-                )
+                    # 4. Classify Domain Category
+                    category = self.classifier.classify_category(
+                        section_name=parsed.section_name,
+                        lecture_title=parsed.lecture_title,
+                        text_content=cleaned_text
+                    )
 
-                # 5. Token-Aware Chunking & Framework Detection
-                chunks = self.chunker.create_chunks(
-                    course_title=parsed.course_title,
-                    section_name=parsed.section_name,
-                    lecture_title=parsed.lecture_title,
-                    category=category,
-                    cleaned_text=cleaned_text,
-                    section_number=parsed.section_number,
-                    lecture_number=parsed.lecture_number,
-                    framework_detector=self.classifier.is_framework
-                )
+                    # 5. Token-Aware Chunking & Framework Detection
+                    chunks = self.chunker.create_chunks(
+                        course_title=parsed.course_title,
+                        section_name=parsed.section_name,
+                        lecture_title=parsed.lecture_title,
+                        category=category,
+                        cleaned_text=cleaned_text,
+                        section_number=parsed.section_number,
+                        lecture_number=parsed.lecture_number,
+                        framework_detector=self.classifier.is_framework
+                    )
 
-                for chunk in chunks:
-                    all_chunks.append(chunk)
-                    category_stats[chunk.category] = category_stats.get(chunk.category, 0) + 1
-                    total_words += chunk.word_count
-                    total_tokens += (chunk.token_count or 0)
-                    if chunk.is_framework:
-                        framework_chunks_count += 1
+                    for chunk in chunks:
+                        all_chunks.append(chunk)
+                        category_stats[chunk.category] = category_stats.get(chunk.category, 0) + 1
+                        total_words += chunk.word_count
+                        total_tokens += (chunk.token_count or 0)
+                        if chunk.is_framework:
+                            framework_chunks_count += 1
 
-                processed_lectures += 1
+                    processed_lectures += 1
+
                 pbar.update(1)
 
         # 6. Prepare summary metrics

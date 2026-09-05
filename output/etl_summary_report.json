@@ -1,22 +1,22 @@
 {
-  "total_files_scanned": 626,
-  "total_lectures_retained": 626,
+  "total_files_scanned": 51,
+  "total_lectures_retained": 599,
   "total_lectures_excluded": 0,
-  "total_knowledge_chunks": 1796,
-  "total_words_extracted": 754502,
-  "total_tokens_extracted": 878637,
-  "framework_chunks_count": 189,
+  "total_knowledge_chunks": 1755,
+  "total_words_extracted": 753725,
+  "total_tokens_extracted": 874053,
+  "framework_chunks_count": 187,
   "category_distribution": {
-    "Copywriting": 240,
-    "Digital Marketing Strategy": 585,
-    "Analytics": 154,
-    "AI Marketing": 86,
-    "Email Marketing": 143,
-    "Conversion & Funnels": 323,
-    "SEO": 121,
-    "Midjourney": 60,
-    "Meta Ads": 70,
-    "Google Ads": 14
+    "Copywriting": 249,
+    "Digital Marketing Strategy": 559,
+    "Analytics": 165,
+    "Email Marketing": 139,
+    "AI Marketing": 80,
+    "Conversion & Funnels": 309,
+    "SEO": 115,
+    "Midjourney": 59,
+    "Meta Ads": 67,
+    "Google Ads": 13
   },
   "excluded_items": []
 }

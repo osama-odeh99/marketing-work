@@ -8,8 +8,8 @@ from typing import Dict, List, Set
 
 @dataclass
 class ETLConfig:
-    # Directories
-    input_dir: Path = Path("course data")
+    # Directories: 'sections' is the sole canonical clean data source
+    input_dir: Path = Path("sections")
     output_dir: Path = Path("output")
     categories_output_dir: Path = Path("output/categories")
 
@@ -107,6 +107,36 @@ class ETLConfig:
             "email marketing", "welcome sequence", "broadcast", "open rate",
             "click through rate", "autoresponder", "segmentation", "deliverability",
             "drip campaign", "newsletter", "abandoned cart email", "mailchimp", "mailster"
+        ],
+        "Financial & Operations": [
+            "المالية", "الميزانية", "قائمة الدخل", "التدفق النقدي", "نقطة التعادل", "التشغيل",
+            "المخزون", "الموردون", "السيولة", "الربحية", "accounting", "finance", "budget", "operations", "cash flow", "break-even"
+        ],
+        "HR & Management": [
+            "الموارد البشرية", "التوظيف", "فريق العمل", "الاحتفاظ بالموظفين", "hr", "human resources", "recruitment", "management"
+        ],
+        "Economics & Consumer Behavior": [
+            "البيئة الاقتصادية", "التضخم", "الناتج المحلي", "سلوك المستهلك", "ماسلو", "crm",
+            "سلوك المستهلك", "macroeconomics", "consumer behavior", "inflation"
+        ],
+        "Competitive Strategy & SWOT": [
+            "المنافسين", "تحليل سوات", "سوات", "swot", "قوة تفاوضية", "الفرص والتهديدات",
+            "نقاط القوة", "نقاط الضعف", "competitors", "competitive analysis"
+        ],
+        "STP & Branding": [
+            "تقسيم السوق", "الاستهداف", "الصورة الذهنية", "البراندنج", "العلامة التجارية",
+            "positioning", "branding", "segmentation", "targeting", "stp"
+        ],
+        "Product & Pricing": [
+            "المنتج", "التسعير", "السعر", "تطوير المنتج", "دورة حياة المنتج", "pricing", "product strategy", "skimming", "penetration"
+        ],
+        "Sales & Customer Success": [
+            "مهارات البيع", "إدارة البيع", "فريق البيع", "البيع الشخصي", "التسويق المباشر",
+            "رضا العملاء", "خدمة العملاء", "sales management", "closing", "customer satisfaction", "direct marketing"
+        ],
+        "Strategic Marketing Planning": [
+            "التسويق الاستراتيجي", "الخطة التسويقية", "ماركتنج بلان", "خطة تسويق", "اخلاقيات التسويق",
+            "marketing plan", "strategic marketing"
         ]
     })
 
@@ -116,7 +146,9 @@ class ETLConfig:
         "step-by-step", "3-step", "4-step", "5-step", "pillar", "checklist",
         "the golden rule", "rule of thumb", "cheat sheet", "template",
         "hierarchy", "system", "architecture", "playbook", "heuristic", "strategy matrix",
-        "pase system", "aida", "pas", "okrs", "rules of"
+        "pase system", "aida", "pas", "okrs", "rules of",
+        "تحليل سوات", "سوات", "swot", "هرم ماسلو", "فور بيز", "4ps", "المزيج التسويقي",
+        "المزيج الترويجي", "نقطة التعادل", "قائمة الدخل", "نموذج التواصل", "stp", "مصفوفة"
     ])
 
     # Speech filler words to strip

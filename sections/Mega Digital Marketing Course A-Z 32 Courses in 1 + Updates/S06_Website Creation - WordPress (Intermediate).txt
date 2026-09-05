@@ -1,0 +1,1202 @@
+################################################################################
+# S06: Website Creation - WordPress (Intermediate)
+# Course: Digital Marketing Strategy
+# Total Lectures: 25
+################################################################################
+
+================================================================================
+FILE: S06_L46_Introduction to WP Intermediate.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 46: Introduction to WP Intermediate
+======================================================
+
+Welcome to the introduction of WordPress intermediate. To summarize the previous chapter, for those of you who may have skipped it, we talked about domain, we talked about host, and we downloaded the software local. I will put the link to access to this software inside the resources. So if you skip the previous chapter you can download it from here.
+
+After installation, we created two websites here. By clicking on this plus sign, we created two WordPress websites and on one of them we installed Royal Elementor Kit theme. Right? We're going to solve this one. And on the other one we installed Neve. The reason that we made two websites was for you to practice different themes and learn more about different settings.
+
+So this was till now. And during this chapter, WordPress intermediate, we will build our website. We will change the settings, some of the main structure of our website. We will learn about different page builders and the most common and the most I can say the strongest one which is Elementor. We will learn all about that and then we will edit our website, header, footer and the rest of the content that we have on our website with lots of different practices.
+
+So if you are ready, let's begin our first lecture on this chapter.
+
+================================================================================
+FILE: S06_L47_Site Identity.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 47: Site Identity
+======================================================
+
+Welcome to the next lesson. In this part we are going to talk about site identity. So let's jump on our websites. So this is the first one where we installed Royal Elementor kit to change the identity of your website. More or less I can say the core information of your website. You have to come to appearance and then click on customize.
+
+Okay. Now based on the themes that we have, the menu here could be different. Okay. So if you pay attention here at the top we have site identity colors, header image, background image and etcetera. This is the other website that we had and where we installed Neve theme. So again if I come to appearance Customize.
+
+Now if you pay attention, the menu here is a little bit different. We don't have site identity at the beginning. It starts with layout, header, footer, colors and background and etcetera. This means that every theme that you install may have some differences here, but all of them has the site identity somewhere inside this menu.
+
+Okay, so for this theme for Royal Elementor kit, the site identity is right at the beginning. So I'm going to click on it. And there are four things that we can change here. The first one is website logo. The second one is site title tagline. And at the bottom of this window we have favicon, which I will explain later.
+
+So right now we will only focus on site title and tagline. Okay. First of all, both of these items will have positive effects on SEO search engine optimization. So some of the things that we do right now building our website has marketing effects. So. For site title, you will write down your business name.
+
+For example, let's say you want to change this website to a small online store where we sell gaming mouse, right? So I'm going to write down, for example, what name should I select? Super. Mouse, for example. Okay, now this is the title. But usually when you are changing the site identity for themes, when you change a title, the title here will change as well.
+
+Let's look at Neve theme for Neve theme. If you pay attention, if you look around here, you can not find site identity here. So if in case if you couldn't find where is the site identity for your theme, all you can do open a Google page. Write down where I can find site identity for this WordPress theme.
+
+Okay, write the name. So here for Neve, if we come to layout, we can not find it here. If we come to header here there is a quick link. Okay it said change logo the first option. I don't know why they hide it here but it's here. So when I click on change logo it's the same thing more or less. We have the logo here which appears on our site.
+
+We have the title tagline and at the bottom of the screen we have favicon. So if I come here and change this to for example. Super Mouse. Okay. If you pay attention at the top, the title that we have in our header changed as well. Okay. So in most themes we will have this effect. The reason that we don't have this effect on this specific theme is because later they changed something on the header.
+
+And because of that we don't see it later. I think in 2 or 3 lectures ahead of us, we will have a lecture about header, and then I will explain exactly what is happening here. So we selected our title. Now the tagline is important especially from marketing perspectives, because when someone search on Google, if they find your website, the first thing that they see is the title, and then they will see under it.
+
+They will see the tagline, okay, it's like the slogan of your business, and it is important because it should be very short, like four five words. But in those four five words you have to explain exactly what this website is about. Okay, so what I'm going to do is to go to the WordPress document that I created for this page, in case if you missed it, the link is available inside the resources of the lesson as well. But just in case for later, you can come to my website poetry.com.
+
+Here we have Mega DMC Digital Marketing Course Workstation. I'm going to click on workstation. And here we have WordPress. I'm going to click on View Topics. Topic documents and scroll down. Let me zoom in so you see everything much better. So let's come down to. This part site identity. Right. For tagline, I wrote a sample prompt for you.
+
+We can use I right? That can help us to write a perfect. Tagline for our business. It makes our work much easier and faster. So I wrote down the prompt for you. This is the first prompt that you can use to get your tagline. I've written that I have a business called This name where we sell this product. I want you to create at least five taglines for my website.
+
+Okay, so I'm going to copy this prompt and come here to ChatGPT. Right now I'm using ChatGPT for okay I'm going to come here, paste this prompt and replace this two element, the business name. So my business was Super Mouse. Okay, so this is the name of my business and we are selling stylish. Gaming mouse mouses.
+
+Okay, so let's submit and wait for ChatGPT to write five tag lines for our website. And as you can see, it's very short. For example, this one is six words. Elevate your game style your click okay. And for example where performance meets elegance okay. All right. So here are five examples. But I have some strategies usually to improve the response of ChatGPT.
+
+So if we come here for step two I wrote an another prompt. You don't need to change anything here. Just copy and paste it. So here I mentioned select the best one and improve it. Okay, so I'm pushing ChatGPT to improve the response. So it will take some time. And. Right. Let's see which one is selected. So. It selected number two.
+
+But it's a little bit longer. I think it's seven words. Okay. Precision meets punch. Unleash your ultimate game. Now. It is long. It asks us how does it sound? So I'm going to mention how I want it to be. It should be. Simpler and. Shorter. Okay. So I'm just going to mention this and then we'll go for the next prompt.
+
+Okay. Play with precision and punch. Okay. So let's come here. And select prompt number three. Act as a ruthless critic and try to improve the tagline you just suggested. Now this usually works okay. Need to copy that. Forgot to copy. It usually works very good when you want to improve the response of ChatGPT.
+
+Acting as a ruthless critic will make a lot of changes. So. Precise control. Pure style. Okay, so this is really good. Okay. So I'm going to copy this. Tagline and come here and paste it on my website. Okay, again, we don't see it here on our header, but if we come to this website and paste the tagline here.
+
+Here. There is a there is an option show site tagline. When I turn it on we will see the tagline under it. Okay, so in general, usually we have the site logo, then we have the site title, and under it we have the tagline unless we change it in another way, as you can see here, which later I will explain.
+
+So that was all about these two specific fields. On the next lesson we will talk more about logo okay and favicon. So right now you can spend some time to write the information for your own business. Get the tagline okay if you don't have access to ChatGPT for ChatGPT, 3.5 is always available for free.
+
+Okay, so that was all about this lesson. If you have any question, do not forget to ask me and I will see you on the next part.
+
+================================================================================
+FILE: S06_L48_Logo & Favicon.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 48: Logo & Favicon
+======================================================
+
+All right. So in this lesson we are going to talk about logo. Now logo is really important especially when we want to look at it from marketing perspective. I have seen a lot of mistakes made by people, made by some of my students in this field, and I want to spend some time on it because we want to get it right.
+
+So later it will make your work much easier when you want to run marketing campaigns, when you want to grab the attention. So here we are on our website under Site Identity, and there are a couple of tools that can help you to create your logo. First of all, if you have some budget, you can hire a designer and they can design the logo for you. But there are some specific tips that are that are really important.
+
+Number one, your logo must be simple, so avoid any complicated detailed logos. Okay, the more details it has, the harder it will get for you to do marketing and this is one of the things that can have positive effect on marketing. So along the course we will learn, for example, to 20, 30, 40 items that have positive effect on marketing. This is one of them.
+
+Okay. So I'm trying to give you the hints so you can find the best logo for your business. So it should be simple and understandable. Okay. Do not go after complicated stuff. So here on my website. Um after tagline prompt for ChatGPT, I have wrote down another title here. We have a logo prompt for Dall-E three.
+
+Okay, and before we go for Dall-E three here we have two other options hatch, which from Shopify and Adobe Express. These two are free tools that provide website logo for your business. So I'm going to click on view the tool here. For the first one, which is hatch. Okay. I'll zoom in. So all you need to do, if you want to create your logo, come here, click on Create logo, then select the category.
+
+For example we are in tech right next. Then here I'm going to select bold okay. There are many different things. Innovative industry okay. Vintage, but as I said, it is much better to select a style which is minimal, simple and easy to understand. That's why I'm going for bold here, but you can try the rest of the options as well.
+
+So I'm going to select next. Business name is Super Mouse. Okay. And for the tagline, let's come here and copy this tagline. Next. And this is for example online store or website. Next. And here it suggests some examples. Okay. And for example from these examples I can select one right I'm going to. Select for example this one.
+
+Okay. You can come here and edit the logo. If I don't like it I can go back right. Usually it's a suggest more. Okay. Um I don't know why it's not suggesting more. Usually when you scroll down, it brings other options. Anyway, this was the first tool that you can use. You can select the logo that you want. You can make some changes.
+
+Then click on next okay. And your logo is ready. Click on download. It will ask for your email and it will send the logo to your email. Okay. This is one of the let me show you. If I click on download it will ask for email and password. Now this is one of the email marketing strategies that you can use to capture email leads.
+
+Okay, put something free out there that is valuable for users and from there you can capture their email, do email marketing, and later convert them into customers. This is one of the greatest strategies that later when we get to email marketing, we will talk more about it. Anyway, I just wanted to show you so. Here.
+
+We also have Adobe Express. It's exactly the same, but on Adobe Express. First you need to sign up to use the logo maker, I think. Right? No. Maybe we don't need to sign up right at the beginning. So here again, we need to mention our business. My business is an online store that is called this. This is a slogan.
+
+ET cetera, et cetera. And follow the way to let this tool create some logos for us. And then we will select one of them for our business. But the thing that I want to talk more about here, if you have access right now that I'm recording this lecture, Dall-E three is available for plus users of ChatGPT.
+
+So if you have ChatGPT for okay if you come here Dall-E three is available okay. It's on beta version, but it is really really helpful. So if you have access to ChatGPT for meaning, you have access to Dall-E three. The prompt that I wrote here can create really good logos for your business. So here is the prompt that I wrote.
+
+I worked on this prompt for a couple of days, because I wanted you to have something that exactly give you what you need, okay. And these are some examples that I generated using this exact prompt, okay, for our website. So I'm just going to copy this prompt. Come here to ChatGPT and make sure you have selected Dall-E three.
+
+So here the first thing that we need to change is industry. Okay. Create a flat 2D logo for a. Gaming industry. Gaming company named Right Is. Supermouse. And then we have style. Okay. So I'm going to say the style should look modern right. And incorporating. So the next one. Incorporating the elements to include inside our logo.
+
+Here we can write down a shape a letter. Okay. So most businesses use a name. For example here if you pay attention to my logo, it's the first letter of my name, it's P I turned it into logo. Right. So here you can mention that. For example here we have the name of the company is Super Mouse. I can come and write down for example incorporate the letter.
+
+S and mouse shape. Okay, so you can write the items that you want to have on your logo to symbolize the brand's essence. Okay. It should be adaptable and cetera. ET cetera. Okay. Again here we have industry. We should change it to gaming. This should look like this. And finally at the end here you can if you like, you can offer some colors okay.
+
+For example, here I mentioned use these colors in the logo. If you don't want that and you want to keep it to the side, you can just remove it and remove this last part and let creativity decide. But here I'm going to write down for example. Violet and black. Okay. So I'm going to submit this. It will take you usually around 20 to 30s to create the images.
+
+So let's jump forward a few moments later. All right. So the logos are ready if you pay attention. Here it is using a not gaming mouse okay. It is using the shape of a mouse. That's why it's not very good. So I'm going to change this here I wrote down mouse. Shape. Okay I'm going to change it to Gaming Mouse okay.
+
+So let's save it and submit it again. So if you are not happy with the with the result that you're receiving from Dall-E three here, after it generate the images, there is an option to regenerate. Okay. It will try again and again. So if you have access to ChatGPT before, it's perfect for this task in a couple of rounds it can create fantastic logos for your business.
+
+Okay, so if we look here I think this one is perfect okay. So more or less we have the shape and also we have the mouse okay. This is the scroller of the mouse for example. There are some others. Okay, but I think this one is the best of them. So when you're done, if you're happy with the result that you received, just click on download right and we'll download it okay.
+
+If you are not happy with this result, click on regenerate. Okay, so it will regenerate the response again. So let's jump back here to our website. And let's say you want to upload this logo also before we get there, if you are interested in one of these logos or if you just want to have them for practice, all you need to do is to come here.
+
+Right click on each of these images and save image as and save it on your computer. And then you can use it for your website. All right. So I'm going to come here click on Select logo right. So it opens the media platform. And I'm just going to come here upload files select file. Or I can drag and drop it.
+
+Both of them works. So it will take a couple of seconds to load it. Now it's a very good practice. Before uploading the logo. I forgot to tell you this before uploading the logo. If you pay attention, the size of this image is 427kB. Okay, so there is a website. I also put it here somewhere here, right here it is the website name called tiny PNG.
+
+Okay. You can come here. Click on tiny PNG or to the resources of this lesson as well. Or just come on Google and write down tiny PNG. Now this helps a lot. Just drag and drop your image here okay? If you pay attention it was. 437kB. Now it is 180 K, so this helps a lot to decrease the size of the media on your website.
+
+And when the sizes are lower, okay, your websites loads much faster. So I'm going to delete this image permanently and upload the. Smaller one. Now, if you pay attention, here it is 106 76kB. Okay. So here, select a title for your image. This will also have positive effects on SEO search engine optimization.
+
+So I'm going to write down Super Mouse logo okay. And also copy this title in the alt text as well. Later I will explain again why this is good for marketing. So I'm going to select it and then it will bring an option if I want to crop it. Now I strongly suggest you to just crop the image so you only have the logo right and try to keep it in the center okay.
+
+So I think it should come a little to the left. Right. Perfect. So. I'm going to make it a little bit bigger. So we have a square. Okay. Almost a square. Right. So I'm going to crop it. And here is our logo. Again, we don't see anything here. But if we come to, um. Where is it? Neve theme, right? If we come here, if we click on logo upload files, if drag and drop this here.
+
+Change it to Super Mouse logo. Okay, copy it on alt text as well. Select if I come here and try to crop it again. All right, crop. Now if you pay attention, the logo here changed. But because the background of this header is black, it doesn't look so good. Right. Let's go for the next part, which is uploading the favicon.
+
+If you pay attention at the top of our browser where we have the window for this website, we have the WordPress logo, right. It doesn't look so good. For example, here we have the ChatGPT logo on my website. Here we have my website logo right for tiny PNG, we have this Panda logo, right? So the way to change it is to upload the logo here.
+
+Okay. On this is for favicon. This logo, we call it favicon. So I'm going to click on select. The cropped image is available here. I'm going to just select that as well. Because it has to be a square. It will bring the crop again, but I'm going to skip it. Now here we have if you pay attention at the top we have our logo as well.
+
+So I'm going to publish it. It is visible here as well. So if I come to my website and refresh it at the top, we should be able to see this logo as well. Okay, the same goes for here. Okay. Select Skip cropping and publish. Now if you pay attention at the top, it appeared as well. So this was all about logo that I wanted to share with you.
+
+If you have any question regarding this, uploading the logos or any challenges along the way, you can always reach me. And do not forget to check out the resources of this lesson for the tools that I put here for you, or the prompts to make your work much easier, right? So that was all about this lesson. I hope you enjoyed it.
+
+And again, if you have any question, reach me. If not, let's go for the next lesson where we are going to talk about. Let me see. Yes, we are going to talk about header, footer and some other settings. So see you in the next lesson.
+
+================================================================================
+FILE: S06_L49_Header & Footer.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 49: Header & Footer
+======================================================
+
+Welcome to the next lesson. During this part we are going to talk about header footer and some of the settings for our website. So while we are here on Appearance Customize, if we go back, if you pay attention here we have some information about the colors, about the header image, background image and so on. Okay.
+
+But really we don't have any settings for header to select or to change the stuff on header. For example here we have a search bar. We have a cart. We have a menu here. Maybe we want to change this stuff. How can how can I change it. On this theme, it's a little bit different. I will show you in a moment, but in general, on most themes you will have the settings here.
+
+Now, if you cannot find it again, you can go on Google and search for example, how to change the header on your theme. Okay. So for example for Neve oh let's come back here. Appearance customize. Here if you pay attention. They put the settings for header. So if I just come here. Now here we have. Okay I'm layout.
+
+Let's go to header. If I scroll down we have a header top header main header bottom and mobile sidebar. Okay so here if you pay attention they have put down for example here we have three rows. Okay we have header top header main and header bottom. Okay so these are the three rows. But we only have some information here on the middle row right.
+
+We have for example logo and site identity here which is this part. We have primary menu on the right side. Okay. It's very simple. So if you want to change this in any way you can for example, or you want to add something for example I can come here, click on this plus sign and a list of items will appear here.
+
+For example I can put search icon or search form okay I'm going to put search form for example okay here now we have a search for okay I can write down change the placeholder. It's written search for three dots which appears here okay. Or if I don't like it I can remove it. I can add other elements to other parts for example.
+
+At the top left side, I can add a secondary menu, which right now we don't have it. We didn't create any menus. Later we will talk about menus in the upcoming lectures. So in general, I just wanted to show you that if you want to change the header or footer in most websites, it's like this. You have to come to customize, game appearance, customize and then header okay.
+
+Also here we have desktop and mobile version. If you select on mobile, you can see the header the way it is. At the right side we have more menu icon. And the left side we have logo and site identity which is here. And the left one here is the sidebar which will open if we click on this menu here. Okay. So if I hide this okay we will be able to see this menu.
+
+And we can make some changes. And it's like this okay. It's very simple. If you just spend some time playing with it you can figure it out okay. Especially if you are using any other themes. The reason that I'm not specifically sticking to this theme, because I know you may select another theme. I just want you to learn in general how you can edit these things.
+
+So let's jump back here to. Our first website. Okay, so we didn't have a header here or footer, but if we go back. All right. So here if we come to royal add ons okay. In this list there is a there is an option called Theme Builder okay. If I click on it here we have the header footer archive single and etcetera product archive product single and save templates.
+
+So here we have our header. Now I can come here and click on edit right. It will jump on Elementor later I think in the next two lectures I will talk more about Elementor so you can learn it specifically. But here it is. This is the place that we can change our header. I can come here, select click on this image.
+
+And here I will be able to upload my own image as well. So right also I need to change it for other versions okay. So here it is. You see this is the way that you can change the logo and some other information in the header for this specific thing. Right now it doesn't look so good right now. But don't worry, I will explain how you can make these changes and how you can make it much better in the next upcoming lectures where we learn about Elementor.
+
+But anyway, I just wanted you to know where you can find these settings. Also here on the Eve theme, right? If we go back here, we also have footer. It's exactly the same as the header. We can just click on each of them, add some other information here as well okay. So that was all about the header and footer right.
+
+And on the next lesson we will jump on a very interesting and very important topic which is called Page Builder. Okay. There are many page builders out there and if you make some mistakes you can choose the wrong one. So see you in the next part.
+
+================================================================================
+FILE: S06_L50_Page Builder.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 50: Page Builder
+======================================================
+
+Welcome to this lesson. In this part we are going to talk about page builders. As I said in the previous lesson, it's really important topic. And if you make some mistakes, you are going to have a lot of challenges in the future. So let's jump on our WordPress website. And here we are on royale add ons. And let's come to pages.
+
+Okay. I'm going to come to pages. And right now we already have some pages. So when we imported the demo site okay. This thing here or for example for Neve, this thing here when we imported it itself, created some pages for us. Okay. So I'm just going to start with a new page. So you learn the structure. Then we will practice on the pages that we already have.
+
+So when you come to pages at the top it's the same for all of them. For posts it's the same as well. At the top you see add new, click on it and then it will jump into a new page where here we can add title and some content under it. We have a window on the right side, some stuff, some settings at the top.
+
+So the title of your web page okay, let's come here and write down for example. My test page. Okay, this is a title of the web page. The title will also appear at the top here. For example, for this website you see at the top it is written Super Mouse. Okay. And then we'll see this slogan. Here it is as well.
+
+We see Super Mouse okay. If we go to some other pages, I'm not sure if they have some pages right about us. Okay. So if you pay attention at the top here we see about us. So when you select a title it will change here as well. And also it has its own effects on SEO. Later we will talk more about it. So if you want to change the title of your website it's from here.
+
+If you pay attention to the right window. Here we see some information about our website, the visibility which is public. So if I click on publish it will be published immediately. You can change this okay. By selecting a time that for example I'm going to select the time click on publish. The page will not be available on the website visible publicly until it gets to the time that I selected.
+
+Okay. The template, which right now it's on default. We'll talk more about the rest of them. And here we have a URL okay. So the URL is our address okay. The address of our website here at the top, the address of our website right now, since it is not online and is only on our computer, it is called my agency Dot local.
+
+Okay, here is the URL. And if you pay attention to the address right now okay, the prime link. The address is my test page. It get the URL from the title, but we can change it. For example, I can write down my test page to write. The URL will be affected, but the title will stay the same. So when you are done you can click on publish and the page will be visible on your computer.
+
+But if you want to add content to the page okay, you have to come here. Click on this plus sign. Here you can add image okay, paragraph heading, gallery list and etcetera. Here you can click on Browse All and it will show you the list of all the things that you can add to your web page. For example I'm going to select paragraph okay.
+
+And drag and drop it here. Okay. And I can write something. This is a sample. Text, right? What if I want to add some other stuff? Can again come here on this plus sign I can add some images. Okay. Headings. Right. And etcetera. Right. There are many stuff here. Let's see if we have buttons here for example. Let's search for it.
+
+Button. Okay. Here we have a button I'm going to edit. Here. View the product okay. So this is in general this is how you can add content to your web page, to this system, to this structure that we have right now here we call Gutenberg. Right. So if I come back here let me show you if we come here and if we go to plugins.
+
+Right now, the plugins that we have available here is Elementor, Royal, Elementor, and WooCommerce. Now Elementor is another page builder, which later we will talk more about it in the next lecture. But right now, by default when you install WordPress, you will use Gutenberg, which is the default system for WordPress to create new pages. Now if you come here to add new.
+
+And if we look at here. If you pay attention. This is Gutenberg. This is the same thing that we are using right now. And if you pay attention to the reviews 3703 reviews feedbacks with the average of two. This is the worst. Now let me tell you something here. If there is a product out there with the average review of two.
+
+That should be a disaster, right? So in marketing, if you face a product with that review, do not go after it at all. So. But before they make Gutenberg, I think it's been six seven years that they made this, and I don't know why they cannot make it good. But anyway, this is how the market feel about this plugin.
+
+Here we also have classic editor. So before Gutenberg we were using this system, this editor, this page builder on our website okay. So I'm going to install it okay. And as you can see it has 1000 reviews. With average of five and 5 million active installations here, 300,000 active installations. So after you install the plugin, activate the classic editor.
+
+And now if we go to pages. Okay. And if we come here and click on Add New. The look is different okay. Before it was looking like this right. But now it looks like this in general. I myself am feeling much better about this style. I know a lot of other people feel much better about this. So at the top here you can add the title My Test.
+
+Page, okay? And when you are done writing the title, when you click somewhere else, it will create the permalink, the URL for it, and if you want to change it, click on edit add two three whatever you want. And then okay, here we have the status of this web page if you want to remove it, if you want to publish it. ET cetera.
+
+ET cetera. And feature images about these. I will talk later. And here you can add some content. You can add images or text it. It's not like here that you can add many other things. For that you need some other tools. But we are not going to do that, okay. We are not going to add our content here or here. Okay.
+
+I suggest you to install Classic Editor only for these part. Okay. We are not going to do anything with this content part. For that we will go for Elementor. So I'm going to publish this page right now. And if you want to if I want to view it, I'm just going to click on this Prime link. And here it is. At the top we have our header.
+
+Then we have the title of our page. And then we have the footer. Right now in the next lesson we will talk more about Elementor. But just to show you, here is the place where you can go to Elementor editor and edit your web page. Right at the left side, you have all the elements that you may need and you can drag and drop them here.
+
+It's much easier. I believe it's much easier to work with Elementor comparing to Gutenberg. Right? So that was all about this lesson. And the next lesson, we will talk more about Elementor, and I will show you around and little by little we'll work with it and practice. Okay. So that was all about this lesson.
+
+If you're ready, let's go for the next part.
+
+================================================================================
+FILE: S06_L51_Elementor.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 51: Elementor
+======================================================
+
+All right, so let's talk about Elementor. This is the sample page that we created. And right now you see it's a little everything is it looks a little bit big because I zoomed in by default. This is what you should see, right? I zoom in so you can see everything much better. Anyway, on the left side we have the control menu.
+
+Okay. Control panel I can say, and by default it is on elements. Or if you click on these dots here it will jump on elements. And these are the items that you can add to your page okay. For example you can add title. You can just drag and drop it here. And again I can click on these dots. It will go on elements.
+
+I can add text under it or I can move this text. I can just drag and drop it and place it above it. Or again let's come under it okay. So here on the left side we have many different tools. We have for example star rating. Right. We have. Cermonial progress bar. Okay. All of them are available here. And some of these are the default items.
+
+Elements of Elementor okay. For example, social icons. Okay. We have no Twitter anymore. It is X so they have to update it. We have image carousels. We can add several images here. Look at them. Anyway I'm not going to get into the elements here. I just wanted you to understand what we have on this left control panel.
+
+Okay. I'm just going to keep the header. So when we click on it, the settings of this specific element appear. At the left side, we have content style and advanced again on the next upcoming lectures I will go deeper into this. So. When we click on this icon, we see the elements that we can add. When we click on this icon on the left side, the three lines, we see some general information.
+
+For example here we have site settings okay theme builder, user preferences and some other stuff. Okay, so if you want to quit this page you should come here. And select exit. Okay. If I click on Site Settings okay, it will jump on some general settings for the website. Okay. For example the global colors that we are using, right?
+
+And. The global fonts. Typography, buttons, images and etcetera. For example, here we also have site identity. Okay, it's the same thing that we had the other place, right? We have site favicon, site logo, the site name, and the description or slogan or tagline. So when you're done with editing site settings, you can quit this part.
+
+At the bottom here we have some other options. We have settings. Again this is the settings for this specific page. We have the title. If we pay attention we have the status which is on publish. We can hide the title okay. It's not hiding this title. But later I will show you how you can do that. Okay. Let's come back on settings.
+
+The layout and etcetera. Then we have a navigator. Now, this navigator will help you a lot, especially if you have a lot of elements in your page. For example, let's add a couple of more elements. Here we have text editor. And I'm going to add something else. Maybe a divider. Okay. So if you pay attention on the left side here we have social icons, text editor, divider and heading.
+
+Okay. When you have a lot of items, you can use navigator to select them. Okay. Or even change their places. Okay. Sometimes. Okay. It is very hard to get this item and just move it. Find the right spot. Right. But with navigator you can just for example select the divider, drag and drop it under the text editor okay.
+
+Or under social icons. This is really helpful. In that case we have some history here which you can go back to the moves that you made. And then we have responsive which you can see how your website would look like on tablet or on mobile. Again, on the responsive part we will talk more about it. Then when you are done, just click on update and it will update your page.
+
+So this was our page. If I refresh it and this is how it is looking right now. We have the title text, social icons and a divider at the bottom. So in general, this is how you can use Elementor to edit your pages. That was the general information that I wanted to share to share with you here. Okay, on the next lesson, we will talk more about container elements on Elementor because it's really important and it can help us a lot to build the page that we really want.
+
+So that was all about this lesson. Let's go for the next one.
+
+================================================================================
+FILE: S06_L52_Container.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 52: Container
+======================================================
+
+During the previous lesson, we learn a little about Elementor. We get familiar with the environment and in this lesson we will talk more about containers. So I have to divide this lesson into two parts. And I can say this lesson about containers will be the intermediate one. We will have another lesson later in the advanced chapter about containers.
+
+Okay. So. Here we are. And right now, as you can see, everything is. Let me make it a little bit smaller. Right now. As you can see, everything is just. In the environment right in the page. It's not neat. It's not organized. Right. Let's delete them. If you want to delete each item, just right click on it and select delete.
+
+Okay, so if you pay attention here let's this one. So if you pay attention here right at the beginning we have this plus sign. We have this file and we have this icon which stands for Royal Elementor okay. It has some other items inside it. Later we'll talk more about it. But for the beginning we have to click on this plus sign to create a container.
+
+Now this container will contain the elements that we want to have on our page. And we can have containers inside containers. So let me show you what do I mean. So if I click on the container, as you can see it is showing me some structure okay. For example this one, if I want to place my items on this container, one after each other as a row, this will place them side by side.
+
+Each other. And here we can have several columns as well. So I'm just going to start with the first one. This is the container. Okay. And when you select an item, an element on the left side will have some settings for it. For example layout style and advanced. Now if you want to add some items inside it, either we can click on this plus sign or click on this icon on the top right side of this panel and drag and drop items inside it.
+
+Okay, let me show you. For example, let's have. It takes editor here. Okay, now, if we come to navigator here, we have the container. I'm just going to duplicate this. Okay, now I just duplicated the container. Okay. So all the information inside it, all the elements inside it got duplicated as well with the specific settings that we chose for it.
+
+Okay. So this is one of the great use when you want to have different packages of items on your website. Exactly similar, but just with different informations. You can just do it this way. Now as you can see we have two containers here. Okay. And their direction is top to bottom right. So every element that you put there it will go from top to bottom.
+
+Now let's again come here. Again, we can either click on this plus sign or here we also under layout we have container. We can drag and drop it somewhere in our page okay. But sometimes it is hard. Okay I'm just going to click on this. And this time I'm going to select the second one. The direction row will be from left to right okay.
+
+So this is our container. All right let me open navigator. So here we have the first container the duplicate container container and the container that I just made okay. Now let's add some elements here I'm going to add a title okay. Drag and drop it here. And also I'm going to drag and drop a text editor okay.
+
+Now if you pay attention because the direction of this container is from left to right, it looks different. We have the title on the right side we have the text editor. Now there are other things that we can do. Let me just click on this plus sign. Here we have another kind of container. Okay. It has two columns inside it.
+
+So if I select it beside that we have the container here. Inside them we have two columns. So I can come here drag and drop a title on the left one. Drag and drop a text editor under it. Okay. And also we can have for example, we can come here and add an image to the right column. Okay. So this is in general how you can create the structure of your web page.
+
+Okay. So playing with containers can be really helpful and you can create some amazing stuff with it. If we go back for example to the header, if you pay attention let's just jump into the header quickly. Let's live this. Let's come to Royal Adam's theme builder edit template. Okay. If we jump here, if you pay attention here, we have one container.
+
+This pink thing is the container okay. Which includes all the elements here. The first column, this is the sign of the column. This gray item. This is the first column that we have inside it. We have an image, okay, which is the logo of our website. Then we have another column which inside it we have the menu, we have another column inside it we have search bar and another column for cart icon okay.
+
+So in general this is the structure of the header that we have. So it is really important to understand the containers okay. Understand the columns the way that we can place it now right at this moment it may sound a little bit complicated, but as we go forward in the course. We will practice more and you will get better at this.
+
+Okay. Now, one thing let me tell you. I could just tell you to come to this page, change this item, change that item, write it this way, write it that way and just leave. Okay. But I really want you to learn how you can create a web page, how you can change the elements in a web page, how you can create a very.
+
+Great page from design, from marketing perspective, from sales. Okay, how we can design a page like that from scratch yourself. Okay, so that's the main reason that I'm explaining everything here with details. Okay. I have seen that other some other courses are out there that they just tell you. All right, come to this page, change this image.
+
+All right. We are done here. Go back. Okay. I don't want you to have that experience. I want you to learn. Anyway. This is how the container system works. Now, as you saw, I duplicated the container. We can duplicate rows as columns as well. If I click on the column icon and. Select duplicate it will duplicate it.
+
+Okay. So in general for example, right now inside this container we have one column which inside that column we have a heading and a text. And then we have for three other columns which inside each of them there is an image okay. So if you click on this plus sign, there are other structures. Okay. For example we can have something like this.
+
+Okay. So here we have a big container on the left side. We have one column on the right side we have two columns but in two rows. Okay. So if you want to use these structures for your web pages based on your needs you can do it okay. But as I said in the advanced chapter of WordPress, there is another feature that was added recently to Elementor, which is about container.
+
+Now, it is much the reason that I didn't talk about it, because it is much better for you to learn this system right now. Later, it would be much easier to learn the next system. Okay, so in general, this is how you can make these changes. We're done. Let's update it. Come here. Refresh. And this is how our website looks like right now okay.
+
+So as I said if we go deeper into it we can make some changes better. We can create amazing web pages. Right. So that was all about in this lesson about the container on the next lesson. Let me see what we have. On the next lesson, we will talk about the settings of the container, layout style and advanced.
+
+These are the items here. Layout style advanced. Okay, so that was all. If you have any question, write it down for me. If not, I will see you in the next lesson.
+
+================================================================================
+FILE: S06_L53_Container Settings_ Layout, Style, Advanced.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 53: Container Settings: Layout, Style, Advanced
+======================================================
+
+All right. So in this part we are going to talk about layout style and advanced for containers. Okay. So let's jump into the page that we were practicing. And as you can see we have built different containers here I'm going to remove. Um, these two, I'm going to just keep these two container the top one and this one.
+
+So when I want to edit the settings for each container or in general each element, I need to select it from here. Okay. For containers I can come here on these six dots icon. Click on it. And on the left side the settings will appear. As you can see at the top we have three tabs layout, style and advanced.
+
+I'm just trying to make it short and give you general explanation. I'm not going to go very deep into each part, because later in some advanced chapters on this course, we will have all the details. Okay. Right now I just want you to get familiar with this environment and more or less understand how you can control it.
+
+So here under layout, it's obvious we are working with the structure of this container right. So the first thing that we have here is box or full width okay. And as you can see when I put it on full width okay it will stretch. Let me zoom back okay. So this is how the page look like on 100% okay. So when it is on full width it will be full width from all the way from left side to right side of the screen.
+
+Okay. If it is unboxed you can change the width of it with this okay. Increase it or decrease it. And in case if for example, you make some changes you don't want to have, that changes. You want to go back to the general width okay. Just select this number and remove it okay. That's all. Then we have the minimum height.
+
+You can set up a minimum height for each container as well. If you remove it, it will only use. It will set the height based on the content that you have inside it. Now here is the direction. Now earlier in the previous lesson when we wanted to create a container. When we clicked on that plus sign here. In this part, we could select the direction of it.
+
+Okay, we tried both of them. This one and the second one. Okay. But here is the settings that we can change it. For example on this container it is top from top to bottom. This one as you can see. Let me zoom in. Okay. From its on column vertical, but I can put it on row horizontal. Okay, so when I put it on this it will set the elements side by side.
+
+Okay. Let's come to the second container where we have more elements. Right. As you can see. For example, for direction it is on row horizontal. We have another element here which is justify content, which right now we are not going to talk about it. We will talk more about it in the advanced lesson for containers where we will where we will talk about flex and grid containers.
+
+Okay. So we are not going here right now. And here we have an another option called gap. Okay. So if I select the second container here and go to gaps okay. If I increase the gap between columns. Okay. Right now both of them are linked with this chain icon. You can unlink them. Okay. So if I increase the gaps the distance between these items will be more.
+
+For example, if I write down 100. Well, that's right, 50 K between the columns, meaning between each of these elements it will create 50 pixel gap okay. Now it's not linked. And if I click on this it will be linked okay. But since we have only one row we don't see any gap in the row. And another option is no wrap or wrap okay.
+
+If I put it on wrap then there isn't enough space. Okay, let me just remove this 50. When there isn't enough space for the items inside the container, it will put it on the next row okay. Now that we have several rows, if I increase this to 100, for example, we'll see some distance between each row. Okay.
+
+All right. So more or less that was about the layout of the container. Let's jump on style. Okay I'm going to select the first container. Jump on style. Now the first thing that we have here is background. So we can set a background color or gradient for our container here. As you can see we have. Four types.
+
+Okay, we can have classic which is just solid color. Then we have gradient video and slideshow. I'm going to select color. And either we can add an image as a background or add a color. So I'm just going to click on this color and bring it for example all the way to the color. Or we can write the color code that you want.
+
+All right. And now if you don't want to have this color background, all you can do just click on it right and click on this icon here. Clear right. It will remove it. Also have gradient where we can select two colors okay. And it will create that gradient from one color to another. We also have some settings for the angle of it.
+
+We can change it, make it like this anyway that we want it to, right? And if you don't want it, just click on it and it will turn it off. We have background overlay. We will talk more about it later. We have border. Now border is a little important and it will come usually very handy. So let me zoom back a little so you can see it better.
+
+Right now we don't have any border here okay. But if you pay attention to the left side here we have border type okay. And it is on default if I select it and come here for example select solid okay. Now we have a border. You see this black line here okay. This is our border. Let me zoom in a little. Now that I have selected solid I can select the width for this border.
+
+For example one pixel 23456. Okay I can go all the way as much as I want. Okay. 20 pixels. So here we have a border. Now as you can see we have border for top right bottom and left. And this chain icon is on. It means all of these numbers are linked. If I turn it off okay. And change for example the top border to ten.
+
+You see it's narrower. Or I can put it on zero. So we don't have any, um any border at the top. You see how it looks, right. So this is how you can play with border. And under it we have color. We can change the color of the border. Okay. We can also change the border. Border radius. So if I increase it, if you pay attention to the sides okay.
+
+It is getting curved. Right. So later I will show you what cool stuff you can make with this border radius. Now one thing, if we come here to border and let's say we don't have any border. Okay, I'm going to put it on default. We don't have any border, but since we have border radius, I added border radius here.
+
+If I come to background and add a color you see this curved thing will be applied to the background of this container as well. Okay. So you can keep that in mind. If you want to create things like that then we will have shape divider and some other items. We are not getting into them right now. And finally we have advanced okay.
+
+Now about advanced part. Um, we have some settings for the layout, which later we have a chapter. I think it's, um, if I'm not mistaken, it should be in this chapter, right? In a couple of lectures we will have we will talk about this part, okay. Margin and padding because it's really important. And there are some other stuff here which is a little bit more advanced.
+
+Again, when we learn more about WordPress and Elementor, little by little I will get to these items as well. Right now, I don't want you to feel over overwhelmed with huge amount of data, right? So for now, that's enough. On the next lesson, we will talk about some basic elements in Elementor and how we can use them.
+
+Earlier I pointed out to it, but right now it's I think it's time to get into it more. Right? So let's go for the next part.
+
+================================================================================
+FILE: S06_L54_Basic Elements.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 54: Basic Elements
+======================================================
+
+All right. So in this part we are going to talk about some of the basic elements that we have on Elementor okay. And we can use those elements to create to build our page. So if we come here on the page that we were practicing, I'm just going to remove all of the containers that we have. Right. And build a new one.
+
+And then if I click on this plus sign or this icon here, this page will appear. And here we have some basic elements. We talked about some of them for example the title I have shown it to you image okay. Text editor video for example video. We haven't talked about it. For example, we can just put the video here and just write down, paste a link from YouTube or any other platform here.
+
+Right now the source is on YouTube. We can just put videos from YouTube, Vimeo, Dailymotion and self-hosted, which is it's a little bit different, but the simplest way is for example YouTube. Just select it and paste your link here. Let's jump on my own YouTube channel so we can practice on the link. For example, this one.
+
+Okay, I'm just gonna copy the link right. Or you can come here, click on share and then copy this link okay. Both of them work the same way. So let's come back here. And if I paste this URL this video will appear here. And if I play it it will play the video from YouTube okay. So this was one of the. Elements that we didn't talked about yet.
+
+Then we have button here okay. So we can add a button right. And for example for the link under content here is the link okay I can add let's add the documents of this this chapter I'm just going to add it here okay. And right now if you just click on it, it will open. That page, but I'm sure you have seen it when there are some buttons or some links that when you click on it, it will open that link in a new page.
+
+Okay, here you see we have link options. Okay. If we click on it there is an option open in new window. I'm going to turn it on and I'm going to update it. Now if I come here and refresh, if I click on this button it will open that page in a new window. Right. So. There are, of course, more information about buttons like the text here.
+
+View for example. Student work. Station. Okay. You can change the text. You can change the style. Come here. The color. Change the background color to something else. Right. Or the color of the text, the type of the text like the font, the weight of the font, etcetera. I'm not going to get into these details because in this lesson just we will see the elements that we have here.
+
+So when we want to create a page, we know our options. So that was all about the button. Let's go deeper. We have divider. We can add a divider. Earlier we talked about it. Here is the width of it. You can add this divider and put it on the center. Okay. To divide different sections on your website to make it more clear and understandable for the user.
+
+Let's go for the next one here. What do we have? We have a spacer okay. It's just an empty space. If you want to add empty space between some elements, you can just drag and drop this one. Then we have Google Map. Okay. Where is it? Google maps. Okay. There you can write down the location of whatever, for example, the location of your business, and it will bring it.
+
+We can write down the address. We can zoom in, right, or zoom out on the map. This is really good specifically for the page about us. Okay. I think somewhere here we had it. Right. Okay. Here we have about let's see if it has some. Oh it doesn't have. Let's go for the other theme that we had okay. Here I think I saw it.
+
+No they don't have it. So for example let's say you have a marketing agency right. You have a store. You can put this map there to make the process of finding you for your users much easier. And as you saw, it was really simple. Just drag and drop it here and I can zoom in. Buy this here, but this setting here to make it more clear or zoom out, right?
+
+So this is about the Google map. We have icons if you want to have some icons. On your website, you can go to Icon Library. All right. Here you can find some icons right. But if you don't want like these icons you can upload SVG icons here as well. Now SVG is a format of illustration okay. Usually for example with code or with Adobe Illustrator you can create a SVG content.
+
+Just to make an example, there is a platform. I will put the link inside the resources as well. It's called flat icon right? Now on Flat Icon. They have tons of icons here. Okay. And as you can see, some of them are really good. And if you come here, for example, if you like one of these icons. Here. As you can see, you can download PNG format or SVG.
+
+Now, I'm not exactly sure because right now I have a premium account paid membership. I'm not sure the SVG part is available on free membership or not. You can try it. But anyway, I'm going to download this SVG. Okay, it was downloaded. And now let's jump into this page. Come here, upload the SVG, enable it and I'm just going to drag.
+
+And drop this SVG file here. And insert it. Okay, now we have this logo. Now, the thing about SVG is that you may say that. All right, here I can bring an image. Right. But the thing about SVG is that it is so, so light. Okay. For example this file here is four kilobyte. But if I come to. Flat icon and download the PNG version.
+
+Now this one is PNG. If I look at the size you see it is 35kB. Okay. For 35 right? It's huge difference. So using SVG icons can help you a lot to make the size of your web page lighter. And so it will end up loading faster. Okay. So this was about the icon. Let's move forward. So these were the basic elements.
+
+Now here we have some general elements. Okay. We have image box which it has image title and a text. Okay. But you can build it yourself as well. Let's go for the next one. So here we have icon box star rating. I talked about it basic gallery. For example we can show several images here. You can add several images here and show a gallery.
+
+Okay. What else do we have. Right. Let's jump on some important ones. Here we have accordion. Okay. I'm sure you have seen accordion in different places. Let me just update it and jump here. So accordion is like that. When you load, one of one of the tabs will be visible, but you can click on other tabs and see the content of it.
+
+Okay, let's come back here. There is another item very similar to accordion which is called toggle. Okay, here it is the difference. The main difference between accordion and toggle okay is that on accordion only one tab will be visible at all times, but on toggle you can open all tabs. Okay, but here on accordion, only one of them will be visible at the same time.
+
+Okay. All right. What else do we have here? So we have progress bar. I have shown it to you. Social icons. Okay. HTML code or short codes about these two. I will talk about it in the next upcoming lectures. And also here we have some other elements under the title Royal Adams. Now these elements are only available because we installed this specific theme right on normal element.
+
+Or you won't have these okay. And as you can see there are many items here. For example mega menu nav menu form builder right Instagram feed for example I can put Instagram feed here. And go on my own Instagram. From Instagram, I can request a token, okay, and paste that code here and then give authorization to my website to get access to my Instagram account.
+
+And whenever someone comes to my website and they refresh the page, they see, for example, my post or the first six posts on my Instagram here on my website. Okay, so these are some handy things that you can use, especially if it will help a lot in marketing. You can do cross promotions, so. It has its own image accordion progress bar.
+
+They made some changes. Okay, so there are many items here. We have also royal add ons, but premium widgets. Okay. For example wishlist, right? There are many items here, but we will not get to them. Um, so that was all about the basic elements that I wanted to talk about. And right now what I want you to do is to jump on your element or before going to the next lesson, just come here, go to Basic elements and general elements.
+
+Just drag and drop them on your page and just practice with them okay. For example, come here, just place an accordion okay. And then go to the content and try to change the content or try to change the color. For example, if I come to style and for example here, the titles are blue, if I click on title, here is the blue color.
+
+If I click on it, I can change it to something else. For example orange right? So this way you can practice and understand the settings of each of these elements. But anyway, if it was hard for you, don't worry. Later we will talk more about it. But in this, at this moment, I just want you to practice so you can get better at this stuff.
+
+Because without practicing as much as I talk here, usually you will forget whatever I said in a couple of hours or in a couple of days, right? So practice, don't forget that it's really important. And after that, I will be waiting for you on the next lesson.
+
+================================================================================
+FILE: S06_L55_Content, Style, Advanced.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 55: Content, Style, Advanced
+======================================================
+
+All right. How was your practice? Did you face any challenges? It's okay. In this lesson, we will learn some more about the style or the content of some of these basic elements. So let's jump into our page. I'm going to make a new container here. And we talked about the settings for container. Right. When you select the container here we have layout style and advanced.
+
+But when you click on this plus sign and add for example a heading here. In this part, instead of layout, we will have content style and advanced. Okay, well, some part of it is really similar to the settings for container, but some other parts based on each basic element, the the settings will be different. For example, here for the title, the first thing that we can do under content is to add our title.
+
+Okay. So for example I'm going to write down Super Mouse right. And then I can make my title clickable by adding a URL here okay. For example I'm going to come here, get the URL and paste it okay. Again. Here we have link option where we can click on open it in a new window right and update it. On the next page.
+
+Now it is clickable. Okay. It will open a new page and open that URL that we added. So these are some settings that you can. Play with. I usually do not suggest to add links into titles, okay, because that's not why we put titles. Okay? We put titles for showing the category or the main info. That's not why we put titles, right.
+
+So here we have size okay. You can change the size, make it small or for example x large right. Or put it on default and under it. Here we have another thing which is really important. Especially it has a huge effect on SEO search engine optimization. And that is HTML tag. And right now it is on H2. Right here we have from H1 to h2 3456 okay.
+
+So these are the tags on HTML. Now what is HTML on the next upcoming lectures? I think in the advanced part if I'm not mistaken. Let me have a look. Yes. At the beginning of Advanced chapter for WordPress, I added two lessons, one for HTML and one for CSS. In a brief lecture. I will quickly I will give you some information about what is HTML coding language.
+
+We can say more or less and what is CSS coding language? And I will show you how it looks. Right. It's very very very simple okay. When I talk about it you will see how easy it is. Okay. So then I will explain what is the difference between H1 and H2. But for now, if you just look at the size of our title, when I change it to H1, it will become bigger.
+
+If I change it to H4, it will become smaller and H6 much smaller. Okay, so the main difference here from the look right is the size, but it also has some other effects. As I said on SEO, that for example, H1 is way more important compared to H3 or H4. Okay, so I will talk about that later. Under it we have alignments left center and right okay.
+
+And a stretch. And let's put it on center. Let's jump on a style. Here we have text color I'm going to change it to for example 111 okay. And then we have typography where we can change the font family. For example right now it's on Roboto okay I can put it on some other font family for example something like this or.
+
+Over this. Okay. Change the size, right? And again, if I don't want to have this custom size here, and if I'm done with it and I want to have the default size, I'm just going to select it and remove it. Okay. It will go back to the default size. The font weight, if I want it to be thin, or if I want it to be very bold.
+
+Right. Then there are some other slides here, like italic. Normal. Cetera. Okay, all the settings are here. Line height, letter spacing. Okay. You can make it like this. And for example here you see there is a bar. Okay. Maximum it's ten. If you want to go more than that number that exists here, you can just select the number and add the exact number that you want.
+
+For example 50. Okay. It doesn't exist there. But when you add the number it will be available, right? So. Okay, let's come back here. We were in typography, and that's all about typography. We have text stroke, which it will add a line around the text. Okay. If I change the color you will see it much better.
+
+So you okay? It one okay. It's like this. It's invisible for you. Right. I usually don't suggest these things, these styles, because in general, in marketing, our goal is to transfer the information as fast and as clear as possible to the mind of our users. Okay. And these kind of effects make the work much more difficult.
+
+Okay. So I strongly suggest you to avoid some complicated effects. Okay. Because instead of having positive effect in especially from marketing perspective, it will have negative effect. The next thing that we have here is text shadow. And when you click on it, it will bring a shadow under the text. You can just increase the blur okay.
+
+And make it darker a little bit. Right. Or even change the color. You can do all these things with the text, of course, if it is important for you and if you really need it so much, then we have advanced. And here if you pay attention, for example, for container, when we were on the style here, we had some other properties like background, background color, border shape, divider and so on.
+
+But on title if you pay attention, we didn't have background. Okay, what if we want to have a background for this title? If we come to advanced, if we scroll down here we have background and border okay. So for some elements, especially these basic elements okay. Not containers. You can find these properties in the advanced tab.
+
+So we have background. You can add a color to it okay. And also I can add a border. Okay, so I can add a border and add a background color and some other settings that we will talk about them later. So this was just an example for you to get familiar with the settings that exist for each of these basic elements.
+
+Okay, so that was all about this part. On the next lesson we are going to talk about something very important when you want to build a page. And that is called margin and padding. Okay, I pointed out to it in a couple of lectures before, but now is the time to learn it. So if you are ready, let's jump into the next part.
+
+================================================================================
+FILE: S06_L56_Margin & Padding.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 56: Margin & Padding
+======================================================
+
+So let's learn more about box model. Box model is the structure of every element that we have in our web page. Earlier we learned a little about box model. We learned about one of the properties it had, which was the border of every element. And during this lecture we are going to learn more about Mark's model and other properties it has.
+
+So let's say we have a content. We have a text for example. And earlier we learned that this text can have a border. Now to the distance from the content to the border we call padding. And we can increase this distance. We can increase the left side. We can increase the right side or same as this example.
+
+As you can see we can increase in all four sides. Now on our web page we have other elements as well too. The distance from the border of our element to the next element we call margin. And again same as padding. We can increase it, decrease it, and do different things with it. So let's have an example to understand it better.
+
+Let's say here we have a title an H1. And under it we have a text in tag as a paragraph. Right. Let's add some CSS code. So the first thing we are going to do we are going to add a border. So let's write it down. Border solid two pixel white color okay. So we have the border around our headline. So the next thing let's add a padding.
+
+And as I mentioned padding is the distance from our content to the border. So if we add a padding of ten pixels for example our border will become larger and the contents under it, the elements under it will be moved lower. Okay. So let's add a margin margin of for example ten pixel. And as you can see our paragraph will go lower okay.
+
+So let's see this in action in our project. All right. So more or less we have seen how margin and padding is working. Now I want to show you on Elementor on our WordPress website okay. Now first of all this margin and padding is something really common in coding languages in CSS actually because CSS is the coding language to change the style.
+
+Okay. And when we want to build a website, when we are writing code, okay, we use margin and padding a lot. Okay. But here on our WordPress website. When we add an element. For example, let's say we have. Let me just bring a title. Okay. And let me also bring another item here. Let's bring. It takes. Editor. Okay, but I'm going to change the direction of our.
+
+Container from left to right. Okay. So if I click on this, if I select my title let me just duplicate this title. So we have some item on the left side and some item on the right side. Okay. If I select this middle title, if I go to advanced, here is a setting for margin and padding okay. Now also I'm going to add a very light background or border so you can see the border clearly.
+
+Let's add a border. I'm going to add dashed border okay. And the size of it. I'm going to just put it on two pixel. Okay. So. This is our element. And let's add some padding and margin. Now in the previous in the first part of this video, you have seen that when we add for example margin padding 20 okay, it will add some distance 20 pixel in this example from the main element till its border.
+
+Okay. As you can see here we have 20 pixel at the top. We have 20 pixel right. We have 20 pixel, and on bottom we have 20 pixel. Okay. Now you may say it is more here. It's not exactly 20. And that is because this is a text and it doesn't have enough space for this word. So it brought it to the next line and it has a little bit more empty space.
+
+It doesn't matter. I just wanted to explain so you don't make mistake. So the chain icon is on okay. We can turn off the chain icon and instead of adding padding top 20 pixel I can add for example 60 pixel okay I can add 600 pixel right. So it will add 600 pixel from the top of my element till the border.
+
+Okay. Let's decrease that to 60. Right now this was about padding. We can as you saw I just increased one side of it. We can for example remove the padding from bottom right. We don't want to have any padding from bottom or left right. We can do it that way. Now let's talk about margin. So margin was the distance from the border of an element till the next item that we have for example here on the left side and on the right side we have some other items on this one.
+
+On the middle headline I'm just going to turn off the chain and I'm going to add some margin to the right side. So the distance from this border till the next element will be increased. So let's look at the effect I'm going to add for example 50 pixel here. Now when we don't have enough space it tries to make the space for the other.
+
+The width for the other element is smaller. Okay. So if I put it for example, instead of 50 I put 250 okay. As you can see, there aren't much space at all for all items, so it is just compressing everything, right? But anyway, margin is the distance from the border till the other elements I can add margin top.
+
+Okay, you see it will get some distance from the top of the container, right? I can add margin. Left gay or bottom as well. So let me remove this. Okay. Now there are some boxes here to make it complicated. I'm just going to select another item and then you will see how our main, um our main headline in the center.
+
+How does it look like. Okay. We also have. Margin. Right. Let's remove that. All right. Now here we had the border. We can just turn it off. And instead of border. For example, we can have nothing. Okay. So sometimes we want to place some elements somehow in the page that one of them is lower, one of them is higher, one of them is more to the right, one of them is more to the left.
+
+You can play with margin and padding this way as well. But also we can add a background. Let's come here and let's add a background. Okay. And also let's change the color of this title. I don't like it. Blue. So if I update this page, this is how it looks right now. Okay. And if you go on 100%, this is how it looks.
+
+Okay. So this way you can play with margin and padding to get the exact position or exact composition of your page right. And as I said from time to time, it's very, very useful. For example, if you have some elements here, let me just show you if we have, let's say. Let's have a button here. And also I'm going to add another button here as well.
+
+Or let's add a title at the top of the button. And also let's add a text okay. In between. So let's say that the distance between these elements are not. Enough for me, I want more, okay? Or I want more space from this top part till my till my heading. So let's update it and see how it looks. Okay. They are very close to each other, right?
+
+If I want to add some distance here, either I can select my title, go to advanced and add for example margin top for example 50. Or I can select my container and come to Advanced and Add. Margin top, for example, 50 or 100 or whatever. So we have these margin and padding for all elements and containers.
+
+Do not forget that. And here, let's say we want more space between button and the text. So I'm going to come here and I'm going to add margin top for example 50. All right. It will go lower. And now if I update the page and come here and look at it, this is how it looks right now. So inside the basic elements we talked about an element.
+
+It was called spacer okay. Where we just put some space between elements. As you can see we don't need that anymore because margin and padding do the job perfectly right. And somehow it is a little bit easier to work with. So that was all about margin and padding. If you have any question, if some part of it is not clear for you, you can either ask me or ask the help in the student worker station.
+
+Okay. They come here at the bottom of the workstation. Here we have help center, for example. We can come here and write down I didn't. Okay, you can come here, send your question and it will explain it to you. Right. So you can either ask me or come here and ask this. I and in general that was all about this lesson.
+
+So if you have any question ask me. If not I will see you on the next part.
+
+================================================================================
+FILE: S06_L57_Color Palette.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 57: Color Palette
+======================================================
+
+Welcome to the next lesson. In this part we are going to talk about colors. Now colors play a major role especially. It has some effects when we want to convince or communicate with our users. Okay. So I'm sure you have paid attention when you go to a usually websites for banks. Usually it has some blue colors on it.
+
+Okay. When you go to, for example, some fast foods, it's usually are like action colors like red, orange, this kind of stuff okay. So selecting the right color for your website and for your business is really important. Now here I want to show you two different ways to get the colors. One of them is this website called colors colors, something like that.
+
+I will put the link into the resources of this lesson and all you need to do. You can come here and click on the start the generator right and it suggests five different colors that works with each other. So every time that you press space, okay, every time that you press space, it shows you different colors okay. And if you have some specific color in your mind, for example, let's say one of our main colors is white.
+
+Okay. So I'm just going to come here select white and I'm going to lock it. Okay. Now I'm going to press enter. Press a space and it will suggest colors that works with white as well. Now if you know two of your or three of your colors this way you can find the rest of the colors. This is one way. The second way is that we can come here to ChatGPT.
+
+And earlier in this page we talked about the slogan. Okay, so it suggested this. The tagline precise control, pure style. Okay, now here I can come and tell ChatGPT to suggest some color codes. So. So I wrote down that I want you to suggest up to six color codes, okay, for my website and my business. The main colors that I have right now is white and violet.
+
+Okay, I wrote down Violet because we have it in our logo, right? And then. I want you to suggest the rest of the colors. That works well with my business topics. So my business topic if you don't have it here, because we already talked about it in this page, I didn't mention it. So if you didn't mention your business topic in your chat with ChatGPT here you can write down okay, my business topic is for example, gaming mouses, right?
+
+The style of my website is modern, and I want you to suggest some colours for title, background buttons, etcetera as well. Okay, so I'm going to press enter. And meanwhile the CHP is trying to generate the colors. I'm going to jump here to the dolly tree. Earlier in a couple of lectures before we came up with a logo here on Dolly tree, and we selected this one.
+
+Okay, now I clicked on the regenerate and it regenerated another logo. I think this one looks much better. The background is complete white, so I think this one is better. So I'm going to save this. And later I'm going to upload this on my website. So let's go back to. Here. So here is a violet color that it suggested.
+
+Okay. This could be your primary color used for highlights. Call to action buttons okay. And logos. So it is also telling us where we can use it. So if you want to understand and see the colors in action, just copy the code and come to your palette. And here paste the code okay. So. Right. It looks. This looks good.
+
+Let's go for the other one. So the next color is called soft lavender. Okay. Ideal for backgrounds and secondary buttons etcetera. Okay. Let's look at the color. Let's come here and paste it here. All right. Right. It's it's very good for some backgrounds. Right. So let's come here deep purple okay. Great for headers titles, primary navigational items.
+
+Right. Right. Imagine our background is white and we have a title with this color. It will look so good right? So then we have platinum white. This can serve as your background. Okay. I'm just going to add it here I'm not going to touch this one for now. I'm to keep these right. And if you want to have more colors here on your palette, if you just hover your mouse here to the right side of the screen.
+
+You can add more colors. So the next color is cool gray. Okay, this is good for text, secondary information and footer backgrounds. Okay. It adds contrast. Let's add it here. All right. I think we have another color here. And also mint green. This can work for hover effect, special promotion and etcetera. So when, for example, when we hover our mouse on some specific items or icons or buttons, even, we can change the color to probably this one, right?
+
+Perfect. And if you want to understand the colors better, you can just come on this two arrows icon and just move them around. You see how great it looks side by side each other. It's fantastic, right? So. It's perfect when you are happy with what you have. If you are not happy, you can again come to ChatGPT and try to regenerate.
+
+Also, to make your work much easier, I will copy and paste this prompt in the next article. Okay, so I will just replace the common words with some signs. So you know that you have to change those words for your own situation and just copy and paste it inside. ChatGPT. If you are not happy with these colors, click on regenerate.
+
+Okay, so when you are happy with the colors that you got, either you can save this page because all the color codes are inside your URL. The URL here. Okay, you can either save this page or you can click on export and download this as a PDF or as a PNG file. Okay, I'm just going to keep it open here. And that would be all for this lesson for the colors.
+
+And on the next lesson we are going to have a practice. Practice Singh building our header together. Now we have learned a lot of new things. It's time to implement them. I will also put these color codes inside the resources of this lesson. So if you want to create something similar to what I am doing, you can take all the information and required images and etcetera from the resources of the this lesson and next lesson.
+
+Okay, so that was all about this part. Let's go for the next practice.
+
+================================================================================
+FILE: S06_L58_Prompt for Business Colors.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 58: Prompt for Business Colors
+======================================================
+
+No Transcript Available
+
+================================================================================
+FILE: S06_L59_[Practice] Edit Header.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 59: [Practice] Edit Header
+======================================================
+
+Welcome to this practice. So in this part we are going to create our header okay. We will redesign it the way that we want it to be. So first of all. I have downloaded the PDF version of our color palette. I put this inside the resources of this lesson along with the link to this color palette. Okay, so you can use it if you want.
+
+Also here we have another logo. I'm going to download this logo and upload it on my. Website and replace it with the logo that you already have. All right, so here I am under media. Okay I downloaded and compress the logo. Also I will put it inside the resources of this lesson. Then I'm going to click on Add New Drag and drop this logo here.
+
+Okay. It added it to my images. But I think we need to crop it right. So in order for you to crop you can just click on Edit Image. Okay. And here select crop and. Just come here. And select your. Icon. Okay. Now to make sure that the sizes are correctly okay. You can just put, for example, both of them on 512 and 512.
+
+Okay. And then you can move it right. And center it. This way you will have an exact square. Okay. Or you can come here under aspect ratio and put one, two, one. It will do the same thing. So apply crop okay and save edits. And here is our logo. It looks nice. It also has some violet but it's very. Um, slim, I'm going to change the title as well.
+
+Let's change it to. Supermouse. Look. Okay. Also, I'm going to copy this title as alternative text. And when we are done we are just going to close it. And now it's time to edit our header. So let's jump into royal add ons and come to Theme Builder. And here if you pay attention we have a menu which the first one is header okay.
+
+And the name of this header that we already have is called shop version one header okay. So to edit this template just click on Edit Template. I open the new page here and let's replace this image with the new image that we just uploaded this one. Okay. It goes the same way for the next part. So. Now the image is a little bit big, so we should make it a little bit smaller.
+
+And to do so I'm going to come to style. And here I can change the width of my image. Okay. So I can make it smaller, right? Okay. Doesn't look so bad, right? Also, here we have some empty space where we can add the title for our logo. Okay, so let's add a title here as well. I'm going to add a heading. Oh so we have to come to the this column to the layout of the column.
+
+All right. So one thing if you face some face something like this right. This means that they built this header with the old version of Elementor okay. That's why we don't see any direction here. So what I'm going to do, I'm going to drag and drop a container here and then select my image. Let me see if I.
+
+Okay. The problem is that some of the old elements and new elements doesn't work. So I'm going to start over here I'm going to start. From scratch and build this part myself. Let's search for logo. Okay, here we have our logo. I'm going to drag and drop it inside my new container. Let's remove the old one.
+
+Also, the title should be movable. Inside this container or not? Okay. If it's not coming, let me try to bring the navigator and I will put it like this. It's not coming. Why? It's not coming. Let's remove it and try again. Bring the title inside the navigator. Right now it worked. Sometimes you will. You may face these challenges.
+
+It's a really good practice if you just try over and over to overcome these challenges. Okay. And one thing let me tell you, you will face a lot of challenges like this allowing any kind of business. Okay. So don't feel frustrated and disappointed. So I'm going to select this new container that I just made right here.
+
+I will put the direction into row okay. And also the title should be on the right side. So I'm going to navigator and bring the logo up. Select the title and change the title to super. Loss. Okay. It looks much better. Now let's go to logo and add our logo here. Also add need to add it here as well. Under it.
+
+There's a text. All right. There's a title here. Because I don't want the title. I'm just going to remove it. Okay. So here's how it looks right now. Let's edit the title. First of all, it is H2. Let's put it on H3 maybe and come to style change the color to. For example, what was the color code for the titles?
+
+We can come here for titles. All right. Here we had it somewhere right. This is for titles okay. We can come here. Click on this sign. It will copy it right. Or you can download this PDF from the resources of this lesson. The color codes are here as well. You can just come here and copy it as well. So I'm going to come to our.
+
+Title here. Change the color code. Okay. And probably I think I should make it a little bit smaller okay. Because it's too big for this place. So let's decrease the size to something like this okay. Same size with our logo. Now if you pay attention we have some empty spaces around here okay. So I'm going to select the the column that we had at the beginning.
+
+Right. Come to Advanced Select padding and press zero okay. Because by default it has some padding around most of the elements. So if you want to have none you have to come here and press zero again. Also I'm going to select my new container come to advanced and press zero here as well okay. Now it's much better right here.
+
+You can come because we don't need this much space for our icon, but for our title we need more space. I'm just going to come here. You see this icon. You can move it and make the icon a little bit smaller. And the title the space for the title a bit more. Okay. I think something like this looks nice. All right.
+
+And if you pay attention here, there is some empty space here between the logo and the title. So what we can do is that we can come to the settings for our container, go to layout and scroll down here. You see it's written 20 by default okay. So if I come here and write down zero it will be very close.
+
+They will just be they will come side by side each other. But that's not so good right. We need some space here. So I'm going to add maybe. 7 or 8 maybe. Okay. And I'm not happy with. Happy with the color of title. Because it's very different from the logo that we have. So also I'm going to change the color of the logo to something dark like.
+
+333. Okay. Or two? Two. Two. Okay. I think to come on to two. Two. Right. This looks much better. So let's update it. And come here and refresh. Looks much nicer, right? We have our logo. We have our text here on site. All right. So the first part of the header is more or less ready. Now one other thing that usually looks nice is that sometimes under this header we can have a shadow okay.
+
+It somehow separates this from the rest of the image. So I'm going to select the main container okay. As you can see here it's written convert to container okay. So this was the old type of container on Elementor. And from the last update it made some changes. And if you want it to work you have to click on convert okay.
+
+But right now I'm not going to get into these. I just want to add shadow. So I'm going to come to advanced. And somewhere here or style somewhere here we must have box shadow. So if we come to border here it is box shadow I'm going to just turn it on and it looks much nicer if I just update this. And if we come here.
+
+You see, we added the shadow here. It's very small effect, but trust me, when the user come to our website it feels this shadow, right? So if we go to 100% mode okay. And for example, let's come to some other pages. This one that we were making, you see the shadow. And if you want to make it. More blurry.
+
+You can come here. And here was the box shadow. Just click on it. Let me make it bigger. So you see all the settings here. The blur is on ten. I'm going to put it on 15 okay. It will be more blurry right now. The rest of the parts for example here we have a title the menu. It's okay we need a menu. But the search bar may not be very necessary, especially if we don't have many products.
+
+Okay. So I'm going to right click on this column and just delete the column okay. And as you can see the size has changed because I removed one of the columns. So I'm going to resize the columns again. Okay. It works much nicer like this. But now it's maybe probably it's better to just align the menu to the right side.
+
+So I'm just going to select the menu and here it is. Align to left I'm going to align it to right. Update. And now if we refresh it looks much nicer cleaner right. And one thing right now if you click on the logo it will load the homepage. But if you click on the title here Super Mouse, it will not load the homepage because it's a title, right?
+
+If you want the same effect, we can select this title, come to the content and here add the URL to our homepage. Okay. Right now, because our website is not live, we don't have the URL for it. But anyway you can add it here. So every time that you click on it it will jump to the homepage as well. Okay. So that's all we needed to do for this moment for our header.
+
+As I said, if you want to change that for example, change this header to dark mode okay. You have to come here. Select this container, change this color to dark color. But of course you have to change the logo, the title and the menus here. Right. For example, we can come here. This is text color if I change this to white.
+
+Okay. Now we'll see the menu. Right. And one other thing. Let's come here to our menu. Text color is right. Now it is okay. But here we have another option called hover. So it is when we hover our mouse on each of these elements. Now I don't like this color because it's not working with my. With my color palette.
+
+I can, for example, change it to this purple or to this one we can try. Let's try this one and see how it works. Let's come to. Here takes color and change it to this one. Let's see how it looks. It doesn't look so good. It's too bright. So let's come to I lost it. Let's come here to this one and change it to this color.
+
+Okay, now it looks much nicer. Float. Refresh and now you see the line under it. Also, we need to change that color as well. Update. And refresh. Now it looks much nicer and it's it works better with our colors. Again. Here we have another hover color. Okay. We need to change that as well. So I'm going to come here somewhere here we should find that.
+
+Color. So. Menu item badge. Here it is on toggle button. Okay, here we have another color under hover. Okay. Let me check if we have any other. Hover color. Yeah. This is also as well. This is for the background of each element. And here we don't have it here. Also on mobile we have this color again. So just change all of them to the color that we have.
+
+So if we come here now and refresh it now it looks much better right. So that was all about the header okay I hope you enjoyed it. Again. If you have any question ask me. Also you can go ahead yourself and change the color of this cart. So when we have items here let me just quickly do it. So come here. Here's the background.
+
+Change it. Now let's change to purple state. It's very simple, right? When you learn it, it's very easy to make some changes in seconds. So that was all about this lesson. I hope you enjoyed it again. If you have any questions you can ask me, or you can ask our AI for this course and that would be all for this lesson.
+
+So on the next lesson we are going to talk about. Where were we? Right. So we are going to talk about Royal Elementor elements. Okay. So itself had some elements. So see you in the next lesson.
+
+================================================================================
+FILE: S06_L60_Royal Elementor Elements.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 60: Royal Elementor Elements
+======================================================
+
+Welcome to this lesson. In this part we are going to talk about the elements of Royal Elementor theme. Okay. So let's jump here. First of all, I have changed the favicon, right. As you can see, I came to Appearance Customize and then I came on site identity change the logo here and on favicon as well. So that's why you can see the new logo at the top.
+
+So I just published it and let's close it. All right. So let's go to the Royal Elementor and Theme Builder. Right. And here under header click on Edit Template okay. So this is the header that we created in the previous lesson right now here I'm sure you have paid attention that here we want to create a container.
+
+We have two other icons here right now in this lesson we are going to talk about the last icon okay from Royal Elementor. Now when you click on it okay. In general. It will show you a package of prepared sections or elements. I can say, right. So when we come here at the top, on the left side we have a filter, right.
+
+This is on category all. We can select only header, footer and services. So I'm just going to select header for now. And if you pay attention we have free version. And we also have Pro version. If you click on each of these items you see here the icon of I appear, you can view the header. Okay, so they made something.
+
+They prepared something like this. And if you are interested in it, we can just insert it in our web page and just use it. So for example let's move around here. There are several pro ones. For example this is pro that at the top you have for example the phone number the email. On the right side we have the social media channels.
+
+On the left bottom we have the website logo menu and a call to action button. Okay. So you can go through these if you are interested to use these prepared templates for your website, you can use them as well based on your topic, right? For example, here we have a free header, right. On the left side we have the logo.
+
+Right side we have some information and a call to action. Then we have the navigational menu. Right. So if you're happy with the template you can just click on insert. Or if you're watching it the insert button appears at the top right side as well. So I'm going to click on insert okay. It will take a couple of seconds.
+
+But now it appeared here okay. So right now this is the header that we have both of them right. So if I just update this. And come to, for example, home page. Let me see. We have the home page. Let's come here. Visit home page. Right. This is the header that we have. Okay. This is the first part is the part that we made it in the previous lesson.
+
+But the second part is the header that we just added. Right. So. This is one of the ways that you can create or change your header. And in case I'm showing this strategy to you, in case if you, for example, you may want to have different kind of headers here from time to time, make them visible. Right. So I'm going to select the container of the header that I created previously.
+
+I'm going to come to advanced right. If I scroll down here we have an option called responsive. So I'm going to select it. And here we have a section about visibility. Now we have can hide this element on desktop, on tablet and on mobile. Okay. So if I just hide it on all these three and click on update. So when we are on edit section we will see something like this.
+
+And you see it's hard to select it if you want to select it. It's better to come to navigator and select it from here. But anyway if we come to our home page and refresh now, we only see the header that we just imported from the prepared templates of Royal Elementor. Right. So this is one way to. Have different headers and use them at different times.
+
+Okay. But right now I'm just going to bring it back. The one that we created. And I'm going to remove the new ones that we just imported. Okay. So this was just about the header in this package. Now let me update this. And check if it is correct. Right. So we can come here to this page. Now we were on header.
+
+We have footers as well. For example this one is free. You see it? It looks nice, neat, clean and it has a place to capture email lists, right? We will talk more about these strategies also later as we go forward in the course. For example, this one is pro but it looks really good as well right? So if you're interested in any of these prepared sections I can say you can use them.
+
+We also here have another category which is called services. So if you want to show your services the services for your business you can use this. But for example this one which is on pro billing, it is very simple. I can show you how you can build it in a couple of minutes. Right. We will get to it in a couple of lectures.
+
+For example, here we have the three one okay. Some of them are a little bit more complicated. For example, these ones are a little bit complicated. If you're interested, you can use. Anyway, I just wanted you to get familiar with these elements that we have here. So on the first part tab we have pages that we already seen this right here.
+
+You can just import the whole page right. For example, if I come here right now we are on header. Right. So let me just go back. Let's go back to I'm just going to close the header for now. Let's come here to our test page I'm going to remove the container. Come here to Royal Elements and on pages okay. Now we can import any of these pages.
+
+For example let's say this page is about for example contact us okay. I'm just going to insert it. It will take a couple of seconds. And it imported the whole page at once. And now if I update this and come to my test page refresh it. Now I see the whole. Um, page. Okay. So we use the prepared template. And what else do we have?
+
+Let's come here. We have also blocks here. So if you want to import a specific block for example, I think most of for example this one is for blog post I think okay. Right. It's loading. Okay, so it shows different blog posts. Okay. With pagination and all the categories for example. It really looks nice. And if you want to show, for example, your gallery or something, you can use these, right?
+
+It's very nice. Right. And it's prepared. You can just select it and start using it. Right. I think it has some parts for products in Pro version for WooCommerce. About WooCommerce. I will talk about it in a couple of lectures. I will give you some information. But the main part about WooCommerce, we will talk more about it in the advanced chapter of WordPress.
+
+Okay. Uh, WooCommerce. WooCommerce is generally for creating products and sales, right. So here, for example, this block, we can add this block to any of our pages, okay. To show our products. But this is probably let me see if I can find a free version of WooCommerce. Right. Let's just come here and search for.
+
+Okay, so here we have a free WooCommerce part. Here we have another one. You can just click on insert and it will add it to the bottom of your page. Now one thing I did is that the products that we had on our website, I just removed them. I came here to products. Okay. You have to do the same. You can do it now.
+
+Just come to products. Okay. And here you will see a list of products. Just check the first part okay. And then there is a button here that you can select the action okay. Move to trash and then apply. Okay I will show you in the next lectures as well how you can do it. But it's pretty simple. I'm sure you can figure it out how you can remove the oh here.
+
+For example, here we have some items in the trash. Okay. Just go. Let me see if I can bring it back. Yes, I can restore it. Okay. So now if I come to products here I have a product I'm going to select. You can select the product or you can just click here and it will select all of it. Here we have the action okay.
+
+So I can edit it. Or I can move it to trash. And I select move to trash and then apply. So this way you can remove all the products that you have. Now the reason that here we don't see anything is because we don't have any product here. If I come back to the trash and bring this product back, restore it.
+
+Okay. Now if I update this. Page and if I refresh it. We should be able to see something here right now. Okay, so here it is. This is showing our product at the top. We see the category right. So these are the prepared templates that you can use easily to make some changes on your website okay. So that was all about this lesson I'm just going to remove all of these.
+
+Um, templates that I brought. It's a little bit hard to select them from here. Okay. We have these two sections and I'm going to delete them from here. Write an update. All right, so that was all about this lesson. I want you to spend some time, go to your test page and try to play with these template prepared templates.
+
+Import them. Just make some changes. You have to practice okay. It is really important for you to spend some time and practice what we talked about. So on the next lesson we are going to talk about secondary header okay. So that was all about this lesson. If you have any question don't forget to ask me. If not I will see you on the next lesson.
+
+================================================================================
+FILE: S06_L61_Secondary Header.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 61: Secondary Header
+======================================================
+
+So from time to time we may need different header. But not for the whole website, for different parts of it, for different pages. I will show you in a moment what do I mean by that? So let's jump into our website. Okay. And right now this is the header that we have. For example, based on your needs you may say that.
+
+All right I want people to for example when when they come to for example contact page okay. The header look different okay. For example if they come to their account okay. To their profile they see a different kind of header okay. How we can accomplish that. So first of all let's come here to royal add ons okay.
+
+Then go to Theme Builder. Now here earlier we had a header okay. If you are interested to have more than one header you can come here and click on Create Template okay. And then set a title for it and create it. I'm just going write down second. Heather. Okay. And create the template, and now you can add a condition to display it.
+
+Okay. So if I click on add condition right now it is on entire site okay. But here we have two other options which is only available on pro version of this Royal adults okay. So the first one if I select it. I can come here and select each of the conditions that I want. For example, show this header only on posts, okay?
+
+Only on search results. Okay, only on some tags. Right? I can select any of these conditions. Also we have singular okay where we can where I can come and select the right. Show this header only on front page 4 or 4 page okay. On pages posts on products. For example if users view products okay I can come here and say all products or some specific products.
+
+For example, you have a specific category of products on your website and based on that category, maybe something else should be visible inside the header. And you can make that changes here. Okay. And then you're done. Right now I'm just going to put it on the entire site okay. And save the condition. And then it will jump on Elementor.
+
+And I can add or create my header here. Okay. So I'm just going to exit this part. And this is the second header that we made. I'm just going to remove it. Okay. And. The condition because the header that you made, we put it on the entire site. The condition for the header that we had became off. So I'm going to come on, add condition, entire site and save changes.
+
+Okay. So this is one way to add different headers. Okay. Another way is to come to Elementor. And as you can see Elementor here are also has some other items. But you can use Elementor to create different headers or different sections that you want to use on your website, but only it is available on the paid version.
+
+Okay, so right now that I'm recording, if you want to upgrade your Elementor, here are the pricing for one website. It is almost $60 per year okay. And you can see different plans that they have here. But when you upgrade to pro version of Elementor, if you come to template here, we also have Theme Builder now on my own website I have access to paid version of Elementor.
+
+So I'm going to show you how it works. So come to. This website. Zoom in a little bit so you can see everything better. And I'm going to jump into templates okay. And theme builder right. So I'm going to come here. So when you are here a page like this will appear. And let's say I want to create a new header with conditions.
+
+So here I have I already have a header with some specific condition. And I'm just going to come here. Click on Add New right. And now I need to create my header. Okay. So here there are some suggestions that I can use. Okay. Pages. It's similar to royal add ons that we learned in the previous lesson. Okay. If you don't want any of these you can just skip it.
+
+Okay. And here create your header right I'm just going to create something. Now one thing you see here we have Flexbox and Grid. This is the advanced container that I mentioned to you earlier that we will learn inside the advanced chapter of WordPress. Anyway I'm going to come here on flexbox okay. We are going to have let's say site logo here.
+
+Right. Then we are going to have site title for example. And then we are going to have, for example, let's say. Let's I'm just going to put. A search for. Okay, then I'm going to just. Fix it this way and let's put space between. Okay. So for example this is the header that I just made right. And I'm just going to click on publish.
+
+And then it will ask for the condition. Now here again I have different possibilities. Here I can select entire site. Or I can say, for example, exclude this from some specific part. But anyway, let's put it on include. And again I can come on archives or singular on archives I can select here you have more options okay.
+
+For example on search results only show this header on this format or this tag or this category only show this header okay. Or I can come on singular. And for example, say, show this header only on posts or on some specific posts. Okay. If I come on post, then I can select all or I can select the specific post that I want to show this.
+
+Okay. So I'm just going to. Leave it the same way it is. Come here and exit it. Okay. Um. Let's leave. Okay. And if we go back to templates and theme Builder. Come back to header. Uh, I think. Yeah. This is the one that we just made. I'm going to remove it. Trash. Also trash. Okay, now as you can see, for example here, earlier I built another header.
+
+You see for example, we have only the site logo, the name of the lecture. This is, this was for one of my courses. And then users only see their accounts their program and their students workstation okay. So these are the required things for them. And I thought it was better to have access to this from the header.
+
+So I created a new header here. So that was all about creating a new header. So you have two ways to create them. But both of them if you want to set a different condition for them, both of them require the paid version. One of them the paid version of this template, the other one the other way you can just upgrade your Elementor to be able to use it.
+
+So that was all about this lesson. On the next part, we are going to talk about something really interesting and important, which is sales banner at the top of the header. I'm sure you have seen it. It's really useful and this simple element on your website can increase sales. So let's go for the next lesson to learn how we can create it.
+
+================================================================================
+FILE: S06_L62_Sales Banner.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 62: Sales Banner
+======================================================
+
+Welcome to the next lesson. In this part, we are going to learn how we can create a sales banner. For example, for an event at the top of our header and make it visible whenever we want. Now the thing is that you already know everything to create such thing. So let's jump here and I will explain. What do I mean?
+
+So I'm sure you have seen a lot of websites that when you go to for example, there is a special event, for example Black Friday sales, Cyber Monday, Prime Day, Christmas, etcetera. Okay. I'm sure you have seen that at the top of this header. Okay. This is their header. At the top of it a bar will appear that it has a text for example 70% discount on all products okay.
+
+For just for example one day. Now. Based on what we have learned till now, you must be able to create such thing on your own. But I will show you in a minute how you can create it. But first, I want you to pause this video and try to think, to come up with a way to create this short banner. This small banner at the top of your header.
+
+Okay, so pause the video, do your best. Then I will show you. All right. So how was it? Did you manage to complete this challenge? I hope so. Right. Here we are. On the Royal Adams under Theme Builder. And what I'm going to do is to go to the edit page of the header that we already have, okay? Because we want this banner to be visible on all pages, okay, on all products, on all search bars, search pages and etcetera.
+
+Okay. So this is the. Either that we have now, we want some additional thing at the top. I'm going to create a new container here and I'm going to put it like this, for example. Now, if I'm if I come to navigator, this is my container. I'm going to just drag and drop it above. The section that we had above this header section.
+
+Now let's close it. Then let's add a text or we can add a heading inside it. For now I'm just going to add a text okay. And I'm just going to write something here. For example, 60%. Sales on. Okay. I just wrote something. Game sales 60% sales on all products last only two days. Okay, so I'm just going to. Let's go to a style.
+
+But the alignment to center. Okay, now it's a little bit big. Okay. We don't want something big like this. I'm going to check the typography and come here and decrease the size of this okay. Maybe. Yeah, maybe. Okay, I'm going to put it on 14 and let's come to advance. Let's put padding to zero. Okay. So if we have some space here that we are not using we remove that again.
+
+Let's select the whole container come to padding as well. Put it on zero. Okay. Now it's much better smaller. Now we also need some color for the background that grabs attention. For example we can come and select something like this okay. Something like this or. Let's come here. Since our. Website. Main color is purple.
+
+I'm just going to come and select this one. And choose this as our background color, but we need to edit the text. So let's come here. Change the color to white right. And maybe we can come here to typography and make it bold. Okay. This should looks. Nicer. All right, it looks nice, but the next thing that we need to work on is the position of the text.
+
+As you can see, it doesn't have much space at the top, but it has a lot of empty space at the bottom. Okay, so as I said, with margin and padding, you can play with these numbers and get the right position. So the first thing that I'm going to do I'm going to select the text okay. Come here to advanced to the layout under margin.
+
+First I'm going to uncheck the link item here. And then we need to play with top margin and bottom margin the numbers till we get the position that we want. So if I increase top okay we get some space from top right. This looks nice. But also this banner looks very the height of it is too much I think okay, maybe we can do something like this at the top okay.
+
+But at the bottom we have a lot of space. Now what I can do is that I can come here to margin bottom, I can decrease okay. So pay attention. If I decrease it it will make it narrower. Right. This looks nice okay. Maybe we can do it. A bit less. Let's increase this as well. Okay. Right now, more or less. It looks fine.
+
+Okay. So we have this. If I update it on all pages of our website. For example, right now we are under contact. We see this if we go to home page we see this. Okay. Anywhere we go we see this. That's why we added this banner to the header. And when you're done with it, for example, your event is over. I already showed you how you can fix that.
+
+So come here. Select this section okay. Go to advanced. Scroll down come to responsive and hide this. On all devices updated. Okay. Come here. Refresh. You don't have it anymore. And on next event. Again, if you want to have a banner like this. You can come to the header part and go to navigator and to select it.
+
+It's easier to use navigator because right now for example, if I select let me show you. If I select for example, this item. Okay. Now if I want to select this part it's usually difficult to get it okay. But it's easier to come here select Container Advance and then here responsive and turn it on on devices that you want okay.
+
+So this is how you can create a sales banner okay. And I taught you this here because this course is more about marketing. And I want you to learn all of these small marketing strategies that can that can help you to make more money. One other thing, let me show you, if we come here to text editor, for example, here, we mentioned that.
+
+All right. We have for example, two days sales. If you want to add a link to, for example, all products that are on discount okay, you can add a link from the content for example sales on all products. Okay. I can select it and hover my mouse you see on this chain icon. Okay. Now I can add a link here. I can add the link to this specific page.
+
+Press enter and let me just add something here. Right I want you to see it. And let's come to Navigator Container Advanced. Let's make it visible. All right. And update it. Okay. Now, if we come to. This page if refresh. Now we also have this all products that I can click on it and jump to this page. Okay. So this is another thing that I want you to learn.
+
+But right now as you can see the colors are they don't look nice. Don't worry about it. In the advanced chapter of WordPress I will show you how you can fix these things. So that was all about this lesson. On the next part we are going to talk about menus. Okay, so see you in the next part.
+
+================================================================================
+FILE: S06_L63_Menu & Mega Menue.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 63: Menu & Mega Menue
+======================================================
+
+Welcome to this lesson. In this part we are going to talk about menus and mega menus. So let's jump on our website. Here we are. And right now when we started this chapter we already had a menu here okay. Because we imported a theme, a prepared theme okay, a demo. And this was here all along. But I never taught you how you can create your own menus, for example, to this small part on the right side.
+
+Okay, we can call this menu and mega menus are called to the rest of it where you just hover your mouse on it. You see different items here, different maybe images, different sections. Okay. To these we call Mega Menu. And in this lesson I'm going to show you how you can create all of them. So let's come here to our WordPress dashboard.
+
+Scroll down go to appearance okay. And here under appearance we see menus okay. There are two places where you can. Edit or create your menu. Okay, one of them is here under Appearance menus. If you come here, you see for example, on the left side we have some elements to add to our menu. And here for example at the top we have the name of our menu.
+
+And here we have the items that we have on our menu okay. But usually this place is available on all WordPress themes okay. So if you want to create menus on all WordPress themes this is the place. So you come here on the left side, you have your items that you want to add to your menu. For example I can come here, just select this contact and add to menu okay.
+
+And it will be added somewhere here okay. Now I don't want it because we have to contact here I'm going to remove it okay. It's that simple. When you're done click on save menu and that's it. If you want to create a new menu as you can see here, it's written create a new menu. Just click on it, select the name for it.
+
+But for this specific theme you can also draw a lot of themes like this as well that you can come to appearance customize okay. And edit your menu here. The reason that I insist to edit the menus here, okay, is because it has some advantages for this specific theme over the first place. Okay, so here we have our main menu.
+
+I can come here and click on this button Create new menu. Select a name for it. For example test menu. Okay. And I can check this checkbox here to apply this as the main menu of my website. I don't want that now, so I'm going to click on next. So here at the top we have. The menu name. Right. And then we can add items.
+
+So I'm going to click on Add Items. Okay. And I can add home or front page okay I'm going to add it I can add other pages that I have for example my test page that we just created sample page contact page I'm going to add contact page as well about shop I'm going to add them all here. So if you have some pages on your website you can add it this way okay.
+
+For example cart I can add it here. But this was only for pages. You can see we have a lot of items here. We can have custom links. Okay. For example, I can add a write a text. Sample link. Okay. And then here. Just. Add a URL and add it to my menu. Okay. Now let me just remove some of them. So right now we have home contact and sample link.
+
+Okay. So I'm just going to check it for main menu. Okay. And I'm going to publish it right now. We don't see it here because I zoomed in and the width of my screen is less than a specific number. Because of that, it's not showing the menu like this. It's showing it like this. Right. So let me see if I make it smaller okay.
+
+Now it's visible. Let's refresh the page. And again come to menus. Now we have our test menu which is our current main menu, but we don't see it here because we need to assign it. On our theme builder. Okay. So let's come here. If I select this element, if you pay attention here it is under selected menu we have main menu.
+
+We have test menu as well. And I'm going to update it. Now we see this one here. So if I refresh. Now we see our menu here. So we have home, we have contact and we have sample link. Okay. So let's come again to our menu. Go to test menu. And click on Add Items. So we talked about custom links. We talked about pages.
+
+We also have. We can add posts specific posts here. Right now we don't have any specific landing pages products okay. For example I can add all products or some specific products here I'm going to add all products okay. And. Then we have categories, tags, product categories, etcetera. And finally at the last part we have WooCommerce end point like orders, downloads, address, logout and stuff like that.
+
+If I just add them here and publish. Okay, let's refresh it. The menu. Now you see we have contact all products, logout and etcetera. Now if you want to move the position of each of them for example logout usually should be on the right side. Okay. Just drag and drop it at the bottom. Okay. It came down. But every time that you want to see it we have to refresh the we have to publish it and refresh the page and use test menu.
+
+Okay. You see the logout logout is here. So now let's talk about mega menus. So here we have all products okay. But what if I want when I hover my mouse on all products I want to see the list of some of the products. I'm going to click on add items. I'm going to come to products here. Now. Right now we have only one product available.
+
+So I'm going to just drag I'm going to add it. But when it is added here I'm just going to drag and drop it under all products. You see if I put it here it will be side by side. But I want it under this all products. You see if I just drag and drop it like this, it will go under all products. And now if I publish this and if I refresh the page.
+
+Now you see, the arrow appeared here. And now we have another item on this menu. Okay, so this is how you can create mega menus. It's very simple. You can add more items here. For example let's add I'm just going to add some sample things here. Contact I'm going to just bring them all under this okay. And maybe you want to add some other pages.
+
+For example, under I'm going to bring shop here as well. Okay. Then I'm going to add for example checkout and log out under shop. Okay. If I publish this and refresh. Now we have all products and if I hover the mouse on it, we see this list here. And if I hover the mouse on shop we see it like this okay. And we have our items here.
+
+Of course you have to consider how it looks on your website. Let me come here on our home page. And here it should be visible. Easy right. So this is how you can create menus, assign menus and edit them, make mega menus and so on. But right now I'm just going to jump back on the main menu that we had, update it okay.
+
+And come back here to menus. And I'm going to delete this test menu. So at the bottom of the this window when I selected my test menu I can click on delete menu and it will delete it okay. So that was all about menus and mega menus. And if I refresh it we will have our earlier menu. And right now this menu is available.
+
+You can just go on menus and edit it. Let me come here. Menu for example for home okay. You see we have this for shop okay. If we scroll on it, you see we have a lot of items on it. Here are all the items that you see here okay. All right. So that was all about menus and mega menus how you can create them.
+
+If you have any question do not forget to reach me. And on the next part we are going to talk about footers okay. So see you in the next lesson.
+
+================================================================================
+FILE: S06_L64_Footer.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 64: Footer
+======================================================
+
+Till now we have learned many things about Elementor and WordPress, and I'm sure by now you must have enough knowledge to create the footer that you want for your website. So. Here we are. Let's jump back into our WordPress dashboard. And again we have to come to add ons theme Builder. And here we are going to select footer and then Edit Template.
+
+Okay. So here is our footer right. This is what we have right now. If I just come here and scroll down. This is the footer that we have right now. And I'm sure by now you have enough knowledge to make the changes that you want. For example, if here beside these addresses, you want to capture email leads okay.
+
+You can come here to elements. Scroll down to royal add ons. And somewhere here we must have something for capturing emails. Okay. All right. I think probably it should be this one. Yeah. Okay. So. When you come here, let me just search for it. MailChimp. Okay, so MailChimp is one of the elements on Royal Adams that can capture email lists and we can just edit it the way we want it to be.
+
+For example, let's select it. And then here, as you can see under content okay. It is showing us to navigate to Dashboard Royal add ons integrations to set up MailChimp API key. So by default okay if someone come here write their email and click on subscribe. Nothing happens okay. You have to make something so it works.
+
+So if we come here where was it. Dashboard Royal add ons okay. Integrations MailChimp. So here we are. All right so as you can see here we don't have any integrations. So I'm just going to have a look at all of these tabs until I find it. Now this happens a lot that for example from time to time you look for something and you cannot find it.
+
+Okay. Probably it should be somewhere. Okay. Here it is. I think it should be somewhere around here. Okay. Integrations, here it is. So under royal add ons again, royal add ons, then settings. Then here we have integrations okay now we have Google Map API key MailChimp API key. So if you don't know what is an API key, don't worry about it.
+
+It's a code I can say or a number for example that some platforms, they will give that number to you so you can connect that platform to something else, for example your website. Now, later in the email marketing chapter, we talk about MailChimp. And then I think at the end of the section we have a lecture about MailChimp API. So you get that code, bring it here, paste it here and save it.
+
+Okay. And then when users come to this page, for example, this part, when they write their email and then subscribe, their email will be added to your mailing list. Okay. So I just wanted you to more or less understand the general plan. Anyway, if you select this item here, if we go to style, we can make some changes.
+
+For example, here we have email at the top. Maybe we can somehow. Here it is the label okay. Right here is the label. Let's see if we can remove it okay. Here we are under general right here it is email label under content okay I'm going to remove it because it's obvious you have to write email. And also here we have a placeholder mentioning that right.
+
+This is an email. You can change some informations here. Or we can come to a style and go to button for example. Right. So here we are. For the button we can use our own colors for example this one. If you come to here under button background type I'm going to select color. And then here I'm going to change this color to our own color okay.
+
+And for hover I want to just make it a bit darker okay. Or maybe lighter darker I think should be better right. Okay. It so you can make these changes the way you want it. For example, here we have social icons at the bottom. We can again change the color to our own primary color. But because the background is dark okay, it's not very visible.
+
+So we can select some other color. Maybe this one okay. Let's see how it look. That looks much better. And here we have a border. The circle around it. You can change that as well. Okay. Also here. Here we have a divider that needs to be changed. Maybe this color. Yeah. This color looks good. Okay, so since we have very dark background color here, this light green is really helpful.
+
+So I'm just changing the colors here. And one other thing that you can do here that you must do if you have. Links like this. Let me update this. What we have till now and come here and refresh. Right here is how it looks right now. Okay. So we have our form. And one thing here that I was mentioning earlier.
+
+For example here we have get help, help center track order, shipping info etcetera. But it's not clickable it's just text. Okay. So when you create these pages okay. For on your website, make sure that you come here, select each of them and add the URL. Okay. This is really important because part of the reason that we put footer is to put some links that are not very important, but they are useful and some people may need it.
+
+Okay. So we put those links here. So make sure you add them. And of course in case if you want to just. Import some footers from the footers that exist here. Okay. Any kind of footer that you want. For example look at this one. This is pro okay. We already built this part right. We built this part ourselves. So more or less when you get better at creating a stuff here you don't need to import for example, pro items.
+
+Okay. You can do it yourself in a couple of seconds. So for example this one is free and it looks good as well, especially for our topic which is for example gaming mouse and stuff like that. We can also insert it. Let me just quickly show you it's same as before okay. So we just click on insert and it will appear here.
+
+So I'm going to update it. Refresh. Right now we have two two footers here. We also have a call now call to action here which I think it's not necessary. We don't need that. But anyway this is the first footer that we have. This is the second footer that we just imported. You can select the one that you like the most.
+
+I'm just going to remove this and stick with what we had. So here also we have some items. Um, if you pay attention, one of them is arrow and one of them is the image of it. The icon of it is like a phone. Okay. These are these elements. For example, phone call okay. And back to top if you pay attention here.
+
+Here we have two buttons back to top and phone call. Okay. They made it this way with these elements okay. So if you want to create it yourself, if we come here inside elements and search for phone, here's phone call okay. You can just drag and drop it here. And we see we have another phone call. So if I remove this, the green one.
+
+Okay. Both of them. I removed both of them anyway. Um, so here we also have this back to top. I don't like this kind of item, so I'm just going to remove them. I think it's unnecessary, especially in pages that are not so long and this page is not so long. Okay. See? So this is the footer that we have right now.
+
+And you can pause the video, create your own footer based on your own needs. And when you're done we are going to jump into the next lesson where we are going to talk about product archive and single. So let's go for the next lesson.
+
+================================================================================
+FILE: S06_L65_Create products.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 65: Create products
+======================================================
+
+Welcome to this lesson. During the previous part, we learn how to create our footer, how to edit it, or how to import a prepared footer template. And in this lesson we were supposed to talk about product archive and single. Now before we get there, I want to spend some time on product itself. Okay. So we want to create some product samples okay.
+
+Based on the topic that we have. Then on the next lesson we will jump on product single and archive. And I will tell you what they are. So let me close the footer edit page. And I'm just going to come here and inside our WordPress dashboard if you pay attention here we have two items okay two tabs. The first one is called WooCommerce and the second one is called products.
+
+Now if we go to plugins. If you come here. As you can see, we have classic editor. We installed it ourselves. We have Elementor, Royal, Elementor add ons and WooCommerce. These three were installed by our WordPress theme when we imported it. Okay, so one thing is that we can install these plugins ourselves as well.
+
+Okay. But this plugin, WooCommerce, is responsible for creating products and selling them on our website. So if you want to sell products on your website, you can just go on, come on plugins, add new, search for WooCommerce and install it. Okay, after the installation is done here, you will have these two tabs WooCommerce and products.
+
+Okay. So right now I want you to learn a little about products and how you can create them. So we will create some sample products. Okay. So we can later use those products on our upcoming lectures. Okay. So let's jump here on products. And right now we have only one. We talked about it before. I'm just going to remove that move to trash okay.
+
+And now I want to create a new product myself. So let me just remove all of these notifications here. Okay. So here at the top as you can see we have add new import and export I'm going to click on Add New. And here we need to select a name for our product. Okay. So I have prepared some images for our products.
+
+Okay. Let me just bring them here. So these are some images that I have created for this practice website. I created these images with Midjourney. Later in the course we have a complete chapter about Midjourney, how you can create fantastic, spectacular images for different purposes. Okay. We have a complete course about that, so don't worry about it.
+
+Right now we will just use the sample images. And later when we get to Midjourney chapter you will learn them all. So. Right now, I'm going to use one of these images as our, for example, as one of our products. For example, I'm going to go with this one. Okay. Let me bring the image. So here's the image. Okay.
+
+I'm just going to use this one. So let's jump into our product name. And I'm going to name it for example Magic Mouse or let's do Magic Arcane. Mouse. Okay. Just selecting some name. So this is the name of our product. And when I selected a title for it, as you can see the URL for this product was created as well.
+
+On the right side we have some general information about our product. Okay. It is the status of it. It's on draft. Okay. The visibility is public and so on. We talked about these settings in the page settings before. Okay here we have product image. Okay. So I'm just going to set the image. Before that I want to compress this image.
+
+So I'm going to open tiny PNG. This is one of the important things that you must always remember. And let me just change the name of this mouse and let's name it magic. Arcane Mouse. Okay, so I just renamed it and I'm just going to drag and drop it here. As you can see, it is 1.4MB and now it is 350kB. Okay.
+
+So I'm just going to download this. Right and right. Where were we? Hey. So let me close this. And here we are. Let's add the product image. Okay. This is the one image that you want to show it everywhere. Okay. So this is the thumbnail of our product. So set product image. Come here to upload. And let's drag and drop it here.
+
+Okay. When it's done, don't forget to add the title inside alt text set product image. And this is our product. Now under it we have product gallery where we can add many different images. Okay so I'm not going to add anything now here then we have all categories and the categories that we had before. As you can see for example it is dress skirt swimsuit bra and etcetera.
+
+Okay. So we don't need these categories for this website. You can come here. You see under product we have under add new. We have categories as well okay. If I open it on a new page you see we have all these categories. You can just come here, remove all of them and create new categories based on your own products.
+
+But right now I'm not going to select anything later. We'll get to that. And finally here we have a window about product data. And inside it we can add some information about our product. For example the price of it. I'm just going to put $67 and it's not on sale. So I'm not going to put anything for inventory.
+
+We have for example in stock shipping link products okay. And etcetera. Okay. We will not get to these right now okay. So we will talk more about them later. And we can add the product description here as well. So I'm just going to publish this. And now we have our first product. All right. And now if I click on this link okay.
+
+If I open it we have our product here okay. You see it looks really interesting. We have the price. We have the feedbacks for it which is right now it's nothing because we didn't have any reviews from customers. And generally the page is ready okay. And also if we come here to our home page and if we refresh it here we have a section about featured products but it's showing not found.
+
+Okay. So if you want to make this product as a featured product, all you need to do is to come back to all products. Okay, here you see there's an A star okay. And for this product it is unknown if we check this okay. Now it is on. It is a featured product. So if we come here and go back to our home page, if we scroll down we see our product feature here.
+
+Okay. So this is how you can create a new product and add it to your list okay. So right now I want you to pause the video okay. Download one of the other images. I have put down this image inside the resources of this lesson and with two other products. Okay, I want you to download all of those other product images, go on your product list and create those two other products okay.
+
+So pause the video and give it a try. All right. So I hope you are successful. Let's create those two products together as well okay. As I said, if you don't practice you won't learn this. So here we are I'm going to click on Add New. Now the next one I'm just going to write some generic name like product to product three okay okay.
+
+For example. Super Mouse. Two. Okay. And let's come here. For the price. I'm just going to write down, for example, $97. And for the image I'm just going to drag and drop them inside tiny PNG. So it compress them. Okay. And then. We are done, we just download them. Okay, let's come to our product. Set product image.
+
+Now one thing. You can just upload several images on your medias in WordPress at the same time. So this one is Super Mouse three and this one is Super Mouse two. Okay just I'm going to select Super Mouse two for the product image. And that's it for now. Just publish it. And let's add another one. So this one is Super Mouse three.
+
+And let's come here set product image this one. Okay. And for this I'm going to write down, for example, 137. Okay. And let's say it is on sale. It is on 87. Okay. So let's publish this. And now if we come to our home page. Oh well, here we only see featured products. Okay, so let me come back to our old products and make them all featured.
+
+Okay. So there are all featured. And if you come here and if we refresh now we see all of these products here. It looks nice right. And if we click on each of them okay. It should take us to the product page. For example, this one. Right. I wish I had the mouses like this. So anyway, that was all about this lesson.
+
+I hope you have enjoyed it and you have learned new things on the next lesson. We'll now this time for sure, we will talk about product Archive and Product single. So let's go on the next lesson.
+
+================================================================================
+FILE: S06_L66_Product Archive & Single.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 66: Product Archive & Single
+======================================================
+
+Welcome to the next lesson. In this part we are going to talk about product archive and product single. Okay. So we already have these two pages. And I'm going to show you in a moment. So let's jump into our website. And now if we come on shop, if we click on shop, okay, it will show all the products that we have to this page we call Product Archive.
+
+And if I click on one of these products to the to this page we call Product Single. Now we want to make some changes based on the design of our website based on what we need for these two pages. Okay. So what we have to do is to come to. Royal add ons. Theme builder. Okay. And here we have product archive and product single so on product archive I'm just going to open the edit.
+
+And let me just close these pages that we are not going to use. It think this is the home page? This is the product page. So let's remove. Let's close these pages. All right. So here we are on product archive. And as you can see for example the main the primary color here is red orange color. Right. So what I want to do first of all I'm going to change that.
+
+So I'm going to select this element okay which is called view grid slider carousel okay. If you want to create this item yourself just come on. Just come on elements okay. And here it is okay. It's one of the elements from Royal Add-ons WooCommerce builder okay. There are many elements here. For example product filter.
+
+We can just oh this is for Pro okay. These are the ones that have lock on it. It's for Pro. So anyway you can just come here and add it yourself okay. So I'm just going to delete it and come here and edit this one. So let's go to style. And here let's get our. Main. Primary color. And here well we have a lot of settings.
+
+So here the ones that I see for example we have call to action and prices. We need to change them. So for price. Okay. So this is the color of the price that it is right now okay. So I'm going to change that. And we have some old price for the ones that on sales. We can set the same color, but I suggest you to make it a bit lighter.
+
+Okay, so people can feel the difference because. Each item that is more saturated on any website, it will grab more attention. Okay, so here, if both of them be with the same color, the in users mind, they think that. All right, both of these numbers have the same level of importance. But if I make it lighter like this okay.
+
+Immediately. In users mind, they feel that. All right, the main thing is here. But we also have here. So. This number, this price, it will grab their attention first. So these are some small details that make make huge changes regarding marketing when we go forward. So let's look for call to action add to okay add to cart.
+
+Here it is. And we need to change the background color. To our primary color. Now nothing changed. But when we hover. This was the border color. So the background color. It's on hover. Okay. So let's come here and change it to this one. And border color on hover as well. So now when we hover, we have our own colors.
+
+Okay, now this one. It should be somewhere for maybe filter something like that. We need to look for it okay. So we have titles. It's not title. It should be somewhere around. Um. All right. I think it's here under filters. It should be. Okay. So we have all we have. Uncategorized. Okay. So if we come to hover, we have the background color.
+
+Now let's replace it with our own color okay. Right now we are on all then we have on categorize and so on if we want to change the color of the text, for example, here, you see it's gray. We can make it a bit darker okay. You can change it from here okay. So make it more visible. So more or less that's all how we can change the items here.
+
+If you want to add some other items here for example you want to add a title okay. You can come here add a title at the top of it okay. For example all. Products. Okay. And let's change the style. Let's make it one, one, one. And for typography, let's I think it's let's go to content. Let's bring it to the center.
+
+Let's add some margin. Margin bottom okay. Maybe 50 pixels from bottom. Now let's update it okay. So if we come here to shop right now this is what we see. So if you want to make changes to product archive you have to do it this way. And now let's jump into for example let's jump into this product okay. And let's edit product single.
+
+So I'm just going to come here product single edit template. And. All right. So here we have some elements. For example this is the message that this car this item has been added to a cart if you want to edit it. So at the top here you can see the name of the element product. Notice okay so this is the background and let's change it.
+
+To our own color and. It must have a call to action somewhere we can find. So here is the button. And the color for the button is this color. Okay. And we can also make the text maybe bold. Let's change the hover mode as well. And here for the typography. Let's come here and make it bold. Okay. Right. It's too much.
+
+So let's make it semibold. Right. It's much better. So. On the left side on the left column. As you can see here, I have two columns on the left column we have product media okay. Which is where is it, which is the image. And if you have a gallery under it, it will show it. And then on the right side we have some other items.
+
+That Royal Elementor kit put all these items themselves. So we have product title. So whatever is the title of the product, it will be visible here. Then we have product rating, then we have I'm just reading the titles from here. Product sales badge. Right. And if you want to make some changes, you want to remove some of them or move some of them.
+
+For example this product price okay. For example. You can do that. Maybe you want to put the price at the top or maybe put the price under the title. Okay. I think right now, because we don't have a lot of items. Okay. So we have the reviews. I'm just going to update this and show you right now the price is under reviews.
+
+Now if I just refresh this the price is here. Okay. So if you want to make some changes like this and for example right now the price, let's put it back where it was the price for example in the style the color is not what we want. So I'm going to change that and change this one as well. Now let's update it.
+
+And. Okay. The price has changed. Now this one. It should be. What was it? It's add to cart, I think. Right? It's product. Okay, let's change the product to stock. If you have that product in stock okay. Icon. Color. This is available. There are several situations that they put here, so you have to make sure that you change the color for all of them.
+
+This is product add to cart. Let's go to style and add to cart button background. Let's change it to purple to our purple. Then we have border color again change it. We have hover mode. Change it. And change it now. For example, for background, we can make it a bit darker. Right now when we hover, nothing changes.
+
+Okay. We can make it a bit darker. I'm just going to get this color and paste it for the border as well. So both of them have the same color. So let's update it. Right now. You see, I just changed the colors. Now you can changes different things. For example, if you want some specific thing here, for example, you can go online, look at different landing pages for for products okay.
+
+And for example you may see something interesting there, some information about the product that is interesting there. You can just bring it. For example add it under these two columns okay. For example here under these two containers okay we have we can add some other items okay. For example we have product media price etcetera etcetera okay.
+
+Product. Additional information. For example, we don't have it right now, I think, okay. But when we are creating the product, we can add this information there. Okay. We don't have it right now. So anyway, if I for example click on Add to Cart, we see this message here you see. Or it was it would be also better to show this with green color okay.
+
+Because it's a success message right. Something successful happened. This is also good. It will grab attention. But I also suggest some green colors as well. That would work good too. So that was all about the product single and product archive that I wanted to talk in this part. Okay, I want you to spend some time to edit your own product, single and product archive the way that you want it to be based on the things that we learned.
+
+I know that some parts of it may sound a little bit complicated. There may be a lot of items here that you don't know, so you can play with them and see how it will look based on your needs. So that was all about this lesson. On the next part, we are going to spend some time to practice on our homepage.
+
+Okay. So the homepage that we have right now okay. Let me come here. It's not nice, right? It's nowhere near nice. It's about something else. So we need to make some changes here based on our topic and our product. So that was all about this part. Let's go for the next lesson.
+
+================================================================================
+FILE: S06_L67_Home Page Intro.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 67: Home Page Intro
+======================================================
+
+Welcome to the next part. In this lesson we are going to talk about the intro section of our homepage. So let's jump here on our website okay. Right. So here we have some slider. But we need to make some changes here. Right. So either you can go on for example you can come here on pages okay. Either you find the front page.
+
+As you can see it is written front page Elementor home okay. Or when you are here you can at the top you see here it says written edit with Elementor okay. Or edit page. You can click on one of these and jump into the edit page. Of that specific. Page that you are on. So here is our slider okay. And as you can see we have two slides here.
+
+I'm just going to remove one of them and keep this one. Okay. And then we need to come to I think to add the content. All right. Here it is. We need to click on it okay. And we need to change this image. Change the composition the way it looks. All right. So let's first change the image. So inside the resources of this lesson I have put an image for you.
+
+So you can use it for this specific part. Okay. The intro image. Right. For example. Intro. Image of super. Mouse. Okay. So I'm just going to copy and paste it into alt text. Select it right. We have our image, but the text is not looking good okay. Because our image is also on the right side. So here we have background.
+
+And on the right side we have contents right. So I'm going to click on content. And somewhere we should be able to change the alignment okay. So here are all the information about the content the title of it okay. And the summer and the title itself. Bring on the cetera. ET cetera okay. And the description.
+
+Now, if you don't know what to write here, you can jump on ChatGPT explain what you have. Okay, what's your website is about? And change this information, this text. Okay. So right now I think we should jump on style. Okay. And here for the slider content. You see it is horizontal position. It is on right now I'm going to put it on left.
+
+Okay. So all items just slide to the left. Okay. And also the alignment is to the right. I'm just going to change the alignment to the left as well. It looks nice. Okay. Now let's update it. And do we have a home page here? Right. And if we refresh it, we will see our product. Now remember that what I'm showing you here is on zoom.
+
+Okay. So this is what our users will see on our website okay. So they come right. It looks nice right. We have a very cool mouse here and some information and changing this information I just showed you. It's very very simple okay. So you can come here on ChatGPT and tell ChatGPT that. All right. So here I wrote down that I have a website about gaming mouse.
+
+And on the intro section of the home page, we have an image of our product on the right side and some information on the left side. Now I want you to write the text for this section. And now I will also offer some examples. Provide some examples about some other industry. Now this is really helpful to provide some examples.
+
+So what I'm going to do is to jump here. And go to content. Scroll down, select this slide and here I want to go to contents. Let me zoom in. Go to content and get the information from here. Paste it inside ChatGPT. So ChatGPT can understand what I want okay. And this will work as a sample for it. And then it will create the exact thing that I need.
+
+So. I'm going to write down, for example, title. Okay. At the top. Let's write down example. Okay. Title. Is this right. Then we have let's remove close these pages that we don't need. We have subtitle okay. Let's come to ChatGPT. Subtitle. Then we have the description of. This, whatever it is, even something like that.
+
+So I'm going to paste it here. Oh. Description. Okay. And then what do we have? Explore collection. So one other thing that we can do, we can also add the image that we have. So if you have access to ChatGPT for if you are a plus user on default, you can add images. So I'm just going to come here under downloads okay.
+
+I'm just going to come here and select this image and add it. And also in my text I'm going to mention that I added the image. So here I mentioned that one of our products on the right okay. Yeah, I wrote down that. I attached the image as well. So I will also put this prompt on the next article. So if you just want to copy and paste it and make some changes, you can get it from the next article.
+
+So I'm just going to send it to ChatGPT. It will look at everything that we have and review it. So. Now, one thing let me tell you about ChatGPT. Every word that you see on the internet, you see the word unleash. Probably creativity wrote that text because I don't know why it uses the word unleash a lot.
+
+Okay, now I want to push ChatGPT forward. So I wrote down, act as a ruthless critic and improve the content you wrote above. Make them more engaging and increase curiosity. So again, I will also put this prompt in the next article so you can just copy and paste it. All right. It's sticked with this title.
+
+Okay. So I'm just going to copy and paste it. Here is our title. Then we'll have our subtitle. Dare to defy boundaries. So. Here is our subtitle. Okay. And this is our description. Right okay. So let's update it. Let's come here. Let's zoom back. And let's refresh it. Right now it is with our own data. But also I don't like the.
+
+Font for this. Subtitle. Okay. I think we should change it. Here's the subtitle. Here we have typography and we have this font here. Maybe this. No. We need something more gaming now, if you don't know. Okay. We can come here. What? So you can always use the help of ChatGPT. Okay, I mentioned that. What good font family do you suggest for gaming?
+
+Mouse? Okay. Xo2. Okay, so these are some items options that ChatGPT is providing. Let's see if we have them here. Right. We have Xo2 okay. Right. It looks nice, right? So this way, with a couple of spending a couple of seconds, you can. Improve the way everything looks on your website. So this was the intro part and as you know, it was on a slider.
+
+So you can if you want to add more slides for example we can come here, I think we have let's come to contents. Zoom in here we can add item. And under background. I'm just going to add another image maybe. Okay. Let's see. What do I have? Okay I have another image, but I'm not sure if it is perfect fit for this.
+
+Um. For this position because it doesn't have empty space for writing the text. Okay. Slider two okay. And this is just for sample. I will also put the image inside the resources of this lesson so you can download it. And just let the content be as it is. Just update it. Let's come here, zoom back and refresh it.
+
+So now if I click on these arrows okay okay I think it has some hover car hover color on it. So if we come here somewhere we should find that. All right. So here as you can see we have background overlay okay. Under the second slider it is on. So we don't want that okay. Now it looks much better but the title is not visible.
+
+So that was the reason that it had some background overlay. So let me just turn it on again. But the color of it should be changed. So let's come here. Let's make it something. Maybe. Like this. Let's see how it will look. Yeah, something like this. Okay. So I'm just going to update it. Let's come here. This is our first slider and this is our second slider.
+
+Okay. So this way you can make some changes for the intro section of your website. Okay so pause the video. Practice yourself. Okay I just want the second slider is nothing. I just wanted you to see how it will look. All right. So that was all about this lesson. I hope you enjoyed it. If you have any questions, write it down for me and I think you are ready to make some changes on all areas of this homepage.
+
+Okay, so what I want you to do after you finish this lesson, do not go for the next lesson. Spend some time working on your homepage, okay? Design it the way that you want it. Okay, I will also put some a zip file inside the resources of this lesson, and the next lesson which include all the other content images that you may need for this specific topic if you want to use them.
+
+Okay. Let me show you. We have where is it? Okay. So we have some images here you see for other products for example for microphone for keyboard okay. Or images like this for headphone okay. I will put all of these as a zip file inside the resources of this lesson and the next lesson. So if you want to use them for your home page you could be able.
+
+Okay, so that was all about this lesson. Create your home page. Complete it and I will see you on the next part.
+
+================================================================================
+FILE: S06_L68_[Prompt] For Intro section of homepage.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 68: [Prompt] For Intro section of homepage
+======================================================
+
+No Transcript Available
+
+================================================================================
+FILE: S06_L69_[Practice] Complete Home Page.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 69: [Practice] Complete Home Page
+======================================================
+
+Welcome to the next lesson in this part. Together, we want to work a little on our homepage to make it look nicer. So. Till now we have created these two parts. Okay. The intersection we have a section for product images. Right. Now let's come here for example here if you want to keep having this you can add some other brands.
+
+But since for example this is our own brand don't need it. So I'm just going to remove it. And then here we have a container with a background. So if we come to style here we see the image okay. For example, instead of having a background image we can just remove it and have a color okay. Or a gradient. We may want to have a dark color.
+
+Let's go to our colors and see what we have here. Or we can go for light colors. Let's try this one. Dark. Purple and see how it will look. Okay. Or maybe, maybe we can add a gradient where we have. For example, let's say we have purple. Goes to black. Okay. Or complete black. All right. We can try these things based on how you think it will look good.
+
+Okay. And right now, since we are just practicing, I'm not going to get into these small details a lot, so I think it looks good, right? We see our products here. We see the title and it's separating this product feature from the other part. We can also use light colors but we need to change the color of the title.
+
+So for example we have we had a light color here. Let's come to, for example, this color. Change it to this one. And maybe from white. Okay, now there is a problem here. Okay. You see, even though that I selected white. Okay, these are some small details here. We have also another option called background overlay.
+
+Okay. I think they added something here. Right here it is okay. We have an overlay color here that was affecting. So they had an image then they wanted to then they wanted to add an overlay color on it okay. So that's why it was looking like this. So let's change the color of this title to maybe. Black. Okay.
+
+And let's update it now. I think it should look nicer. So here we have our intro. Then it jumps into product features. And again same as before. You can make changes here to. Use your primary color here. So if you come to style. We have, for example, prices. This is the same thing that we used before, right?
+
+So come here. Change the price colors. Okay. Right. And maybe buttons. Okay. Add to cart button. Border color. And also on hover background color and also border color. So I'm not going to get into this because we already talked about them. Right. And here we have another part. This is promo box okay. You can just have an image right with some title and then link it to some other place.
+
+For example here we have the content right. And under it if you come you see here they have the link. So we can upload two other images here for example maybe upload. Microphone. And what did we have headphone or keyboard here. So I'm just going to come let's just scroll up. Let's go to image and choose image.
+
+I'm just going to come here and upload for example I think I'm going to upload the microphone. And also. Let's wait for this to complete. And also let's upload the keyboard. Okay. So I'm not going to change the information the name, because we are just practicing for your production website. Remember that always to compress the images and write the title and alt text.
+
+So here I'm going to use this one okay. For this one I'm going to replace it with the keyboard okay. So you see it looks nice right. We can calm down and we have sales product here. Okay. We don't have any product on sales. That was this is not showing again here. I think we have another promo box okay. We can change this to.
+
+Another image let's use. For example. This one should look nice. Okay. Select it and we have it here. So these are this can stay the same okay. These are some services that we offer or some features on our website. And then finally we have this part where we can add. Some other image may be of a mouse. Or maybe we just skip the.
+
+Image part. Okay, so let's come to style. Okay. I think the image should be here. Inside. Yeah, the image is inside the column, so I'm just going to remove it and maybe use. Color. Okay, let's remove the image. Right. And maybe we can use some interesting color here. So let's come here and select this color. Okay.
+
+It looks nicer. Also here we have a subscribe button that we need to change the color to. Maybe this purple or this one okay. Because I want to make it high contrast. I'm going to select the green one. Button. Change the color to this, but remember to change the color of the text for the button. So this is for.
+
+The. But in itself. And here we need to select something dark. Or we can go for the purple that we had. Let's come here. Purple. I'm also going to make it bold. Okay. So somewhere here we must have typography. Okay. So let's come here and select bolt. Okay. It's too much. Let's do semi bolt. Right. It looks nicer.
+
+So I think that's all. Let's update it. And in what, six, seven minutes? We just changed the whole homepage. Right? It was very simple. Okay, of course we can get into details more. Okay. But I think that's enough. Okay. For now, for practicing, for practicing purposes. Okay. So we have our and always remember this for example for this banner here, it's not good to have the main image under the text okay.
+
+This is much better okay. It's readable okay. Always remember on marketing, if the message that you are trying to deliver to your user, if it is not readable, if it is not understandable, it's not going to work okay. For example, this is not good. Okay. It would be much better if we had some empty space on the left side or on the right side, and we put the text there.
+
+But anyway, for just as an example, it's okay, we can use it for now. We have this form here capture image leads. We changed our footer right. It really looks nice, right? So that was all about this lesson. I hope you have enjoyed it and soon we will start WordPress advanced. So let's go for the next part.
+
+================================================================================
+FILE: S06_L70_The Good Future.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website Creation - WordPress (Intermediate)
+Lecture 70: The Good Future
+======================================================
+
+So you have completed another chapter of this course, WordPress intermediate. It wasn't easy. It was a big step. Okay. And just be happy that you came all this way because most people do not spend this time, do not invest this time on themselves to learn all this great stuff. Okay, but you did. You came a long way and you have learned many new things besides all the challenges that we had along the course, right?
+
+I'm sure that in some lectures you probably felt that it was difficult, but anyway, you completed them. The thing that I want to tell you here is that. We as human, we tend to move toward greatness. We tend to move toward a better life, a better future, a better life, better financial level, right? Better job, better working environment, and so on.
+
+Now, there's one thing that will help you a lot if you know it and if you remember it. And that is the good future that you expect. Okay. If you want to get it, you have to start from today. The same thing that you just did. You completed this chapter. Now a good future doesn't come by itself. Alone out of the air, right?
+
+You have to bring it. You have to create it, and you have to create it now. Okay? You cannot expect the good future. And you say, all right, I'm going to start tomorrow. Now's the time, okay? And no one else I can tell you this based on my own knowledge, my own experience, and all the things that I have learned from great people, from books and etcetera.
+
+No one else will bring that good future for you but yourself. It's your own responsibility. So take a moment. Appreciate the hard work and the time that you put in to complete this chapter. It was more complicated than the first chapter of WordPress, I know that, and also we have advanced chapter of WordPress ahead of us.
+
+Okay, so thank you for being a great learner and I will see you on the next chapter.

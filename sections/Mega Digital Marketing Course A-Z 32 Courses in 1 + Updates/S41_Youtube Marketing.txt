@@ -1,0 +1,96 @@
+################################################################################
+# S41: Youtube Marketing
+# Course: Digital Marketing Strategy
+# Total Lectures: 3
+################################################################################
+
+================================================================================
+FILE: S41_L442_Intro.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Youtube Marketing
+Lecture 442: Intro
+======================================================
+
+Welcome to this section, which is about some general marketing tips for YouTube. So during this part, we are going to learn more about YouTube fundamentals, steps that you have to take before you start publishing new videos on your YouTube channel and after that, we are going to learn advanced YouTube marketing strategies. OK, so if you're ready, let's start our first lecture on YouTube marketing.
+
+================================================================================
+FILE: S41_L443_YouTube fundamentals.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Youtube Marketing
+Lecture 443: YouTube fundamentals
+======================================================
+
+So there are some general steps that you have to take to optimize your YouTube channel. So let's take a look at those tips. So the first thing you may know, some of them, but I'm going to mention so you start working on them and prepare the YouTube channel for any business that you are working on. So the first thing is cover photo.
+
+Now, it is very important that it looks good on all different devices. You can go on, for example, YouTube, go on Google and search for YouTube cover photo size. It will tell you on different devices, it shows different sizes, but you should select the biggest size and put all of the main information right in the center. I will show it to you now.
+
+So on different devices, it looks fine, right? So let me go to Images here. OK, if you search on Google under images, you see a lot of different templates that will help you to design a good cover photo for YouTube. So if you pay attention, for example, here it is within the size that you need. This is as you can see, this is a safe area.
+
+This is a place that you should put all of your main information here and for example, for PC, we will see this rectangle, Ok for tablet you will see this rectangle for TV, will see this rectangle. OK, so you have to make sure of this. I will add these for example, this image, this is another one. I will add these images on the resources of this lecture.
+
+Right. So this was about the size and now let's talk about the instructions that you have to follow to create a better cover photo. So the first thing is that it must show what your channel is about, immediately anyone who see your cover photo under 1 or 2 seconds, they must understand what your channel is about. So it is important to use some text or to use some kind of some images that shows exactly the topic of this channel.
+
+It must indicate when you will upload the next video. Usually people do it. For example, they write down a new episode every day, new episode, every, for example, Friday new episode, for example, every at the beginning of each month. OK, so this way, when people come to your channel and they see your cover photo, they will understand that, first of all, your channel is active and they will know when they have to expect the next video to come out.
+
+Now about different businesses, you have to be innovative. You have to come up with some good ideas and create good content, good videos for different kinds of businesses. For example, for a dentist, you can record different videos simply. You can do it even with mobile, but it should be landscape. If you don't have a professional camera and you don't want to go there, you can record, for example, different services that a dentist will provide and show it how amazing it is.
+
+This way you can do YouTube marketing for a dentist, for a bakery shop. You can do something like that. Generally, this part is on you. You have to think about it. You have to be innovative. You can talk with your client and discuss about it and you can come up with good ideas to create very good videos and for example, upload it every week on the YouTube channel.
+
+A simple look and optimized for all devices. We talked about the size and there is another important thing is to not make the cover photo look so crowded and busy. It should look very simple, very understandable. One big title maybe with, for example, between 2, up to 5, 6 boards and a couple of images that exactly.
+
+Sure. What the channel is about. The next thing is the channel picture, which it's a small square, and if it is about a business, it should be the main logo that people recognize as that business or if it is a person, it should be the face of that person. For example, my YouTube channel, the image that I have on my YouTube channel, I have the exact image on my Instagram, on my Twitter, on my website, on my all channels everywhere, on different platforms.
+
+OK, so if you want to do marketing for a business, you can set up all of their profile pictures the same so people can easily recognize them. The next thing is channel settings. So there are 3 things that you have to pay attention, which we will take a look right now. So there is something here. First of all, YouTube, sometime ago, they created a new creator studio for YouTube.
+
+This is the old version. This is the new version. Right. So if you see something like this or if you see something that is.. relax, it's the same. This is the old one. That is the new one. You can apply whatever we want to talk about in both of them and if you are much comfortable with the classic version, the old one, you can come here to settings on general.
+
+You can select creator studio classic or YouTube studio beta. OK, so I'm going to show you what you should do in both of them. So. Upload defaults, come here, and the third one is upload default. So every time that you upload a new video, if you feel these forms here, all of your videos by default will have this information.
+
+So, for example, for a description, I added a title and a link to my website and links to all of my other channels on different platforms. So by default, every time that I upload a video, it will have this description plus what I add, especially according to that video. So these things will make your work much easier. You can also do it for the title, which I don't recommend it because I think every title should be exactly optimized for every video.
+
+You have extras that for every video you can, for example, select different tags, tags that are connected to your business, for example, for me, you see, is Pouya, eti , Pouya eti, digital marketing, course, this kind of stuff and every time that you upload a video, it will have these tags by default. This just make your work easier and you can set up some settings for your video when you want to upload and you want. The next one is branding. So go to the channel here and under the last one is Branding.
+
+OK, so you can choose a PNG image and this will put a logo like a watermark on your videos when you want to upload them. OK, this is good, but my videos, if you pay attention, for example, somewhere, where is it? OK, let me show it this way. Somewhere, somewhere around here. I have my logo all the time when I record it, so I don't add new another watermark to my YouTube channel, but you can do it as well.
+
+So the next thing is advance the channel's keyword, connect to AdWords, website and Google Analytics so you can come to advance here. So here you can add your Google ads account. You can link to an account. So later when you want to do marketing, you can easily go to your Google ads and create a new campaign for a YouTube video and so on.
+
+The next thing that you have to do, go to basics and here, add some more keywords. This is for your channel. So add keywords connected to what your channel is about. All right and write down the location. There is another thing that you have to do. Go on other settings, advance channel settings, click on it and here you can connect it, connect your YouTube channel to your website because later you can use it for marketing and also you can go to Google analytics, create a property and add the idea of that property, here so you can track your YouTube as well.
+
+OK, these are the steps that you have to take in the new version of YouTube, Creator Studio on the classic version. If you come on their channel, you have upload device, branding and advance and all the things that we talked about exist here. Beside that, here we have a status and features so you can come and see what you can do with your YouTube account. For example, there are 3 things here for me that it is off and I can't do it and if you need something, for example, if you want to have a custom URL for your YouTube channel and it is all for you.
+
+Click on Learn More and it will tell you how you can get it, what steps you have to take. OK, so more or less that was all about YouTube fundamentals. Right now I suggest you to, if you don't have a YouTube channel right now for yourself, go to YouTube, create a new one and practice, set these things up and this way it will. What we talked about will remain in your mind much longer.
+
+OK, on the next part, we are going to talk about some advanced YouTube marketing strategies. So if you have any questions, don't forget to write it down for me and let's go for the next one.
+
+================================================================================
+FILE: S41_L444_YouTube marketing.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Youtube Marketing
+Lecture 444: YouTube marketing
+======================================================
+
+So during this part, we are going to talk about some marketing strategies for YouTube. So first of all, there is 2 important things that you have to know about YouTube, on YouTube you are going to make 2 different type of videos. One of them is called Viral Videos, which is somehow about storytelling and the other one is content video. Now, there are some differences here, on viral video you cannot do promotions.
+
+You can run ads from promotion. I mean, you cannot use the video to mention a business that this is, for example, have a story inside your video and the result of that story, be your business, OK? You cannot do it for viral videos because if you do it, it won't become a viral video. Now, the thing is that it is better to be emotional because it will push people to share it over and over with their friends.
+
+OK, when people watch a YouTube video and that YouTube video, hit their emotions and they feel bad or they feel good or they feel, for example, excited, happy, these kind of emotions, they start to share it with their friends. They will send it to their, for example, friends list and this way you will get more views and a lot more people will be attracted to your business but on the other hand, content videos are about, for example, how to videos, entertainment videos and on these videos, you can do promotion. You can, for example, talk about a pen and at the end of it, ask people to click on the link below to visit, for example, our website that we sell For example, this Pen, Ok. You can do this kind of things on how to videos and generally it is called content video.
+
+So according to these 2 types, you have to think about how you want to create content for any type of business, Ok.. you want to focus. It should be both but how you want to do it. For example, I'm going to mostly focus on viral videos or I'm going to mostly focus on content video, both of them will work but if you select one of them and only work on that, it will work but in general, if you have both of them, you are going to get much more result. This is one of the strategies that most people don't know about it and most people don't apply it.
+
+For example, for a person who just review different gadgets, they won't usually create viral videos. OK, but if you try to create both of these type for a business, it's going to be great. OK, so the next thing that I want you to pay attention is about using a focused keyword, now.. a focused keyword. Let's say, for example, I will create a video about marketing.
+
+Now, it can have a lot of different keywords inside it, like, for example, 40, 50 keywords but it must have one main focus keyword a phrase made with 2 or 3 words, and that is called focus keyword. We have it on when you want to create a Web page, we have that and you have to use this focus keyword on the title of the video and the description of the video on videos file's name. For example, you want to upload the video file on YouTube before you upload it. Change the name, add that focus keyword to the name of the video as well.
+
+OK, you must have it on the video tags. We talked about the tags before here. We added some default tags somewhere around here and when you want to upload a new video, you can add more tags to it. So don't forget about the focus keyword here and also, if you think about the focus keyword before you build the video, it is much better because this way if you mention it inside the video, it will also have effects on the SEO inside YouTube.
+
+OK, let's say I create a video and I talk about YouTube marketing strategies Ok, These 3 words are my focus keywords and inside my video I have it in all of these places and inside my video I mention YouTube marketing strategies, for example, 5 times in 6, 7 minutes, OK? Also, I create caption for my video, and in that caption, this focused keyword will appear as well. This way it will help a lot to rank higher in YouTube search. So these were the two strategies that I wanted you to pay attention and also there is a tool here, Rapidtags.io, you can click on it on the link that I mentioned or come here and on the URL part of your browser and write rapidtags.io and here you can use a tool for free and you can write down the name of your video, the title of your video, for example, advanced YouTube Marketing Strategies.
+
+OK, you can write down the name and it will suggest you a list of tags. This will make your work much easier. It will suggest more tags and it will give you some ideas about what kind of tags you can use on your video. Right. So generally, that was all about the YouTube marketing strategies, if you have any questions.
+
+Don't forget to write it for me and if you are ready, let's start the next section.

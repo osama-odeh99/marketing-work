@@ -1,0 +1,374 @@
+################################################################################
+# S09: Website optimization
+# Course: Digital Marketing Strategy
+# Total Lectures: 7
+################################################################################
+
+================================================================================
+FILE: S09_L114_Introduction.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website optimization
+Lecture 114: Introduction
+======================================================
+
+Welcome to the next section, which is about website optimization. It is very important topic and very effective in marketing. So during this lecture, we are going to learn more about some fundamental steps in web site optimization and after that, we are going to practice on different topic for different websites. We are going to spend time analyzing different websites, finding their mistakes and I will suggest to you how you can improve the website if, for example, you as a digital marketer want to work on that website.
+
+All right. So if you're ready for this section, website optimization, let's begin our first lecture.
+
+================================================================================
+FILE: S09_L115_Optimization fundamentals.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website optimization
+Lecture 115: Optimization fundamentals
+======================================================
+
+So during this part, we are going to take a look at some fundamentalist steps about website optimization, but in general we will learn optimizing your website better on testing and practicing with different websites. So here I wrote down some tips that you have to pay attention about the first page of every website and later on we will practice. I have prepared some other website here to take a look and work on. Right.
+
+So in general, the web page, especially the first page of every website, must be responsive, meaning it must work and look very good on desktop or laptop, on tablet and on phone. Ok, it is very important. We will learn more about it as a practice in the examples that I prepare. The next thing is that usually it is better to have a video at the top.
+
+We talked about some of these strategies before we call this VSL video sales letter. So having a video right at the top, introducing the business and showing the reward to the customers will be very helpful, which we will see how many people, how many companies use these strategies in their website. So a video should explain exactly what the company does and what is the reward for clients and it should be very short, 1 2 3 minutes in general. You can go higher depending.
+
+You know, these are not some golden rules, OK? These are some general structure but as you go forward, according to your topic, you have to pay attention that all right in this topic, maybe having three minutes video is very short. Maybe you must have 30 minutes video. OK, that depends on the business and the topic, but these are some general structures that will help you.
+
+The next one is having the call to action right after the video. Ask people to buy or ask people to do whatever you want to do. For example, if it is a restaurant, ask people to make a reservation and so on, know what people want, why people come to your website, what do they need? This is important. Every web page on a website must have a goal, and the person who built a web page must always, in every step of the way, remember that the goal is this because most people, they start to build a web page and as they go forward, because, for example, it will take several hours to build a good web page or maybe days and as they go forward, they start to forget the goal was to direct people to that part.
+
+OK, but I'm going down deeper, deeper, deeper and I am doing other things. I'm adding other call to action to the bottom, to the page. OK, so remember, first of all, what is the goal and why people are there? OK, this is a very basic step, but most people miss it. OK, I will show you in a moment. I open these web pages.
+
+I made the research about it. I wanted to prepare some example for you. I open these different websites, top websites on these topics, on restaurants and some other topics, and you will see that they don't even know what is the goal of their web page, why the customer visit their website. They add things that look crazy.
+
+This is very basic, but a lot of people miss it. A lot of people don't know about it. So your job here is to remove clicks, meaning that if, for example, most of people let's take the restaurant example. Let's say 80 percent of the people who visit the website, they come to make a reservation. Right. If they have to click on a button and then go to another page and then go to another page and then they make a reservation, this is bad.
+
+Your job here is to remove all of these buttons and bring the reservation right in the front page. OK, the less clicks you have, the more successful you would be in marketing. Why? because more clicks will push people not to continue. People want things easier, faster. OK, and clicking, clicking, clicking.
+
+You may say all right. It's nothing. People come and click on this button but in general, psychologically, it has a bad effect on people. Right. So keep that in your mind. Give something for free, for email leads. We talked about it in the email marketing and says finance a lot. So in any business, if you want to capture email late, you should give something for free.
+
+It will help you a lot. It should look like a funnel. Ask people more in every step. So if you want to direct people to a place and you want it to look like a funnel, step by step, every step you have to ask more from people so less people get in. OK, I understand that you may think, all right, if we bring more people to the last step, it may sound better, but it is not because people who get through these funnels and get to the last step, they are perfectly ready for to buy your product but if you don't do it, if you make it very easy every step the same way, it won't work.
+
+This last step is for funnels. So maybe you don't have any funnel on your front page or on your website. So consider this if you want to create a funnel. Right? So here web optimization main goal. The main goal of optimizing a website is to make it more understandable and answer to the primary needs of the users.
+
+So it is very important that the website is understandable. Now, most people who are good at designing, most designers, web designers, they don't usually understand this fact. They look at the website as a piece of art, OK, but people who come and want to visit the website, they don't care that, for example, the color on the right side and the color on the left side, they're a good match or the design looks good. OK, people who visit a restaurant website, they want to make a reservation or they want to know what is the menu or they want to find the address.
+
+They don't care if the design is this style or that style, OK but mostly designers, because they don't know about marketing, they knowledge about user experience is not enough. They make a lot of mistakes like this and as we go forward, I will show it to you. So in general, that was all about the fundamentals of website optimization and on the next part, we are going to talk about travel agencies. For example, in Los Angeles, I just search on Google and open the third three web sites and we are going to talk about these websites.
+
+I'm going to show you what are the mistakes and how they have to fix it. OK, so this way you will understand better when we make an example than we practice on an example and when you want to apply it for any other businesses that you want to do marketing, you will do a better job and I suggest you to watch all of these lectures, even if the topic is different. Let's say you want to work or you want to do marketing for cafes and the next lecture is about travel agencies. Take a look at it.
+
+OK, you will learn a lot of new things. All right. So that was all about this lecture. If you are ready, let's go for the next one.
+
+================================================================================
+FILE: S09_L116_Travel agencies.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website optimization
+Lecture 116: Travel agencies
+======================================================
+
+All right, so we are going to have a lot of fun during the next couple of lectures, we are going to practice a lot and learn a lot of new things, the things that we are going to practice. Some of them I learned before when I was doing creating video games on IOS, I have learned some of them from Apple, webinars, they were very useful and in different works, in different projects. I have used those information and right now I will pass on this information to you, not only the ones that I learned on creating video games, but also whatever I have learned on marketing. So if you are ready, let's start this lecture, which is about travel agencies on Los Angeles.
+
+So the first question that we have to ask from ourselves, why people go to a travel agency website, Ok, why in general, there are two main reasons. One, they want to check a flight, OK? Do they have a flight to this location at this time or not? How much is the price and so on? or they want they are looking for different offers and different maybe packages to travel somewhere for a vacation for business and so on.
+
+OK, so these are the two main goal of a visitor going to a travel agency website. So I open the first two websites here. This is the first one. Um. Happy tours travel agency and this is the second one, and this is the third one, as you can see, these are the top three in this list and of course, they're making good money, but some of them.
+
+They did an OK job, but we are going to learn more about them. So let's analyze the first website that we have here. So the first thing that you see in this website, it shows you a form which is as good you can select where is your origin point, where is your destination, which state you want to go and, for example, when you want to come back, how many passengers? So this is good.
+
+This is what people are looking after. They have on air, they have hotels, they have both or . OK, so this is very good but there are some weaknesses in this website as well. So first of all, it is showing us different images on the background and it is an a slider, the woman in the background, but it is not moving.
+
+I don't know why they put it and it's not moving. You have to click on this arrow and to see different images and it is different images for different locations, different cities, but it is somehow distracting. OK, the main focus of the visitor must be on this list. Right? but if it was me designing this website, I would remove this.
+
+I would remove this slide show and maybe add a big title here with a subtitle and directly after that have this form. OK, another thing is that I understand that in Los Angeles, well, the second language is a Spanish but still, when you select English, even though that I just clicked on English, these are their packages and you see the name, the title of their packages and here also these are in Spanish. OK, so this is wrong. If I'm a person who have absolutely zero idea about the Spanish when I come here, I don't understand what this package is about.
+
+Ok, for example, I can open this one, let's open the first one and see what we will have and the next page. So you see, first of all, this is very bad. The text is, uh, completely on the same line with the border, with the other background, which is very bad and there are some images. Well, the text at least here, the title, for example, is in Spanish, but the rest of the text is in English.
+
+So it's somehow distracting and the offer is not very obvious. It's hard to understand . They could bring some of the information in the middle. Instead of putting images like this, they could have a slideshow here to put the images and show, for example, where they want to take you as an offer and so on.
+
+OK, let's go to the for example, to the contact page and name, email, phone, uh, topic messages, et cetera. It's more or less Ok, they could do a better job on designing, but still it's not that bad. OK, and the other thing here is that I told you that every page must have one single goal. OK, so but here because this is the front page, usually you can add some mail goals and primary and secondary goals, but you shouldn't bring the same focus for all of them.
+
+OK, here we have this form is one call to action, at the top left side here we have one call to action follows on these channels. Then you have subscribe to our newsletter. OK, they should put a reward here. If it was me, I would remove this one, come down here, put it big title and for example, if you want us to inform you about the cheapest packages to the, for example, best cities in the world, click here to sign up and we will inform you will contact you.
+
+OK, so they can at least offer something like this to push people give people a reason to, for example, sign up to your email list, OK, if you just write down, subscribe to our newsletter, it's not going to work. OK, for example, I cannot come and tell you, OK, buy this pen, I have to give you a reason buy this pen because this pen isamazing. This pen is will help you to have a better handwriting and so on. Having the reason is much better.
+
+So in general, this website is not bad. It's OK. Right? So it almost respond to the two questions that I ask at the beginning, booking and checking flights and also see different packages. So let's go for the next one. Let me close or I will keep it on. So this is a next page, I'm going to refresh the page to make sure here there's no problem.
+
+These are first, Ok this, so you come to this website. Travel agencies in Los Angeles, this is the second web site and the first thing that you see is a big empty white space. Why ? this is a mistake, right? They waste it and the thing is that let me show you inspect element. Also, we can check the previous web site to make sure it is responsible or not.
+
+So I'm going to click on this tab to appear. First of all, let me add it to. For example, right side. OK, so this is the way we will see this website if we take a look at it from Galaxy S 5 or from iPhone 6, we see something like this from our iPhone X, we see something like this. So they are losing. They could use this space, but instead of that, they decided to waste it.
+
+Right. So this is a big mistake. Let's go to the previous website and see how it will look on, uh, mobile, for example, on iPhone X. It's not that you see the slideshow now. It is above. OK, this is wrong. Before it was behind it. Now it is, uh, above the four. Well, showing the slideshow above the form in general, it is better not to put these two on over each other, but I'm not sure that this was their goal to put them on each other or it happened by mistake.
+
+It's more or less it looks good on other platforms as well as other devices. So it is good but here we have this problem. So I'm going to close it. This is the first problem. The second problem where is the form. OK, where is the form? I want to check some flights. There is none. There is none here. Right and also I want to see the packages, where are your packages here?
+
+They don't get the Internet blues. Call L&B for your flight, hotel, packages or cruise. All right. So if I come here and I want to do something, I have to contact you. I cannot check it for myself and when you hover your mouse on these images, you see movement. There is a movement and usually these things happen.
+
+You should use this kind of stuff for clickable and important elements on the web page. OK, for example, if you want people mostly see this contact us button, you can use a movement. Now, let me make it more clear. So let's say on your web page, you have different elements, but you want people, you want your users to click on this button, use animations, use movement on that button, OK, because movements will grab more attention but here in this website, they use movement on some useless stuff.
+
+You hover your mouse on this image and the logo of their company, the agency appear , it has so useless. Right and under it what do we have here? What we do, OK? They explain again, they wrote down the same title, customize multi destination packages, group travel, honeymoons. So it is general Ok there is more.
+
+OK, so holiday and last minute travel, destination weddings discounted international business class affair. So most of the work that they do is very common. If you go to any flight agencies, they have customize multi destination packages. They have group travel. They have well, I think most of them have honeymoons.
+
+OK, so they are not doing something, especially here. If you want to mention something, you must speak about something special and also people do not read these things, OK? People don't come to a travel agency website and read this stuff Ok, this is wrong. So let's go for the next part and all right, the next part, who we are and they put seven images here and they wrote down some biography about the people who are, for example, born in southwest Germany and lived in the United States since nineteen ninety nine.
+
+So the thing is that who cares, right? Put yourself in the position of some person who want to visit a travel agency and is looking for a flight or looking for travel packages and they come here and they see who we are. Who cares who you are? No one cares who you are here. Right? People are looking for something else and you are delivering something else.
+
+These are the things. These are the things that will hurt the business and people don't pay attention. People don't know about these things or I want to talk about myself on my website. OK, but people don't care about who you are. People care about what reward you are going to give them. OK, I had a psychologist mentor.
+
+He always used to say that when you go to parties, people come to parties not to see you. People come to parties to show themselves. Right because people everyone think about themselves first. They don't. For example, I as a customer don't come to this website to know more about who are the owners or who are the people who work in this travel agency.
+
+I come here from myself. I want a flight. Right? I want a travel package. This is a big mistake. Do not talk about who you are right . If it is connected, if, for example, on some topic people want to know more about who you are, then talk about it but if there is no question about it, when people don't care why you should waste the space that you have, lose customers and talk about this kind of things, I guarantee you, no one but themselves read these things.
+
+OK, I guarantee and finally at the end, they have a form that, uh, you have to contact them. So this is a very bad example for a travel agency and I'm not going to waste our time going through this part because here I just mentioned a lot mistakes that they made. So also, let me show you something. I think I opened it somewhere around here.
+
+Right. You can go to Google and search for website worth and there are some website that, according to the visitors that the website has, they will put a value on it. So where is it? Here it is, find this is, for example, this one. OK, I use this one mostly because it gives the more accurate information.
+
+So find your website value and let's just check how many visitors they have. Copy paste, copy paste the URL here and it will take a couple of seconds to analyze it, so. 29 visitors daily, this is a big disaster for this company. These are opportunities for you, OK? You can simply send messages to these companies and give them an offer.
+
+I'm going to fix this for you. I'm going to bring this to, for example, one thousand visitors per day but I'm going to charge you, for example, two thousand three thousand dollars per month and they will do it if you follow what we have tactic now to convince them you can easily make money here. Right. So let's go for the last website for travel agency.
+
+OK, so here we are again and this is a third page in this ranking and let's look at it. First of all, the first big mistake is that everything is so compact and so pressed. It is very hard to understand when you want to design a website, you have to design it somehow to make me move my eye and follow the way you want. OK, here, everything is so compact.
+
+I don't know where I should look first Ok. When you come, you know that the first thing that you have to look is this area at the middle. Then you have to look at these because there are some empty spaces, some white space. It is called white spaces. I will talk more about it later. Why the spaces are not useless.
+
+These spaces here are not useless. Let me show here, they use white spaces the best way possible. So when you come here, there are a lot of empty places in Apple website, but these are not useless. They put these empty spaces here to grab your attention to the main element here. They want you when you come to this page, they want you to see this.
+
+Not all hundreds of elements around it and look at the text. It's so clear, readable, understandable. Call to action, learn more, buy. They are very clear, right. we come down here a lot of empty spaces, this of one package. This is another package. This is another thing. Another thing you can easily understand it, the only contact part is the last part, which it's a menu.
+
+Right but the rest of it, it's completely fine. It's perfect. Right. If I were you, I would visit Apple website more often to learn more from them. OK, let's come back here. So this is the first mistake. It's so compact. Second, award winning travel advisors. Who cares how many awards or what awards you want?
+
+I am here to get answers for those two questions. OK, so I came here of the first one. There is no place to book a flight or check a flight here. They put some business travel management and some packages. Let me open one of them and see what we'll find inside. So OK, customize travel solutions for how you do business.
+
+OK, with our duty of care, we have got your back covered. So these titles I can say again, they are useless. So here they should write about the reward. What I'm going to receive. These are not clear how you got my back. OK, how you are going to help me. It's not clear. Those are some random texts. Advance travel technology in the palm of your hand.
+
+You don't have a form to check flights. Right and you want and you are offering advanced travel technology. So these are all they don't make sense. OK, and here they have different topics and a form here. All right, that's enough and let's go down. We talked about general stuff and again, they have a lot of call to action here.
+
+They have search in the middle. They have a logo on the left side. Very big contrast and on the right side, contact us and again, above it, a lot of call to action. This is one under it menu. You see, it's a very crowded page. So that was all for travel agencies and on the next part, we are going to talk about restaurants in New York and if you have any questions regarding what we talked about during this lecture, write it down for me, contact me and I will be happy to help you to explain more, give you more information and if you think it is a little bit hard to understand the things that we talked about, I suggest you to go back again and watch this lecture one more time, OK? because what you are going to learn during these couple of lectures, what we are going to practice will help you a lot to be more successful in marketing and making good money and convince people, convince companies that they have a horrible website.
+
+OK, so that was all about this lecture and if you are ready, let's go for the next one, which is about restaurants in New York.
+
+================================================================================
+FILE: S09_L117_Restaurant.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website optimization
+Lecture 117: Restaurant
+======================================================
+
+All right, so during this part, we are going to speak about restaurants, so restaurants in New York. Again, I went on Google and search for it and these are the result and I opened the first three page and pay attention. These are expensive restaurants, as you can see here and if you find problems with their website and if you can convince them to sign a contract with you, you can make a lot of money because you can bring a lot of new customers for them. Right.
+
+So this is the first web site. Second one and the third one. Right. So this is the first one. When we come here, we see a slideshow with their logo and a button to show us the menu. Now, the thing is that this button is mostly used on mobile version on mobile on iPad and people usually don't expect to see a menu like this on desktop or on laptop.
+
+So this is important, even though that their website looks nice and they have good looking food but still, if it was me, I wouldn't use this icon here. So why people let me change this, not to distract you. So why people visit a restaurant, website and what do they want in general? First of all, they may want to make a reservation.
+
+They may want to know more about the menu that they have and the special event that they have and their location, their address. These are the main three, four things that people want to know more about when they visit a restaurant website. OK, so let's take a look and see what we can find here. So, first of all, they have the phone and the address right at the bottom of the page but it's so little that I noticed because I am going to analyze this web page.
+
+Otherwise they put the menu right at the bottom. I made this test before, one time I designed a website and I told myself, because I have this characteristic everyone who come and tell me that the rule is to use the menu at the top. When someone tell me something like this without any good reason and if I think about it and if I don't agree with that person, I will try to do other ways. OK, so I have tested to bring a menu to the bottom of the page, but trust me, it's not working.
+
+Why it works on mobile. The reason is because when people hold their phone, the bottom of the screen on their mobile is more closer to their eyes. So they see things first. That's why if you pay attention on Instagram, the menu is at the bottom but on websites, on desktop and laptop, they use the menu at the top because the top part is more closer to our eyes.
+
+So let's look at it here. Let's say that, for example, if you want a reservation, you click on the reservation and it will go to the reservation part but if it was me, I would put it right at the front page. OK, so there are some texts about written here and it looks a little bit complicated. You have to go through these things.
+
+You have to read them and for example, check availability. This is a call to action button, which is not clear. This must be with a different color standing out separate from all other elements. OK, so this is one problem here, but let's say, OK, let's go to the first part, , OK, this is the first one.
+
+I'm going to scroll with my mouse point. I'm going to scroll down to get to the next steps. OK, let's say I don't see this reservation button here because it is very small. They put it there it's not valuable. This is one of the main things. If it was me, I put it big right in the middle. Anyway, let me scroll down.
+
+So I come down. The next thing I see about you see again, they start to talk about themselves. Nobody care when you open your restaurant. Nobody care how hard it was for you to build a restaurant. If I want to eat dinner here, I want to know more about food. I want to know more about what you're going to give me my rewards.
+
+Right. So you come down again. I'm not sure who this person is, but it's about someone. Maybe the chef. That person who the team who built this restaurant and I'm just scrolling down. You see, it's not going down. It's just going right to show pictures, which I cannot do that even if I want to press the middle point on my mouse to go up and down.
+
+I cannot I only have to scroll down, scroll down down and it will go to the next. OK, they have a lot of titles here. OK, go down, down, down, down, down. You see and finally, after a lot of scrolling, I get to the reservation part. It's very complicated and very bad. You see, it looks nice, but if you want to look at it from the questions that the user may ask regarding their needs, it's extremely bad, right?
+
+So no one read all of the information that they write here. OK, no one come here about books, OK? No one, come here, read maybe a small number of people but I told you, you have to ask yourself why people come to our website, why they come here to visit our website. There are some primary needs. OK, if it was me, I wouldn't do it this way because in my opinion, they're losing customers this way or they won't get any new customers from their website, even though that they're ranking 1st here.
+
+OK, so let's go for the next one. There's a practice that you can do when you want to look at a web page and understand and find out the important things. This web site is designed ready and try to look at it and close your eyes, try to look at it, make your vision a little bit blurry. OK, look at it this way.
+
+When you look at it this way, the things that are important will stand out OK. So when you do your eyes like this, just pause the video and practice it with me. When you close your eyes more or less and try to blurry, make your vision blurry. The main things that you see here is the title, the name of the restaurant at the top and the logo here at the left side.
+
+OK, which both of these are not the important things and the problem with this design is that there is no contrast here, OK? Everything is more or less the same gift certificates. What is it about gift certificates for the restaurant? Friday, May 17. They put the date here, which is not important press and you see the font is very slim.
+
+It's same as this design in the background. Everything is the same, more or less, and it is hard to find what is the main thing that you have to look here, you cannot find that out and then come down. It's facts. OK, what is the facts here? OK, is it important? and I think it's about the restaurant open in two thousand you see everybody everybody want to talk about themselves.
+
+This is a mistake when you talk about yourself, not the reward for your customer, you are going to lose customers. So this is their logo, their address maybe here, right? and if you want to, you can click on direction maybe and some more information and so on. OK, so in general, the previous website, at least it was more clean and a little bit more understandable but this one, it's very hard to understand, you have to come here and the design of this website won't show you where you must look. You have to find it for yourself.
+
+All right. So let's go for the next one. This is a third restaurant website on our list and when you come here, first of all, again, this is a little bit complicated and hard to figure out what it is here, what is what and you see, for example, the font, the lines here, the distance between each line is so little, this makes it hard to read, OK, these are the important things that you have to pay attention. Do we have the... you don't have .
+
+Let me show you again, if you pay attention to the text here, you see the difference between two lines. Is it enough to make it, first of all, look nice and understandable? Readable. Right but here is it. Here we have the problem. OK, so you come here at the bottom, you see make the reservation so it's not that bad.
+
+At least they have the reservation right in the front page. They have some images about the restaurant, which the way that they're presenting it, it's not good. OK and these are some Instagram posts, but again, this is a little bit hard to understand. So if you want their location, you have to click on location.
+
+They have many different locations. So my suggestion is, first of all, again, this is very compact in the middle. They can use the space and they can make the reservation part more separated so people can look at it right at the beginning. Because when you come here at the beginning, first of all, you see these images and they have fading animation from this one.
+
+This is going to that's one. So it will create that. It will make that problem. It will grab our attention to the images, but not the reservation. OK, so the address, let's say I want to find the address in California, OK? and they have a lot you see, when you click on it. All right. Here it brings the address, but it also open the menu.
+
+So the menu probably is different from the places that they have anyway. It somehow it is providing answers to the questions that a person might ask when they come here and visit this website but it is the design of this web site. It is very old, I think it was 10 years ago or 15, more than 15, 18 years ago, that the website looks something like this, Ok it's not for today. Right.
+
+So more or less, that was all about these three websites and let me just, for example, check the value of one of these site websites here. So this was the first, you see three hundred, almost four hundred visitors daily. It is not much it is very, very low. With working on this website for a month, you can easily bring it up to one thousand, two thousand and after six months, it easily gets to ten thousand or more and you will see how much value you can bring to this restaurant as a digital marketer.
+
+Right. So that was all about this lecture and on the next part, we are going to talk about dentists in London. We are going to take a look at the first three websites. So, again, if you have any question, do not forget to write it for me and if you are ready for the next part, then let's go for it.
+
+================================================================================
+FILE: S09_L118_Dentists.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website optimization
+Lecture 118: Dentists
+======================================================
+
+So welcome to the next lecture doing this part, we are going to talk and practice on dental clinics, on their websites and analyze what they have done there. OK, so these are the first three websites for dental clinics in London and let's take a look at them. This is the first one. This is the second one and the third one.
+
+So what are the questions that customers may have when they visit a dental clinic website? Now, I'm not professional in dental marketing or restaurant marketing, OK? It's my general experience and my view as a customer. OK, so if you want to do marketing for a dental clinic, you have to go deeper into it.
+
+You have to make connection with the customers that they have and ask them, gather information, make a research to find the exact questions but in my view, I think people visit dental clinics website to first of all, know what they do, what are the services and also what are the costs and if they can book online. Ok so for example, I have a patient. I want a check up. OK, I want to check up where should I go to book online Ok or how I should contact them or for example, I heard this clinic is good.
+
+I want to know what they do, what are the services that they provide. So you come here, you see this website. First of all, they are using the area, the space that they have very bad. They missed the first part. Why they're missing it. They missed the second part white space here. Why it's not understandable.
+
+Then they put a logo which, look at it. It should work this way. When the person look at the logo, they must understand what this company is about. So when you look at this logo, you cannot understand it is about dent. It's a dental clinic. You cannot understand it. You have to read it and here you see you must see dental and maybe after that you understand it.
+
+So there's another test that when you visit a website under two maximum 3 seconds, you must find out what this website is about. So when you look at here, you see a logo, purple color and an image but the image here is not showing that it is a dental clinic. They could use other images. For example, a dentist working on a patient in the room with their special tools and they could use something like that.
+
+So when I come here and when I see this website, I understand that this is about dental clinic. So they don't have. They have a call to action here, click to book online, but it is very hard to see call to actions must stand out. So let me click on this call to action and see where we go. OK, it will take us to another website to book online, and it is better to do this process inside their website, but if they can't, it is the minimum.
+
+It's OK. OK, so let's go back here. There's a problem here. Why? There is a circle here. Why there is a line. It's hard to understand. Maybe it's the mirror that dentist used to see inside the mouth. Maybe and here it's a mirror but it is very hard to understand this and a mirror the dentist use. It's not very famous and very familiar.
+
+The main icon is teeth. Right. So after that, we have some more information and here, hello there we are, family friendly, private dental practice established in again. They started talking about themselves. Stop talking about yourself, OK? Talk about what you are going to provide. So they have some services here but if it was me instead of all this text and all these buttons, orthodontics, dental implants, dent plan and so on, instead of all of these, put some design, some icons, for example, six, seven icons here that those icons shows or those images shows exactly what each topic is about.
+
+So let's click on Orthodontics. So here you come to explain a little, find out more, and again, they have the same menu and find out more, it will go to another website. Why or no, it's maybe it's a PDF, right? It's a PDF. They have a PDF about orthodontics, but where is a price. How long it will take for me to, for example, use the service?
+
+Right. It's hard to find. These are some some important stuff that you have to see right at the beginning. Let's go to fees. Where are the fees... it's very hard to see these buttons, OK, because they are almost faded, more or less, you think they are titles, but they are call to action private fee guide, for example, and they take you to a PDF.
+
+These are problems. OK, pay attention and they put their prices here. This is wrong but they are doing, I think, their best with the help of a person who knows marketing. They can make more money, obviously. So this is a second website confused about cosmetic dentistry options. Take the test here. Well, I'm not sure if it is helpful book online and they have their numbers.
+
+So I'm going to click on book online to see what we will see here. Again, click here to book online, one time you have to click here book online, a second time book online. This is the part that I mentioned before. Removed clicks. Why I have to click two times till I get to the book online. Why you can easily remove one of them and again, I get to this website, which is not showing broken tooth.
+
+So there are no available times, OK? Anyway, it's not usable. So this is a problem, remove all of these, if you can put the booking part right in the center of the screen, if not remove one of them, they don't need the book online. Go to the book online page, that's all. OK, let's get back to the main page, let's see what else do they have?
+
+They have a form here. If you want to contact them and there's another thing here, dental excellence at competitive and transparent fixed pricing. So using a font like this. It is. It is. It's not good and they have a phone and email here. So I'm going to go. You see, there is a problem. You cannot come here and just combine different font size.
+
+OK, this is a problem. You must have the knowledge of typography and fonts and this way you just make it more confusing and complicated. Why not just use one font, right. look at here. You see, they have one font, right, maximum two, but it's understandable. for example, they don't write the first two words.
+
+We ship with another font and the rest of the sentence with another font. Even if you find different fonts here, it's separate locations. Right and here but in this website, you see they have a big problem about the font. On the next lecture, we are going to talk about font and typography. I'm going to give you a very powerful tips but do not use, make it simple.
+
+You do not need to make it, for example, look very beautiful, which is not. So you ruin the website. OK, come down. They have some general information, some logos and so on. So in general, well, the call to action, at least you see somehow this is the main thing and the rest of it finding the services, do they have a place for services?
+
+I didn't see it. Maybe these are not right. They're missing that. OK, this is a third one, extremely complicated. So they have a logo here. I think you already know it's OK. You already know how bad this is. Why so many elements, so many things tour, testimonials book online. Let's click on book online and OK, when is the time maybe I want to see the time first, for example, it's not OK anyway, let's go back.
+
+A lot of information, so I'm going to skip this part. I don't like the look. Instead of showing bad images, at least show the bad image, good image, for example, before and after. This way you can push people, you can, make what is this here? OK, so what Google has to do with we have earned a five star Google rating from most of our patients for.
+
+You can show the testimonials, right, you can put, for example, images of your users or people and for example, Jim said this about this website, about this business and look at here at the top, they put five stars, but the color of the stars is so bad it's hard to understand anyway and more or less, you know, how what are the problems here? So crowded? No empty space. It's not directing my eye to find that important stuff here.
+
+It's or ask a question and they have a lot of call to action, a lot of information. They typography is bad and the next lecture we are going to talk about fonts and typography because it is important and you must know about it. Right. So in general, that was all about this lecture. Again, if you have any questions or if it was complicated for you, go back again and review that lecture again and Well, that was all.
+
+So if you are ready, let's jump into the next one.
+
+================================================================================
+FILE: S09_L119_Typography.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website optimization
+Lecture 119: Typography
+======================================================
+
+So the next important thing that we are going to talk about here is font and typography. Now, this is very important and I suggest you to take some look at some videos to learn more about it, because it is important and it will help you to understand how you can help a website, how you can design a website to work better from a marketing perspective. So here I am on Google. So what you can do, go search just on Google search for Google font.
+
+OK, the first link is some fonts from Google, they are free, you can use them as much as you want and they're good. OK, so let me give you a tour about fonts. So I'm going to unmark all of this. So the more space are these kind of fonts which like, for example, typewriter, this kind of a style. I'm not going to suggest you to use them on a website.
+
+So my suggestion for you is to forget it. The next one is handwriting. It's hard to read. It's hard to understand. It's not for a website. So forget about it. OK, the next one is display. Well, some of them are readable, but still, I don't suggest it because what everything that make it harder to understand, you should avoid, for example, maybe on some website, this font here look nice, look beautiful, but we don't need it to be beautiful here.
+
+We need it to be understandable. We need to do the job. OK, so forget about display as well. So remains serif and san serif. So here's my suggestion to you is always use sans serif fonts. Roboto is the default font for Google. When you search on Google here, all these fans, they are roboto. OK, so you see it's readable.
+
+Millions of people every day searching Google, they are comfortable with this font. Everything about it is clear. So I suggest you to use robboto. There are some other fonts like this one. People use it a lot, but in some places, maybe on some, for example, images, maybe you can use it on some, let's say, a call to actions.
+
+There are some other fonts like Poppins . This one also looks very good and readable. I use it sometimes on slideshow, on some big titles. I use Poppins . Um, Borrello is also another font for the places that you don't have enough space. For example, you can use this one. You can use this one. Borrello it's compressed and also readable.
+
+Right. So the difference between serif and san serif is that serif. Uh, OK. Oh, they don't have also well, serif fonts are the ones that have they have a small handle on each letter you see on T they have it, on s they have it, on p they have it. Hey, I'm not saying that they are not looking good. it is a little bit harder to read them. san serif fonts are much better and the story behind serif and san serif is that tot these little handle I think in Greek language it is called serif and sans in that language means without so with handle or without handle Ok, the meaning of these to...
+
+So I suggest you to forget about serif and just go for san serif fonts and even if you want to combine these two together somewhere, you must have the knowledge, you must know how. Not always it look nice, beautiful and understandable. So if you don't know about it, just use san serif fonts. OK, it's much easier and there is another thing that I want to share with you.
+
+There is a guy. If you go on YouTube, this channel is great for learning design and typography and it's this guy, he's very knowledgeable in this topic. So you can learn a lot from this guy, you can come here and find the video that he has about typography. He also teaches other stuff like business, but he's most successful about from his skills that he have on design and typography.
+
+OK, but I strongly suggest for you to take a look at some of his videos on design and typography, for example. Let me just come down. He has a lot of videos and he put a lot of livestream, so. All right, so we are right at the bottom and I'm going to just search for typo... OK. They found 18 typos. So here is one of them.
+
+Let's go for the next.. The last one.. it's for the second one. The second one is this one typographic video, the next one is this one. You can learn a lot in these videos. Some of them are short. You see stream video and let's go down, for example, this one you see, explain what these are and with the spending one or two are, you can learn a lot about typography and it will help you a lot in designing a website to make it more understandable and this way you can grow a business much faster from marketing perspective.
+
+Right. So in general, that was all about fonts and typography and again, I'm repeating myself, spend some time on it with a couple of hours, two, three or four hours with spending one day you can learn a lot of things from typography that will help you in the future. OK, again, if you have any question, don't forget to write it for me and if you are ready, let's go for the next part.
+
+================================================================================
+FILE: S09_L120_VIP student website optimization.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Website optimization
+Lecture 120: VIP student website optimization
+======================================================
+
+All right. So hey everyone during this part we are going to talk about a Web site from one of my VIP students. So this Web site is about social media marketing agency. For those of you who are in the VIP group you already know about this Web site. He send it to me several days ago so I thought maybe it's a good idea to talk about it to take a look at it to find the places that he can improve and work on.
+
+All right so let me switch screens here we are. So one of the things that I wanted to pay attention here first of all generally let's take a look at it. There are a lot of good points here. A lot of strength points I can say but I'm going to focus on the parts that are a little bit weaker and by improving them he can improve the website much better have a better influence on the user.
+
+So there is one thing. Lets us start from the top here at the top. We have the e-mail the phone number. It's good. On the right side we have the social media channels. One thing you have to pay attention you have to change it is that the font here I think you are using the optimize template for wordpress which I suggested earlier in my other course.
+
+It's a good thing but the font that they use it's not so good. So if you just go to the setting I think it's inside me all those option then font change the general font to something like Roberto which is the default font for Google. This problem will be solved and it will look much nicer. and you see for example the zero here in this font more or less they look like Oh instead of 0. Right.
+
+So that would be much better here and under it. We have the header which is more or less okay. But in my opinion it's too thick. Right. You see the size here. It's too much. Let me show you. I'm going to right click on the page and click on inspect. So let me show you how you see when I click on this icon here and go over my element.
+
+You see It doesn't matter the height is one hundred eighty seven pixels. It is is it is too much. OK. I will tell you why it is too much. So let me just quickly show it to. Right. Where it. Here. So this is Google Analytics for one of my web sites. So on Google analytic it will also tell you if you come on the audience under technology browser and OS if you click on it normally it is on browser.
+
+It will tell you how many people use what browser. but here it exists a screen resolution as well. So if you click on it for example on my Web site you see one hundred seventy people they are using this size. OK. and let's take a look at the website with this size which most people are looking at my Web site. So if we come back here and OK we are already on that because I had a setup for example this is on iPhone X and let me just quickly turn it off where is it OK.
+
+This is a normal view and this is in that size which I just mentioned. So take some . So you see almost we can say one for one third of the screen is the header. OK. and this is too much you don't need this huge space for the header. So what you can do first of all you can upload and I think this should be probably a mistake because if you just decrease the size of your logo the header will be decreased as well.
+
+So that would be solved by that. Just pay attention to the size to the height of your logo and it will fix the height of the header. Another thing that I want to mention here is about the design of the logo inside the social media marketing agency course there is a lecture that I talk about typography. I'm not sure in which section it was. and in that lecture I introduce a guy who is professional in designing logos ....
+
+He has a lot of videos free videos on YouTube that by just spending a couple of hours you can learn a lot. So about this logo if I want to be honest. First of all I can understand. All right. It's about digital marketing. But I cannot understand about which niche it is. All right. So this is important first of all go very simple.
+
+Much simpler than this. Okay. We can remove the things that are distracting go simple and understandable. and I mentioned this before I think run a test case design your logo or hire someone to design it for you then take that logo show it to For example 15 year old person around you or an older person like for example 60 78 year old person show that logo to them and asked them right. Can you understand what this company is about or not.
+
+Okay. If they understand it everybody can understand it. So your work will get easier. Right. So simplify the logo as much as you can. If you pay attention most companies they don't have a fancy logo. They just select a good font and write the name of them. That's one way but if you also add something to it that shows all right what this company is about.
+
+OK I'm just quickly looking at the screen and I see the logo and immediately I understand what this company is about. OK in this case it will help you a lot. When the user understand what you are doing much faster. It will help them to get to the point much faster and easier and maybe get connected with you and so on.
+
+All right. So this is a next thing that I wanted you to pay attention. The other thing is that let's go in the normal mode. Right. So when I come here I see this now. It's really good. There is a text here. Very big. Understandable but still I think you can go. You can make it simpler. Right. Have you ever wondered what your business would look like with a clear social media strategy.
+
+That's good. But still you can make it shorter, the shorter is better. OK. Think about it you can remove a lot of several words here. Maybe the first part. Have you ever wondered what your business would look like. I don't know. You can think about it but I think you can decrease it and bring it all into two line maybe 8 to 10 words maximum.
+
+Right this way it would get easier. I also like this part giving you social media strategies that everyone loves. It's smaller at the top. It's very good. The arrow the call to action here is perfect. Everyone come here and they see this first but there's one thing that I would like to add here. Try and make this smaller .
+
+Everything will go down. So for example let's say if you make this part the header smaller. When we come here we see something like this for example. So when you see something like this already you know that under it there are more information. So you can come down and see all right. There are other things.
+
+This is good. Why I'm saying this because I see a lot of website when you come it's a full page and that's all they have a lot of other information there but you see only this part. And there is no arrow here. There is nothing you have to understand it yourself. All right if I scrolled down I would see other things.
+
+So this is from user experience. user experience that I'm telling you. Always always try to design your piece somehow that a little part of the next topic is visible on the first vision of your website. Right. So come down other topics service that we provide. It's. It looks nicer. It looks good. Well social media you put an icon.
+
+I think you can work on the social media icon much better. It's look like windows right now. But you can make it more understandable. The Web site development is more or less the icon. That's why I'm focusing on the icon because most people don't read these things. The data look at the icons for example.
+
+This one is completely obvious that. All right. It's about search engine. Right. So the next part that I want to talk about who we are. Now the thing that I mentioned before. If you have seen the other section which is about website optimization I talk about it a lot. Most people who visit your website they don't care about who you are or what your company is.
+
+Ok how for example the company has started. Who are the founders. They don't care about the things they mostly care about. What you can do for them. So here. If it was me I would put this but right at the end maybe here you can add for example what we can do for you or what we have done for other companies like you.
+
+Right. and there is a part again in one other section I talk about there's an element VSL video says letter. So we put the video right at the top here. We have a title. Then we have a video that explained exactly what this company is going to do for me as a user. Let me show you something click funnels Ok search for click funnels.
+
+This is their website. They are extremely a huge beast in this market in selling in creating powerful landing pages. You come here you see first of all on the top they don't have a lot of element. They have only one well it's different because of what they are doing is different but you can learn a lot from this website.
+
+You come here first of all you get inside the website. A video starts playing so immediately if you want it or not you'll start to see at least 10 20 30 seconds of this video. They have a call to action quickly create beautiful sales funnels that convert your visitors into leads and then customers right. It's completely explained in couple of sentence couple of words what they are going to do for me right.
+
+And they also have another demo they have for example how much good their website the platform. For other users like me for example five million funnels they have three. Several days ago I think it was three point five. Now it's 3.7 billion process through the website's right. So again this is a good website you can learn a lot from it.
+
+You see it's very clean a lot of empty white spaces. That helped me understand what's going on here. OK. So let's go down. These parts are good. One thing I would suggest may be remove the borders here and let the empty space these two empty space collide with each other be one place. This way it will be more understandable.
+
+Also add more empty space between these elements for example between this call to action to the next part between these two lines. Here is more or less OK you can add more right. This empty space would give will make it easier to understand for your user right. So what our clients say it's very good. You can put more and also you can for example this is the review that one company while you one of your client gave to you.
+
+That's very good. underneath you can also show or you can check it with your client if they're happy with it. If they allow it you can write it down for example in three months for example we increase the sales by 10 person by five person by 20 person. They also show under each review we can separate what we have done for this company. This is also very helpful.
+
+So the next part is good. It's about contacting you and the footer. So let me show you one thing that I want to that I think it's important. So when you come down you pay attention to the things that have animation. Ok you see the text are loading with fade animation. Right. This is good but I don't suggest it.
+
+Why. Because movement I always said that movement grab attention and you don't want to grab the attention of your user. for everything or for the things that you don't need only grab the attention for the important stuff. Again take a look at click funnels website. There are beasts at it. They are doing it perfect.
+
+When you come down you don't see a lot of things moving. You see almost nothing is moving here right. but I think in 3 4 years they get to 100 million sales something like that. It's crazy I read about them read about. Read more about the founders and they're doing amazing an amazing job here so you can learn from these websites to be able to create powerful landing pages.
+
+In general what you have done here is amazing and I am so proud to see you are doing a great job. You're trying to build this agency pushing it forward. I know it's tough because you have to try to spend a lot of time with life beside it. A lot of things out there. I know how hard it can be but still it's perfect.
+
+You just need to improve. Couple of elements inside the cake. So that was all for this video and I would love to help you with your social media marketing agency and I would be very happy to see you become successful at it. So that was all see you on the next one.

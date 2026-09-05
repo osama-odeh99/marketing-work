@@ -1,0 +1,114 @@
+################################################################################
+# S29: IG Instagram ads & campaign
+# Course: Digital Marketing Strategy
+# Total Lectures: 3
+################################################################################
+
+================================================================================
+FILE: S29_L372_Instagram ads planning.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: IG Instagram ads & campaign
+Lecture 372: Instagram ads planning
+======================================================
+
+So we are almost ready to create our ad on Instagram but before that, we need to just prepare ourselves, prepare whatever we need to be able to create our ad. So one of them was our target audience. So together, let's go through the list of the things that we need to prepare before we jump into creating the ad. So the first thing that we need to prepare is your post.
+
+If you have, it is your content. If you have an image, if you have a video, you must be ready for that. You must create that. You should have that ready and know for what purpose you are going to use it. The next one is your caption anyway. If you want to do a story or you want to do an ad on feed Page, you better have a caption for story It is not very necessary.
+
+You can have, but it is not necessary. I will show you in the next lecture how it will look but anyway, you should have a caption ready for what you want to talk about and as you remember, we said before that you have two thousand two hundred characters as a space for caption. The next thing that you should have is your Facebook fan page, which I think you already have that two times. We try to create that.
+
+So you must have that. The next one is our target audience, which we created in the previous lecture, and the last one is our payment method. OK, so write down this list and every time that you want to create an ad, just be sure that you have all of them ready. All right. So on the next lecture, we are going to jump into ads manager and create our very first ad on Instagram.
+
+So see you on the next one.
+
+================================================================================
+FILE: S29_L373_Create your instagram ads by Facebook ads manager.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: IG Instagram ads & campaign
+Lecture 373: Create your instagram ads by Facebook ads manager
+======================================================
+
+All right, so during this lecture, we are going to talk about how we can create our first ad on Instagram from ads manager. There are two ways. One of them is from ads manager, and the other way is from your install app itself. All right. So here we are now. Whenever you want to create an ad, you can, as I said, Facebook, change this place a lot.
+
+OK, so you should look somewhere, a button that it is written create or create an ad, as you can see for some of you, you may at the top right side, you may see a green button, written Create ad or maybe here at the left side of the screen. If you are on any of these, you will see not the first one, but the other three. You will see this green button, written create. So click on Create and it will jump into this page, which give this ability to create an ad now we are not going to go deep in each of these, that what are these for? but you can if you are interested to know just if you hover your mouse on each of these, an icon will appear in front of them and if you hold onit, it will show you a text that for what this ad is. but the thing is that not all of them are available for Instagram right now.
+
+Maybe later they become available. What for now, the ones that are available, as far as I know, is brand awareness, reach and traffic. OK, so there is another way for you to understand that if this, uh, type of ad is available for Instagram, but we have to go inside of each of these to understand that, right now Let's just talk about, for example, brand awareness. OK, let's go in brand awareness, you can create a campaign name, let's say first ad, for example.
+
+It is just a sample. So click on continue. All right, so here we have our audiences, which, if you remember, we have created before, so use our saved audience. If you click on it, it will bring a list of audiences. You can click, you can select the one that you have created, even if you don't like it or if you want to change something, you can edit it here or you can start from creating new and this is what I was telling you about.
+
+You shouldn't go very specific in your target and you shouldn't select your target audience very broad. Right now it is only fifty one thousand people, which it is in the green area and you want to stay in the green area because to a specific will have negative result. Too broad will have negative results. All right.
+
+So here you will select your target audience. So the next one is placement. Show your ads to the right people in the right place. Now, this is what I was telling you about before, how you can understand that this service, this type of ad is available for Instagram or not. You can understand it from here from placement.
+
+So click on edit placements and if you come down, it will show you the places that you can publish this ad. You can create this ad. This is Facebook, Facebook feed, uh, instant articles, et cetera, et cetera. You can take it, turn it off, turn audience network off too, turn messenger off too and watch remain.
+
+Let me close all these, watch remained will be Instagram. Now you can if you want Instagram stories deselect Instagram feed. You know it will look great but it is selected ok. The reason that it is great because it means you cannot deselect all of them. You have to select one or if you want to feed just let it be feed and deselect the stories.
+
+As you can see on the right side, it will show us some sample that how it will look come down and here you can select your devices that on what type of devices they will see this ad. If, for example, let's say you want to do marketing, you want to create an ad for a specific app it is only available on IOS or on Android, you can select it here. We can specifically say which one you want, but if it is not connected, let's say if you have the travel agency and you don't care about this topic, so we can let it be on all devices. Also, if it needs a fast Internet, you can tell that they should only see when they are connected to a Wi-Fi.
+
+These are the things that you have to consider yourself according to. What is your goal? OK, so come down and we get to the budget and the schedule. So here the first line, we will specifically say how much is our budget by default It is written five dollars daily budget. You can select lifetime or daily.
+
+Right but anyway, uh, when you select daily, so the next one is a schedule, run my ad set continuously starting today, you can click this one, select this one and, uh, whenever you create your ad and Facebook, process that ad and approve it, it will start, uh, for the next seven days or you can, uh, set a date for that. For example, right now it is 15 of May, uh, and let's say I want it to be only for one day. Now, there is something here. It will give me an error here, right? and the reason of this error is that right now, for example, it is 7:00 p.m. here and it is at the middle of 15 of May.
+
+So they cannot run my ad for one day. That is why I have to either I can change the time or let's just change the date. OK, let's say I start my ads from 16 to 17. OK, the reason is because it will take some time for Facebook to process to check out my ad and approve it. It may take a couple of minutes.
+
+It may take hours. So because of that reason, they want to have some window of time to approve the ad and then they will have a full day to run the ad. So you can try it with changing a time. Let's say you can save started from two hours later, three hours later till tomorrow and three hours later or change the date.
+
+Right. So there are some more options here, show advanced options. Uh, you don't need to be worried about this, as it is saying it is some advanced options. Generally, it is what we have here now. It will run our ad for one day. We are spending five dollars. So let me tell you one thing about Instagram and Facebook ads as they are using A.I.
+
+If you select the type of your ad so they can do it every day, for example, for seven days, it is usually usually much better because when they do it for the first and the second day, as they go along the A,I will gather more information and it will understand what type of customers, what type of audiences will be more responsive. OK, so from the beginning, maybe you don't want that, but generally later, if you want to do something like this, try to create an ad which goes at least for seven days. Right because you will get a better result by the end of that. All right.
+
+So after you have selected your budget, you have selected the placement and your audience. If you look at the left side, you will see a list of the things that you have to check. OK, so after you are done with this, click on continue and then it will jump into the next page, which you have to work on your ad, the type of your ad, how it will look like, upload your file and etc, etc.. So before I have told you that in order to be able to create ads on Instagram, you need to have a Facebook fan page.
+
+This is the place that you need to select that fan page. So come here and select a fan page that you want and from here, because before I have connected my Instagram to this fan page, it will immediately understand that what page on Instagram I'm talking about. So the next one is the format of your ads. OK, we have talked about it, the four type of Instagram ads carousel, single image, single video and slideshow.
+
+Okay, so we have talked about it. So for now, just select single image and come down. So the next part is the place that you have to upload your image, your file. If it is a video, you have to upload your video. If it is a photo, you have to upload your photo by default. It is just using my profile. I think it is my Facebook cover photo but anyway, you can click on Browse Library and it will jump into the library of your Facebook or you can come here on Instagram, use the images, the posts that you have on your Instagram but if you want to upload it from your own hard drive, click on, uh, add more images and here, select the post that you want to upload here.
+
+OK, I will remove this one and this post will be selected. So before I think I have shown you this post, this is one of the posts that I have on my Instagram. So I put it here for ad here, so on the next part, you can see a good preview of your ad, how it will look on Instagram and what you have to do here, there is an error here and it is telling us select the URL, the call to action. OK, first of all, it is not necessary to have a call to action, but I suggest it.
+
+If you really want your ad to have an influence on people, you can deselect it and then you won't have any call to action under your image but if you select it, it will ask you to write down your URL. So I'm just going to write down my website, URL and as you can see, the error is gone. here if because at the top we selected is only Instagram feed, we cannot see how it will look on, uh, on the previous page, we have selected Instagram feed and we deselected Instagram stories. Otherwise if you select both of them here, it will be one of two and you can go next. You can see how it will look on Instagram stories, Ok.. above this URL As you can see, it is written text and inside it there is a place that you can write your caption.
+
+You see there is a caption here. So this is a test caption for our amazing ad. OK. At something else, right, as you can see, this is, uh, this will come as our caption and how we can change this button here. First of all, you can, uh, if you remove if you deselect this ad website, URL the bottom will go but here there is a list of buttons that you can use.
+
+For example, subscribe, watch more, sign up, shop now, for example, you want to do some marketing, uh, for your product and is ready in your shop, it is an event, let's say, Christmas or Black Friday. You can use these things. You can, for example, use apply now. Apply now. Right. So there are some advanced options here, which, uh, you don't need to pay attention right now, for example, here it is asking us if you have a Facebook pixel for retargeting, which if you don't have, you don't need to worry about it.
+
+So close that and more or less, our ad is ready here and all we have to do, as you can see on the left side, everything is checked and all you have to do is click on confirm and when you confirm it, it will go on pending. So if you come in as manager, let me open it on another page. If you come here, uh, if we click here, uh, if we click on confirm in this list, ad will appear and for example, as far as I remember, the status will be pending until, uh, from Facebook team, someone will review our ad and they approve it. If when they approve it, the status will change and it will say active or if there's a problem to say inactive or if it is completed.
+
+As you can see here, it will say completed. Right. So more or less, that was all about creating ads on Instagram from as manager. On the next lecture, we are going to learn how we can create ads from inside Instagram itself. All right. I know that we have talked about many different things here, but if you feel a little confused, just try to spend some time on creating the ad, play with the software, or if you're faced with a serious problem, just contact me, send me a message or write a question, the question and answer section and more or less, that was all.
+
+OK, so see you on the next lecture.
+
+================================================================================
+FILE: S29_L374_Promote your posts from Instagram.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: IG Instagram ads & campaign
+Lecture 374: Promote your posts from Instagram
+======================================================
+
+All right, so welcome to another lecture on Instagram marketing. During this part, we are going to talk about how we can promote, how we can create an ad on Instagram using Instagram itself. So here I am in my page and before you should know that, before we start to create the ad to promote our posts, you have to upload what you want it to be as an ad. You have to upload it as a post here.
+
+OK, so what we can do, we have to select something from here, what we have here as a post and then upload it in and then promote it as an ad, so on the top left side of the screen. It is written promote. So click on promote and it will jump to a page that will ask us which post you want to promote. So let's just select one of them, for example, this one and click next.
+
+If you are not connected to your Facebook fan page, it will ask you to do that. If not, it will jump to this page. As you can see, it is giving me a warning that your promotion will not reach the estimated number because inside your image, you have a text. OK, so they will say that the photos that have a text in it have less chance to become more successful.
+
+Anyway, I have selected this, so the first thing that we see is preview promotion. So if you click on it, we will see our post as a promotion, as an ad. So you can see under my name, under the name of my page, it is written sponsor at the bottom of the page, you see, learn more, our caption, etc., etc.. So let's go back and check out other options which we have.
+
+So the next one is outcome and in front of it it is written. Get more profile and website visit. It is a type of our promotion here which we cannot change it here in my profile. The next one is the destination. So when people click on the call to action button, for example, here it is. Learn more if they click on it where they should go.
+
+So if you come here, you can select your URL, your Instagram page URL or you can select your Instagram profile or the bio link. Right. So right now my website, which is my Instagram bio link, is selected. So go back and the next one is the call to action button. You have some options here. You can click on shop now, for example, or let's say sign up and then it will change.
+
+Now, the budget you can select. Oh, sorry, I skip the audience. So the next one is the audience. Uh, by default it is on automatic. I suggest you to change this one. So come here and create your own audience, create a name, select the location, interest, the gender and age as we talked about it, uh, on the automatic version, no one knows how Instagram is going to select that, uh, your target audience automatically but anyway, here you can do it yourself.
+
+The next one is a budget which you can select the type of your budget you want it for one day or you want it for a week. Uh, here it is for seven days, for example, or for one day and you can select the number or you can set your own price here at the bottom. Okay, so when you're done with all of this, you can come here and click on Create Promotion or also I suggest you before you click on Create Promotion, come back here and click on preview one more time and see what you have created. Okay.
+
+So more or less, that's all, click on Create Promotion and your ad will be ready. This is one way and if you pay attention here, we don't have all of our posts. What if we want to select a post that it is not in this list. So go back and let's come down this here. This one was the final post in that list.
+
+So what if I want to promote this one? What should I do, when you open each post under it on the right side, you will see a promote button. If you click on the promote button again, it will jump to this page and you will have the ability to promote this post too. All right. So more or less that was all about creating ad, creating promotion from inside Instagram itself.
+
+So if you have any questions, let me know otherwise See you in the next lecture.

@@ -1,0 +1,218 @@
+################################################################################
+# S28: IG Introduction to Instagram ads
+# Course: Digital Marketing Strategy
+# Total Lectures: 7
+################################################################################
+
+================================================================================
+FILE: S28_L365_The importance of ads on Insta.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: IG Introduction to Instagram ads
+Lecture 365: The importance of ads on Insta
+======================================================
+
+Welcome to another section on Instagram marketing, during this part, we are going to talk about how we can create ads. First of all, what type of ads we have on Instagram, how we can create them, how we can define our target, which is very important in creating ads and by the end of this part, you will have your own ads ready to launch but before we start, why do you need ads? So one of the important part of marketing, first of all, marketing is not just about some strategies that you can use on your business in a free version. Also, there are some other ways that you can bring followers, bring customers to your business but with using ads and paid version of marketing.
+
+So this is the paid version of the marketing and this way, from what we are going to learn, you will be able to bring more people to your page, more people to your, let's say, landing page, your website to convert them to paid customers and things like that. All right. So if you are ready, let's start the first lecture.
+
+================================================================================
+FILE: S28_L366_4 type of Instagram ads.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: IG Introduction to Instagram ads
+Lecture 366: 4 type of Instagram ads
+======================================================
+
+So during this lecture, we are going to learn what are the four types of ads on Instagram? and finally, we will discuss that, which one can be the best choice for our business? All right. So right now we are in business.Instagram.com. OK, so you can come yourself, visit the page yourself, go around and there are a lot of good information here but where we want to go right now is on the second tab advertising.
+
+So come and click on advertising and here there are some samples about the four different type of ads that we can have on Instagram So the first type, as you can see here, is the photo ads. Now, the thing is that photo ads is very common on Instagram. The reason is because creating it, it is easy for people. Not everyone is a master of creating ad images or videos or things like that.
+
+So that's why the other type are a little bit difficult to build but we are going to talk about it. I'm going to give you as many as tip that I can that I know about creating good ads. All right. So this is the first type, as you can see, at the left side top left side there is the name of the page, on the right side, it is written sponsored, which means this is the ad and if you come down under the image, there is a call to action button.
+
+You can change this text to some other options like, learn more, book now, contact us.. this kind of call to actions and under it there will be the caption that here they don't have any or it is under this the number of likes and you can't see it anyway. This is the first type of ads that you can create on Instagram. Let's go for the next one. The next one, as you can see, is video ads, and this is a sample of how it will look on Instagram if you create a video ads and this is from Volvo Car USA, actually, and it will show how it will be, of course.
+
+So before we have talked about how to grab attention of people, OK, I think if I'm not making a mistake, we talked about this during live lectures. Right. How to be more effective when we want to do live streaming. Now, one of the things that I told you was that. If you be able, if you try to create movement for your viewers, you will be able to grab more attention.
+
+Now, what is the benefit here comparing to the previous one, This is just an image and nothing is moving. All right. This is OK. This is good but when something is moving, it is attracting more. So if you have the ability to create videos or at least with the tools that I show you, for example, the tool which we discuss about it in the content creating, content quality section, there was a tool which you can edit videos or add some element, and the name was Camtasia, with Camtasia even if you cannot create a video like this, let's say you have a image, OK, you can bring that image add some element and add some movement to this image.
+
+For example, your logo here flashing or moving around some text come in. This is a video. Right, and it will attract more, but it won't be so much professional like these ones. But anyway, it will have more effect. So as you know on Instagram, the length of videos are 60 seconds right now. Before I think it was one year or two years before it was 15 seconds but later they changed it to 60 seconds.
+
+Right. So let's go for the next one. Carousel ads, now this you may see it a lot in Instagram post that you can upload a post, couple of images and we just swiping to the right or left, you can go to the next image. It's more or less like a slideshow, right. This is one of the good ones, especially if you have, for example, different products to show or a product from different angles or different use.
+
+You can do a lot of things. If you try to be innovative here, you can find a lot of good ideas how to use these type of ads and find out which one is the best fit for your business, for your product. OK, but anyway, this is one of them and as I said, it is mostly, uh, used by people who have different type of products or different images from a product. OK, so let's go for the next one.
+
+Now, this one is also one of the most popular it's video or an image that appear between stories. OK, so you have followed, let's say, one hundred people and at the top in your feed page, at the top, you see their stories. So you start watching their stories. OK, you see the first one, you see the second one and between them, you may see some stories like this, like the one that we have here from Airbnb.
+
+You will see some stories that at the top it is written, sponsored, and it is from the people that you didn't follow. So those ones will look like, like what we see, what we are seeing right now. Now, as Instagram is saying themselves, there are around 300 million counts every day using stories. So using a story ad is very useful and I have seen a lot of successful people using it, like they try to create a video, a short video and in that video, they just try to convince you to swipe up and go to the link and this needs a little practice and you need to know more how to create an effective ad in stories.
+
+Of course, you can try, but later on we are going to talk about it. There is a section that you will talk about some strategies, some we will look at creating ads from psychological view and you will learn a lot more and how you can create an effective and convincing ad Ok, as an image or as a video. Right. So more or less, that was all about the four different type of ads.
+
+So the first one was photo ads. The second one was a video ad and carousel ads, which you can swipe left or right and the last one was stories. OK, so that was all about the four different type of ads on the next lecture. We are going to jump into Facebook, we will go to the ads manager and we start to setup our setting there, our account there, and finally on the next part, after that, we will start to create our ads.
+
+Right. So more or less, that was all. If you have any questions, don't forget to ask me and see you on the next lecture.
+
+================================================================================
+FILE: S28_L367_Facebook ads manager.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: IG Introduction to Instagram ads
+Lecture 367: Facebook ads manager
+======================================================
+
+So we are getting to the interesting parts, right? Jump in to Facebook. First of all, you must have a fan page, right, because we are going to need that fan page in creating ads even for Instagram. Right. So before in the early in this course, we had talked about how we can create a Facebook fan page but anyway, maybe you skipped that lecture.
+
+I'm going to tell you right now, quickly in a couple of seconds, that how you can do it, so come to your Facebook and at the top right side, you see an arrow click on that arrow and if you come down, you will see create page, click on it. So here you will see another page, which you should select your the topic of your page, for example. Let's say it's a business or brand, you click on get started, you select the name and the category click continue and it will jump into your page and it will tell you to setup an image, cover photo, things like that and after these steps, you are done even though that you can skip uploading photos or cover photo, this kind of stuff. You can skip them but generally, that's all you need to do to create a Facebook fan page.
+
+So let's go for Facebook ads manager. There are a couple of ways that you can get to Facebook ads manager, one of them is to come here again, click on this arrow and you can go to create ads or manage ads. So click on manage ads and the ads manager will open. Also, you can come here, write down ads, Facebook.com /ads/manager again.
+
+It will come to the same page, here as you can see. First of all, you may see different other things from what you are seeing on my screen right now and that is why Facebook, Instagram, they are always changing things around and the whole thing, the whole topic is more or less the same but some elements will change. They may change some names, but if you just pay attention, just look around things. You will find whatever you are after.
+
+So at the top left side, you will see a menu, Facebook ads. If you click on it, another menu will open and the things that we are going to talk about mostly here is ads manager, which, uh, there we will manage our ads, we will create our ads and etc. The next one is about report. Reports that will tell us how many people, for example, saw our ads, how many people clicked on it, how many people converted and so on and so on.
+
+Assets here we will talk about, we will use audiences mostly. in audiences we will define who will be our targeted audience, who we want to target in our ads and finally, the last one is billing, which we have to setup our payment method. So at the end of the month, Facebook can take the money of the ads, which we made. Right. So, uh, here, click on ads manager and we will come to a page that all of our ads, which we previously made, are here.
+
+So if you are new in this page, if it is the first time that you are here, you may see an empty place here, no ads but when you create an ad, your ad will come here. As you can see here at the top, we have four tabs. account overview, campaigns, ad sets and ads. Right. So when you create an ad, your ad will appear here.
+
+You will see your ad, you will see the statues, for example. This one is inactive. These were completed and you will see the result, et cetera, et cetera. All right. I understand that it may look a little complicated because there are tons of buttons here, tons of things that you can click and move around but if you just come here and try to spend some time, you will get used to it.
+
+I will not take your time to show you around here because I want to spend our time is specifically on important things. You can just spend some time right now, spend a couple of minutes, just look around, look what you see. For example, you can come to the menu and try and click on each of these and see what they include. For example, here in reports, if you come down, we have pixels.
+
+Pixels are about retargeting and retargeting is one of the important things that all the companies, all the successful companies and even small companies are using and with retargeting, you can, for example, how the way I want to explain you, for example, you go to a online store, you go to Amazon and you see a product, you come to Udemy and you see a product. OK, and but you don't buy it when you leave that page later. When you go to Facebook, when you go to Instagram or other platforms on Google, if you go around, you will see the ads of that product coming to you. You will see it everywhere.
+
+OK, that is retargeting and with pixels here you can create that, but we are not going to talk about it. As I said, we are going to focus on ads manager. Ads report audiences and some settings here, right? So more or less, that was all and see you on the next lecture.
+
+================================================================================
+FILE: S28_L368_Billing and payment.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: IG Introduction to Instagram ads
+Lecture 368: Billing and payment
+======================================================
+
+All right, so on this part, we are going to talk about how we can setup our payment method on Facebook ads manager. So on the previous lecture, we were here in our ads manager and what we should do, click on the menu at the left top side and come to the final part, final column, which is written billing. As I told you, they change things around a lot here. For example, this one here was billing and payments.
+
+They change the text to billing. All right. So as I said, if you just pay attention, just look for what you need. You will find it. They will change it a lot. There is no way around it. So click on billing and here you have to setup your payment method and as you can see at the top right side here, it is written Payment setting, so click on payments setting.
+
+It will jump to another page, which you can add your, let's say, Visa card, your credit card or your PayPal or bank account here. I have one here but let's say if you want to add another one, click on add payment method and a window will open here. You will write down the card number, the information about that, or if it is PayPal, you will select PayPal and continue. Then it will jump into PayPal website and you will write down your information, the information about your account and it will connect to your PayPal or if you have Facebook ad coupon, you can go from here but anyway, uh, when you finish setting up your payment method here, you will see something like this.
+
+As you can see, for example, mine, it is right here. I can click on see more, see more about my payments method or I can edit or remove it any time I want. So more or less, that was all about how you can setup a payment method, a payment method on Facebook ads manager. Right on the next lecture, we are going to talk about some important things, important information about creating the ad and when I say creating the ad, I mean literally the image or the video that you want to create, not the ad inside, uh, Facebook or Instagram.
+
+We will talk about that on the next section. Right. So that was all. If you have any questions, ask me and see you on the next one.
+
+================================================================================
+FILE: S28_L369_Instagram ads documents.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: IG Introduction to Instagram ads
+Lecture 369: Instagram ads documents
+======================================================
+
+No Transcript Available
+
+================================================================================
+FILE: S28_L370_Instagram ads structure.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: IG Introduction to Instagram ads
+Lecture 370: Instagram ads structure
+======================================================
+
+All right, so during this lecture, we are going to talk about some important stuff to create our ad, to create our image, our content, our video and things like that, so the page that we are in is an article from Facebook. You can find the address of this page in the resources of this lecture or in the previous article. I have put the link for you so you can always have access to this information. Now, if you come down, there are three type of sizes that you can create, that you can use on your ads.
+
+One of them, the first one is a square. Remember, when you want to create an image, if you have it here or I think I closed it, if you want to create an image on the feed on the home page, it should be a square or landscape, both of them that you can try. The sizes are here 600 by 600 or 1936 by 1936. You will have the landscape sizes as well and also for vertical, which it was for stories.
+
+You have the sizes here too. If you can. If it is possible for you, try to work with the high pixels, it is much better, it will have much better results. Let's say that you have created your content for your ads and you have created your ad and you publish it. People start seeing your ad and if the quality doesn't look good, people start judging your product.
+
+People start judging your business based on the quality of what they are seeing. They don't care that you are not a professional, are creating an image or creating a video. OK, so if you can try to work with high pixels here right. Next, when you want to upload a video for your ads on the feed page, on the story ads, it shouldn't be more than 4 gigabyte and the caption length, the caption that you can write under, uh, your post under your ad shouldn't be more than two thousand two hundred characters right here.
+
+It is giving us the aspect ratio of our content, which if you are following these, uh, pixels, this resolution, you do not need to be worried about these ratios. All right. There are more information about website URL in captions. They will tell you not to use any link inside the caption because it is not clickable and it doesn't look good in ads.
+
+If you just spend some time reading this article, it's going to be really helpful but together we are going to go around the most important part of it, right? So the format for videos can be mp4 or .mov, for photos can be jpg or PNG and the maximum full size. As it was said before, for videos, it is 4 GB, for photos it is 30 MB. Videos length can maximum be in stories.
+
+It can be maximum 15 seconds. Right but on a feed page, it is 60 seconds, which it is not set here. I'm not sure why. Images show for five seconds by default inside the stories. Right. So this is about the story part, inside the story If you just put an image, people can see it for five seconds. Now, there's a good trick here.
+
+If you prefer your image, let's say you do not have any videos, OK? You want to upload an image as on a story ad, uh, but you want it to be there not for five seconds, let's say for 15 seconds what you should do? The simple thing that you can do is go to let's say, Camtasia or any other video editing software. Upload your photo there and you can or you can according to what you want.
+
+You can add some elements, as I told you, for example, your logo flashing, your title flashing or coming down, some movement there or even not, just upload your image there in that software, then export it as a video. This way you can have an image for 15 seconds in Instagram ads. Now, here it is, telling you the dimension for stories for Instagram ads and some more information about the audio and video quality of your ad. Right.
+
+So more or less, that was a general information that you need to know and you need to consider before you create your content, before you create your ads for Instagram. Right. As I told you, you can find a link of this page in the resources of this lecture or also you can go back to the previous article. I have put the link there to keep this link always with you.
+
+If they add something, if they change something, you can be aware from this page. Right. So more or less, that was all and on the next lecture, we are going to talk about the most important thing in creating ads. Who will be our target? Right. See you on the next lecture.
+
+================================================================================
+FILE: S28_L371_Define your target.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: IG Introduction to Instagram ads
+Lecture 371: Define your target
+======================================================
+
+All right, so welcome to one of the most important lectures on how to create ads on Instagram. So here we are in ads manager and during this lecture, we are going to learn how we can create our target audience for our ads. OK, this is very important because if you do it wrong, you will not get a good result. You may not get any result from your ads and you may just waste money.
+
+So you must be very careful in this part. You must be very focused on what you want to select as your target. Right. According to your needs. According to your ad, click on the menu on the top left site and on the assets. Click on audiences. So in this page, you will see the list of the target audiences that you make.
+
+As I told you before, if you are new here, your list must be empty but as I use this system a lot for over the past couple of years, I have a list here and also, this is not my main Facebook profile. I have another one. Which with That's one I used Facebook ads manager for, let's say, I think over six years. So there is very crowded, anyway to be able to create your target audience.
+
+Here at the top left site, there is a blue button. It is written create audience. So click on it. A list will open and click on saved audience. Right. So a window will open here and at the top you should select the name of your target audience or later you can understand what is this target audience about.
+
+So let's just write down let's just write down test two, for example. You should select a name for yourself that later you remember what you have put here as your audience. OK, the next one is a custom audiences which you don't need to worry about, go for the next one, which is locations. So here you can select what type of.
+
+Users, you want to hear what type of audience you want here from which countries. So let's say, for example, um. United States, for example, right? So this way it will select the United States. Now, you may say I want to be more specific. Let's say you want to talk about, um, Los Angeles, California, all right, now, when you select a city like that, it will give you a radius, for example.
+
+It will select the people. It will target the people within a 25 mile radius. Right. You can change this to, for example, 50 mile or 10 mile radius. Right. This is very good. If your business is a local business, if you have a shop, if you have, let's say, a restaurant and it's located in this part of the city, you can easily target the people who exist only in that part of the city.
+
+So it is very useful. Also, uh, you can write your address, let's say, for example, some address. Somewhere you can write down that address and it will immediately jump to your location, your specific address. OK, this one is in Czech Republic, so generally you can select your target audience based on their location.
+
+So let's go back to Los Angeles. Right and come down here. We will see an age range from 18 till more than 65. Now, before when we were talking about when I think it was in the lecture how we can convert our profile from personal to business account there. I showed you there was a part in a business account that you could go to your insights.
+
+You could see the analytics of your page. Let me just quickly jump into my Instagram and show you what I mean. we have the same thing on Facebook If your fan page on Facebook is active, you can find that information there to more or less. It will be close but here I am in my page, in my Instagram page and I'm going to at the top, I'm going to insights and here the last one here is audience and if I click on it here, it will give me an age range Ok. I didn't connect it to my laptop to record the screen for you because I just wanted to quickly show you and then we jump back into our ad manager right here.
+
+You can see the audience and as you can see, for me, the best one is from 18 till 24 years old. OK, why? This is very important here. We are talking about the spending money and if you do it wrong, you will not get any result before when we are speaking about Instagram marketing and marketing strategies, there was no.. we didn't have any budget there.
+
+Right. It was only our time or energy but here, if you make a mistake, for example, let's say you make a mistake over one thousand or ten thousand dollar budget, things will go wrong with a very high cost. That's why I want you to pay attention. OK, so here also you can select men or women. I suggest you to pay attention to that, too.
+
+For example, for me at the top here it is giving me the information that I have more men. Right. So if I want to be specific here, if I want to do it right, I have to select the age, the age range here. I have to select from 18 till 24 because we don't want to spend money. We want to select the people who have more chance to become our customer.
+
+Right or whatever we want them to do. This is one way that we can find this information. The other way is to just jump into your Facebook fan page. If you have some activity there, if your page is active, you have followers, you have fans there, you can check there to so... here, This is one of my pages.
+
+This is one of my early pages that I used on Facebook. I did marketing on it and I did a lot of promotion and ads there, too. So if you pay attention at the top, there are a couple of tabs. Click on Insight's and it will give you some general information about your page, but what we are looking after is people here, so calm down in people and you can see that again here.
+
+The most targeted people here for me is from age 18 till 24. OK, so more or less these two pages have the same answer for me. Also, you can check the cities, you can check the countries here, you can check the languages because later I'm going to show it to you in a moment. Right. So you can check these two places for more information to create more successful ad.
+
+Right. Let's go back in our target. You can select men, you can select women will go for all. You can select the language that they are talking. For example, if you're going to create an ad on a video that you only speak in Spanish. So here you should select the people who speak Spanish. OK, so this is important.
+
+Let's write down, for example, English and one thing at the top here, it will give us potential reach. How many people, for example, how many people are living in this area with this information? OK, so it is 1.2 million people. So that is also important for you to pay attention. Now, the important part here, detailed targeting.
+
+Now here we have to select an interest that people will have. So let's say. I want to do marketing for my own, let's say, courses. This is an example. Don't get mad that I make these examples about, for example, online courses or marketing courses or business courses. These are just examples that immediately come to my mind because I think about them mostly.
+
+All right. So you can be innovative. You can think about your own situation. If you have a travel agency, if you have a restaurant, if you have any other type of business. Think about that. OK, don't get mad at my examples, because sometimes I receive some messages from people that hey you are talking always about your courses.
+
+These are just examples. OK, so let's say I want people in this area who are interested in marketing. So here I will write marketing. It brings, for example, it brings some suggestions. Here is marketing, marketing officer, business marketing. So I'm going to select marketing. In front of it, It will tell me generally without the things that you have selected, for example, you have selected the location, the language without that, it will tell us how many people in general are interested in marketing.
+
+So there are 400 million people. Now, you can do this. You can again write down, OK, I want the people who are interested in marketing and the next one and the next one and the next one. So we can go down this way or you can come here. Click on suggestions, come down, it will suggest some other things to you advertising, Intrapreneurship, for example.
+
+I will select intrapreneurship too, also you can click on Browse and here, let's click on demographics and click on, for example, education, education level and let's say I just want to create an ad for the people who have doctorate degree. OK, so this way I can select them and if I go up, you see the number of people who are located in this area of Los Angeles and they speak English and they are interested in entrepreneurship and marketing and also they have a doctorate is three hundred twenty thousand people. So you see, we have to go down as much as we can. Not very specific, but It shouldn't be, for example, a couple of million people, it shouldn't be so broad.
+
+OK, so try to go down as you can. Again, you can click on browse. You can go in, uh, interest or behavior. Let's go to behaviors, for example. For example, here is a B2B, for example, industry. Business service, OK, again, if we go up, it increased, OK, so. Also, there's another thing you can exclude some people, you can say, oh, I want these people and you can click on exclude and say, I don't want people who , let's say, are interested in food.
+
+OK, food storage, this is just an example, right, or food, so it will exclude the people who are in this list who are interested in food. See the number decreased to fifty two thousand people. Right. That's why it is very important for us that in our business, to have a buyer personal, we must always have a buyer personal, we must know it, if you have a specific buyer personal with details there, when you get to these situations that you have to create for example, your target audience, you will exactly know, for example, why you should select people who are interested in, for example, marketing, but they don't like food.
+
+All the answers are in your buyer personal anyway. You can go down and down to a specific number of customers. OK, so that is all till here. Let's go for the next one add a connection type right now here, you may like to select the people who already like your page. You want them to see your ad, why Facebook gave you this option.
+
+Let's say there are one thousand people who already like your page, OK? and you want to convince them to buy your product. It is much easier to convince people who already know you, know your product than convincing people who don't. OK, so by default it will send it to people generally but if you come here and select one of these options, according to the title, for example, friends of people who like your page. OK, so why this option can be helpful? because when they see your ad, they will see that their friend like your page.
+
+That's why you can create an effective ad but you must know what is your goal here? Maybe you want to just bring traffic to your page, maybe you just want to introduce your product to the world. OK, but maybe you want to sell your product. Maybe you want to convince people to do something for you. For that, you should be careful.
+
+Generally, that's all you have to do to create your target audience. I know that it took some time for us, but it is important for you to understand this. OK, so when you're done, click on Create Audience and as you can see, it will appear here Test 2, it will give you some information, if you hover your mouse on it that what are these. So if you click on it, it will jump to another page that you have the ability to edit your target audience again.
+
+OK. More or less. That was all about our target audience. What I want you to do right now, just go to your ads manager, go to target audience and try to practice, OK? Try to play with that. For example, the interest part, look at the insides of your page, look at the insides of your Facebook and try to create some samples.
+
+Test 1, test 2, test 10. OK, just create a couple of samples for yourself to understand which one is the best target audience for different goals that you may have. Right. So more or less, that was all. Again, if you have any question, I know it may sound a little complicated. If you have any questions, ask me and see you on the next lecture.

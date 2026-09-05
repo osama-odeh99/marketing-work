@@ -1,0 +1,249 @@
+################################################################################
+# S42: Google ads
+# Course: Digital Marketing Strategy
+# Total Lectures: 8
+################################################################################
+
+================================================================================
+FILE: S42_L445_Introduction to Google Ads.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Google ads
+Lecture 445: Introduction to Google Ads
+======================================================
+
+Welcome to this section, which we are going to talk about Google ads and how we can use it to grow our business, advance Google ads, part of every business. So during this part, you are going to learn more about setting up your Google account, Google ads account and the fundamentals, keyword planner, finding new keywords, Get search volume and forecast, link accounts, 5 tips to write a good text ad, Common mistakes people make while creating a text ad, URL mistakes and how to create responsive ad. So if you are ready, let's start our first lecture on this topic.
+
+================================================================================
+FILE: S42_L446_Google ads environment.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Google ads
+Lecture 446: Google ads environment
+======================================================
+
+So welcome to the first lecture on Google ads and doing this part, we are going to learn more about this platform, getting familiar with the stuff, with the environment of Google ads and the fundamental stuff. All right. So here we are. The first thing that you have to do if you haven't done it before is to go to ads.google.com and put the link here and here.
+
+We are, I already created a new account for this course. So if you don't have any account for on Google ads, it will take you to another page to create a new account and the thing is that you have to take two or three steps and along those steps you have to create an ad. OK, it is very simple. Just follow the steps and at the last page it asks for your credit card.
+
+So just write something. Don't worry, it will not charge you. You can. After we created your ad, you can come back here and pause the ad. OK, so don't worry about it. Just create the ad, add the information, add your credit card and when you are done you will come to a page look like this. All right. So here we are.
+
+The first thing that you can do on the left side. This is the menu. This is a list of the campaigns and ad sets that we have here and I just created this account and allowing that creation process when I wanted to open this account, I made a campaign and made an ad. OK, so this is that campaign. So same as you.
+
+You must have it as well. Click on it. Come here. It is on enabled. Just select paused, right. That's all you have to do. It will not charge you when you pause, it will not run the , Ok. So on the left side, you have the lists of your campaigns and ad groups so you can select each of them and inside, for example, campaign, you see we have overview recommendations, ad groups, ads and extension's landing pages, keywords, audience, demographic, placement settings, location and so on.
+
+OK, if we select ad group, we have more settings here. So there are some general stuff here. As you can see, for example, my campaign is paused, but my ad group is enabled but you can pause it as well if you want and it doesn't matter. You just need to turn off one of them, so. You come here on the overview, you see some general information about what is happening on this ad, for example, on this ad group, or if you select campaign, what is happening in this campaign, it will give you some analytics of what happened, the keywords, the ad, how it looks like and so on.
+
+Right. If there is any recommendation, it will tell you on the recommendation page. After that, we have ads and extensions which as we go forward, I'm going to talk about these here we have responsive search ad and responsive display ad, very powerful and Google made them recently. As you can see, it is a still, for example.
+
+This one is still on beta version and so they're amazing. We are going to learn more about it on the next couple of lectures here. Right. So then we have landing pages, which right now it is empty here. We have keywords, keywords that you have selected. When you want to create the ad, audiences whom do you want to target and after that, because it is new, it is a still giving me some tutorials and tips, demographics For example, let's say you want to remove these demographics, these ages, OK, just select them and exclude from ad group.
+
+I'm just doing this so we can understand how you can use this platform, how you can control the stuff. OK, then we have placement, for example, see where your ads appear because our ad is not running, it is not showing us anything. Then we have settings. So under settings we have the name the status of the ad group, for example, the bidding system, ad group type is the standard and so on.
+
+We'll talk about some of these and then devices and change history. Now, let's say you want to remove this campaign completely. Now, we just pause it. Let's say you want to remove it. Click the campaign. Come on settings here, campaign status, click on it, click on pause, remove, save, OK, remove the campaign and that's it.
+
+It's removed. So here right now I see all of them. I can say, for example, show all enabled or all but removed. OK, so if I select all but remove, I don't see anything else here. I have no campaign. So this is the first part of using Google ads. The other part that is important on the top right side here you have your account and if you want to change something, you can do it there.
+
+If you have notifications will appear here and at the top you have search reports and tools now. Now, this one tool is important because it's a menu that includes everything. So on the right side, we have billing summary, billing documents, billing settings. So if you want some documents of what you have paid by now, you can come here.
+
+If you want some summary, you can come here and if you want to change something, to add a credit card or change some settings on the billing, you can come here. Then we have setup, we have business data, account access linked accounts, preferences and Google Merchant Center. Now, I suggest you to take a look at these at least one for one time. For example, account access if you selected, um, on the next page here it is showing that which email have access to this account and if I want to add more accounts, I can add more emails here.
+
+Right. I suggest you to take a look at these elements, at least for once, linked account. This is one of the important one, which I mentioned it here to take a look.. I think I wrote them somewhere around.. Ok here, link accounts, we will talk about it in the upcoming lectures as well. So sorry, where were we?
+
+The next part is about measurements, conversion, Google analytics and search attributes. We will go through some of these later. Then we have action, rules, scripts, uploads. Shared library.. audience manager. We will spend some time here. It's important Bid strategies. We will learn more about it and negative keywords list.
+
+It's about the keywords that you don't want to target. You can add them to this list here, shared budgets, placement exclusions list and finally, at the last part, we have planning.. performance planner, keyword planner and add preview and diagnosis. Now, keyword planner will spend a lot of time here because it's important and we need to learn more about it. So in general, that was an overview of what you have here and how you can control this system, this Google ads platform and on the next part, we are going to talk about keyword planner, which is the first step before you build an ad on Google ads, you need to make a research about keywords and after you made the research and found the keywords that you want, you have to analyze them.
+
+Right. So on the next lecture, we will learn more about keyword planner and how to analyze keywords, so if you are ready, let's go for the next lecture.
+
+================================================================================
+FILE: S42_L447_Keyword planner.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Google ads
+Lecture 447: Keyword planner
+======================================================
+
+So during this part, we are going to learn more about keyword planner. So here we are and I wrote some information about it. Um, the first thing that we have to select is find new keywords. So let me go back to my Google ads, keyword planner and here I have to select it will give you some information that how you can use it, a general tutorial.
+
+So I suggest you to take a look at this information as well. Maybe learn something that I miss and also, if you have any more questions about keyword planner, you can come here, click on How to use keyword planner. a window will appear here and you can search about the questions that you have. It's pretty much obvious how you can use it and what you can use it for. So here, click on find new keywords and for example, whatever is in your mind as a keyword, write it down here.
+
+Let's say, for example, here they have an example, meal delivery or leather boots. So I'm going to make a research about, for example, cafe. Right. I'm going to add this keyword, I'm gonna add for example, coffee, I'm going to add restaurant, I'm going to add, for example, tea, this kind of a staff meal, right?
+
+So add several keywords, one or more keywords, which you have in your mind, and click on Get Started. Now, Google ads, the keyword planner will start to think and find connected keywords to what you have offered and also give you more information on all of these suggestions. So here at the first tab here, as you can see on the left side, keyword ideas. First of all, it gave us a general information about the keywords that we have selected, for example, coffee cafe, tea meal, restaurant and so on.
+
+So here over the last month, these are the search results that will appear for coffee. This is the volume of it, for example, for restaurants, seven million six hundred thousand results. It will show up. This is CPC cost per click. If you want to run ads on this keyword every click, it will more or less cost you one dollar and forty three cents and the rest you can see here.
+
+Then we have competition. Now, this is a number that Google give us as how competitive a keyword can be. For example, zero point zero four it is, as you can see here, it is written the competition. It is very low, right but high For example, you see zero point one is high, Ok zero point zero eight is the medium.
+
+Right. Then we have average monthly searches that, for example, for coffee on Google, we have one thousand to ten thousand monthly searches in average and there are some additional information that you can go through them Ok, this is the first part keywords that you provided, then keywords idea. Right. So you can come here.
+
+Restaurants in London, you can search, you can use this keyword, have a meal, daily food, coffee workshop, London coffee all right, brown bar. So Google keyword planner will suggest you some other keywords based on what you provided. Okay, so you can go through this and you can check them, for example, the ones that you the keywords that you want, you can mark them and add to a plan. add to existing campaign or add to a plan. You can click on add to a plan, um, adding to new ad group, because we don't have any ad group, right.
+
+We have to create a new ad group. So let's say, for example, café. You should name something that later you remember what you have in this ad group, OK, so create it, I'm going to add these as well and add keywords added when these, for example, as well, added. OK, so now this was about keyword ideas. Let's go to group ideas.
+
+So here it will give us suggestions on group of keywords which are connected to each other. For example, ground coffee. It has six keywords inside it. If I open it, ground coffee, best ground coffee, coffee grounds and so on. You see, let's take a look at another one, for example, breakfast, English breakfast tea, Irish breakfast tea, breakfast menu.
+
+So you see it. This is a group of keywords and as you can see, some of them are have a low competition. Some of them have very low monthly search but together, it's a good combination because it is both targeting very low and average keywords from monthly searches perspective. OK, so if you want a group, you can mark it and add it to your list, or if you want one or two of these, you can do it as well.
+
+Now here is a plan overview. We have some keywords here. These are the keywords that we added and some more and this is just an overview here. If you want to see the whole list of the keywords that you have, you have to come here. OK, so this is the plan overview. We are planning our ad and it is going to tell us how much it costs.
+
+For example, for eighty five clicks, we have to more or less for these keywords. We have to spend sixty seven dollars and we get for example, two thousand and half impressions and so on. Right. So it will guess which one will be for example more expensive, which one will bring us more traffic and how many visitors we will have from different devices and different locations.
+
+OK, so these are some general information that keyword planner will provide us. This is a plan already. Let's go to each of these. This is ad group, the same information as ad group. It will show us keywords that we have and locations. OK, so if you are ready and if you think these keywords are perfect for your campaign and click on create campaign and start go for the next step.
+
+Also, if you remember here, when we clicked on Keyword Planner, we had two parts. The first part was find keywords and the second one was get search volume and forecasts and the second part we already talked about it. It's about the plan overview. OK, so here, let me just quickly show you what you will see.
+
+If you come here, get here, you have to paste, for example, your keywords, and when you click on get a start, it will go to keywords and tell you how much it will cost you and so on. OK, this is a forecast. Negative keywords, if you want, you can add it and much more. Right. So in this part, all you have to do is to make a research about keywords, find those keywords, which is perfect for your ad, perfect for your product and your business, and also take a look at how much you have to pay according to get a good result, create a list of good keywords based on the budget that you have and just play with it.
+
+Maybe you have to remove some of those keywords and balance the situation according to the resources that you have. and when you are ready, click and create campaign and it will take you to the next step to create the campaign. So if you are ready, let's go for the next lecture to create our first campaign on Google ads.
+
+================================================================================
+FILE: S42_L448_Creating campaigns.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Google ads
+Lecture 448: Creating campaigns
+======================================================
+
+So together, let's create our first campaign on Google ads and let's continue where we left off in the previous election. So we came here, we created the research about, for example, the keywords that we wanted to target. We get to a plan. We created a plant, how much it will cost us and to get this result for this amount of clicks, when you are ready with the result that you see here, click on Create Campaign and select a name for it.
+
+OK, test campaign. Right. So the recommended budget is three dollars, but you can put it on custom, for example, 10 dollars and let's click on save later. If you want to change it, you can change it. All right. So it's not something that you can not control later. So after that, it will give us that. All right.
+
+You created your campaign, so let's create the ad. So click on create ads. So here what you have to do, you have to create your ad, as you can see here but the thing is that we actually didn't select how we want to create this ad. As you can see, we already have this ad group on the test Campaign, Café - text 1.
+
+This is the one that we selected. So the thing is that maybe we don't want to create a search ad. You see, this is the result of our ad and how it will look on desktop and on mobile. Right so quickly. I will explain this page and again, we will go back and select other types. So here you have to put the URL, the destination landing page that you want to send people, first headline, second headline and third headline.
+
+You can write more about it. You see, this is the headline one, headline two and test. This is headline three. You see between each headline, there is another line to separate them. So this is by default how Google is showing it to us. The next one is just display path, the URL, maybe the URL of the landing page.
+
+The destination page is so long it has, for example, many words inside it. So you can hear try to write something that has the same definition. Right. For example, let's say I want to create an ad to send people to our shoe store. OK, so what can I do? Let's say the link, the URL is very long and here I will write down, for example, store shoes, for example.
+
+OK, example. com/ store/ shoes. Right. Then we are going to have a description, description 1 and after that description 2, you see, it will show the description this way. There's a dot between then. So you can do this and also at the bottom of the screen, there is a URL option, which right now you don't need to take care of it.
+
+So that's all you have to click on save and add another ad or save and create extensions or cancel. OK, so if you want justice, click on save and create extensions. OK, so let me uh oh. I forgot to add this stuff, so I'm not going to click on save, I'm going to click on cancel but the process is the way that I just show it to you.
+
+I'm going to click on yes, leave. So here I have the test campaign and I have for example Café test one, but inside it we don't have anything. Actually we don't have any. For example, we can add a text ad, we can add another text ad and the responsive, add responsive ad. As I mentioned it before, we are going to talk about it soon but let's say you don't want to create a text ad So first of all here, as you can see, this test campaign that we just created is a search ad.
+
+All right When we create an ad, it will show it in Google search. Okay but let's say you want to create an ad for YouTube, OK? You want to create a display ad and show it in other websites that has Google ad places like how you can do it. Click on all campaigns here right at the top and go to campaigns and click on this plus here and click on new Campaign.
+
+So here, Google will give us this opportunity to select what kind of ad that we want, you want to sale you wanna lead, uh, website traffic and more, app promotion and so on. OK, let's say you want website traffic, for example and on website traffic, then we have to select, do on search, reach customers interested in your product or service with a text ad. This is a same ad that we were just trying to create. Then you have display.
+
+Then we have shopping and we have video, display are the ads that, for example, you go to some website on the right side, on the left side, somewhere you see different ads and this is the display, ad for shopping when you have products and you want to sell them, it will show it on some websites as an ad and then people click on it that will take them to the store and they can buy it. The next one is videos, which you can create ad for YouTube. Right. In general, creating an ad in each of these is more or less the same but since this account is new, same as your account, if you haven't used Google ads account before, since this is new, you have to add some stuff to it to be able to create, for example, a video ad if you pay attention when I click on video, as you can see here, it is returned to continue creating your campaign setup conversion tracking.
+
+Right and the problem is in conversion. So what I have to do. I have to create a conversion, either come here or click on this link. So on the next lecture, we are going to take care of these important stuff that you have to add to optimize and prepare your account to create every kind of ad that you want.
+
+Right. So that was all about this lecture, if you have any question about it. Don't forget to write it for me and I will see you on the next part.
+
+================================================================================
+FILE: S42_L449_Linking accounts.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Google ads
+Lecture 449: Linking accounts
+======================================================
+
+So welcome to the next lecture in this part, we are going to talk about the important elements that we have to add, the important information that you have to add to our Google ads account to prepare it for all type of campaigns and ad groups. All right. So till now, during the previous lectures, we created a sample campaign and we try to learn more about how you can create different kind of campaign, different kind of ad groups, and we get here. So the problem for, for example, creating a video campaign was that we need to set up a conversion.
+
+So before we get here, I'm going to tell you which places you have to take a look at first and ad documents as well. So I'm going to click on this tools here and first of all, the places that you have to take a look at, one of them is linked accounts and here and this linked account, you have to connect your Google ads account with, for example, Google analytic with if you have an app, for example, you can connected with Google Play, you can connect it with YouTube, for example, for YouTube, you need this one into connect to search console. OK, if you don't know about search console, when you have a website and you want your website appear on Google, you have to come on search console, search. Google. com /search -console.
+
+Click here and create an account and then connect the search console with your Google ads account so you can click on details and it will take you to the place that you can. For example, add the channel here, I click on YouTube. I'm going to click on Ad Channel and I have to, for example, write down the name and it will search about my channel and for example, I'm going to select it. I can say I own this channel or someone else is going to give me permission to me so I can create ads for this channel and when I send a request a person who has access to this YouTube channel must accept this request so I can create ads for it.
+
+Right. So what you have to do right now, I suggest you to come here, OK? I went to the page before that, come here to the linked accounts and link everything that you have. For example, if you have a Google merchant center account connected here, if you have, let's say, Google Analytics, it's very important, connected for conversion, you will need it.
+
+So if, for example, you don't have a Google Analytics account, click on sign up. Also on the next section, we will talk about Google Analytics and learn everything about it but for now, this is how you can create these connections between Google ads account and other places. OK, so let me check out our document here. YouTube, Google, my business, Google Analytics.
+
+I wrote down the information that you need here and so on. So right now, pause this video and try to connect your Google ads account with the other account that you have. If you don't have those accounts, the important ones are YouTube, Google, my business and a Google Analytics. These are the three important ones.
+
+Let me take a look. If there is something else, Google Analytics, um, YouTube and also search console, Ok connect your Google ads account to these accounts So later, if you want to create a YouTube, for example, ads, a video ads or a display ads you will be able to do that. Right. So that was all about this lecture, on the next part We are going to talk about five tips for writing a text ad and the common mistakes that people make while creating a text.
+
+So if you are ready, let's go for the next lecture.
+
+================================================================================
+FILE: S42_L450_Tips to write a better ad.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Google ads
+Lecture 450: Tips to write a better ad
+======================================================
+
+All right, so during this lecture, we are going to learn more about some important tips about writing, a good text ad, a good, for example, title, URL and so on. So let me see you the screens and here we are in our documents. 5 tips for writing a text ad. So, first of all, let me go back to the text ad campaign here.
+
+This is a test campaign that we create, click on the ad group, which you created before, go to ads and extensions and here click on text ad. So here we are. We have been here before, but let's practice with these tips. So a text ad include 3 general part, which include the headline, URL and description.
+
+So here we have the headlines, URL and descriptions. OK, so the 5 tips highlight what makes you unique. This is inside the headline, right. So what is so unique about your business? What is so unique about your ad Ok, highlight it, Show it in your headline in here in the first part. OK, highlight the best feature.
+
+OK, what is the best thing about your business that make you completely separate that from other companies. Right. Use call to action in the description. So here for example, click here to get um. For example, 50 percent discount coupon code. This is a call to action, right? Includes sales term like 20 percent of which we used it here and match your ad to your keywords.
+
+Now, for example, before we selected the keywords and the words that we are using in this ad must be connected. You can use, for example, some of those keywords in this text here in our headline, in our description and so on, in our URL, for example, before we practice on some key words like café, restaurant, tea, coffee, meal, this kind of stuff. So here, for example, I can change it and write down, get 20 percent off For your next meal in our restaurant. OK, so I tried to use meal and restaurant, which is from our keywords, OK? and the next one is to match the ad to your landing page.
+
+So from here, we want to send people to the landing page, right to another page to give them a coupon code, sell them something and so on. The URL that we are using here, for example, if we are sending people to write it down, for example, here in the description, if you are sending people to, for example, Pouyaeti.com/Monday-coffee- sale, if I'm sending people to URL like this here, I have to create I have to use almost the same word. Why this is important because people when they see your ad, they look at your URL and for example, here they see.. Monday and Coffee, Ok, they see something like this.
+
+They see a URL like this. Right? and then when they click on it, they go to a page which more or less has the same URL but let's say you click here and you go to, for example, store and let's say something else, for example, shoes. OK, this is just an example. I want to show you how wrong it can be. People see something like this, they click on it, and then when they go to the next landing page, they see completely something else, not the content of the page, but the URL.
+
+It's about some other topic maybe, or there is, for example, no discount inside it. So what you have to do, match your landing page the URL with the URL that you have here. OK, so these are the five tips about writing a text ad. Now let's talk about the common mistakes that people make, why they are creating a text ad, so avoid capitalization.
+
+OK, all caps. You see I made the examples here as well. Random letter caps. You see some letters here are in a big case letter and some of them in a small case letter, the next one avoids symbols, symbols like these three in a row, exclamation in headlines avoid that, repeating symbols, for example, something like this to just show something, avoid this kind of a stuff, using @home to mean at home, avoid these kind of things.
+
+OK, when you want to say something, just write it down. So these are the examples. I wrote them down here. So later when you want to create your ad, you can come back here and just check it with the one that you created and make sure everything is fine. No extra spacing between letters you see here that I think one, two, three space.
+
+OK, so this is extra spacing between words, no phone number in headline or description if you want. If your add need a phone number later you will. When you want to create an ad for it, you can select another type of ad and there is a place for a phone number. OK, I will show it to you later. Now the common mistakes about URL, do not miss spell Ok.
+
+Try to use the same thing. Do not add http or https inside your URL, Ok.. let it be as it is. Don't use non stand characters like the exclamation points. OK, better to match the display URL to the final URL to your landing page URL, Ok. What I just explained to you here. OK it's better to match these two together.
+
+Right. So these were some general tips about writing a text add and if you have any question, don't forget to write it for me and on the next part, we are going to talk about responsive ads.
+
+================================================================================
+FILE: S42_L451_Responsive ads & audiences.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Google ads
+Lecture 451: Responsive ads & audiences
+======================================================
+
+Welcome to the next lecture and here we are going to talk about responsive ads, which is a new feature on Google ads, and it is very smart and very helpful. So I added the documents here. So if you want to learn more about it or if you want to review what we have learned, you can come back here and read this and let's just go back , yes leave. Go back to our Google ads account and come here, click on your campaign and here, select ads and extensions, click on this plus and then select responsive search ad, now.. here it is written Responsive Search Ad because we were in a search campaign.
+
+So if you want to, for example, create a responsive display ad, it is exactly the same but the campaign type must be a display ad, all right. So first of all, what is a responsive ad, Google ads will give us this opportunity using machine learning to create the best possible combination of headlines description for our ad. So first of all, write down the URL and the display URL that you have here but here the next part we have, we do not have only one or two or three headlines. We have a lot of them.
+
+OK, so write down the one that you want. For example, let's say we want to create an ad for closing store and they have 50 percent discount on their T-shirts. So, for example, I'm going to write down.. let's say, I'm going to write down.. best T-shirt sale as the first headline and the next, I'm going to write down all sizes, for example, you don't need to, for example, fill all the space here. It can be different.
+
+That's the whole point. All sizes, for example, more than, for example, 15 colors. Then let's talk about things that make it more unique. Right. Make it more different from other companies or other events or other campaigns. OK, and let's say, for example, created with the best quality, then let's say, for example, best gift for loved ones, Ok and keep going, do your best to create as much as you can, here, it will give you some kind of rating that how good these responsive ad is for you.
+
+OK, so I'm going to keep trying, adding new headlines to it, for example. Um... fast delivery, features that will help us stand out in the market, fast delivery, what else we can write here? Best selling product. Then let's go to the next headline. Um. Surprise your, for example, family, something like that.
+
+These are just some random things, according to this situation that comes to my mind, Ok, surprise your family and the point here is that you have to write headlines that all of them work together, OK? For example, this one will work with all of this. This one will work with all of these, OK, because Google ads will try to mix them and see which one will deliver a better result and, um, let's say, for example, best summer gift, um, more than, for example, 500 sales this month, for example, something like this, something different, and as you can see now, it is marking it as good headline. OK, so for example, this is enough, but I suggest you go as much as you can.
+
+It will give you, for example, I'm not sure, but there is a limit for it write up to that limit. OK, then we have a description, description 1, for example, description 2 and let's add more description, description 3.. for description, for example, you can add up to four descriptions only, but because I didn't write description, you see, it's not marking it as very good, OK? and also, as you can see here, it is showing us the example, how it will look OK, for example, headline one create best high quality, stuff and so on. This is on mobile view and on desktop and that's it. We just created a responsive ad and when you are done Let me just add URL, for example, Pouyaeti.com and store T-shirts Ok, save the ad.
+
+So as you can see, here it is, it is ready and when you run this ad, it will start to use machine learning to show different type of ads, different type of combinations and later in the overview, it will show you, for example, which one is the best one from this group. This way, not only you can create the best possible ad, but also you will learn a lot of different tips along the way when you are creating a responsive ad. OK, as I mentioned it before, it is exactly the same for other types like display ad and all you have to do is select the campaign, go to Ads Extension's and click on this plus, create responsive ad, Ok. That's all you have to do.
+
+So again, if you have any question about it, write it down for me and quickly, let's take a look at the audience part before we go to the next lecture. So here we are. Let me see. Audience manager. I forgot to mention it before, so let's say you want to do remarketing show ads to people who already visited your website.
+
+OK, so you have to come here. Audience lists, click on this plus, for example, here there are different versions, website visitors, app users, YouTube users, customer lists. If you have a list, you can upload it here and the combination. OK, so for example, I'm going to click on website visitors. So here, write down the name, for example.
+
+Um, Pouyaeti visitors. This is just for yourself to remember. Visitors of a page, match any rule group here, a visited page must match every rule in this group. URL contains that. For example, let me take this URL here and write it down, OK? and then initial size include people from the past 30 days, membership durations, 30 days and description.
+
+You can add a description for it and when you're done. Click on Create Audience and that's it. So now you have created the audience, but when you click on it, as you can see, there is no information. That is why, it is not connected to our website. So how you can do it here. We have audience insights and source click, If you click on Audience Insight again, it will show you that you need to add a source to it, so you can either click here or click on audience source.
+
+So from some place you have to target and track people. The first one is Google ads tag, Google Analytics, Google Play and so on, YouTube. So the first one, I'm going to set it up. Google ads tag. So set up the tag and here we have two option only collect general website visits. So I'm going to click on this one.
+
+The other one is about some specific page of our website here. There are some advanced options, which we will not talk about it right now. I'm going to click on Save and Continue and here there are several options. For example, email the tag, install the tag yourself or use Google tag manager. OK, so if you have access to your code or if it is a WordPress, you can just click on this one and select the tag, select the code that is written here and pasted on every page of your website.
+
+For example, you can put it in the head tag of every page or in the header or in the footer, so you can have it on all of your pages. This way, Google ads will track all the people who visited your website and again later you can target these people and show them different kind of ads. So that was all about this lecture. If you have any questions, don't forget to write it for me and if you are ready, let's go for the next part.
+
+================================================================================
+FILE: S42_L452_Section documents.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Google ads
+Lecture 452: Section documents
+======================================================
+
+No Transcript Available

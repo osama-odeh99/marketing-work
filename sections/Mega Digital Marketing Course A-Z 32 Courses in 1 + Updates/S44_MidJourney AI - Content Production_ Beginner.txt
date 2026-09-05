@@ -1,0 +1,245 @@
+################################################################################
+# S44: MidJourney AI - Content Production_ Beginner
+# Course: Digital Marketing Strategy
+# Total Lectures: 8
+################################################################################
+
+================================================================================
+FILE: S44_L465_Setup preparations.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Beginner
+Lecture 465: Setup preparations
+======================================================
+
+All right. So welcome to this lesson. In this part we are going to learn how we can set up Midjourney and begin using it. So here we are in the midjourney.com. You can click on the resources of this lesson. Or go on Google and just write down Midjourney and come to this page. And here we are. There are a couple of buttons at the bottom of the page.
+
+If you pay attention here we have Get Started which later we will talk more about it here there are the documentation of how we can use Midjourney. But as I said later, we will get to this part. We have showcases. I will talk more about it. You can see the work of other people, what they have created and how did they create those images.
+
+It's very useful. And on the right side we have Join beta and sign in. Now if you have a discord account, you can click on Sign in and write down the credentials of your discord account. So if I click on sign in. As you can see, it will jump on discord website. discord.com. At the beginning of this course, I invited you to join our discord group for this course, and if you already did that, and if you already have an account, you can simply come here and write down your email or phone number and your password and click Log in.
+
+Okay, so after you created your discord account you can come here and click on join the better. Now one thing let me tell you you can have access to the discord platform through browser or through their desktop application. Right now I have their desktop application and I will show you in a second. So if you come here, click on join the better.
+
+It will jump into discord app. Okay. And here we are. This is Mid-journey server Mid-journey group. We can say and right now we are here. Okay, so in order to use Mid-journey, you can simply scroll down and come to one of these challenges newbies for example. You can come here. As you can see, these are the work of other people.
+
+Okay. And we will get to that in a moment. But quickly, I just want to show you how you can use it. So I'm going to scroll down to the bottom of the page. And here in the messages part I'm going to write down slash okay. And then imagine okay. So when I write this. Let's select this command. Then it will open a prompt for me.
+
+And here I will be able to write what my image should look like. So I can say, for example, an old man. Sitting on a chair in a cafe. Okay, so nothing else. Just imagine. Then press enter, then write down your prompt. I'm going to press enter. It will take a couple of seconds or maximum minutes to start loading what I asked it to.
+
+So here it is, the started. I'm going to fast forward the process. All right. So what we requested is ready. As you can see, an old man sitting on a chair in a cafe and it was requested by me. And if we open it, it would look like this. If you want to look at this picture in a bigger in a larger size, you can click on Open in browser and it will open it in browser.
+
+And now you can zoom in. As you can see it's very detailed. And there are really good images, but there are some settings that in the upcoming lectures, I will tell you how to set these settings to receive an image look like this. Like photography, right? Right. So that was all about setting up our account and getting started with using Midjourney.
+
+On the next lesson, I will show you how you can do this more private and organized. So that was all for this lesson. See you in the next part.
+
+================================================================================
+FILE: S44_L466_Private & organize.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Beginner
+Lecture 466: Private & organize
+======================================================
+
+So one of the problems of using Midjourney like this, using newbies channels is that every second, as you can see, every couple of minutes there are tens of new images posted by other people. Right. It's so crowded and if you want to find your own work, it would be difficult. Now how we can do this more organized and more private.
+
+So you can come here. Click on this plus sign. Add a server. And then select Create My Own and then select for me and my friends. Here we can select a name for your server. I'm going to select I course. You can select whatever you want and you can upload an image. If you don't have it it's fine. You can do it later.
+
+Click on create. And then here, as you can see at the top, this server or this group was added, right. So one of the things that we have to do right now is to add Midjourney bot to our server. All you need to do for that is to come here at the top left side of the screen, click on this arrow. In this dropdown menu, select Server Settings.
+
+Here, scroll down to App Directory. Okay, click on App Directory. Here inside the search bar, write down mid-journey. Okay. And then press enter. And here it is. Mid-journey bot. Just select it. And then click on Add to Server. Okay, let me make it bigger. It's not getting bigger anyway. Click on Add to server and then click on continue again.
+
+Authorized. Verify that you are human. And that's all. Okay, so close this and close the settings as well. As you can see here it is written Mid-journey bot appeared. So if I come here to the command bar, if I write down a slash, imagine as you can see the prompt, the command appeared the same way that it appeared inside the Mid-journey server.
+
+If I select it now, I can write a prompt and create an image here as well. So I'm not going to do that right now. Because I want to make it more organized. So on the left side you can create different categories and different channels. Now I strongly suggest to organize your work. You can do it based on your projects or generally based on the way you want to use it.
+
+Here I'm going to click on this Create Channel Plus. And here I'm going to select a name practice. Okay. You can do the same. Then click on Create Channel. Now here. As you can see before we were in general, now we are in practice. You can if you want to do practice you can come to this channel and practice.
+
+You get different projects. You can come here, create a channel for each of them to keep your work much more organized. So whenever you want to find something, you can do it easier, right? There are other ways. For example, some people suggest that you can come here to your direct messages. Select Mid-journey bot and write the imagine command here.
+
+But this is not very organized because you have only one page here, but here inside the server that we created, you can have multiple channels, multiple categories the way you want it. And this is much better if you ask me. So that was all about this lesson. And the next part. We will learn more about Mid-journey and how we can create cool images with it.
+
+So see you on the next one!
+
+================================================================================
+FILE: S44_L467_Free & paid.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Beginner
+Lecture 467: Free & paid
+======================================================
+
+Welcome to the next lesson. During this part we are going to talk about the subscriptions and how mid-journey calculate how many photos you have created and how many more you can create based on your account type. So the first thing that you need to do is to come to Mid-journey dot com slash app. Okay.
+
+Or if you come to homepage here it will come to this address. You can also click on the link in the resources to visit the same page, but it will be with your own profile. If you don't see this, simply just click on Sign in and then you will be able to see this page but for your account. So the first thing that I want you to do is to come to manage subs okay.
+
+So sometimes it check the connection and let me make it a little bit smaller. All right. So as you can see this is my plan I'm on basic plan. It is a paid one. So if we come down you will see something like this. This is basic plan a standard plan and pro plan. Now if you look at the information under it on the basic plan you can create about 200 minutes.
+
+So mid-journey calculate the time it is spend to create images for you. And based on that they will charge you right. For example, for a standard plan, they are giving us 15 hours of fast generations and for pro plan 30 hours. Okay, so when you create your account for the first time, you are on free version and you can I think as far as I remember, you can create something around 15 to 20 images and then it will stop you and it will ask you to go on a paid plan.
+
+Okay, so if you are on a free plan, you should know that after generating around 15 to 20 images, Mid-journey will stop the bot for you. And then you have to change your plan in order to keep using it. So let's jump on our server in discord. Okay. And here let me make it bigger and let me remove the right column.
+
+So one of the things that you can do to understand how many more minutes or how many more images you can create, you can come here to the server that you created, which has access to the Mid-journey bot, and write down a slash info. Okay. It provides info about your profile. So if I press enter, it will tell me that my subscription plan is on basic.
+
+I have fast mood images. I will tell more about the fast mood later as we get to the setting part. And then the visibility mood is on public again. I will explain this in the setting part. After that fast time remaining, it's about 160 minutes remaining from the 200 minutes they gave me. So almost 80% of my account left and I can use it.
+
+And at the end of the month they will reset it and I can start using it again. So the lifetime usage is about 186 images, about two hours. Okay, I have used it. I have used zero relaxed images about relaxed images. Again I will explain in the setting part. Okay. So here when you write down a slash info it will give you some information about your account.
+
+You can go ahead and try this on your on your own account in your discord group and see how many more minutes you have left from your. If you are using a free plan, how many more minutes you have to to generate images. Okay, so that was all about the information you may need regarding your subscription and how many more images you can create. And on the next lesson, we will start generating our first image and learn how we can do that, how we can upscale it, and so on.
+
+So let's go for the next lesson.
+
+================================================================================
+FILE: S44_L468_Generate image & upscale.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Beginner
+Lecture 468: Generate image & upscale
+======================================================
+
+All right. So let's create our first image. The way to create an image or generate an image we have to use the command imagine. So I'm going to write down a slash. Imagine. Okay. And then we have to write a prompt for it. And the way that Midjourney create an image is that based on the keywords or the words that we write inside the prompt, it will generate an image.
+
+So whatever I write here, based on those words, an image will be generated. So if I write down for example flowers beside. A river. Okay. It will generate an image based on each of these words. Okay. It will go through all of these words and then it will generate four images. So if I press enter usually it will take a couple of seconds or maximum one minute or two to generate the image okay.
+
+Right now it is waiting to start. And after for example a couple of seconds. You see it went on fast. So as you can see here, it's written fast and how much it generated. You see it is generating the images 46%. And when it is on fast mode, it tries to generate the images as fast as possible. Okay. But if you upgrade your account to other plans like a standard plan and pro plan, it has another option which is called relax I think here.
+
+Yeah, here it is. Unlimited relaxed generations. Okay, so it has 15 hours of fast generations. Meaning when you send a request to generate an image, it will start in a couple of seconds. Okay. But if you finished that 15 hours you have relaxed generations. It means you can generate as many images as you want, but it will not has the priority.
+
+It means it may take longer to create them. So that was all about the fast that I mentioned in the previous lesson that I will explain later. And as you can see, this is the image that it was generated by Mid-journey. So if I click on it, you can see there are four versions here. And under it it's written open in browser.
+
+If I click on open in browser it will open it in my browser. And then you can zoom in and see the images with more details. Okay. As you can see, it's like, um, like a painting, right? It's like art. So I'm going to close it and let's go back to Mid-journey. And under the image, as you can see, there are several buttons U1, u2, U3, U4 and v1 v2 up to v4.
+
+Okay, so the way it works is that each of these images has a number. This one on top left is number one, this one is number two, this one is number three, and this one is number four okay. So it's it starts from top left side. Go to right then the second row again go to right. So if I want to up a scale image one I have to click on this button.
+
+If I want to up a scale this image I have to select U2. If I want to upscale this one I have to select U3 and U4 for this one. Now what does V1 to v4 mean? So let's say I like this image okay. The first one which is number one, but I want other variants of it. I will click on v1. Let me show you if I click on v1.
+
+Again, it will take a couple of seconds to start and then it will create similar images to the first one, but with small changes, right? You see it is generating it, but as you can see, there are small differences. I will fast forward till the image is ready. All right, the image is ready. And if I open it, let's open it in browser.
+
+So as you can see they're very similar right. But for example here we have on the second image we have more flowers. The trees are a little bit different but the main concept is very similar. Okay. We have pink flowers in front and then we have the river almost the same way. Right. So if you like an image but you want to make some changes, you have to do it like this.
+
+Now let's upscale one image. For example. Let's upscale this one. The second image. If I click on you two, it will upscale this one. So let me show you one thing until it's ready. And if I click on it. It made this image in the bigger size. Okay, it's ready and I can use it. But let me show you one thing. When you upscale an image, if you go to your home when you upscale an image, after some time, the image will appear here.
+
+So other people who come to your page, they can visit the images that you upscaled. Right. So I wanted you to just know about that. And there is there was another button here and it's this one okay. So when you write a prompt but you don't like the result at all okay. You can click on this one and it will regenerate everything from a scratch.
+
+Okay. Let me show you. If I click on this it's like that I wrote I write this prompt all over from the beginning again. So you see it will now regenerate for other images beside this one that it it generated at the beginning. Okay, so let's go down. I will fast forward till the image is ready. All right, the image is ready.
+
+And if you look at it, it's completely different. The whole idea is different from the other ones. And if I open, for example, this one in the browser and let's open the other one. The first one. Yeah, it was this one. In the browser as well and compare them together. This was the first image that it created, the first four variants, and these are the second four variants that it created.
+
+You see it's completely different in different area, in different environment. Okay. So any time that you want to have more than the four variants that you received in other concepts, you can click on regenerate again right this button. So that was all about generating an image and upscale it. And the next lesson we have a practice that I'm sure you're going to like it.
+
+So see you in the next lesson.
+
+================================================================================
+FILE: S44_L469_[Practice] - Generate server image.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Beginner
+Lecture 469: [Practice] - Generate server image
+======================================================
+
+Welcome to the first practice. In this chapter. So in this practice I want you to generate an image for your private Midjourney discord server. Okay. So earlier we created a private discord server for generating images. And I want you to create an image for the for this server. Okay. So we can use it for our server.
+
+And you should create this image based on the name of your server, whatever it is or whatever it does. Okay. But here we will have an example. Example name server will be for example AI image generator or artificial intelligence image generator. And here are the steps. So use the related keyboard okay to generate your image.
+
+Then save the image okay on your computer. And after that upload it on your discord server okay. It's very simple, but I want you to practice to get better at the process. So if you are ready, pause the video and begin the challenge. All right. So how was it? Did you manage to complete the challenge? So let's do it together.
+
+First of all, here we are in our server and I'm going to go to the server settings. Right. My server name is course but I'm going to rename it to for example let's say let's write AI Image generator okay I'm going to save changes and I'm going to close it. Now it is AI image generator. Now let's create an image as an icon or as a thumbnail for this server.
+
+So I'm going to come here and write down slash imagine okay. And then I'm going to write down artificial intelligence image generator as my as my prompt okay. So I'm going to press enter. And I will. Fast forward to the images. Ready. All right, so the image is ready. But if you pay attention, these images are not very good for a thumbnail of a server, right?
+
+They are so complex, so many details and it is hard to understand. If you look at, for example, the servers that I'm, I joined right now, you see all of the icons are very simple and very clear. So probably the result that you received would be different with the result that I got. But I want you to practice using the right keywords to get the result that you want in this lesson.
+
+So let's try again. So we want something that shows it's about a machine that is generating or making an image or images. Right. So we want an icon or thumbnail like that. And and we want it to be minimal right. We want less details. Not so many details like what we have here. So I'm going to try again. Write down slash.
+
+Imagine. Okay, but this time I'm going to write down for example machine. Printing image. Okay. But I'm also going to add another keyword which is minimal. Okay. When you add minimal, it will decrease the amount of details and it will generate several images with less details. Okay. And with empty spaces. So let's press enter.
+
+I'm going to fast forward till this image is ready. All right. The image is ready. And as you can see, the word minimal made a lot of changes, right? We have a lot of empty space around our objects, and it's much better to use these images for a thumbnail comparing to these images. Right. And as you can see for example, this one is not so bad.
+
+It's a printer. We are going to use it for now. But as we go forward during the course, when we learn new things, we will be able to create better images for our private server. Okay, so I want to upscale this one, which is number three. I'm going to click on new three. And again it will take a couple of seconds to prepare it.
+
+Now it's ready. There are two ways to save it. Either come here and right click and select Save Image. Or you can go to the browser okay. And then save the image okay. Both ways work. So I'm going to save it. And then let's go to my server here. Go to the. Go to the settings. And here click on this icon, change icon and select the image.
+
+Okay save changes. And as you can see, the icon for our private server has changed. Okay, so that was all about this practice. And the next lesson we will talk more about the other options to generate better images. So see you in the next lesson.
+
+================================================================================
+FILE: S44_L470_Version & style.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Beginner
+Lecture 470: Version & style
+======================================================
+
+Welcome to the next lesson. During this part we are going to talk about the settings we select for our Midjourney bot. So let's come here to the to the message bar in discord and write down a slash settings okay. And press enter. So when you select the settings, it will bring some options for you. Right now that I'm recording this session.
+
+What we have here is for example Midjourney version 123 up to 5.1. Okay. Then we have raw mode, G4 G5 and some other options that I will explain as we go forward. In this session, I want to focus on the first two raw, the Midjourney version, the raw mode, and what is Nietzsche. So let's focus on Midjourney version first.
+
+So the lower versions it will be a little bit faster, but the image that it will generate will be in less quality, less detail. If you want realistic images it will be less realistic. You understand you get the point right. So by default it will be on the final version that you are using or you can select it.
+
+And at the end you see here it is written. Adjust your setting here. Current suffixes. Dash dash v 5.1 okay, you can write this at the end of your prompt, but right now that I have selected clicked one time on Mid-journey 5.1, it created this suffix at the end of my prompt. Okay, if I click on reset okay, it will remove the suffix.
+
+But if I select for example Mid-journey 5.1, it will add this suffix. So let's generate an image with this setting and then change the settings and see how the images will be changed as well. So I'm going to write down slash imagine. And for the prompt I'm going to write down flour. On the table. Okay. So I'm going to press enter.
+
+And if you pay attention at the end of my prompt this suffix added dash dash V space 5.1. This is telling our bot that with which version of Midjourney we are using right now. Okay, so I'm going to fast forward till the image is ready. All right, the image is ready. And if I open it in browser. You can see all of these images are more or less like an artwork, right?
+
+It's like a painting. It's not realistic. So how we can do that? Let's come here to the settings again. You can write down settings again inside the message bar, or you can use the settings that you entered previously. So here we have an option which is called raw mode. If I activate this at the end of my prompt, it add another suffix which is called dash dash style space raw.
+
+Okay, so what it does is that it will remove any effect that it may have on these on images that it will generate. Okay. So let's use the same prompt that we did earlier. So I'm going to write down imagine. And inside the prompt I'm going to write down flower on a table and press enter. Now if we look at the prompt now we have a style raw at the end of the prompt as well, in addition to what we had before.
+
+So I'm going to fast forward till the image is ready and then we will compare it together. All right, the image is ready. So if I open it in browser so we can compare it. As you can see it looks more realistic, right. For example look at this one. It's more realistic. If we come down this one is just on the table.
+
+This one is in a glass of water. You see, it's not like painting or art. So it will remove any effect or any filter on the image. If we compare these two. For example, let's compare this one okay. On the. Right side with this one. Okay. So as you can see, it's very realistic here. But here it's completely like painting.
+
+Okay, so if you want to get more realistic images, you should always use the raw mode. Okay so let's try Niji. So you can understand how the images would look like on Niji five. Okay so let's write the same prompt again. Imagine. Flour on the table. And now here as a suffix we have five. And the thing is that when you select Niji it doesn't have any raw mode, right.
+
+Okay. That raw style is only for Midjourney versions okay. For Niji it doesn't have that. So I will fast forward till this image is ready. So the images are ready. Let's open it in the browser. And as you can see now, it's like a cartoon, right? Okay. You see, it's this one with raw soil is realistic. This one was like artwork, like painting.
+
+But this one, it's like cartoon. Okay, so if you want to create images like this, put it on. If you want. Realistic. Put it on raw mode if you want like painting, just turn off the raw mode. But select the. Mid journey version that comes last. Okay. For example, in my case it is mid journey 5.1. Okay. And I usually because I like realistic and mostly I use realistic images I turn on raw mode.
+
+Okay. So that was all about the first row in the settings. And if you have any question, write it down for me. If not, I strongly suggest you to practice a little. And with practicing you get better at what we have learned till now. So if you are ready, let's go for the next lesson.
+
+================================================================================
+FILE: S44_L471_Blend.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Beginner
+Lecture 471: Blend
+======================================================
+
+All right. So in this lesson we are going to talk about the blend command. So let's come here and write down slash blend. Now what blend does is that it will mix two images or more together. So here I have two images I'm going to click on image one which is this cupcake. And then image two, which is this cute monster?
+
+Okay. And if you look at here at the bottom of the prompt, it's written plus four more. If you click on it, an option will appear. The first one is dimensions. You can specify the dimension of the image that you want to generate, which later in the next chapter I will provide more information. Then there are image three, four and five.
+
+So in general you have the ability to combine five images together. But right now I'm going to just let it be as it is just combining or mixing these two images and press enter. So let's wait till the image is ready. The mixture of these two and I will fast forward till the process is done. All right. So the images are ready.
+
+And as you can see they look very cute. So the blend command will mix two or up to five images together. Right. So you can try it yourself. Upload different images two or more images using the blend command and see the result for yourself. So that was all about the blend option. And on the next lesson we will talk more about the explore page.
+
+So see you on the next lesson.
+
+================================================================================
+FILE: S44_L472_Explore.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: MidJourney AI - Content Production_ Beginner
+Lecture 472: Explore
+======================================================
+
+All right. So till now we have learned the basics of Midjourney. And here there is a page called explore. I want you to visit this page because you can learn a lot of things from here. On this page you can see all the images, the hot images or rising or top images from other people generated and what the prompt, what was the prompt they used to generate these images.
+
+For example, if we come here, if I click on this image. I scroll down. This is the prompt that this person used to generate this image. And if you look here, these are the four first images that from that one of them was selected which is this one. So if I click on it we can see all the four images. And here is the prompt they used.
+
+So if I select this myself okay. So copy it. Okay, let's go to Midjourney and write down. Imagine. Okay. So if I use the same prompt that this person used, more or less, I have to receive the same result more or less close to this game. The only thing which will be different will be the size, the aspect ratio of the images, which on the next chapter I will talk about it.
+
+It's here in the settings, but I didn't want to mention it here. Later in the next chapter we will talk more about it. Okay, so as you can see, I'm getting more or less the same result as he got here, but only the only difference is the aspect ratio of my images. Mine are a square size, but here it's different.
+
+Okay, so I'm going to fast forward till the images ready. All right. So the images are ready and let's open it in the browser. And if you pay attention, the style, the character, they're very similar to what this person had here, right? So if you want to create the same thing or if you see something here, which is interesting, you can look at the prompt and learn from this prompt.
+
+Okay. If you, for example, like this image, or if you want to use this image for your business for some specific project, but you want it a little bit different, you can use the same prompt, but make some changes to receive the different result that you require. Okay, so you can come to the explore page and go through the images and learn more from the prompts that they wrote. Okay, so that was all about the explore page I wanted you to learn.
+
+And on the next chapter we will talk more about the different commands and properties that you can use to make changes on your images. So that was all about this lesson. If you have any question, write it down for me. If not, I will see you on the next part.

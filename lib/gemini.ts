@@ -1,5 +1,5 @@
 const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim().replace(/['"]/g, '');
-const EMBEDDING_MODEL = process.env.GEMINI_EMBEDDING_MODEL || 'models/gemini-embedding-2';
+const EMBEDDING_MODEL = process.env.GEMINI_EMBEDDING_MODEL || 'models/gemini-embedding-001';
 
 export async function generateGeminiEmbedding(text: string): Promise<number[]> {
   try {
@@ -26,12 +26,48 @@ export async function generateGeminiEmbedding(text: string): Promise<number[]> {
   }
 }
 
+const OPENROUTER_API_KEY = (process.env.OPENROUTER_API_KEY || '').trim().replace(/['"]/g, '');
+
 export async function generateGeminiResponse(
   systemPrompt: string,
   userPrompt: string,
   temperature: number = 0.7
 ): Promise<string> {
-  // Prioritize active and available 3.5 and 3.6 generation models
+  // 1. Try OpenRouter first if available as it is fully tested and verified
+  if (OPENROUTER_API_KEY) {
+    try {
+      const orRes = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+        method: 'POST',
+        headers: {
+          'Authorization': `Bearer ${OPENROUTER_API_KEY}`,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          model: 'google/gemini-2.5-flash',
+          messages: [
+            { role: 'system', content: systemPrompt },
+            { role: 'user', content: userPrompt }
+          ],
+          temperature
+        })
+      });
+
+      if (orRes.ok) {
+        const orData = await orRes.json();
+        const content = orData.choices?.[0]?.message?.content;
+        if (content && content.trim()) {
+          return content.trim();
+        }
+      } else {
+        const errText = await orRes.text();
+        console.warn(`OpenRouter returned status ${orRes.status}:`, errText.slice(0, 150));
+      }
+    } catch (orErr) {
+      console.warn('OpenRouter call error:', orErr);
+    }
+  }
+
+  // 2. Direct Gemini Google AI Studio API fallback
   const models = [
     'gemini-3.5-flash',
     'gemini-3.6-flash',

@@ -56,7 +56,7 @@ def import_json_dump(json_path: Path, target_dir: Path):
 
 
 def main():
-    default_input = "course data" if Path("course data").exists() else "data/raw_subtitles"
+    default_input = "sections"
 
     parser = argparse.ArgumentParser(
         description="Production-Grade Udemy Course Transcript ETL Pipeline for Qdrant & PocketBase."
@@ -101,6 +101,12 @@ def main():
         "--upload",
         action="store_true",
         help="Upload processed Knowledge Chunks to Qdrant Vector DB & PocketBase using Gemini Embeddings"
+    )
+
+    parser.add_argument(
+        "--reset-db",
+        action="store_true",
+        help="Clean/reset target knowledge collections in PocketBase and Qdrant before uploading fresh data"
     )
 
     parser.add_argument(
@@ -216,7 +222,7 @@ def main():
                 ) for c in raw_chunks_data
             ]
             uploader = CloudDatabaseUploader()
-            uploader.upload_all(chunks_to_upload)
+            uploader.upload_all(chunks_to_upload, reset=args.reset_db)
 
 
 if __name__ == "__main__":

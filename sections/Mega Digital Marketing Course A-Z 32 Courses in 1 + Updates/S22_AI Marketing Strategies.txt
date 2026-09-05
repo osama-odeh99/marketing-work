@@ -1,0 +1,381 @@
+################################################################################
+# S22: AI Marketing Strategies
+# Course: Digital Marketing Strategy
+# Total Lectures: 6
+################################################################################
+
+================================================================================
+FILE: S22_L312_Introduction.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Marketing Strategies
+Lecture 312: Introduction
+======================================================
+
+Welcome to the next part. During this chapter we are going to learn something we can call AI marketing, or we are going to use AI for marketing strategies. Advanced marketing strategies. Okay, so along the way, as we go forward, I will add new lectures to this chapter based on the new changes in the AI world.
+
+But till now I have prepared couple of lectures for you which can make your work as digital marketer much easier. And also using these strategies AI marketing, you can receive much better result for your marketing campaigns. Okay, and these lectures are. I try to make them simple, but it may be a bit longer comparing to the other lectures we had in this course.
+
+So get ready for an exciting journey together.
+
+================================================================================
+FILE: S22_L313_Target Audience Research.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Marketing Strategies
+Lecture 313: Target Audience Research
+======================================================
+
+Welcome to this lecture where we are going to talk about target audience. Now before I when we want to, uh, do a market research and find out about our target audience, create a buyer persona, go deep into these, uh, all of these information about our potential customers. We had to do a hard research ourselves. We had to do surveys.
+
+A lot of them. We had to go online or visit different platforms to find out some information, to maybe guess what kind of potential customers we are looking for. Right. But after I came out, now we can do this much easier and a bit safer with AI. So what we are going to do is to go on one of these AI models like ChatGPT or cloud, which we are going to use these two in the next upcoming lectures.
+
+And based on the product that we have AI models have some good information about the potential target audience, about the potential customers fit for our business, fit for our product. And now we can use the help of AI models to find those informations. So I'm on ChatGPT and let's say my product is this course that you are in. Okay.
+
+AI marketing or digital digital marketing course let's say. Okay. So I'm going to mention what is my product and ask ChatGPT to provide a deep demographic about the potential target audience for my product. All right. So simply I mentioned that my product is a digital marketing course sold on Udemy, and I want you to create a deep and complete research about the potential target audience, their demographic, most used platforms, their pain points, and buyer persona.
+
+Let me just add some more to it. Buyer persona and any thing else you think is related to digital marketing and target audience. Okay, so as you can see, it's a very simple prompt. I'm going to submit it. Before we had to, as I said, we had to go on different platforms. We had to look very hard for, um, these information to maybe understand.
+
+All right. Especially if we didn't have a product yet. If we had no sales. Right. Finding this information could be a little bit challenging, right? For example, here the age range 18 to 45. Right. And it gave, uh, more information and description about each part of it. Okay. And if I provide more information about my product, for example, you just use the same prompt as I wrote here.
+
+And, um, if you don't, if you're not happy with the result, if you don't like the result and you think it's it needs more work, you can come here and provide more information about your product. For example, the language is this okay? The price of it is this. Um, our main point in this digital marketing course is to do this.
+
+Okay. Our lectures, our chapters are about these things. Okay. Anything you can add about your product, it can help AI models to respond better. So here we have demographics. Right here we have most used platforms like social media Instagram and I think it wrote most of them now for example I'm not happy with this result Instagram Facebook LinkedIn.
+
+Twitter YouTube. Right. There are too many, right? 12345. So what I'm going to do, you can always go deeper into it. I'm going to say that, um, tell me the top two platforms you think I must do marketing now for this product? For this product which delivers the highest ROI, ROI or return on investment? Okay, so any time that you are not happy with a part of it, you can go deeper into it and ask ChatGPT or any other AI models to complete the research.
+
+Right? So LinkedIn why? Because of these reasons. Okay. And YouTube. Right. And I should tell you these two platforms is exactly since I'm, I have this product in real life, these two platforms are exactly the main platforms which I should do marketing if I want to attract more people to my product. Okay. So I can tell you more or less, more than 90, 85% everything that I models right here for you is correct.
+
+Okay. But at some point, if you don't feel good about part of the answer. You can push it harder or sometimes it gives you the result here, which gives you a better idea of what you should do or what you're facing. So for example, here at point number three we have pain points okay. Many are aware of digital marketing but lack a structured knowledge of essential skills like SEO, analytics, content creation and so on.
+
+Okay. So buyer persona as you know, it's an imaginary, um, target audience, a potential customer, right, that we imagine, for example, we put a name and the age and so on. We go into interest, challenges, goals so we can understand our target audience much better. ChatGPT wrote it perfectly, and we can use it in our marketing campaigns.
+
+Then we have psychographic insights, marketing challenges and content preferences, video content, explainer videos, how to and case studies would help a lot on YouTube, Instagram Reels and Reels and TikTok videos, vertical videos like reels and TikTok. These really help because I have tried them and it works. Now, the reason that I'm explaining all of these details to you is because since I have this product in real life, I experienced it before I models came out. I had to make deep research to understand these.
+
+Or sometimes there was no good response for it on the internet, and I had to test it myself. So I had to create explainer videos. I had to create how to videos on YouTube. I had to create videos on TikTok to understand which type of it works better. But now, because I gathered all this information in one place, you can benefit it much better.
+
+So common objections and so on. It provides deep research. So this was a strategy number one, that you can use AI models to gather the information that you want, right? That you want, that you need based on your product. Now what you can do right now, select some imaginary product, whatever is around you.
+
+For example, a memory card for camera, right? Or um, some other stuff like a smartphone or whatever is around you that you like, you are interested in as a product, as a practice. Go on. One of these AI models doesn't matter which one ChatGPT, cloud, Llama or Gemini, whatever you prefer the most, or whatever you have access right now, you can go on them and practice this, right?
+
+And um, I'm going to just put this as a sample, right, this prompt as a sample in the resources of this lesson as a PDF, so you can download it and copy and paste it. Okay. So that was all about this part. If you're ready let's go for the next lesson.
+
+================================================================================
+FILE: S22_L314_PASE Analysis.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Marketing Strategies
+Lecture 314: PASE Analysis
+======================================================
+
+Welcome to the next lesson, where we are going to talk about the next marketing strategy using AI, which is going to help us a lot and make our work and our success rate much, much. Oh, make our work much easier and increase our success rate. So, um, if you come on one of these, uh, AI models and I suggest you whatever we are going to learn in this chapter, right, in this AI marketing part, uh, you can just practice it in the same, uh, chat with any AI models, okay? Because this way it can understand it better and give us better responses.
+
+So if I come here right now and tell ChatGPT to analyze my target audience based on pace, system, pace, sometimes it may give you a correct answer, sometimes it may not. So let's try it now. Analyze the target audience for this product, meaning the digital marketing course, which I mentioned above here. Digital marketing course sold on Udemy, right?
+
+Analyze it based on paced system. Now let's look at the result with ChatGPT will provide. Oh, this time it got it right. Okay. But sometimes I tried it in different times in different AI models. It didn't exactly get it in the in the first time. So the this system is another way to analyze people, the characteristics of people, and understand what they want.
+
+Exactly. And based on our product, how we should act, how what marketing strategies, what platforms, what colors we have to use to influence them the most. Okay. That's why it's very important. No one talks about this. Usually in marketing courses, most marketers don't even know about this system. But it's extremely helpful.
+
+Now I'm going to try this on cloud and see if cloud can guess this as well. And then I'm going to show you a couple of more strategies regarding this which is really helpful. So I'm just going to I just copy and paste the first prompt for cloud right. And let's wait for it. Now as you may know, cloud has, uh, artifact.
+
+I forgot the name. Artifact, which create files on the right side and will show it to you in a more organized way, especially if you use coding. It will be really helpful. But in this case, uh, whatever file or, um, document we need, cloud can create it very, um, organized on the right side and we can copy it or we can download the file.
+
+Okay. So if we look at the demographics. Right. 25 to 40 years old, let's just yeah, it's a little bit different, right? That's why you can even use a couple of AI models to get a better response. Okay. So this is our research right now. I'm going to come here and copy the same prompt I wrote for Paste System.
+
+All right. And I'm going to write it for cloud and see what kind of response it will give us if it can do okay. Right. So here the paste system it got it wrong. Number one is psychographics. Number two is attitudes and so on okay. So it did it didn't get what I wanted. So now what we can do I have prepared a PDF for you I prompt oh sorry this one paste a structure okay.
+
+It's a very complete PDF. I put this PDF in the resources of this lesson. Now I can not make it longer, so you can download it from the resources of this lesson. And as you can see here we have 22 pages. And you can also read it if you want to learn more about the pay system. I have put down all the required information regarding this system, this structure here.
+
+So here we have introduction to pay system. Here we have characteristics of each pays personality type like practical. Here we have action with all the details examples social emotional and so on right. Content type which is good for each personality type. For example for practical people data driven information infographics how to guides.
+
+Right. So I've put down all the information regarding this system here. Now all you need to do okay. All you need to do is to come here. Now let's come to our. Can I upload a file here? No cloud. We can't. So I'm going to come here on cloud and say I wrote down. You got it wrong. I attached a file explaining pay system, review the file, then analyze the target audience.
+
+I just copy the copy and paste the same thing. So I'm just going to click on attach file here. And then I'm going to attach paste structure for cloud. So cloud can review it and understand everything about it. If it doesn't know and then respond again to what I asked in the first place. So let's give it some time to go through the document and read it carefully.
+
+Write after five 10s it completed right now it got it right. Practical. Okay, so it is telling me our practical target, our primary target, are practical people. Okay. Why, Uh, why? It's a good match. Because practical people are data driven decision makers and so on. Prefer a structural, structured, logical learning environments focused on ROI and stuff like that.
+
+So it's a good fit for a course about digital marketing, right? And then in the second place, my target audience are action people. Okay. And um, it provided some additional I think it provided some information about each of them. Right. Yeah. Okay. So if you come down, it provided a complete, uh, information.
+
+So my primary focus should be on practical and action type of people and uh, supporting some element on social and emotional. Okay. Now I don't want to go deep into this space system, okay? Because it's a very, um, huge topic. And, uh, it's out of the scope of this lesson, right? But if you are interested, you can review the PDF that I put here.
+
+You can review it completely and learn more about it. I'm not going to get into it. But now, based on the analysis that cloud did for me, based on the PDF that I provided, I can understand my target audience better and know what they need the most and how I should. Most importantly, how I should do marketing for this product, right?
+
+Using this, um, price structure. So for example, now that cloud knows about my potential target audience, which they're mostly practical and action people, now I can come here and say, for example, what kind of content I should create for marketing and bring more users for this product. And I can say what colors I should use the most. Okay.
+
+So we can go deeper into it into content marketing and, uh, benefit from AI models to tell you exactly what works so you can do it easily. So here are core colours. It even gave me colour codes. Navy blue, light blue. Still blue right. Dynamic orange. These are all colours which is effective. It's really interesting for me that it gave a colour code.
+
+It's really really good. Let's have a look at the colours. So I'm just going to come to um this website colours.co okay. And I'm just going to copy and paste the colour code to see what um, cloud have selected for us to target these kind of users. And let's go to Dynamic Orange for example. Mm. Okay. Next one.
+
+Supporting colors. Oh, I can use, for example, light grey, deep grey or white as a supporting color, not as main colors. Okay. Right. Right now even I feel this is going to work very good on practical people anyway. Now that cloud knows about the type of my target audience, I can go deep into it and ask anything that I want to do and just double check it with cloud and understand if the way that I'm going forward is correct or not.
+
+So for example, here for content strategy by platform, it is it again mentioned LinkedIn. Right. Again mentioned YouTube, Twitter and for example tweet formats. See quick tip about some actionable advice. Um, did you know this student win? Six is a story, right? So these will help a lot. Um, in marketing, it will make your work much easier.
+
+You don't need to struggle to look for ideas for different campaigns. Uh, right now, for example, I can tell Claude that for Black Friday, based on this type of, uh, target audience, what marketing strategies I should follow to attract more people to grab more leads. Right. For email marketing strategies.
+
+It talked about it here, content distribution mix and so on. And if you also ask ChatGPT more or less, it provides the same responses. Now, uh, let me share one thing with you, since here we are talking about AI and AI marketing. Okay. Um, this is a benchmark for AI models, right? There's a group of people, uh, that test AI models.
+
+And and here they have a leaderboard which you can understand. Which AI model is better at what spec. Right. For example, here we have oh one preview from OpenAI. And we can go deep into it for example for reasoning average which is 68. For coding average it is 50. So if for example, I want to do coding I'm going to use cloth.
+
+Why? Because the coding average is 67 higher than any other AI models right now that I'm recording this lecture. Right. But if I want to do, for example, ask questions about reasoning or about data analysis, I'm just going to use oh one preview, right? But for example, comparing cloth to ChatGPT four or here it is the latest version.
+
+You see the they are closed, but at some areas cloth is better. Okay. So I'm going to put the link to this website as well inside the resources. I'm going to put the link of this website also in the resources. So if you want to use it, you can use it. And finally, uh, we will have the paste structure in the resources.
+
+Also I have prepared another PDF for you okay. These are the prompts that you can use after you found out about, uh, the type of your target audience regarding the paste system. Okay. For example, I can come and say, uh, all you need to do is to just replace these, um, purple parts. Okay. For example, for, um, landing page, I can come here.
+
+Oh, I already asked about colors. Right. Let's come down, for example, for email marketing, I'm just going to copy and paste this part into cloud and just replace some part of it. For example, what type of email marketing campaigns should I create for? Just replace this part with whatever is your product, or if you are continuing in the same chat with the AI model, just write down this product and just let's reorganize the prompt so it looks much better.
+
+And we didn't have anything else, right? Yeah, all we need to change is the product. So I'm just going to submit this now. Uh, cloud will provide good marketing, good email marketing strategies based on my target audience. So write welcome email series. For example, a user may sign up on my website, and right at that moment I can send an email with email automation.
+
+This could be the this could be the subject. Welcome to your digital marketing journey plus three resource insight. So for example, let's say my website is just about digital marketing, but it's still the user didn't purchase the course. Okay. So I can come here and make it clear. So I added this email campaign should be for for a time where a user sign up on my website but didn't purchase the course yet.
+
+Now I'm going to save this and let's look at the result together. So we have five days email series right? Welcome and value. So now you see it changed the structure. Now if you don't like the structure you can keep telling cloud or ChatGPT to change it the way you want it for example. Right. The subjects make it like that, make it like this.
+
+So it has oh it provided three options for subjects. Welcome. Your first step toward what? Thanks for joining. Here is what you need to know. And then content strategy and so on and so on. It has call to actions right. So as you can see you can just use this second PDF. It has a lot of different prompts in different categories.
+
+We have email marketing. Then we have sales funnels right. We have SEO. We have social media marketing both SEO. On the next lecture we have very interesting topic. So social media marketing, content marketing, influencer marketing, analytics and data. Okay, so I have provided 21 prompts that you can use after the AI model.
+
+Analyze your target audience or your potential customer okay. Based on paces. So that was all for this lecture. I hope you enjoyed it. If you are ready, let's jump on the next lecture where we are going to learn another amazing marketing strategy using AI.
+
+================================================================================
+FILE: S22_L315_Web Page Analysis & Optimization.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Marketing Strategies
+Lecture 315: Web Page Analysis & Optimization
+======================================================
+
+Welcome to the next part. During this lecture we are going to talk about website or web page optimization and analysis. So here we are on the home page of my website okay. And as you can see it has some data on it. Now as a digital marketer I may not know exactly. Uh, what should I improve in this page? Okay, maybe I have some ideas, but not 100% sure what I have to do.
+
+So what I can do, I can use the help of AI models to let me know what should I do now? First of all, um, before we begin that part, I continued the same prompts we used in cloud into our ChatGPT, uh, discussion we had and for example, for color, as you can see here, I asked the same thing, right? But here, cloud provided some color codes. ChatGPT didn't provided color codes, but it mentioned the colors right.
+
+So it is a good practice to use at least two of these AI models on the topics that you have doubts in. So what I want to do is that I want one of these AI models, like for example, cloud, to have a look at my home page and tell me how I can improve it. Okay. So what I'm going to do, uh, if I provide the link, it wouldn't understand it.
+
+Okay. So if I just come here and write down this is the link to my website. Please review it and tell me. How I can improve it from marketing perspective. Let me just add more to it. Marketing, SEO, UI, UX. And so on. Okay. So. Uh, if I just paste the URL, I forgot to paste it. If I just paste the URL. Cloud won't recognize it.
+
+ChatGPT also may not be able to recognize it. So if I just come here and try the same thing probably. So, uh, ChatGPT has the ability to, um, search and browse, right? Go on the internet and browse. And it's just provided some information right here. Uh, let's see what we have. Okay. Cloud couldn't do this because cloud cannot go on internet and browse.
+
+Okay. So what we have to do if the AI model can't do it. And of course here maybe ChatGPT wouldn't be able to provide exactly what you need because it may not be able to understand your website. Exactly. So what we have to do is to come here. There are two things that we can do. One is to come here. Click on the three dots.
+
+If you use Chrome or any other. You can just, um, come here on print or use command print command P on Mac or control P on windows. Okay. Just use it and print um, the page that you are in okay. As a PDF. Okay. So this is how my web page looks like right now. If you want to just, uh, go to the setting and make some changes, for example, let's scale it down so we can have all of it in one page, and I'm just going to save it.
+
+Okay. Now, uh, I'm just going to save it on desktop. Now, what is going to happen if I upload this on cloud? Cloud convert this PDF into text so it can understand all the text right? ChatGPT will do the same. They will convert it to text. Let me just try to upload it so it will convert it to text and then it try to understand it.
+
+So I'm just going to copy and paste the same prompt. But now we have a PDF attached to it. So now it should be able to analyze it. As you can see it said I analyzed your website and uh, these are my recommendations okay. So it goes deep into it, but still it cannot um, see all the things. For example, it cannot it may not be able to understand all the little details on my website.
+
+Okay. Why? Because it convert the PDF into text. Now what we can do as a second option I can come here, right click on my screen on the web page that I want and click on View Page source. Okay. Now here we will have the code of everything happen on this web page okay. Now what I can do I can print this one right.
+
+I can print this one. It will be a bit bigger, but we will have all the codes here. Okay. So we'll just I'm just going to save it. I already did it before, but I just wanted to show you here. So we have the PDF for our web page how it will look. Of course when you print it, it may, um, lose some of the colors, especially the background colors, but that doesn't matter much.
+
+Here we have the home page source code. Right? Okay. And there's another thing which I'm going to mention in a moment, but let's come back on cloud right now. I'm going to just copy and paste the same thing okay. But this time I'm just going to attach both files. So we have this PDF from our uh, the print of our web page.
+
+And then the source code. Now cloud can provide much, much better answer okay. So let's submit this. Let's wait for the response. Right. So based on the new files, uh, it is giving us more detailed, right? Even in codes, it is giving us in code. So for example, it is better to change the meta description. Okay.
+
+Um, if you know this, uh, when we are doing SEO on a website, uh, the way it will appear into, for example, search engines like Google, it will have the title, the page title, the name of the website, and under it it will have the description of the page which it is telling me that the description of the page, it doesn't look so good. You can change it to something else. Right? But in the previous part in this PDF, um, cloud couldn't understand, couldn't see the, uh, the meta description for this page.
+
+Okay. That's why it is better to upload both of them at the same time because it can give you much better responses and recommendations. Okay. Or you can do it separately. For example, first upload the print of the page right, then upload the source code. Okay. Anyway, that you feel it's much better. Now on the resources of this lesson, there are there are links to three websites.
+
+Okay. So this is number one SEO Site checkup. This is number two SEO optimizer. And this is number three SEO ability. Right. So for example for this one, if you just run it one time, you can paste the URL of any website you have in your mind. And it will analyze it and tell you how good or bad it is, what are the problems and what should be improved.
+
+Okay, now for example, for this one, if you run it once, then it will not let you to do it again. You have to create an account or make some payments, something like that. But if you just go into incognito, right. New incognito window and it brought it on my other screen, if you just, uh, copy and paste the same URL into incognito, you can do it over and over and over as much as you want.
+
+Okay. So you can run the, uh, we can paste the URL of your website here. Check it. Uh, you're happy with it or not? Um, or if you want to check up different websites, you can close the incognito again, open the incognito again, and, uh, make the research again. So what I'm going to do here, I'm just going to copy and paste this.
+
+Come here and click on checkup. I'm going to also do this on the other websites, paste the URL of my website and wait for their response. So what they are going to do is they're going to do the same thing that we did. but, um, much more professional, right? Especially, for example, these ones are more focused on SEO so they can give us, uh, better responses.
+
+Okay. Even on times how long it took to load some elements. Okay. Here, what we did on cloud it, we couldn't understand these all of these information. So what happened here is that it told me that, uh, it has around 70, 80 checks. Okay. So my web page failed in 13 of them. Five warnings and 56 passed. Okay.
+
+Now I can come down. Uh, these are the issues that I need to fix. It told me all of them. Then here we have some other information. Common SEO issues. It explained all of them. Right. The meta description it brought, uh, it mentioned it here as well. So if we go down, we can see all of them here. Okay, so it has an annoying pop up coming up to distract us.
+
+So these are the things that it passed my website past and was good. But there are some point that there are some problems and we need to fix it. So now what we can do, we can do the same. We can come here, print this. Okay. Print the result of, uh, this audit done by these websites. Now, since this page is a little bit longer, sometimes it take more time to go through it.
+
+Okay. So it has all this information. We can print it, right? I already did here. All right. I already did here. So I printed it and it has all the information. Now I can just upload this on cloud and say this is a report. I got it from a website about my website. About my web page and tell me just how I can improve it.
+
+Make some examples for example. All right. So I mentioned that this is a report that I got from another website auditing my web page. Right. Check my web page. And there are some issues that they mentioned that we need to improve. Now the important part is here I want you to go through the file. Then, um, reorganize the issue based on importance and priority.
+
+So tell me which of these issues are more important so I can fix them first, then tell me how I can fix it and make some examples. Now I'm going to attach the the report here and then submit it to cloud. All right. It went through the report and now it is telling me exactly how I should fix it. Okay. So now again it mentioned the description the meta description.
+
+Mention Mentioned keyboards that needs to be fixed, right? And it went deep on it. Okay. So there may be some parts here. Let me let me go through it and see if we can find it. For example here for picture. Right. Uh, image optimization current issue is that images not in modern formats. Missing alt tags and improper sizing.
+
+Okay. So what we can do to fix that? Okay. So this is the modern format, right. And I as a digital marketer, I have no idea how I should implement implement this on the website that I'm working on. For example, a company hired me. They told me, hey, you as a marketer, for example, fix our website, find out the problems about our website, and fix it so we can, for example, rank higher on SEO, right?
+
+And I have no idea. For example, their website is built by WordPress and I have no idea how to do this. Okay. So number two is about images. I'm going to come here. I'm going to mention for number two, I just mentioned that for number two, which is about images. I have no idea how to fix it on a WordPress website.
+
+Of course, if, for example, it was hard coded like my website, I could just take this example of code, go there and just fix it. Right? But what should I do on WordPress? Okay. WordPress is not like this, so you can always think about it. Try to be innovative and find a different solution. Right now it will think about it and it will tell me that, for example, for WordPress.
+
+Okay. Uh, there are some plugins that we can use. Okay. For example, web P express. These are the steps that I have to follow. Go to my WordPress website, go to plugins, then go to add new search for this, then click install activate and so on. This is the second plugin. This is the third plugin right. So I can use these plugins to do the same thing on WordPress.
+
+So if you are doing marketing on other platforms which are built by different tools, don't panic. Whatever you are looking for, all the information is available with AI models. All you need to do is to just ask. Okay, so that was all for this marketing strategy, which I hope it will help you a lot in your marketing journey, especially when you are.
+
+When you got hired in a company, many different challenges come up, right? Many different issues that you have no idea how to fix them, how to solve them, what you have to do. This way, when you have enough information to provide to AI models and you know how you should ask them, ask these AI models, you will get the answer you're looking for. Okay, so that was all for this lecture.
+
+If you're ready, let's go for the next part.
+
+================================================================================
+FILE: S22_L316_Analyze Feedbacks.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Marketing Strategies
+Lecture 316: Analyze Feedbacks
+======================================================
+
+Welcome to the next lecture. During this part we are going to analyze feedbacks from our customers or our competitors customers. Okay. So this lecture will have two parts. First, if you have a product and if your customers left feedbacks for you, um, we can use the help of AI to understand it better to find out the problems and how we should fix it.
+
+The second part we will talk about another strategy to analyze competitors feedbacks. Okay, so here we are on cloud and I extracted um, tons of feedbacks from my students on one of my courses. Okay. So as you can see um, this is one of my products here. I have the dates of their feedback, the rating and the comments.
+
+Okay. Now some of them are good, some of them are bad. As you can see, there are in many different range ranges from a couple of years ago. Okay. Now let's say I want to understand if our product is doing good. So let's say you are you got hired in a company, right? There are different teams. You're in the marketing team right now.
+
+The product team usually won't have direct, uh, connection with the customers. Right. So it's the job of marketer to pass on these information. So let's say for this product here, um, the production team is a different group, right? I as a marketer, I can come here, analyze these data here, find out the strength points, find out the weak points and problems we have, analyze it and summarize it in a good format, and then send it to the production team.
+
+Okay. As you saw here, there are tons of feedbacks here and going through each of them one by one would take a long time. Or if you want to, just do it yourself, right. Let's find the bad feedbacks. Okay. Here there's a problem. Let me write it. It's gonna take a long time, right? So we are going to use the help of AI to fix this.
+
+First of all. This sheet wasn't as clean as it is right now. I cleaned it a little bit. There were other columns which we didn't need for this lecture, so I prepared it inside Google Sheet. Okay. Um, you can do the same if you have a list of feedbacks from your products or the company that you work in, and you can prepare it this way, that you have the comments right and the rating, the rest doesn't matter.
+
+Even the name or the date doesn't matter. So what I'm going to do, since this product was updated over and over, I'm just going to, um, target the feedbacks for the past year. Okay. So I'm just going to come here and I'm just going to select these two columns, and I'm going to come down until here on the left side where we have date I get to January 2014 okay.
+
+So I'm going to come here. All right. Here it is. All right. So now I'm just going to come here to files. Go to download go to PDF. And here instead of current sheet I'm going to select selected cells. Okay. So now we only have the feedbacks right. And the ratings. So I'm going to export this. And now let's jump into for example ChatGPT.
+
+And here I'm going to upload this this PDF. Let's come to the resources Analyze Feedback. And here are the feedbacks. Okay. Now what I'm going to do I'm going to mention what these feedbacks are and what I want. ChatGPT ChatGPT to do for me. So I wrote down here are the feedbacks for our digital marketing course for 2024.
+
+And I want you to analyze them, find the strength and weak points, and then list them in the order of importance or priority. And for weak points or problems we have, let me know how I should fix them and make some examples. Now ChatGPT will go through the list, right? And here are the strengths. So here we have clear and understandable explanations which students were happy with it.
+
+Comprehensive coverage of topics and so on. Okay. Now this part it's really important for the production team. So my job as a digital marketer is to pass on these information in a could summarize understandable format to that team. Right. So part of it is outdated content. Video length and delivery speed.
+
+Right. So we can work on that. Maybe increase the speed a little bit or um, the video length. Some of them are long, some of them are very short. Maybe we could come to an average point, right. Lack of details. Technical issues. Right. So I can go through these. Right. And now it is really, uh, simple and understandable comparing to this massive list we had here.
+
+Right. So it's easier to analyze and understand it. So as you can see here, it wrote also some explanation for example for video length and delivery. Uh, the importance is medium right. For the solution, offer a speed up option which we already have. Now this is the this is really important. Some of these problems, you already fixed it.
+
+Some of these problems are already addressed. But you have to understand why, um, this issue exists if you already solved it. For example, we have a speed up or a speed down option on the videos, right? So probably if someone or some users, uh, have issues with the speed, probably they don't know about that speed up or speed down option.
+
+So my job as a digital marketer is to inform them that all right, this option exists. Right. So the problem is not having the option. The problem is information. Right. So you have to analyze it yourself this way. And for example we have divide the length of the lessons. As I mentioned we can divide them into smaller pieces or make them on the sweet spot.
+
+Right. So this way you can analyze your feedbacks, the feedbacks that you got from your customers. And here is the final list. Now, uh, it is also really important and really helpful for us to understand the feedbacks of our competitors. For example, let's go on Amazon and let's just select a random product okay.
+
+I'm just going to come to for example here to gaming accessories and randomly go on one of them which has a lot of feedbacks, this one. So this product has 46,000 feedbacks with the average of 4.6. Right. I'm just gonna jump on the feedbacks. I can come here and click on this one star. And here it will filter the feedbacks for me. and I can go through them.
+
+Right. So here we have the one stars, right. And there are tons of text here. What I can do I can either I can come and for example let's come here and just select all of these. Right. Come down till for example here. Right. I can either select them okay. If you want to see more feedbacks you can just select them right.
+
+And just copy go to a Google doc or something right. And paste them right. So the important thing is the information here or the text. Don't worry about the images or stuff like that. You can do it this way and add more feedbacks to it. Right? I can go to the next page and select the text, add it to the file, select again, go for the third page.
+
+Fourth page Right? And finally, when I'm happy with it, I can come here and download it as PDF and then upload it on ChatGPT. Or if the first page is enough for me, I can come here, right click on the text, okay, select the text and then select print. This way you will be printing only the selected part okay as a PDF.
+
+So I'm going to save it as a PDF. And let's go to a new ChatGPT. Right. And here I'm going to upload the file of the feedbacks we just got right. And then here I will mention that right. These are the feedbacks, the bad feedbacks about this specific product from one of my competitors. I want to understand why people are unhappy with this product so we can fix these issues.
+
+If we have the same problems on our product or on our marketing. Okay, so I'm going to come here and write down. So I wrote these are the bad feedbacks from one of our competitors product okay, which is about a gaming keyboard. And I want to understand what are the issues and the problems and why people had bad experience with this product.
+
+Then I want you to organize all of these problems in the importance or priority order, right, and tell me how I should avoid facing these problems on our own product. Okay. And also how we should do marketing, how we should market this, our own product so we don't so we don't face these issues. Okay. So I'm just going to submit this.
+
+And all right. So the first problem inconsistent or unresponsive keys right. The issue is the issue is that many users reported unresponsive keys. Right. So some keys are not working well. So that is the problem of production. I can pass this to our production team. So make sure that all the keys are working perfectly fine all the time.
+
+Poor lighting memory, right? So I set up a lighting on my keyboard and probably the memory will not work as it should be. Or it changes the colors itself or the lighting's right. Bad quality in material, mouse malfunction and poor ergonomics and so on. Okay, so for marketing strategy, when we want to do marketing for our own product, we can focus on reliability and durability, right, of our product, which is really good and durable, and the memory is perfect.
+
+The keys are perfect, for example customizable experience right enhance performance of features and so on. Okay, exceptional customer support. So this way we can understand what are the problems for the same product that we have in the market, right. What are the problems that they are facing. And we can fix it.
+
+Probably we may have those problems as well. Right. And we can fix it on our product and also how we should overcome it in our marketing strategies. Right. Because these are some of the concerns that people may have. Right. And how we should fix these issues in their mind so that we can convince them to purchase our product.
+
+We can ask ChatGPT to provide some insights and information on how we should overcome these problems in the marketing, right as it did here. Right? So this was how you can use AI to analyze feedbacks and use it for marketing and also production. Okay, so that was all for this lecture. And the next lecture is going to be amazing and I'm sure you're going to like it.
+
+================================================================================
+FILE: S22_L317_Email Marketing Automation Campaigns.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Marketing Strategies
+Lecture 317: Email Marketing Automation Campaigns
+======================================================
+
+Welcome to the next part where we are going to talk about email marketing automation campaigns. Now this lecture is going to be a little bit longer. I know that the other lectures were long as well, but this one could be a little bit longer. And we're going to go deeper into this strategy since it has a lot of aspects.
+
+So I strongly suggest before we begin, pause the video, go grab a tea or coffee, whatever you prefer. Relax. Sit down. If you want to take notes, bring your paper and pen. And let's begin this lecture together. So, um, one of the important things in marketing, especially when we talk about email marketing, is that we should set different email marketing automation campaigns, the campaigns that they run by itself, depending on what um, customers or users do on our website or on our on our application.
+
+Okay. So it's really important to understand how we should set up these automation, these email marketing automation campaigns. But beside that we also can learn a lot from the market. Okay. From the top marketers, uh, that they're doing this system, they're running the same system for their own products.
+
+We can learn it from them. So what I did a couple of days ago, I went on, um, two, three websites, right? That they were good at email marketing, like the website of Ty Lopez. Right then, like, and for example, also on Clickfunnels, I went on their website and I tried to sign up on their email list. So as you saw here, right after a couple of seconds, like 10s on Tai Lopez website, this pop up appeared, right?
+
+And here it is asking me for my email and my phone number. Right? And if I write this information here and click on continue, it will give me a PDF or something a reward. This way they will capture my email and then they send me some random reward that doesn't matter much okay at this point. So I can come here and learn this system myself from what they did, right?
+
+So for example, I can create the same pop up instead of sign up or subscribe. You see here it's wrote continue. Okay, these are all small psychological things which have huge impact in marketing. The same goes for Danyluk. Okay, there are many different stuff here, right? Different Offers, but here at the beginning, there are a lot of attention around this button.
+
+Okay. It is forcing me to just click on this button download for free. Okay, so if I click on it then it will jump on a landing page. Download now for zero. Okay. If I click on it then it will ask for my name, for my email and how much I make. Okay. And I can create the same thing for myself for my products as well.
+
+Now the important thing here that we are going to talk about is not these pop ups to capture emails. Okay, we can learn from it as well. But the important things are the emails themselves. Okay. To understand how these emails, email marketing automation campaigns were created, how they designed it. Okay, so what I did, as I mentioned a couple of days ago, I did this the same thing.
+
+I went on this website and sign up on their emails, right? Sign up on their email list. And I received some emails right at that day. And after that I received some other emails. So what we are going to do here okay, we're going to come, for example, for Dan Lok. Okay, I'm going to come here and this is the email he sends me.
+
+Right. You see, it's very clear, very understandable. We don't have big paragraphs. Right. And here there's a call to action. There's a video which if I click on it also they put the link here. Talk to you tomorrow. All right I'm going to expecting another email tomorrow. It's very clear very understandable.
+
+Right. And also they have another product here. If you want to sign up on our live event you can come here and click on it right. All right. So this is their live events, so it is closed right now. We can join the waitlist and so on. Okay, so if I click on it, it will jump on another landing page which they have their video running right.
+
+Okay. And some other offers here and some feedbacks. Social proof. Right now our focus here in this lecture is just on emails. So how we can understand or how we can learn from these email sequences. And we can get the good things out of it and implement it on our own email marketing sequence so we can come here.
+
+Here I prepared a Google Doc file okay. And I can copy and paste the email that I receive in the sequence that it has, and then upload it on ChatGPT or cloud and ask them to analyze it and then create the same thing for my product. Whatever your product is, okay? It doesn't matter. So I'm just going to come here first.
+
+I'm gonna copy the subject. And paste it. Okay. Let me just before pasting. All right. So now I'm gonna copy the whole. Email content. Right. And come here and paste the content here. All right. The format is not as I expected. So we can come here and we can print it. Right. Let's print it. So here is the printed version okay.
+
+Or we can let's say let's do it this way. I'm going to just copy the rest of it right. And print it this way. Now we have the subject, right? We have the subject. We have the date inside it. And I'm going to save this as for example. All right. The name of the file is also the subject of the email. This is perfect.
+
+Okay I'm going to save this right. Let's go back to emails and I'm going to close this. We don't need it anymore. So um, this was this was the first email that I got right now. This was the second email. As you can see it is in video two. Find the gap. Right now I'm going to just do the same thing here. And as you can see they are now they have uh, two parts, two promotion at the bottom of the emails.
+
+Right. So they warmed me up as a subscriber or as a user. And now they are just offering different products to me. Just they are just showing it to me. So I get familiar with it and little by little I will get convinced to purchase these products. Okay. So I'm going to print this as well. Right. And I think the name will be yeah.
+
+The subject of the email. Let's go back to our emails. And here we have we should have this should be the third email or not. I'm not sure. I think not. Okay. Let's come here. Probably I didn't receive the third email yet. Okay. So I can wait a couple of days, right, to receive four, five, six, ten emails that they have right on their email sequence.
+
+And what I can do, I can come on, ChatGPT, let's open a new ChatGPT. Or let's stick to the file we had here. Okay, I can come here. So I'm going to click on the files here and go to Resources Email Marketing. And I'm just gonna uh I'm just going to rename it and add numbers to it. So uh ChatGPT the understand which one is number one and which one is number two.
+
+Day one, day two or. All right, let's do it this way. Day one. Day two. Okay. Day two. Right. And this one will be day one. Day one okay. So I'm going to select them and add them to my ChatGPT. And then mention that these are for example this is an image sequence of one of my competitors. Or this is an example of email marketing automation.
+
+And I want you to do the same for my own product. I mentioned that I attached two files right to PDF files, and each one contain an email I received from Dan Logs website. Right. And I explained the situation. I received these emails after I signed up on their email list to receive a free PDF as a gift, right?
+
+For high ticket sales and marketing and stuff like that. Now, I want you to analyze these emails and with the same structure and same strategies, create a five day marketing email marketing automation plan for me, right? For my product, whatever it is. Okay? And on day four and five I want to promote our product.
+
+Okay. Of course, if you have the whole sequence like day three, four, five, six, seven, whatever it is. Okay. Um, ChatGPT or Claude, they can do a better job designing this email marketing sequence. Right. But here's also fine. Okay. So welcome and free resource delivery. This is a subject okay, from my first email.
+
+And this is just, um, an outline for the email I think. Right. So these are the outline for the email we have greeting and confirmation resource delivery. Right. Next step and call to action day two the same way. Day three the same way, day four the same way. And so on. Now I'm going to ask ChatGPT to write the content for the first email.
+
+So I mentioned, right. Um, the first email contents write this with the same structure as I uploaded. And here it is just offering me two options. But that doesn't matter. Usually ChatGPT does this that they offer two options and ask you to select the best one. Right? So that's good for us. We have two options here.
+
+Now one of the things that you see it's problem here if you pay attention to Dan logs email. Let's go to the first day. As I told you before we have just simple lines okay. We don't have paragraphs right. But here for example, on the second example, we have paragraphs which I don't like it right here it's better but still I don't like it.
+
+I'm going to select this one okay. Right, but I can ask ChatGPT to make the couple of. The first couple of lines shorter. Okay, I mentioned that it is good, but make the first couple of lines shorter so users can keep reading. Okay, I'm gonna still, I think this should be shorter, but anyway, it's much better, right?
+
+So here we have our welcome then the downloadable guide here. So here is the uh for example, if it is a video or if it is a PDF here, they can click on it and download it. And what's next. Right. Let's dive in. See you tomorrow. PS we have a live event. You can sign up on it and we're going to make some money here as well.
+
+Okay. Now with the same structure go for the second email, go for the third email and so on. Okay. Now you can get the content right and go on different platforms like MailChimp, Getresponse okay. And create email marketing automation. But in case if you don't know how it should look like, you can jump on cloud.
+
+Okay cloud, do a really good job on creating this and ask cloud to create an email marketing automation sequence for you. Okay, it will create the diagram for you and it will make your work much easier. So I'm just going to come back here where we uploaded the the PDFs. Right. I'm just going to copy them and I'll upload them on cloud and ask cloud to do the same thing.
+
+Let's come to. Let's select the files right and submit it. All right. So it will analyze it. Then I will ask cloud to write the first email content. And then I will ask it to um Recreate the diagram for the email marketing automation. I will just fast forward to the point which we get to the email marketing automation sequence.
+
+So for some reason it didn't complete the task on browser. But I also have the cloud application on my computer. Sometimes these issues happen right. So I uploaded them there. Right. And it is writing the first email. Right. Without me asking to write the content of the email. It is writing day one, day two, day three, day four, and day five.
+
+Okay, now I'm going to write down until it is getting complete the first task right? I'm going to write down to create the email marketing sequence diagram. Now I want you to create a complete and detailed email marketing automation sequence diagram for the emails you wrote. Okay, now it's the interesting part of cloud which ChatGPT can't do this part right?
+
+It will, um, write the codes for the diagram so we can have the diagram if it works. Right now, every time that I want to record a lecture and talk about a topic, this happens a lot. Now, it began that I'm just going to show you something on a platform. Right. You come here and you click on this button and it will happen.
+
+This and boom, nothing happens. You were working for more than a year, and now that I'm recording, you don't work anymore. Why? So this happens a lot in my courses. I'm just recording a new lecture. And the thing that it should work, it doesn't work. Okay. Anyway, it happens in life. So things that you plan out may not work as we expected.
+
+So here is the diagram. Right. We can zoom in or we can just go full screen. So here is the lead magnet to download the PDF or get the reward, whatever it is. And then the user come on our welcome email. They will receive it, right? If they opened it, then they will go for the rest of the system, right? If they click on the video, right on the video inside the email, what will happen if they download the PDF?
+
+What will happen? And then here we have email day two. If they didn't open it, this will happen. If they open, this will happen and it will go forward for day three and so on. Here we have the purchase product okay. And if you are not happy with the result of the diagram, you can ask cloud to make some changes and the way you want it to be.
+
+And if you are happy with it you can just download it. And um, for example, if you want to create an email marketing automation, as I mentioned, you have to use one of the email marketing platforms here, there is a website mailerlite. Okay. I haven't used it yet, but it was interesting for me. I wanted to try it out so you can come to automation.
+
+The other email marketing providers are the same. Okay. I can come here and click on create and here for example simple welcome email. Okay. I come here right. So it more or less looks like the same diagram that we have here, but a little bit with different looks. Okay. So here we have it. Let's go for the next one right.
+
+Wait for example for three days then do this. Then send this email. If they didn't open it send this email. If they opened it, send another email. Right. We can add it this way. So it's I think it's a tutorial right. Oh all right I thought it's a tutorial. We have to select template. It was the different size of this template.
+
+Okay. So here we have our for example the first step which here it was. Let me zoom in and also go full screen. So here we have the lead magnet download okay. Which is start the first trigger to send the first email. Here we have welcome email day one. Okay. I can, uh, rename this stuff based on that so I can come here.
+
+Um, this is the title, right? What was it? Welcome email. Day one. Welcome email. Day one. Okay. And then I can go to design email. Well, first we need to verify our email since I haven't used this platform and I'm just testing it out. Uh, I have to do it later. Okay. Then you can come here, click on design email and other page will open.
+
+And you can just put the content of your email there and go with the same flow. Right. And as I said on different platforms, if you go on getresponse more or less you get the same thing, okay, with the different colors and different UI and different looks. If you go on MailChimp, you more or less get the same thing.
+
+Okay, so don't panic. All of them are the same. Uh, just you can go through it. You can search on YouTube for some additional tutorial on how to use different, uh, email marketing platforms. Right. But the whole the main thing here was the structure of your email, okay. The structure of your email marketing sequence and what will happen if they don't open it or if they open it.
+
+Right. And the content of the email itself, this is the important part. This is the part which convinced the user to open your gift, receive it, like it, or purchase your product in the future. Okay, this is the important part. So that was all for this lecture. As I said, it became a little bit longer than usual, but I wanted it to be all in one package.
+
+Okay, so I hope you liked it and see you soon on the next part.

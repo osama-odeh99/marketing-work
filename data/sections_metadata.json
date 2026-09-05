@@ -1,0 +1,4839 @@
+[
+  {
+    "id": "S01",
+    "title": "Introduction to Digital Marketing",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 5,
+    "category": "Digital Marketing Strategy",
+    "lectures": [
+      {
+        "number": 1,
+        "title": "Student Workstation [IMPORTANT]"
+      },
+      {
+        "number": 2,
+        "title": "Links you need"
+      },
+      {
+        "number": 3,
+        "title": "What is digital marketing?"
+      },
+      {
+        "number": 4,
+        "title": "4 steps of digital marketing"
+      },
+      {
+        "number": 5,
+        "title": "5 Tips to use the course better"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S01_Introduction to Digital Marketing.txt"
+  },
+  {
+    "id": "S02",
+    "title": "Market Research & Analytics",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 12,
+    "category": "Analytics",
+    "lectures": [
+      {
+        "number": 6,
+        "title": "Market Research Intro"
+      },
+      {
+        "number": 7,
+        "title": "Product Definition Structure"
+      },
+      {
+        "number": 8,
+        "title": "[Practice] Product Definition"
+      },
+      {
+        "number": 9,
+        "title": "Market Segmentation Beginner"
+      },
+      {
+        "number": 10,
+        "title": "[Practice] Market Segmentation Beginner"
+      },
+      {
+        "number": 11,
+        "title": "Market Segmentation Pro"
+      },
+      {
+        "number": 12,
+        "title": "Competitor Analysis"
+      },
+      {
+        "number": 13,
+        "title": "Market Validation - Creating Survey"
+      },
+      {
+        "number": 14,
+        "title": "Survey Target Audience and Channels"
+      },
+      {
+        "number": 15,
+        "title": "Activities for Market Validation"
+      },
+      {
+        "number": 16,
+        "title": "Buyer Persona"
+      },
+      {
+        "number": 17,
+        "title": "V-Search - Market Research Tool"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S02_Market Research & Analytics.txt"
+  },
+  {
+    "id": "S03",
+    "title": "ChatGPT fundamentals",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 6,
+    "category": "AI & Prompt Engineering",
+    "lectures": [
+      {
+        "number": 18,
+        "title": "Intro to ChatGPT"
+      },
+      {
+        "number": 19,
+        "title": "Use cases"
+      },
+      {
+        "number": 20,
+        "title": "Setup & tour"
+      },
+      {
+        "number": 21,
+        "title": "Prompt basics"
+      },
+      {
+        "number": 22,
+        "title": "GPT token limit"
+      },
+      {
+        "number": 23,
+        "title": "GPT Settings and features"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S03_ChatGPT fundamentals.txt"
+  },
+  {
+    "id": "S04",
+    "title": "AI Prompt Engineering Strategies",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 11,
+    "category": "AI & Prompt Engineering",
+    "lectures": [
+      {
+        "number": 24,
+        "title": "What is prompt engineering"
+      },
+      {
+        "number": 25,
+        "title": "Core prompt engineering strategies"
+      },
+      {
+        "number": 26,
+        "title": "Output Template"
+      },
+      {
+        "number": 27,
+        "title": "Output Format"
+      },
+      {
+        "number": 28,
+        "title": "Act as - Role play"
+      },
+      {
+        "number": 29,
+        "title": "ABA framework"
+      },
+      {
+        "number": 30,
+        "title": "90 Year old grandma formula"
+      },
+      {
+        "number": 31,
+        "title": "Better than before"
+      },
+      {
+        "number": 32,
+        "title": "Exampling"
+      },
+      {
+        "number": 33,
+        "title": "Micro-Stepping"
+      },
+      {
+        "number": 34,
+        "title": "Key Takeaways"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S04_AI Prompt Engineering Strategies.txt"
+  },
+  {
+    "id": "S05",
+    "title": "Website Creation - WordPress (Beginner)",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 11,
+    "category": "Web & Landing Platforms",
+    "lectures": [
+      {
+        "number": 35,
+        "title": "Introduction to WP Beginner"
+      },
+      {
+        "number": 36,
+        "title": "The Goal"
+      },
+      {
+        "number": 37,
+        "title": "Website Domain"
+      },
+      {
+        "number": 38,
+        "title": "Website Host"
+      },
+      {
+        "number": 39,
+        "title": "EasyWP - Wordpress Hosting FREE"
+      },
+      {
+        "number": 40,
+        "title": "LocalWP - Wordpress Hosting FREE"
+      },
+      {
+        "number": 41,
+        "title": "WordPress Tour"
+      },
+      {
+        "number": 42,
+        "title": "WordPress Theme"
+      },
+      {
+        "number": 43,
+        "title": "Theme Starter Kit"
+      },
+      {
+        "number": 44,
+        "title": "[Practice] WordPress Theme"
+      },
+      {
+        "number": 45,
+        "title": "The Big Step"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S05_Website Creation - WordPress (Beginner).txt"
+  },
+  {
+    "id": "S06",
+    "title": "Website Creation - WordPress (Intermediate)",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 25,
+    "category": "Web & Landing Platforms",
+    "lectures": [
+      {
+        "number": 46,
+        "title": "Introduction to WP Intermediate"
+      },
+      {
+        "number": 47,
+        "title": "Site Identity"
+      },
+      {
+        "number": 48,
+        "title": "Logo & Favicon"
+      },
+      {
+        "number": 49,
+        "title": "Header & Footer"
+      },
+      {
+        "number": 50,
+        "title": "Page Builder"
+      },
+      {
+        "number": 51,
+        "title": "Elementor"
+      },
+      {
+        "number": 52,
+        "title": "Container"
+      },
+      {
+        "number": 53,
+        "title": "Container Settings: Layout, Style, Advanced"
+      },
+      {
+        "number": 54,
+        "title": "Basic Elements"
+      },
+      {
+        "number": 55,
+        "title": "Content, Style, Advanced"
+      },
+      {
+        "number": 56,
+        "title": "Margin & Padding"
+      },
+      {
+        "number": 57,
+        "title": "Color Palette"
+      },
+      {
+        "number": 58,
+        "title": "Prompt for Business Colors"
+      },
+      {
+        "number": 59,
+        "title": "[Practice] Edit Header"
+      },
+      {
+        "number": 60,
+        "title": "Royal Elementor Elements"
+      },
+      {
+        "number": 61,
+        "title": "Secondary Header"
+      },
+      {
+        "number": 62,
+        "title": "Sales Banner"
+      },
+      {
+        "number": 63,
+        "title": "Menu & Mega Menue"
+      },
+      {
+        "number": 64,
+        "title": "Footer"
+      },
+      {
+        "number": 65,
+        "title": "Create products"
+      },
+      {
+        "number": 66,
+        "title": "Product Archive & Single"
+      },
+      {
+        "number": 67,
+        "title": "Home Page Intro"
+      },
+      {
+        "number": 68,
+        "title": "[Prompt] For Intro section of homepage"
+      },
+      {
+        "number": 69,
+        "title": "[Practice] Complete Home Page"
+      },
+      {
+        "number": 70,
+        "title": "The Good Future"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S06_Website Creation - WordPress (Intermediate).txt"
+  },
+  {
+    "id": "S07",
+    "title": "Website Creation - WordPress (Advanced)",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 42,
+    "category": "Web & Landing Platforms",
+    "lectures": [
+      {
+        "number": 71,
+        "title": "Introduction to WordPress Advanced"
+      },
+      {
+        "number": 72,
+        "title": "HTML Basics"
+      },
+      {
+        "number": 73,
+        "title": "Inspect Tool"
+      },
+      {
+        "number": 74,
+        "title": "HTML Style / CSS"
+      },
+      {
+        "number": 75,
+        "title": "Inspect Style"
+      },
+      {
+        "number": 76,
+        "title": "Class & Id"
+      },
+      {
+        "number": 77,
+        "title": "Jump to Section"
+      },
+      {
+        "number": 78,
+        "title": "Search Mindset"
+      },
+      {
+        "number": 79,
+        "title": "Elementor Grid Container"
+      },
+      {
+        "number": 80,
+        "title": "Design inspiration"
+      },
+      {
+        "number": 81,
+        "title": "Design resources"
+      },
+      {
+        "number": 82,
+        "title": "Introduction to Canva"
+      },
+      {
+        "number": 83,
+        "title": "Canva editor"
+      },
+      {
+        "number": 84,
+        "title": "Canva practice"
+      },
+      {
+        "number": 85,
+        "title": "Assignment - Clickfunnels (1)"
+      },
+      {
+        "number": 86,
+        "title": "Assignment - Clickfunnels (2)"
+      },
+      {
+        "number": 87,
+        "title": "Assignment - Clickfunnels (3)"
+      },
+      {
+        "number": 88,
+        "title": "Override"
+      },
+      {
+        "number": 89,
+        "title": "Assignment - Shopify (1)"
+      },
+      {
+        "number": 90,
+        "title": "Assignment - Shopify (2)"
+      },
+      {
+        "number": 91,
+        "title": "Plugin analyzation"
+      },
+      {
+        "number": 92,
+        "title": "Essential plugins"
+      },
+      {
+        "number": 93,
+        "title": "Duplicate page"
+      },
+      {
+        "number": 94,
+        "title": "Wp-Optimize"
+      },
+      {
+        "number": 95,
+        "title": "Autoptimize"
+      },
+      {
+        "number": 96,
+        "title": "WooCommerce"
+      },
+      {
+        "number": 97,
+        "title": "WooCommerce settings"
+      },
+      {
+        "number": 98,
+        "title": "Add product"
+      },
+      {
+        "number": 99,
+        "title": "Create store"
+      },
+      {
+        "number": 100,
+        "title": "WooCommerce customization"
+      },
+      {
+        "number": 101,
+        "title": "Ultimate members"
+      },
+      {
+        "number": 102,
+        "title": "UM settings"
+      },
+      {
+        "number": 103,
+        "title": "Slider revolution 6"
+      },
+      {
+        "number": 104,
+        "title": "WPforms intro"
+      },
+      {
+        "number": 105,
+        "title": "WPforms - Creating forms"
+      },
+      {
+        "number": 106,
+        "title": "Mailster"
+      },
+      {
+        "number": 107,
+        "title": "Campaigns"
+      },
+      {
+        "number": 108,
+        "title": "Forms"
+      },
+      {
+        "number": 109,
+        "title": "Lists"
+      },
+      {
+        "number": 110,
+        "title": "Setting SMTP"
+      },
+      {
+        "number": 111,
+        "title": "Google analytics"
+      },
+      {
+        "number": 112,
+        "title": "SSL certificate"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S07_Website Creation - WordPress (Advanced).txt"
+  },
+  {
+    "id": "S08",
+    "title": "Business advice",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 1,
+    "category": "Digital Marketing Strategy",
+    "lectures": [
+      {
+        "number": 113,
+        "title": "Passive income - side note on business"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S08_Business advice.txt"
+  },
+  {
+    "id": "S09",
+    "title": "Website optimization",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 7,
+    "category": "Web & Landing Platforms",
+    "lectures": [
+      {
+        "number": 114,
+        "title": "Introduction"
+      },
+      {
+        "number": 115,
+        "title": "Optimization fundamentals"
+      },
+      {
+        "number": 116,
+        "title": "Travel agencies"
+      },
+      {
+        "number": 117,
+        "title": "Restaurant"
+      },
+      {
+        "number": 118,
+        "title": "Dentists"
+      },
+      {
+        "number": 119,
+        "title": "Typography"
+      },
+      {
+        "number": 120,
+        "title": "VIP student website optimization"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S09_Website optimization.txt"
+  },
+  {
+    "id": "S10",
+    "title": "Marketing Cognitive Biases",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 10,
+    "category": "Cognitive Biases & Psychology",
+    "lectures": [
+      {
+        "number": 121,
+        "title": "Introduction to Cognitive Biases"
+      },
+      {
+        "number": 122,
+        "title": "The List & Lollapalooza Tendency"
+      },
+      {
+        "number": 123,
+        "title": "Scarcity - Part1"
+      },
+      {
+        "number": 124,
+        "title": "Scarcity - Part2"
+      },
+      {
+        "number": 125,
+        "title": "Reward & Punishment Tendency"
+      },
+      {
+        "number": 126,
+        "title": "Liking/Loving Tendency & Disliking/Hating Tendency"
+      },
+      {
+        "number": 127,
+        "title": "Contrast Misreaction Tewndency"
+      },
+      {
+        "number": 128,
+        "title": "Reciprocation Tendency"
+      },
+      {
+        "number": 129,
+        "title": "Inconsistency-Avoidance Tendency"
+      },
+      {
+        "number": 130,
+        "title": "Exercise - A woman from Poland"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S10_Marketing Cognitive Biases.txt"
+  },
+  {
+    "id": "S11",
+    "title": "Cognitive biases - Part 2",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 12,
+    "category": "Cognitive Biases & Psychology",
+    "lectures": [
+      {
+        "number": 131,
+        "title": "Doubt-Avoidance Tendency"
+      },
+      {
+        "number": 132,
+        "title": "Influence-from-Mere Association Tendency"
+      },
+      {
+        "number": 133,
+        "title": "Simple, Pain-Avoidance Psychological Denial"
+      },
+      {
+        "number": 134,
+        "title": "Excessive self regard tendency"
+      },
+      {
+        "number": 135,
+        "title": "Overoptimism Tendency"
+      },
+      {
+        "number": 136,
+        "title": "Social Proof"
+      },
+      {
+        "number": 137,
+        "title": "Curiosity Tendency"
+      },
+      {
+        "number": 138,
+        "title": "Stress-Influence Tendency"
+      },
+      {
+        "number": 139,
+        "title": "Availability-Misweighing tendency"
+      },
+      {
+        "number": 140,
+        "title": "Authority-Misinfluence Tendency"
+      },
+      {
+        "number": 141,
+        "title": "Twaddle Tendency"
+      },
+      {
+        "number": 142,
+        "title": "Reason-Respecting Tendency"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S11_Cognitive biases - Part 2.txt"
+  },
+  {
+    "id": "S12",
+    "title": "CB practice",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 5,
+    "category": "Digital Marketing Strategy",
+    "lectures": [
+      {
+        "number": 143,
+        "title": "Booking hotel - part1"
+      },
+      {
+        "number": 144,
+        "title": "Booking hotel - part2"
+      },
+      {
+        "number": 145,
+        "title": "Amazon vs ebay"
+      },
+      {
+        "number": 146,
+        "title": "Udemy"
+      },
+      {
+        "number": 147,
+        "title": "Additional information on cognitive biases"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S12_CB practice.txt"
+  },
+  {
+    "id": "S13",
+    "title": "The 4 Business Energy",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 8,
+    "category": "Cognitive Biases & Psychology",
+    "lectures": [
+      {
+        "number": 148,
+        "title": "Introduction to 4 business Energy"
+      },
+      {
+        "number": 149,
+        "title": "The 4 type of business energies"
+      },
+      {
+        "number": 150,
+        "title": "Calculation of the 4 energies"
+      },
+      {
+        "number": 151,
+        "title": "Understanding our lead business energy"
+      },
+      {
+        "number": 152,
+        "title": "Ways to improve our weakest energy"
+      },
+      {
+        "number": 153,
+        "title": "The lead energy of your customer"
+      },
+      {
+        "number": 154,
+        "title": "How to act against each lead energy"
+      },
+      {
+        "number": 155,
+        "title": "The effect of colors on customers"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S13_The 4 Business Energy.txt"
+  },
+  {
+    "id": "S14",
+    "title": "Web Persuasion",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 5,
+    "category": "Cognitive Biases & Psychology",
+    "lectures": [
+      {
+        "number": 156,
+        "title": "Turkish airline vs Austrian airline"
+      },
+      {
+        "number": 157,
+        "title": "Dave dolle"
+      },
+      {
+        "number": 158,
+        "title": "Apple vs Microsoft"
+      },
+      {
+        "number": 159,
+        "title": "Mcdonalds, Subway & KFC"
+      },
+      {
+        "number": 160,
+        "title": "berkshire hathaway"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S14_Web Persuasion.txt"
+  },
+  {
+    "id": "S15",
+    "title": "Email Marketing - Mailchimp",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 21,
+    "category": "Email Marketing",
+    "lectures": [
+      {
+        "number": 161,
+        "title": "What you will learn in \"Email Marketing\""
+      },
+      {
+        "number": 162,
+        "title": "Course Documents"
+      },
+      {
+        "number": 163,
+        "title": "4 Stages of email marketing"
+      },
+      {
+        "number": 164,
+        "title": "Cheapest ways to capture email leads"
+      },
+      {
+        "number": 165,
+        "title": "Introduction to Mailchimp"
+      },
+      {
+        "number": 166,
+        "title": "Required links"
+      },
+      {
+        "number": 167,
+        "title": "Adding a single user"
+      },
+      {
+        "number": 168,
+        "title": "Mailchimp tags"
+      },
+      {
+        "number": 169,
+        "title": "Import contacts"
+      },
+      {
+        "number": 170,
+        "title": "Form builder"
+      },
+      {
+        "number": 171,
+        "title": "Embedded form"
+      },
+      {
+        "number": 172,
+        "title": "Subscriber popup"
+      },
+      {
+        "number": 173,
+        "title": "Contact form"
+      },
+      {
+        "number": 174,
+        "title": "Segments"
+      },
+      {
+        "number": 175,
+        "title": "Survey"
+      },
+      {
+        "number": 176,
+        "title": "Email campaign"
+      },
+      {
+        "number": 177,
+        "title": "Automation"
+      },
+      {
+        "number": 178,
+        "title": "Integrations and analytics"
+      },
+      {
+        "number": 179,
+        "title": "Claude 3.5 Sonnet introduction"
+      },
+      {
+        "number": 180,
+        "title": "Using Claude 3.5 Sonnet for Email marketing campaigns"
+      },
+      {
+        "number": 181,
+        "title": "Section documents"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S15_Email Marketing - Mailchimp.txt"
+  },
+  {
+    "id": "S16",
+    "title": "Email Marketing Advanced Strategies",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 8,
+    "category": "Email Marketing",
+    "lectures": [
+      {
+        "number": 182,
+        "title": "Introduction to Advanced Email Marketing"
+      },
+      {
+        "number": 183,
+        "title": "New Email"
+      },
+      {
+        "number": 184,
+        "title": "Find The Bests"
+      },
+      {
+        "number": 185,
+        "title": "Reviewing Emails"
+      },
+      {
+        "number": 186,
+        "title": "3 Tips of Successful Emails"
+      },
+      {
+        "number": 187,
+        "title": "Examples For ChatGPT"
+      },
+      {
+        "number": 188,
+        "title": "Ruthless Critic"
+      },
+      {
+        "number": 189,
+        "title": "Email Sequence Tips"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S16_Email Marketing Advanced Strategies.txt"
+  },
+  {
+    "id": "S17",
+    "title": "AI Copywriting That Converts",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 41,
+    "category": "Copywriting",
+    "lectures": [
+      {
+        "number": 190,
+        "title": "AI Copywriting PDF"
+      },
+      {
+        "number": 191,
+        "title": "Introduction to Copywriting"
+      },
+      {
+        "number": 192,
+        "title": "What is Copywriting?"
+      },
+      {
+        "number": 193,
+        "title": "Why Copywriting Matters?"
+      },
+      {
+        "number": 194,
+        "title": "Common Copywriting Fears"
+      },
+      {
+        "number": 195,
+        "title": "ChatGPT & Claude for Copywriting"
+      },
+      {
+        "number": 196,
+        "title": "The 3-Brain Psychology Secrets"
+      },
+      {
+        "number": 197,
+        "title": "Crocodile Brain - Filter 1"
+      },
+      {
+        "number": 198,
+        "title": "Crocodile Brain - Filter 2"
+      },
+      {
+        "number": 199,
+        "title": "Crocodile Brain - Filter 3"
+      },
+      {
+        "number": 200,
+        "title": "Mid-Brain Feeling"
+      },
+      {
+        "number": 201,
+        "title": "Mid-Brain Memory"
+      },
+      {
+        "number": 202,
+        "title": "Mid-Brain Acting Time"
+      },
+      {
+        "number": 203,
+        "title": "Neocortex - Logical Justifier"
+      },
+      {
+        "number": 204,
+        "title": "Purchase Decision Process"
+      },
+      {
+        "number": 205,
+        "title": "Common Brain-Flow Mistakes"
+      },
+      {
+        "number": 206,
+        "title": "AI Copywriting Success Formula"
+      },
+      {
+        "number": 207,
+        "title": "Who You Are Writing For"
+      },
+      {
+        "number": 208,
+        "title": "Avatar Research Strategy"
+      },
+      {
+        "number": 209,
+        "title": "One-Person Principle"
+      },
+      {
+        "number": 210,
+        "title": "Verify With Survey"
+      },
+      {
+        "number": 211,
+        "title": "Avatar Research Example"
+      },
+      {
+        "number": 212,
+        "title": "Avatar Research Challenge"
+      },
+      {
+        "number": 213,
+        "title": "Write For This Person"
+      },
+      {
+        "number": 214,
+        "title": "The 8 Core Emotions"
+      },
+      {
+        "number": 215,
+        "title": "Status & Recognition"
+      },
+      {
+        "number": 216,
+        "title": "Financial Security"
+      },
+      {
+        "number": 217,
+        "title": "Time & Efficiency"
+      },
+      {
+        "number": 218,
+        "title": "Relationship & Connection"
+      },
+      {
+        "number": 219,
+        "title": "Confidence & Competence"
+      },
+      {
+        "number": 220,
+        "title": "Growth & Achievement"
+      },
+      {
+        "number": 221,
+        "title": "Safety & Peace of Mind"
+      },
+      {
+        "number": 222,
+        "title": "Pleasure & Enjoyment"
+      },
+      {
+        "number": 223,
+        "title": "Fear Avoidance Checklist for Copywriting"
+      },
+      {
+        "number": 224,
+        "title": "Find Primary Emotion for Copywriting"
+      },
+      {
+        "number": 225,
+        "title": "The Copy Triangle System"
+      },
+      {
+        "number": 226,
+        "title": "Entertainment Platforms"
+      },
+      {
+        "number": 227,
+        "title": "Social Platforms"
+      },
+      {
+        "number": 228,
+        "title": "Professional Platforms"
+      },
+      {
+        "number": 229,
+        "title": "Direct Platforms"
+      },
+      {
+        "number": 230,
+        "title": "Copy Adaptation System"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S17_AI Copywriting That Converts.txt"
+  },
+  {
+    "id": "S18",
+    "title": "The Complete SEO Training",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 32,
+    "category": "SEO",
+    "lectures": [
+      {
+        "number": 231,
+        "title": "SEO trainning documents"
+      },
+      {
+        "number": 232,
+        "title": "The documents page"
+      },
+      {
+        "number": 233,
+        "title": "SEO Basics & Starter Kit"
+      },
+      {
+        "number": 234,
+        "title": "Keyword research"
+      },
+      {
+        "number": 235,
+        "title": "Page Title"
+      },
+      {
+        "number": 236,
+        "title": "URL or Permalink"
+      },
+      {
+        "number": 237,
+        "title": "Meta Description"
+      },
+      {
+        "number": 238,
+        "title": "Keyword In 10%"
+      },
+      {
+        "number": 239,
+        "title": "The 600 words"
+      },
+      {
+        "number": 240,
+        "title": "Headings - H2 to H6"
+      },
+      {
+        "number": 241,
+        "title": "Alt text"
+      },
+      {
+        "number": 242,
+        "title": "Keyword density"
+      },
+      {
+        "number": 243,
+        "title": "External link"
+      },
+      {
+        "number": 244,
+        "title": "Internal link"
+      },
+      {
+        "number": 245,
+        "title": "The first time keyword"
+      },
+      {
+        "number": 246,
+        "title": "The paragraph length"
+      },
+      {
+        "number": 247,
+        "title": "Voice search"
+      },
+      {
+        "number": 248,
+        "title": "LSI Keywords"
+      },
+      {
+        "number": 249,
+        "title": "Surfer SEO - Content editor"
+      },
+      {
+        "number": 250,
+        "title": "Content planner"
+      },
+      {
+        "number": 251,
+        "title": "Page audit"
+      },
+      {
+        "number": 252,
+        "title": "SERP analyzer"
+      },
+      {
+        "number": 253,
+        "title": "Link building"
+      },
+      {
+        "number": 254,
+        "title": "Topic relevancy"
+      },
+      {
+        "number": 255,
+        "title": "Internal & Back links"
+      },
+      {
+        "number": 256,
+        "title": "Anchor text"
+      },
+      {
+        "number": 257,
+        "title": "Rank math"
+      },
+      {
+        "number": 258,
+        "title": "Wix"
+      },
+      {
+        "number": 259,
+        "title": "SEO for HTML"
+      },
+      {
+        "number": 260,
+        "title": "Page speed"
+      },
+      {
+        "number": 261,
+        "title": "WordPress page speed plugins"
+      },
+      {
+        "number": 262,
+        "title": "Traffic for SEO"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S18_The Complete SEO Training.txt"
+  },
+  {
+    "id": "S19",
+    "title": "Search Engine",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 7,
+    "category": "SEO",
+    "lectures": [
+      {
+        "number": 263,
+        "title": "Google Search Console"
+      },
+      {
+        "number": 264,
+        "title": "Sitemap"
+      },
+      {
+        "number": 265,
+        "title": "Indexing"
+      },
+      {
+        "number": 266,
+        "title": "Queries"
+      },
+      {
+        "number": 267,
+        "title": "Page Speed"
+      },
+      {
+        "number": 268,
+        "title": "SSL Certificate"
+      },
+      {
+        "number": 269,
+        "title": "Data Highlighter"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S19_Search Engine.txt"
+  },
+  {
+    "id": "S20",
+    "title": "Drive Traffic",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 5,
+    "category": "SEO",
+    "lectures": [
+      {
+        "number": 270,
+        "title": "Intro To Drive Traffic"
+      },
+      {
+        "number": 271,
+        "title": "Quora"
+      },
+      {
+        "number": 272,
+        "title": "Social Media & resources"
+      },
+      {
+        "number": 273,
+        "title": "Competitors Traffic Channels"
+      },
+      {
+        "number": 274,
+        "title": "SEO Documents"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S20_Drive Traffic.txt"
+  },
+  {
+    "id": "S21",
+    "title": "Google Analytics 4 (GA4)",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 37,
+    "category": "Analytics",
+    "lectures": [
+      {
+        "number": 275,
+        "title": "Introduction"
+      },
+      {
+        "number": 276,
+        "title": "A WordPress Website Example"
+      },
+      {
+        "number": 277,
+        "title": "Setup Preprations"
+      },
+      {
+        "number": 278,
+        "title": "WPcode Plugin"
+      },
+      {
+        "number": 279,
+        "title": "Google Tag Manager Setup"
+      },
+      {
+        "number": 280,
+        "title": "Run Google Analytics 4"
+      },
+      {
+        "number": 281,
+        "title": "GA4 Environment"
+      },
+      {
+        "number": 282,
+        "title": "Admin Panel"
+      },
+      {
+        "number": 283,
+        "title": "Account settings"
+      },
+      {
+        "number": 284,
+        "title": "Data Stream"
+      },
+      {
+        "number": 285,
+        "title": "Events"
+      },
+      {
+        "number": 286,
+        "title": "Audience"
+      },
+      {
+        "number": 287,
+        "title": "Audience Trigger"
+      },
+      {
+        "number": 288,
+        "title": "Debug View"
+      },
+      {
+        "number": 289,
+        "title": "Data Filter"
+      },
+      {
+        "number": 290,
+        "title": "Alerts"
+      },
+      {
+        "number": 291,
+        "title": "Reports & arrangements"
+      },
+      {
+        "number": 292,
+        "title": "Reading The Data - Intermediate Intro"
+      },
+      {
+        "number": 293,
+        "title": "Demo Account"
+      },
+      {
+        "number": 294,
+        "title": "Custom reports - Explore"
+      },
+      {
+        "number": 295,
+        "title": "Page Analyzation"
+      },
+      {
+        "number": 296,
+        "title": "Custom Page Report"
+      },
+      {
+        "number": 297,
+        "title": "Export data to ChatGPT"
+      },
+      {
+        "number": 298,
+        "title": "High Quality Traffic"
+      },
+      {
+        "number": 299,
+        "title": "Google Signal & Demographics"
+      },
+      {
+        "number": 300,
+        "title": "Campaign Tracking"
+      },
+      {
+        "number": 301,
+        "title": "GA4 Advanced - Intro"
+      },
+      {
+        "number": 302,
+        "title": "Google Tag Manager - GTM"
+      },
+      {
+        "number": 303,
+        "title": "GTM Variable"
+      },
+      {
+        "number": 304,
+        "title": "Lead Tracking"
+      },
+      {
+        "number": 305,
+        "title": "Form Submission"
+      },
+      {
+        "number": 306,
+        "title": "Recommended Events - login event"
+      },
+      {
+        "number": 307,
+        "title": "Login Event Code for Google Tag Manager"
+      },
+      {
+        "number": 308,
+        "title": "Video Event GTM"
+      },
+      {
+        "number": 309,
+        "title": "Video Complete Code for GTM"
+      },
+      {
+        "number": 310,
+        "title": "Purchase Event"
+      },
+      {
+        "number": 311,
+        "title": "Purchase Event Code for GTM"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S21_Google Analytics 4 (GA4).txt"
+  },
+  {
+    "id": "S22",
+    "title": "AI Marketing Strategies",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 6,
+    "category": "AI & Prompt Engineering",
+    "lectures": [
+      {
+        "number": 312,
+        "title": "Introduction"
+      },
+      {
+        "number": 313,
+        "title": "Target Audience Research"
+      },
+      {
+        "number": 314,
+        "title": "PASE Analysis"
+      },
+      {
+        "number": 315,
+        "title": "Web Page Analysis & Optimization"
+      },
+      {
+        "number": 316,
+        "title": "Analyze Feedbacks"
+      },
+      {
+        "number": 317,
+        "title": "Email Marketing Automation Campaigns"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S22_AI Marketing Strategies.txt"
+  },
+  {
+    "id": "S23",
+    "title": "Instagram Marketing",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 26,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 318,
+        "title": "Introduction to Instagram marketing"
+      },
+      {
+        "number": 319,
+        "title": "Instagram fundamentals & page setup"
+      },
+      {
+        "number": 320,
+        "title": "IG post types"
+      },
+      {
+        "number": 321,
+        "title": "Reels fundamentals"
+      },
+      {
+        "number": 322,
+        "title": "Creating a reel"
+      },
+      {
+        "number": 323,
+        "title": "Reels planner"
+      },
+      {
+        "number": 324,
+        "title": "Reels production"
+      },
+      {
+        "number": 325,
+        "title": "Creating reels in action"
+      },
+      {
+        "number": 326,
+        "title": "Storytelling structure"
+      },
+      {
+        "number": 327,
+        "title": "Storytelling examples"
+      },
+      {
+        "number": 328,
+        "title": "Storytelling on Instagram"
+      },
+      {
+        "number": 329,
+        "title": "Reward & Curiosity deferences"
+      },
+      {
+        "number": 330,
+        "title": "Single image/video"
+      },
+      {
+        "number": 331,
+        "title": "Carousel"
+      },
+      {
+        "number": 332,
+        "title": "Story"
+      },
+      {
+        "number": 333,
+        "title": "Highlights"
+      },
+      {
+        "number": 334,
+        "title": "Live"
+      },
+      {
+        "number": 335,
+        "title": "Direct messages & voice messages"
+      },
+      {
+        "number": 336,
+        "title": "Comment on top posts"
+      },
+      {
+        "number": 337,
+        "title": "Remix"
+      },
+      {
+        "number": 338,
+        "title": "Shoutout"
+      },
+      {
+        "number": 339,
+        "title": "IG quality check"
+      },
+      {
+        "number": 340,
+        "title": "Hashtags"
+      },
+      {
+        "number": 341,
+        "title": "Hashtag engagement"
+      },
+      {
+        "number": 342,
+        "title": "Using audio & effects"
+      },
+      {
+        "number": 343,
+        "title": "7 Rules of content"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S23_Instagram Marketing.txt"
+  },
+  {
+    "id": "S24",
+    "title": "Viral Reels Strategy",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 4,
+    "category": "Digital Marketing Strategy",
+    "lectures": [
+      {
+        "number": 344,
+        "title": "Introduction"
+      },
+      {
+        "number": 345,
+        "title": "Video Hook - Mistake"
+      },
+      {
+        "number": 346,
+        "title": "Video Hook - Danger"
+      },
+      {
+        "number": 347,
+        "title": "Transitional Hooks"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S24_Viral Reels Strategy.txt"
+  },
+  {
+    "id": "S25",
+    "title": "IG Creating professional content",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 9,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 348,
+        "title": "The list you must have"
+      },
+      {
+        "number": 349,
+        "title": "Intro to content quality"
+      },
+      {
+        "number": 350,
+        "title": "Canva (use & structure)"
+      },
+      {
+        "number": 351,
+        "title": "Unsplash"
+      },
+      {
+        "number": 352,
+        "title": "Pexel"
+      },
+      {
+        "number": 353,
+        "title": "Photoshop (pro tips)"
+      },
+      {
+        "number": 354,
+        "title": "Camtasia (use & structure)"
+      },
+      {
+        "number": 355,
+        "title": "Repost (use  & structure)"
+      },
+      {
+        "number": 356,
+        "title": "No time to create content"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S25_IG Creating professional content.txt"
+  },
+  {
+    "id": "S26",
+    "title": "IG Schedule and pro caption",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 3,
+    "category": "Copywriting",
+    "lectures": [
+      {
+        "number": 357,
+        "title": "Intro to scheduling"
+      },
+      {
+        "number": 358,
+        "title": "Tools you must use for scheduling"
+      },
+      {
+        "number": 359,
+        "title": "Pro caption structure"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S26_IG Schedule and pro caption.txt"
+  },
+  {
+    "id": "S27",
+    "title": "IG Create network effect & cross promotion",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 5,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 360,
+        "title": "Intro to network effect"
+      },
+      {
+        "number": 361,
+        "title": "Cross promotion inside Instagram"
+      },
+      {
+        "number": 362,
+        "title": "Make your Facebook, your Instagram"
+      },
+      {
+        "number": 363,
+        "title": "Embed your profile and post"
+      },
+      {
+        "number": 364,
+        "title": "Cross promotion outside Instagram"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S27_IG Create network effect & cross promotion.txt"
+  },
+  {
+    "id": "S28",
+    "title": "IG Introduction to Instagram ads",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 7,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 365,
+        "title": "The importance of ads on Insta"
+      },
+      {
+        "number": 366,
+        "title": "4 type of Instagram ads"
+      },
+      {
+        "number": 367,
+        "title": "Facebook ads manager"
+      },
+      {
+        "number": 368,
+        "title": "Billing and payment"
+      },
+      {
+        "number": 369,
+        "title": "Instagram ads documents"
+      },
+      {
+        "number": 370,
+        "title": "Instagram ads structure"
+      },
+      {
+        "number": 371,
+        "title": "Define your target"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S28_IG Introduction to Instagram ads.txt"
+  },
+  {
+    "id": "S29",
+    "title": "IG Instagram ads & campaign",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 3,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 372,
+        "title": "Instagram ads planning"
+      },
+      {
+        "number": 373,
+        "title": "Create your instagram ads by Facebook ads manager"
+      },
+      {
+        "number": 374,
+        "title": "Promote your posts from Instagram"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S29_IG Instagram ads & campaign.txt"
+  },
+  {
+    "id": "S30",
+    "title": "IG How to create viral posts on Instagram",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 4,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 375,
+        "title": "Introduction to viral posts ( copywriting on Instagram)"
+      },
+      {
+        "number": 376,
+        "title": "Scarcity, reward & curiosity tendency"
+      },
+      {
+        "number": 377,
+        "title": "Viral posts in practice"
+      },
+      {
+        "number": 378,
+        "title": "The 4 energy on Instagram"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S30_IG How to create viral posts on Instagram.txt"
+  },
+  {
+    "id": "S31",
+    "title": "IG FAQ",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 4,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 379,
+        "title": "Important questions"
+      },
+      {
+        "number": 380,
+        "title": "Which name type we should choose?"
+      },
+      {
+        "number": 381,
+        "title": "2 requirements to have links in stories?"
+      },
+      {
+        "number": 382,
+        "title": "What to do to avoid Instagram block?"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S31_IG FAQ.txt"
+  },
+  {
+    "id": "S32",
+    "title": "Facebook Marketing & Targeting Audience",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 1,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 383,
+        "title": "Intro to Facebook Marketing"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S32_Facebook Marketing & Targeting Audience.txt"
+  },
+  {
+    "id": "S33",
+    "title": "Facebook Fan Page Perfection",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 10,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 384,
+        "title": "Introduction to Facebook Fan Page"
+      },
+      {
+        "number": 385,
+        "title": "Establish Your Facebook Page"
+      },
+      {
+        "number": 386,
+        "title": "Golden Keywords For Business"
+      },
+      {
+        "number": 387,
+        "title": "Appear in Search Result"
+      },
+      {
+        "number": 388,
+        "title": "Profile Picture Perfection"
+      },
+      {
+        "number": 389,
+        "title": "Cover Photo Perfection"
+      },
+      {
+        "number": 390,
+        "title": "Call To Action!"
+      },
+      {
+        "number": 391,
+        "title": "Modify Tabs & Learn From Insights"
+      },
+      {
+        "number": 392,
+        "title": "Post Types to Use"
+      },
+      {
+        "number": 393,
+        "title": "!!! Golden Bonus - Business Advice !!!"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S33_Facebook Fan Page Perfection.txt"
+  },
+  {
+    "id": "S34",
+    "title": "Facebook Marketing Strategies for Fan Page",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 6,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 394,
+        "title": "Introduction to Fan Page Marketing Strategies"
+      },
+      {
+        "number": 395,
+        "title": "All Connections"
+      },
+      {
+        "number": 396,
+        "title": "Invite Potential Followers"
+      },
+      {
+        "number": 397,
+        "title": "Shoutout Rules"
+      },
+      {
+        "number": 398,
+        "title": "Distributer Pages For Your Content"
+      },
+      {
+        "number": 399,
+        "title": "Competitions: Rules & Steps"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S34_Facebook Marketing Strategies for Fan Page.txt"
+  },
+  {
+    "id": "S35",
+    "title": "Facebook Inner Marketing Strategies structure",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 3,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 400,
+        "title": "Psychology of Successful Posts"
+      },
+      {
+        "number": 401,
+        "title": "How To Create Network Effect"
+      },
+      {
+        "number": 402,
+        "title": "Notification Challenge"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S35_Facebook Inner Marketing Strategies structure.txt"
+  },
+  {
+    "id": "S36",
+    "title": "Facebook Group Marketing Strategies",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 4,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 403,
+        "title": "Introduction To Facebook Groups"
+      },
+      {
+        "number": 404,
+        "title": "Start Your Group"
+      },
+      {
+        "number": 405,
+        "title": "Fundamental Group Marketing Setup"
+      },
+      {
+        "number": 406,
+        "title": "Group Monetization"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S36_Facebook Group Marketing Strategies.txt"
+  },
+  {
+    "id": "S37",
+    "title": "Facebook Ads",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 7,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 407,
+        "title": "Introduction to FB ads"
+      },
+      {
+        "number": 408,
+        "title": "Ads manager"
+      },
+      {
+        "number": 409,
+        "title": "Billing"
+      },
+      {
+        "number": 410,
+        "title": "Campaigns"
+      },
+      {
+        "number": 411,
+        "title": "Ad set"
+      },
+      {
+        "number": 412,
+        "title": "Ad"
+      },
+      {
+        "number": 413,
+        "title": "Audience"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S37_Facebook Ads.txt"
+  },
+  {
+    "id": "S38",
+    "title": "Facebook Retargeting",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 6,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 414,
+        "title": "Facebook Pixel"
+      },
+      {
+        "number": 415,
+        "title": "Facebook events"
+      },
+      {
+        "number": 416,
+        "title": "Audience based on events"
+      },
+      {
+        "number": 417,
+        "title": "Conversion ad"
+      },
+      {
+        "number": 418,
+        "title": "Prospecting ads"
+      },
+      {
+        "number": 419,
+        "title": "A/B testing"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S38_Facebook Retargeting.txt"
+  },
+  {
+    "id": "S39",
+    "title": "Funnels",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 13,
+    "category": "Conversion & Funnels",
+    "lectures": [
+      {
+        "number": 420,
+        "title": "Introduction to funnels"
+      },
+      {
+        "number": 421,
+        "title": "What is sales funnel"
+      },
+      {
+        "number": 422,
+        "title": "Funnel types"
+      },
+      {
+        "number": 423,
+        "title": "Squeeze page"
+      },
+      {
+        "number": 424,
+        "title": "Application funnel"
+      },
+      {
+        "number": 425,
+        "title": "Trip wire funnel"
+      },
+      {
+        "number": 426,
+        "title": "Sales letter"
+      },
+      {
+        "number": 427,
+        "title": "Product lunch funnel"
+      },
+      {
+        "number": 428,
+        "title": "Webinar funnel"
+      },
+      {
+        "number": 429,
+        "title": "Auto webinar funnel"
+      },
+      {
+        "number": 430,
+        "title": "Winning offer"
+      },
+      {
+        "number": 431,
+        "title": "Reverse engineer"
+      },
+      {
+        "number": 432,
+        "title": "Funnel article"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S39_Funnels.txt"
+  },
+  {
+    "id": "S40",
+    "title": "Linkedin Marketing",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 9,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 433,
+        "title": "Create account"
+      },
+      {
+        "number": 434,
+        "title": "Add summery"
+      },
+      {
+        "number": 435,
+        "title": "URL"
+      },
+      {
+        "number": 436,
+        "title": "Cover photo"
+      },
+      {
+        "number": 437,
+        "title": "Connections"
+      },
+      {
+        "number": 438,
+        "title": "Message marketing"
+      },
+      {
+        "number": 439,
+        "title": "Articles"
+      },
+      {
+        "number": 440,
+        "title": "Group marketing"
+      },
+      {
+        "number": 441,
+        "title": "Company page"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S40_Linkedin Marketing.txt"
+  },
+  {
+    "id": "S41",
+    "title": "Youtube Marketing",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 3,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 442,
+        "title": "Intro"
+      },
+      {
+        "number": 443,
+        "title": "YouTube fundamentals"
+      },
+      {
+        "number": 444,
+        "title": "YouTube marketing"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S41_Youtube Marketing.txt"
+  },
+  {
+    "id": "S42",
+    "title": "Google ads",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 8,
+    "category": "Paid Advertising",
+    "lectures": [
+      {
+        "number": 445,
+        "title": "Introduction to Google Ads"
+      },
+      {
+        "number": 446,
+        "title": "Google ads environment"
+      },
+      {
+        "number": 447,
+        "title": "Keyword planner"
+      },
+      {
+        "number": 448,
+        "title": "Creating campaigns"
+      },
+      {
+        "number": 449,
+        "title": "Linking accounts"
+      },
+      {
+        "number": 450,
+        "title": "Tips to write a better ad"
+      },
+      {
+        "number": 451,
+        "title": "Responsive ads & audiences"
+      },
+      {
+        "number": 452,
+        "title": "Section documents"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S42_Google ads.txt"
+  },
+  {
+    "id": "S43",
+    "title": "Pinterest Marketing & advertisement",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 12,
+    "category": "Social Media Marketing",
+    "lectures": [
+      {
+        "number": 453,
+        "title": "What you will learn"
+      },
+      {
+        "number": 454,
+        "title": "Start your business page"
+      },
+      {
+        "number": 455,
+        "title": "Name & Description"
+      },
+      {
+        "number": 456,
+        "title": "Claim your website"
+      },
+      {
+        "number": 457,
+        "title": "Competitor's notes"
+      },
+      {
+        "number": 458,
+        "title": "Photo pin rules"
+      },
+      {
+        "number": 459,
+        "title": "Video pin rules"
+      },
+      {
+        "number": 460,
+        "title": "Create content"
+      },
+      {
+        "number": 461,
+        "title": "Follow unfollow"
+      },
+      {
+        "number": 462,
+        "title": "3 Marketing strategies"
+      },
+      {
+        "number": 463,
+        "title": "Create the ad set"
+      },
+      {
+        "number": 464,
+        "title": "Create the ad"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S43_Pinterest Marketing & advertisement.txt"
+  },
+  {
+    "id": "S44",
+    "title": "MidJourney AI - Content Production_ Beginner",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 8,
+    "category": "AI & Prompt Engineering",
+    "lectures": [
+      {
+        "number": 465,
+        "title": "Setup preparations"
+      },
+      {
+        "number": 466,
+        "title": "Private & organize"
+      },
+      {
+        "number": 467,
+        "title": "Free & paid"
+      },
+      {
+        "number": 468,
+        "title": "Generate image & upscale"
+      },
+      {
+        "number": 469,
+        "title": "[Practice] - Generate server image"
+      },
+      {
+        "number": 470,
+        "title": "Version & style"
+      },
+      {
+        "number": 471,
+        "title": "Blend"
+      },
+      {
+        "number": 472,
+        "title": "Explore"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S44_MidJourney AI - Content Production_ Beginner.txt"
+  },
+  {
+    "id": "S45",
+    "title": "MidJourney AI - Content Production_ Intermediate",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 8,
+    "category": "AI & Prompt Engineering",
+    "lectures": [
+      {
+        "number": 473,
+        "title": "Describe"
+      },
+      {
+        "number": 474,
+        "title": "Aspect ratio"
+      },
+      {
+        "number": 475,
+        "title": "Stylize"
+      },
+      {
+        "number": 476,
+        "title": "Chaos"
+      },
+      {
+        "number": 477,
+        "title": "Image in prompt"
+      },
+      {
+        "number": 478,
+        "title": "Quality"
+      },
+      {
+        "number": 479,
+        "title": "Cute, expressive, and scenic"
+      },
+      {
+        "number": 480,
+        "title": "Tile"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S45_MidJourney AI - Content Production_ Intermediate.txt"
+  },
+  {
+    "id": "S46",
+    "title": "MidJourney AI - Content Production_ Advanced",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 9,
+    "category": "AI & Prompt Engineering",
+    "lectures": [
+      {
+        "number": 481,
+        "title": "Multi prompts"
+      },
+      {
+        "number": 482,
+        "title": "Permutation prompts"
+      },
+      {
+        "number": 483,
+        "title": "Remix"
+      },
+      {
+        "number": 484,
+        "title": "Camera keywords"
+      },
+      {
+        "number": 485,
+        "title": "Style keywords"
+      },
+      {
+        "number": 486,
+        "title": "Lighting keywords"
+      },
+      {
+        "number": 487,
+        "title": "ChatGPT for Midjourney"
+      },
+      {
+        "number": 488,
+        "title": "ChatGPT prompt for midjourney"
+      },
+      {
+        "number": 489,
+        "title": "Midjourney 5.2 features"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S46_MidJourney AI - Content Production_ Advanced.txt"
+  },
+  {
+    "id": "S47",
+    "title": "Visual Content Marketing",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 44,
+    "category": "Digital Marketing Strategy",
+    "lectures": [
+      {
+        "number": 490,
+        "title": "Introduction & PDF"
+      },
+      {
+        "number": 491,
+        "title": "Visual Content Marketing"
+      },
+      {
+        "number": 492,
+        "title": "Types of Visual Content for Digital Marketing"
+      },
+      {
+        "number": 493,
+        "title": "The Plan"
+      },
+      {
+        "number": 494,
+        "title": "Objectives"
+      },
+      {
+        "number": 495,
+        "title": "OKRs Goal Setting System"
+      },
+      {
+        "number": 496,
+        "title": "OKRs Examples"
+      },
+      {
+        "number": 497,
+        "title": "Target Audience"
+      },
+      {
+        "number": 498,
+        "title": "PASE System - [P] Practical Target Audience"
+      },
+      {
+        "number": 499,
+        "title": "[A] Action Target Audience"
+      },
+      {
+        "number": 500,
+        "title": "[S] Social Target Audience"
+      },
+      {
+        "number": 501,
+        "title": "[E] Emotional Target Audience"
+      },
+      {
+        "number": 502,
+        "title": "Analyze Target Audience"
+      },
+      {
+        "number": 503,
+        "title": "Intro to Brand Visual Identity"
+      },
+      {
+        "number": 504,
+        "title": "Color Psychology in Branding - Part 1"
+      },
+      {
+        "number": 505,
+        "title": "Color Psychology in Branding - Part 2"
+      },
+      {
+        "number": 506,
+        "title": "Color Psychology in Visual Content Marketing"
+      },
+      {
+        "number": 507,
+        "title": "Typography Impact"
+      },
+      {
+        "number": 508,
+        "title": "Typography With PASE"
+      },
+      {
+        "number": 509,
+        "title": "Layout Intro"
+      },
+      {
+        "number": 510,
+        "title": "Margin & Padding"
+      },
+      {
+        "number": 511,
+        "title": "Whitespace"
+      },
+      {
+        "number": 512,
+        "title": "Intro to Compelling Visual Content"
+      },
+      {
+        "number": 513,
+        "title": "Tools for Image & Video Content"
+      },
+      {
+        "number": 514,
+        "title": "Product Images"
+      },
+      {
+        "number": 515,
+        "title": "Lifestyle Images"
+      },
+      {
+        "number": 516,
+        "title": "User-Generated Content (UGC)"
+      },
+      {
+        "number": 517,
+        "title": "Infographics"
+      },
+      {
+        "number": 518,
+        "title": "Memes"
+      },
+      {
+        "number": 519,
+        "title": "Explainer Videos"
+      },
+      {
+        "number": 520,
+        "title": "Testimonials and Case Studies Videos"
+      },
+      {
+        "number": 521,
+        "title": "How-to Videos Videos"
+      },
+      {
+        "number": 522,
+        "title": "Behind-the-Scenes Videos"
+      },
+      {
+        "number": 523,
+        "title": "Intro to Distribution and Optimization"
+      },
+      {
+        "number": 524,
+        "title": "Choosing the Right Platforms"
+      },
+      {
+        "number": 525,
+        "title": "Analyzing Platforms Using the PASE System"
+      },
+      {
+        "number": 526,
+        "title": "Steps to Choose the Right Platforms for Your Brand"
+      },
+      {
+        "number": 527,
+        "title": "Intro to Visual Marketing Strategies"
+      },
+      {
+        "number": 528,
+        "title": "8 General Visual Content Marketing Strategies"
+      },
+      {
+        "number": 529,
+        "title": "Practical Content Marketing Strategies"
+      },
+      {
+        "number": 530,
+        "title": "Action Content Marketing Strategies"
+      },
+      {
+        "number": 531,
+        "title": "Social Content Marketing Strategies"
+      },
+      {
+        "number": 532,
+        "title": "Emotional Content Marketing Strategies"
+      },
+      {
+        "number": 533,
+        "title": "[Practice] B2B SaaS Software for project management"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S47_Visual Content Marketing.txt"
+  },
+  {
+    "id": "S48",
+    "title": "Content Production & Design For Marketing",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 73,
+    "category": "Digital Marketing Strategy",
+    "lectures": [
+      {
+        "number": 534,
+        "title": "Introduction & how to use"
+      },
+      {
+        "number": 535,
+        "title": "Environment"
+      },
+      {
+        "number": 536,
+        "title": "Move"
+      },
+      {
+        "number": 537,
+        "title": "Rectangle & elips selection"
+      },
+      {
+        "number": 538,
+        "title": "Polygonal selecting tool"
+      },
+      {
+        "number": 539,
+        "title": "Magic wand"
+      },
+      {
+        "number": 540,
+        "title": "Crop"
+      },
+      {
+        "number": 541,
+        "title": "Healing & Patch"
+      },
+      {
+        "number": 542,
+        "title": "Brush"
+      },
+      {
+        "number": 543,
+        "title": "Practice - Highlights"
+      },
+      {
+        "number": 544,
+        "title": "Erase & Bucket Paint"
+      },
+      {
+        "number": 545,
+        "title": "Blur & dodge"
+      },
+      {
+        "number": 546,
+        "title": "Pen"
+      },
+      {
+        "number": 547,
+        "title": "Text & transform"
+      },
+      {
+        "number": 548,
+        "title": "Assignment - Put a Text on a Mug"
+      },
+      {
+        "number": 549,
+        "title": "Assignment - Put a text on the ground"
+      },
+      {
+        "number": 550,
+        "title": "Shape"
+      },
+      {
+        "number": 551,
+        "title": "Assignment - Subtract a shape from another shape"
+      },
+      {
+        "number": 552,
+        "title": "Layers & Folders"
+      },
+      {
+        "number": 553,
+        "title": "Layer Style"
+      },
+      {
+        "number": 554,
+        "title": "Colors settings"
+      },
+      {
+        "number": 555,
+        "title": "Filters & Effects"
+      },
+      {
+        "number": 556,
+        "title": "Rulers"
+      },
+      {
+        "number": 557,
+        "title": "Structure & Typo: Introduction & Goal"
+      },
+      {
+        "number": 558,
+        "title": "15 Typo rules"
+      },
+      {
+        "number": 559,
+        "title": "Color palet"
+      },
+      {
+        "number": 560,
+        "title": "The 2 type of lights"
+      },
+      {
+        "number": 561,
+        "title": "The 3 Elements"
+      },
+      {
+        "number": 562,
+        "title": "Assignment on Cloudy light"
+      },
+      {
+        "number": 563,
+        "title": "Depth of layers"
+      },
+      {
+        "number": 564,
+        "title": "Winston Churchill - assignment"
+      },
+      {
+        "number": 565,
+        "title": "Lebron James"
+      },
+      {
+        "number": 566,
+        "title": "Improve designs - Dribbble"
+      },
+      {
+        "number": 567,
+        "title": "Resources websites"
+      },
+      {
+        "number": 568,
+        "title": "Single Post Image: Introduction & Goal"
+      },
+      {
+        "number": 569,
+        "title": "Instagram post structure"
+      },
+      {
+        "number": 570,
+        "title": "The post goal"
+      },
+      {
+        "number": 571,
+        "title": "Functional reason - Part 1"
+      },
+      {
+        "number": 572,
+        "title": "Functional reason - Part 2"
+      },
+      {
+        "number": 573,
+        "title": "Half eye technique"
+      },
+      {
+        "number": 574,
+        "title": "The Signature"
+      },
+      {
+        "number": 575,
+        "title": "Chris do post to practice - Part 1"
+      },
+      {
+        "number": 576,
+        "title": "Chris do post to practice - Part 2"
+      },
+      {
+        "number": 577,
+        "title": "Foundr post - practice"
+      },
+      {
+        "number": 578,
+        "title": "Carousel: Why carousel"
+      },
+      {
+        "number": 579,
+        "title": "Beginning & ending"
+      },
+      {
+        "number": 580,
+        "title": "Story telling"
+      },
+      {
+        "number": 581,
+        "title": "Harmony & connections"
+      },
+      {
+        "number": 582,
+        "title": "Carousel structure"
+      },
+      {
+        "number": 583,
+        "title": "Slide 1"
+      },
+      {
+        "number": 584,
+        "title": "Slide 2 - part 1"
+      },
+      {
+        "number": 585,
+        "title": "Slide 2 - part 2"
+      },
+      {
+        "number": 586,
+        "title": "Slide 3 - part 1"
+      },
+      {
+        "number": 587,
+        "title": "Slide 3 - part 2"
+      },
+      {
+        "number": 588,
+        "title": "Slide 4"
+      },
+      {
+        "number": 589,
+        "title": "Slide 5"
+      },
+      {
+        "number": 590,
+        "title": "Slide 6"
+      },
+      {
+        "number": 591,
+        "title": "Exporting slides"
+      },
+      {
+        "number": 592,
+        "title": "Introduction to video editing"
+      },
+      {
+        "number": 593,
+        "title": "Adobe timeline"
+      },
+      {
+        "number": 594,
+        "title": "Animating a post"
+      },
+      {
+        "number": 595,
+        "title": "Editing CTA slide"
+      },
+      {
+        "number": 596,
+        "title": "Camtasia environment"
+      },
+      {
+        "number": 597,
+        "title": "Animation with Camtasia"
+      },
+      {
+        "number": 598,
+        "title": "Floating image"
+      },
+      {
+        "number": 599,
+        "title": "Time-bar"
+      },
+      {
+        "number": 600,
+        "title": "Video editing"
+      },
+      {
+        "number": 601,
+        "title": "Carousel sample for animation"
+      },
+      {
+        "number": 602,
+        "title": "Exporting parts for animation"
+      },
+      {
+        "number": 603,
+        "title": "Animating slide 1"
+      },
+      {
+        "number": 604,
+        "title": "Animating slide 2"
+      },
+      {
+        "number": 605,
+        "title": "Animating all slides"
+      },
+      {
+        "number": 606,
+        "title": "Carousel animation result"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S48_Content Production & Design For Marketing.txt"
+  },
+  {
+    "id": "S49",
+    "title": "Elementor Elements in details",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 13,
+    "category": "Web & Landing Platforms",
+    "lectures": [
+      {
+        "number": 607,
+        "title": "Headline & text"
+      },
+      {
+        "number": 608,
+        "title": "Image and video"
+      },
+      {
+        "number": 609,
+        "title": "Buttons"
+      },
+      {
+        "number": 610,
+        "title": "Divider & spacer"
+      },
+      {
+        "number": 611,
+        "title": "Google map & icon"
+      },
+      {
+        "number": 612,
+        "title": "Image & icon box"
+      },
+      {
+        "number": 613,
+        "title": "Gallery"
+      },
+      {
+        "number": 614,
+        "title": "Counter & progress"
+      },
+      {
+        "number": 615,
+        "title": "Tabs"
+      },
+      {
+        "number": 616,
+        "title": "Accordion & toggle"
+      },
+      {
+        "number": 617,
+        "title": "Alert, sidebar & more"
+      },
+      {
+        "number": 618,
+        "title": "Shape divider"
+      },
+      {
+        "number": 619,
+        "title": "Responsive"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S49_Elementor Elements in details.txt"
+  },
+  {
+    "id": "S50",
+    "title": "Entrepreneurship Mindset",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 6,
+    "category": "Entrepreneurship & Mindset",
+    "lectures": [
+      {
+        "number": 620,
+        "title": "Introduction to Entrepreneurship mindset"
+      },
+      {
+        "number": 621,
+        "title": "3 Mindset of Success"
+      },
+      {
+        "number": 622,
+        "title": "One Thing - Part 1"
+      },
+      {
+        "number": 623,
+        "title": "One Thing - Part 2 : Increase productivity tips"
+      },
+      {
+        "number": 624,
+        "title": "Pre-suasion - Marketing Strategy that Increase Sales"
+      },
+      {
+        "number": 625,
+        "title": "3 Email Marketing Automated Sequence and Email Audit"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S50_Entrepreneurship Mindset.txt"
+  },
+  {
+    "id": "S51",
+    "title": "The final step",
+    "course": "Digital Marketing Strategy",
+    "total_lectures": 1,
+    "category": "Digital Marketing Strategy",
+    "lectures": [
+      {
+        "number": 626,
+        "title": "Closing"
+      }
+    ],
+    "summary_preview": "Course: Digital Marketing Strategy",
+    "file_name": "S51_The final step.txt"
+  },
+  {
+    "id": "MBA_S01",
+    "title": "مقدمة",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 3,
+    "category": "مقدمة وإدارة أعمال",
+    "lectures": [
+      {
+        "number": 1,
+        "title": "محتويات الدبلومة"
+      },
+      {
+        "number": 2,
+        "title": "مقدمة - ادارات الشركة"
+      },
+      {
+        "number": 3,
+        "title": "كيف تستفيد من  دليل التدريب"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 1: مقدمة",
+    "file_name": "MBA_S01_مقدمة.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S01_مقدمة.txt"
+  },
+  {
+    "id": "MBA_S02",
+    "title": "الادارة المالية",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 14,
+    "category": "الإدارة المالية والمحاسبة",
+    "lectures": [
+      {
+        "number": 4,
+        "title": "اهمية الادارة المالية - الميزانية ج1"
+      },
+      {
+        "number": 5,
+        "title": "الميزانية ج2"
+      },
+      {
+        "number": 6,
+        "title": "قائمة الدخل ج1"
+      },
+      {
+        "number": 7,
+        "title": "قائمة الدخل ج2"
+      },
+      {
+        "number": 8,
+        "title": "قائمة الدخل ج3"
+      },
+      {
+        "number": 9,
+        "title": "مراجعة على الميزانية"
+      },
+      {
+        "number": 10,
+        "title": "الفرق بين السيولة والربحية"
+      },
+      {
+        "number": 11,
+        "title": "مهام المدير المالي–التحليلات الربحية_ العائد على الاستثمار–هامش صافي الأرباح ج1ش"
+      },
+      {
+        "number": 12,
+        "title": "تحليلات الربحية _ هامش صافي الأرباح ج2 - نسبة إجمالي الربح"
+      },
+      {
+        "number": 13,
+        "title": "معدل دوران المخزون ج1"
+      },
+      {
+        "number": 14,
+        "title": "معدل دوران المخزون ج2"
+      },
+      {
+        "number": 15,
+        "title": "(جاري العملاء – متوسط فترة السداد للموردين)"
+      },
+      {
+        "number": 16,
+        "title": "نسبة الفائدة ج1"
+      },
+      {
+        "number": 17,
+        "title": "نسبة الفائدة ج2 – أشهر البرامج المحاسبية"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 2: الادارة المالية",
+    "file_name": "MBA_S02_الادارة المالية.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S02_الادارة المالية.txt"
+  },
+  {
+    "id": "MBA_S03",
+    "title": "الموارد البشرية",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 11,
+    "category": "إدارة الموارد البشرية (HR)",
+    "lectures": [
+      {
+        "number": 18,
+        "title": "الموارد البشرية 1 - مقدمة للموارد البشرية - خطوات التوظيف ج1"
+      },
+      {
+        "number": 19,
+        "title": "الموارد البشرية 2 - خطوات التوظيف ج2"
+      },
+      {
+        "number": 20,
+        "title": "الموارد البشرية 3- خطوات التوظيف ج3"
+      },
+      {
+        "number": 21,
+        "title": "الموارد البشرية 4 - خطوات التوظيف ج4"
+      },
+      {
+        "number": 22,
+        "title": "الموارد البشرية 5 - الهيكل التنظيمي ج1"
+      },
+      {
+        "number": 23,
+        "title": "الموارد البشرية 6 - الهيكل التنظيمي ج2 - الرضا الوظيفي ج1"
+      },
+      {
+        "number": 24,
+        "title": "الموارد البشرية 7 - الرضا الوظيفي ج2"
+      },
+      {
+        "number": 25,
+        "title": "الموارد البشرية 8 - قياس أداء الموظفين ورفع الأداء ج1"
+      },
+      {
+        "number": 26,
+        "title": "الموارد البشرية 9 - قياس أداء الموظفين ورفع الأداء ج2"
+      },
+      {
+        "number": 27,
+        "title": "الموارد البشرية 10 - منحنى التعلم والثقة بالنفس"
+      },
+      {
+        "number": 28,
+        "title": "الموارد البشرية 11 - الاحتفاظ بالموظفين – Exit Interview – معدل دوران العمالة"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 3: الموارد البشرية",
+    "file_name": "MBA_S03_الموارد البشرية.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S03_الموارد البشرية.txt"
+  },
+  {
+    "id": "MBA_S04",
+    "title": "ادارة التشغيل",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 6,
+    "category": "إدارة العمليات والتشغيل",
+    "lectures": [
+      {
+        "number": 29,
+        "title": "مقدمة عن إدارة الإنتاج والتشغيل"
+      },
+      {
+        "number": 30,
+        "title": "نموذج آدم سميث وكيفية مطاردة عنق الزجاجة – Devision of labor"
+      },
+      {
+        "number": 31,
+        "title": "Process – Continuous improvement (kaizen) – Flow rate – Flow time"
+      },
+      {
+        "number": 32,
+        "title": "Little's Law"
+      },
+      {
+        "number": 33,
+        "title": "Productivity – zero time part1"
+      },
+      {
+        "number": 34,
+        "title": "zero time part2 – Internal Analysis"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 4: ادارة التشغيل",
+    "file_name": "MBA_S04_ادارة التشغيل.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S04_ادارة التشغيل.txt"
+  },
+  {
+    "id": "MBA_S05",
+    "title": "البيئة الاقتصادية",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 15,
+    "category": "الاقتصاد الكلي وبيئة الأعمال",
+    "lectures": [
+      {
+        "number": 35,
+        "title": "البيئة الخارجية وتقسيمها"
+      },
+      {
+        "number": 36,
+        "title": "مقدمة للبيئة الاقتصادية - التضخم"
+      },
+      {
+        "number": 37,
+        "title": "التضخم ج2"
+      },
+      {
+        "number": 38,
+        "title": "تحليل أزمة كورونا"
+      },
+      {
+        "number": 39,
+        "title": "الفقاعة العقارية"
+      },
+      {
+        "number": 40,
+        "title": "الفقاعة العقارية2"
+      },
+      {
+        "number": 41,
+        "title": "البطالة"
+      },
+      {
+        "number": 42,
+        "title": "عجلة الاقتصاد"
+      },
+      {
+        "number": 43,
+        "title": "مستوى الدخل - الفقر"
+      },
+      {
+        "number": 44,
+        "title": "الفقر"
+      },
+      {
+        "number": 45,
+        "title": "سعر الفائدة"
+      },
+      {
+        "number": 46,
+        "title": "سعر الصرف"
+      },
+      {
+        "number": 47,
+        "title": "العدالة الاجتماعية"
+      },
+      {
+        "number": 48,
+        "title": "الناتج المحلي الاجمالي"
+      },
+      {
+        "number": 49,
+        "title": "الناتج المحلي الاجمالي 2"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 5: البيئة الاقتصادية",
+    "file_name": "MBA_S05_البيئة الاقتصادية.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S05_البيئة الاقتصادية.txt"
+  },
+  {
+    "id": "MBA_S06",
+    "title": "المكونات الأخرى للبيئة الخارجية الكلية",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 10,
+    "category": "بيئة الأعمال والتحليل البيئي",
+    "lectures": [
+      {
+        "number": 50,
+        "title": "البيئة الاجتماعية ج1"
+      },
+      {
+        "number": 51,
+        "title": "البيئة الاجتماعية ج2"
+      },
+      {
+        "number": 52,
+        "title": "البيئة الاجتماعية ج3"
+      },
+      {
+        "number": 53,
+        "title": "البيئة التكنولوجية ج1"
+      },
+      {
+        "number": 54,
+        "title": "البيئة التكنولوجية ج2"
+      },
+      {
+        "number": 55,
+        "title": "البيئة التكنولوجية ج3"
+      },
+      {
+        "number": 56,
+        "title": "البيئة السياسية"
+      },
+      {
+        "number": 57,
+        "title": "البيئة الطبيعية"
+      },
+      {
+        "number": 58,
+        "title": "البيئة السكانية ج1"
+      },
+      {
+        "number": 59,
+        "title": "البيئة السكانية ج2"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 6: المكونات الأخرى للبيئة الخارجية الكلية",
+    "file_name": "MBA_S06_المكونات الأخرى للبيئة الخارجية الكلية.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S06_المكونات الأخرى للبيئة الخارجية الكلية.txt"
+  },
+  {
+    "id": "MBA_S07",
+    "title": "تاريخ التسويق",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 3,
+    "category": "أصول ونظريات التسويق",
+    "lectures": [
+      {
+        "number": 60,
+        "title": "تاريخ التسويق ج1"
+      },
+      {
+        "number": 61,
+        "title": "تاريخ التسويق ج2"
+      },
+      {
+        "number": 62,
+        "title": "تاريخ التسويق ج3"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 7: تاريخ التسويق",
+    "file_name": "MBA_S07_تاريخ التسويق.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S07_تاريخ التسويق.txt"
+  },
+  {
+    "id": "MBA_S08",
+    "title": "البيئة المباشرة",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 8,
+    "category": "بيئة السوق المباشرة",
+    "lectures": [
+      {
+        "number": 63,
+        "title": "البيئة المباشرة1"
+      },
+      {
+        "number": 64,
+        "title": "البيئة المباشرة2"
+      },
+      {
+        "number": 65,
+        "title": "البيئة المباشرة3"
+      },
+      {
+        "number": 66,
+        "title": "البيئة المباشرة 4"
+      },
+      {
+        "number": 67,
+        "title": "البيئة المباشرة 5"
+      },
+      {
+        "number": 68,
+        "title": "البيئة المباشرة 6"
+      },
+      {
+        "number": 69,
+        "title": "البيئة المباشرة7"
+      },
+      {
+        "number": 70,
+        "title": "البيئة المباشرة8"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 8: البيئة المباشرة",
+    "file_name": "MBA_S08_البيئة المباشرة.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S08_البيئة المباشرة.txt"
+  },
+  {
+    "id": "MBA_S09",
+    "title": "احتياجات العملاء وسلوك المستهلك",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 9,
+    "category": "سلوك المستهلك و CRM",
+    "lectures": [
+      {
+        "number": 71,
+        "title": "هرم ماسلو للاحتياجات"
+      },
+      {
+        "number": 72,
+        "title": "الاحتياج والرغبة والطلب"
+      },
+      {
+        "number": 73,
+        "title": "ملخص أقسام العملاء"
+      },
+      {
+        "number": 74,
+        "title": "اقسام العملاء"
+      },
+      {
+        "number": 75,
+        "title": "سلوك المستهلك 1"
+      },
+      {
+        "number": 76,
+        "title": "سلوك المستهلك 2"
+      },
+      {
+        "number": 77,
+        "title": "كيف تشتري الشركات الكبرى - CRM 1"
+      },
+      {
+        "number": 78,
+        "title": "CRM 2"
+      },
+      {
+        "number": 79,
+        "title": "CRM 3"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 9: احتياجات العملاء وسلوك المستهلك",
+    "file_name": "MBA_S09_احتياجات العملاء وسلوك المستهلك.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S09_احتياجات العملاء وسلوك المستهلك.txt"
+  },
+  {
+    "id": "MBA_S10",
+    "title": "تحليل المنافسين",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 9,
+    "category": "تحليل المنافسين والسوق",
+    "lectures": [
+      {
+        "number": 80,
+        "title": "ماذا أعرف عن المنافسين 1"
+      },
+      {
+        "number": 81,
+        "title": "ماذا أعرف عن المنافسين 2"
+      },
+      {
+        "number": 82,
+        "title": "كيف اعرف معلومات عن المنافسين"
+      },
+      {
+        "number": 83,
+        "title": "الميزات التنافسية  ج 1"
+      },
+      {
+        "number": 84,
+        "title": "الميزات التنافسية  ج 2"
+      },
+      {
+        "number": 85,
+        "title": "الأسواق التنافسية"
+      },
+      {
+        "number": 86,
+        "title": "الفرانشايز 1"
+      },
+      {
+        "number": 87,
+        "title": "الفرانشايز 2"
+      },
+      {
+        "number": 88,
+        "title": "الفرانشايز 3"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 10: تحليل المنافسين",
+    "file_name": "MBA_S10_تحليل المنافسين.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S10_تحليل المنافسين.txt"
+  },
+  {
+    "id": "MBA_S11",
+    "title": "الموردون وإدارة المخزون",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 4,
+    "category": "سلاسل الإمداد والمخزون",
+    "lectures": [
+      {
+        "number": 89,
+        "title": "الموردون 1"
+      },
+      {
+        "number": 90,
+        "title": "الموردون 2"
+      },
+      {
+        "number": 91,
+        "title": "الموردون 3"
+      },
+      {
+        "number": 92,
+        "title": "الموردون 4"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 11: الموردون وإدارة المخزون",
+    "file_name": "MBA_S11_الموردون وإدارة المخزون.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S11_الموردون وإدارة المخزون.txt"
+  },
+  {
+    "id": "MBA_S12",
+    "title": "تحليل سوات - القوة والضعف والفرص والتهديدات",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 4,
+    "category": "تحليل سوات والاستراتيجية",
+    "lectures": [
+      {
+        "number": 93,
+        "title": "تحليل سوات 1"
+      },
+      {
+        "number": 94,
+        "title": "تحليل سوات 2"
+      },
+      {
+        "number": 95,
+        "title": "تحليل سوات 3"
+      },
+      {
+        "number": 96,
+        "title": "تحليل سوات 4"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 12: تحليل سوات - القوة والضعف والفرص والتهديدات",
+    "file_name": "MBA_S12_تحليل سوات - القوة والضعف والفرص والتهديدات.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S12_تحليل سوات - القوة والضعف والفرص والتهديدات.txt"
+  },
+  {
+    "id": "MBA_S13",
+    "title": "كيف تدرس قبل بدأ مشروعك.. حساب المخاطرة والعائد",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 2,
+    "category": "دراسة الجدوى والمخاطر",
+    "lectures": [
+      {
+        "number": 97,
+        "title": "كيف تبدأ مشروعك.. حساب المخاطرة والعائد - الجزء الأول"
+      },
+      {
+        "number": 98,
+        "title": "كيف تبدأ مشروعك.. حساب المخاطرة والعائد - الجزء الثاني"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 13: كيف تدرس قبل بدأ مشروعك.. حساب المخاطرة والعائد",
+    "file_name": "MBA_S13_كيف تدرس قبل بدأ مشروعك.. حساب المخاطرة والعائد.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S13_كيف تدرس قبل بدأ مشروعك.. حساب المخاطرة والعائد.txt"
+  },
+  {
+    "id": "MBA_S14",
+    "title": "تقسيم السوق",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 9,
+    "category": "تقسيم السوق (Segmentation)",
+    "lectures": [
+      {
+        "number": 99,
+        "title": "مقدمة عن الstp"
+      },
+      {
+        "number": 100,
+        "title": "1مقدمة"
+      },
+      {
+        "number": 101,
+        "title": "تقسيم السوق 1"
+      },
+      {
+        "number": 102,
+        "title": "تقسيم السوق 2"
+      },
+      {
+        "number": 103,
+        "title": "تقسيم السوق 3"
+      },
+      {
+        "number": 104,
+        "title": "4تقسيم السوق"
+      },
+      {
+        "number": 105,
+        "title": "5تقسيم السوق"
+      },
+      {
+        "number": 106,
+        "title": "6تقسيم السوق"
+      },
+      {
+        "number": 107,
+        "title": "7تقسيم السوق"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 14: تقسيم السوق",
+    "file_name": "MBA_S14_تقسيم السوق.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S14_تقسيم السوق.txt"
+  },
+  {
+    "id": "MBA_S15",
+    "title": "الاستهداف",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 7,
+    "category": "استهداف السوق (Targeting)",
+    "lectures": [
+      {
+        "number": 108,
+        "title": "1"
+      },
+      {
+        "number": 109,
+        "title": "2"
+      },
+      {
+        "number": 110,
+        "title": "3"
+      },
+      {
+        "number": 111,
+        "title": "4"
+      },
+      {
+        "number": 112,
+        "title": "5"
+      },
+      {
+        "number": 113,
+        "title": "6"
+      },
+      {
+        "number": 114,
+        "title": "7"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 15: الاستهداف",
+    "file_name": "MBA_S15_الاستهداف.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S15_الاستهداف.txt"
+  },
+  {
+    "id": "MBA_S16",
+    "title": "الصورة الذهنية",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 12,
+    "category": "التموضع والصورة الذهنية (Positioning)",
+    "lectures": [
+      {
+        "number": 115,
+        "title": "positioning 1"
+      },
+      {
+        "number": 116,
+        "title": "positioning 2"
+      },
+      {
+        "number": 117,
+        "title": "positioning 3"
+      },
+      {
+        "number": 118,
+        "title": "positioning 4"
+      },
+      {
+        "number": 119,
+        "title": "positioning 5"
+      },
+      {
+        "number": 120,
+        "title": "positioning 6"
+      },
+      {
+        "number": 121,
+        "title": "positioning 7"
+      },
+      {
+        "number": 122,
+        "title": "positioning 8"
+      },
+      {
+        "number": 123,
+        "title": "positioning 9"
+      },
+      {
+        "number": 124,
+        "title": "positioning 10"
+      },
+      {
+        "number": 125,
+        "title": "positioning 11"
+      },
+      {
+        "number": 126,
+        "title": "positioning 12"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 16: الصورة الذهنية",
+    "file_name": "MBA_S16_الصورة الذهنية.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S16_الصورة الذهنية.txt"
+  },
+  {
+    "id": "MBA_S17",
+    "title": "البراندنج",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 15,
+    "category": "بناء العلامة التجارية (Branding)",
+    "lectures": [
+      {
+        "number": 127,
+        "title": "البراندنج 1"
+      },
+      {
+        "number": 128,
+        "title": "البراندنج 2"
+      },
+      {
+        "number": 129,
+        "title": "البراندنج 3"
+      },
+      {
+        "number": 130,
+        "title": "البراندنج 4"
+      },
+      {
+        "number": 131,
+        "title": "البراندنج 5"
+      },
+      {
+        "number": 132,
+        "title": "البراندنج 6"
+      },
+      {
+        "number": 133,
+        "title": "البراندنج 7"
+      },
+      {
+        "number": 134,
+        "title": "البراندنج 8"
+      },
+      {
+        "number": 135,
+        "title": "البراندنج 9"
+      },
+      {
+        "number": 136,
+        "title": "البراندنج 10"
+      },
+      {
+        "number": 137,
+        "title": "البراندنج 11"
+      },
+      {
+        "number": 138,
+        "title": "البراندنج 12"
+      },
+      {
+        "number": 139,
+        "title": "البراندنج 13"
+      },
+      {
+        "number": 140,
+        "title": "البراندنج 14"
+      },
+      {
+        "number": 141,
+        "title": "البراندنج 15"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 17: البراندنج",
+    "file_name": "MBA_S17_البراندنج.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S17_البراندنج.txt"
+  },
+  {
+    "id": "MBA_S18",
+    "title": "المزيج التسويقي: المنتج",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 36,
+    "category": "المزيج التسويقي: المنتج",
+    "lectures": [
+      {
+        "number": 142,
+        "title": "مقدمة عن المنتج، ماذا نسوق؟ المنتجات والخدمات"
+      },
+      {
+        "number": 143,
+        "title": "المنتجات والخدمات، السلع المعمرة والاستهلاكية"
+      },
+      {
+        "number": 144,
+        "title": "الجودة الحقيقية والمدركة وجودة الاعتماد"
+      },
+      {
+        "number": 145,
+        "title": "الضمان ج 1"
+      },
+      {
+        "number": 146,
+        "title": "الضمان ج 2"
+      },
+      {
+        "number": 147,
+        "title": "الضمان ج 3"
+      },
+      {
+        "number": 148,
+        "title": "تصميم المنتج1"
+      },
+      {
+        "number": 149,
+        "title": "المنتج 2 الألوان"
+      },
+      {
+        "number": 150,
+        "title": "التغليف - الاحجام، الألوان"
+      },
+      {
+        "number": 151,
+        "title": "Private label Part 1"
+      },
+      {
+        "number": 152,
+        "title": "Private Label part 2"
+      },
+      {
+        "number": 153,
+        "title": "Private Label Part 3"
+      },
+      {
+        "number": 154,
+        "title": "Private label Part 4"
+      },
+      {
+        "number": 155,
+        "title": "Private Label Part 5"
+      },
+      {
+        "number": 156,
+        "title": "هيكل المنتجات 1"
+      },
+      {
+        "number": 157,
+        "title": "هيكل المنتجات - مزيج المنتجات2"
+      },
+      {
+        "number": 158,
+        "title": "هيكل المنتجات - مزيج المنتجات3 - تطوير المنتجات الجديدة"
+      },
+      {
+        "number": 159,
+        "title": "تطوير المنتجات الجديدة 2"
+      },
+      {
+        "number": 160,
+        "title": "تطوير المنتجات الجديدة 3"
+      },
+      {
+        "number": 161,
+        "title": "تطوير المنتجات الجديدة 4"
+      },
+      {
+        "number": 162,
+        "title": "تطوير المنتجات الجديدة 5"
+      },
+      {
+        "number": 163,
+        "title": "تطوير المنتجات الجديدة 6"
+      },
+      {
+        "number": 164,
+        "title": "تطوير المنتجات الجديدة 7"
+      },
+      {
+        "number": 165,
+        "title": "تطوير المنتجات الجديدة 8"
+      },
+      {
+        "number": 166,
+        "title": "تطوير المنتجات الجديدة 9"
+      },
+      {
+        "number": 167,
+        "title": "الخدمات 1"
+      },
+      {
+        "number": 168,
+        "title": "الخدمات 2"
+      },
+      {
+        "number": 169,
+        "title": "الخدمات 3"
+      },
+      {
+        "number": 170,
+        "title": "الخدمات 4"
+      },
+      {
+        "number": 171,
+        "title": "1دورة حياة المنتج"
+      },
+      {
+        "number": 172,
+        "title": "2دورة حياة المنتج"
+      },
+      {
+        "number": 173,
+        "title": "3دورة حياة المنتج"
+      },
+      {
+        "number": 174,
+        "title": "دورة حياة المنتج 4"
+      },
+      {
+        "number": 175,
+        "title": "دورة حياة المنتج 5"
+      },
+      {
+        "number": 176,
+        "title": "دورة حياة المنتج 6"
+      },
+      {
+        "number": 177,
+        "title": "مراجعة"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 18: المزيج التسويقي: المنتج",
+    "file_name": "MBA_S18_المزيج التسويقي - المنتج.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S18_المزيج التسويقي - المنتج.txt"
+  },
+  {
+    "id": "MBA_S19",
+    "title": "المزيج التسويقي: التسعير",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 21,
+    "category": "المزيج التسويقي: التسعير",
+    "lectures": [
+      {
+        "number": 178,
+        "title": "اهمية التسعير - خطوات التسعير"
+      },
+      {
+        "number": 179,
+        "title": "1استراتيجيات التسعير"
+      },
+      {
+        "number": 180,
+        "title": "2استراتيجيات التسعير"
+      },
+      {
+        "number": 181,
+        "title": "العرض والطلب ومرونة الطلب"
+      },
+      {
+        "number": 182,
+        "title": "تحليل التكلفة1"
+      },
+      {
+        "number": 183,
+        "title": "تحليل التكلفة2"
+      },
+      {
+        "number": 184,
+        "title": "اسعار المنافسين"
+      },
+      {
+        "number": 185,
+        "title": "التسعير النفسي1"
+      },
+      {
+        "number": 186,
+        "title": "التسعير النفسي2"
+      },
+      {
+        "number": 187,
+        "title": "التسعير النفسي3"
+      },
+      {
+        "number": 188,
+        "title": "طرق التسعير1"
+      },
+      {
+        "number": 189,
+        "title": "طرق التسعير2"
+      },
+      {
+        "number": 190,
+        "title": "طرق التسعير3"
+      },
+      {
+        "number": 191,
+        "title": "تحديد السعر النهائي"
+      },
+      {
+        "number": 192,
+        "title": "1الخصومات"
+      },
+      {
+        "number": 193,
+        "title": "2الخصومات"
+      },
+      {
+        "number": 194,
+        "title": "اسعار التجارة الدولية"
+      },
+      {
+        "number": 195,
+        "title": "تسعير مزيج المنتجات - تعديل السعر"
+      },
+      {
+        "number": 196,
+        "title": "تعديل السعر - الاستجابة لاسعار السوق"
+      },
+      {
+        "number": 197,
+        "title": "اتجاهات حديثة في التسعير"
+      },
+      {
+        "number": 198,
+        "title": "محاضرة إضافية_ تجربة عملية لطريقة ادفع زي ماتحب"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 19: المزيج التسويقي: التسعير",
+    "file_name": "MBA_S19_المزيج التسويقي - التسعير.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S19_المزيج التسويقي - التسعير.txt"
+  },
+  {
+    "id": "MBA_S20",
+    "title": "المزيج التسويقي: المكان",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 4,
+    "category": "المزيج التسويقي: قنوات التوزيع",
+    "lectures": [
+      {
+        "number": 199,
+        "title": "اختيار المكان في التجزئة - التوزيع"
+      },
+      {
+        "number": 200,
+        "title": "استراتيجيات التوزيع1"
+      },
+      {
+        "number": 201,
+        "title": "استراتيجيات التوزيع2"
+      },
+      {
+        "number": 202,
+        "title": "صراعات حلقات التوزيع"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 20: المزيج التسويقي: المكان",
+    "file_name": "MBA_S20_المزيج التسويقي - المكان.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S20_المزيج التسويقي - المكان.txt"
+  },
+  {
+    "id": "MBA_S21",
+    "title": "المزيج التسويقي: الترويج والاتصالات التسويقية والمزيج الترويجي",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 22,
+    "category": "المزيج الترويجي والاتصالات",
+    "lectures": [
+      {
+        "number": 203,
+        "title": "الترويج والاتصالات التسويقية - المزيج الترويجي1"
+      },
+      {
+        "number": 204,
+        "title": "المزيج الترويجي2"
+      },
+      {
+        "number": 205,
+        "title": "نموذج التواصل"
+      },
+      {
+        "number": 206,
+        "title": "نموذج التواصل 2 - الرسالة"
+      },
+      {
+        "number": 207,
+        "title": "نموذج التواصل3"
+      },
+      {
+        "number": 209,
+        "title": "التواصل الاقناعي 2"
+      },
+      {
+        "number": 210,
+        "title": "التواصل الاقناعي 3"
+      },
+      {
+        "number": 211,
+        "title": "الإعلان 1"
+      },
+      {
+        "number": 212,
+        "title": "الإعلان 2"
+      },
+      {
+        "number": 213,
+        "title": "الإعلان 3"
+      },
+      {
+        "number": 214,
+        "title": "الإعلان 4"
+      },
+      {
+        "number": 215,
+        "title": "الإعلان 5"
+      },
+      {
+        "number": 216,
+        "title": "الإعلان 6"
+      },
+      {
+        "number": 217,
+        "title": "الإعلان 7"
+      },
+      {
+        "number": 218,
+        "title": "الإعلان 8 - تحليل الاعلانات - امثلة"
+      },
+      {
+        "number": 219,
+        "title": "الإعلان 9 - تحليل الاعلانات - امثلة"
+      },
+      {
+        "number": 220,
+        "title": "العلاقات العامة والنشر1"
+      },
+      {
+        "number": 221,
+        "title": "العلاقات العامة والنشر2"
+      },
+      {
+        "number": 222,
+        "title": "العلاقات العامة والنشر3"
+      },
+      {
+        "number": 223,
+        "title": "ترويج المبيعات"
+      },
+      {
+        "number": 224,
+        "title": "events1"
+      },
+      {
+        "number": 225,
+        "title": "events2"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 21: المزيج التسويقي: الترويج والاتصالات التسويقية والمزيج الترويجي",
+    "file_name": "MBA_S21_المزيج التسويقي - الترويج والاتصالات التسويقية والمزيج الترويجي.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S21_المزيج التسويقي - الترويج والاتصالات التسويقية والمزيج الترويجي.txt"
+  },
+  {
+    "id": "MBA_S22",
+    "title": "مهارات البيع الفعال",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 24,
+    "category": "مهارات وفنون البيع",
+    "lectures": [
+      {
+        "number": 226,
+        "title": "البيع الشخصي 1"
+      },
+      {
+        "number": 227,
+        "title": "الصورة الذهنية للبائع 2"
+      },
+      {
+        "number": 228,
+        "title": "علم نفس الثقة 3"
+      },
+      {
+        "number": 229,
+        "title": "العملاء المحتملين الجزء الأول  prospecting 4"
+      },
+      {
+        "number": 230,
+        "title": "5 العملاء المحتملين الجزء الثاني"
+      },
+      {
+        "number": 231,
+        "title": "ما قبل اللقاء البيعي 6"
+      },
+      {
+        "number": 232,
+        "title": "الانطباع الأول 7"
+      },
+      {
+        "number": 233,
+        "title": "إذابة الجليد 8"
+      },
+      {
+        "number": 234,
+        "title": "تقديم الشركة والاسئلة 9"
+      },
+      {
+        "number": 235,
+        "title": "10 الاسئلة والعروض التقديمية"
+      },
+      {
+        "number": 236,
+        "title": "الأسئلة والعروض التقديمية 11"
+      },
+      {
+        "number": 237,
+        "title": "العروض التقديمية 12"
+      },
+      {
+        "number": 238,
+        "title": "العروض التقديمية 13"
+      },
+      {
+        "number": 239,
+        "title": "العروض التقديمية 14"
+      },
+      {
+        "number": 240,
+        "title": "اسئلة العملاء عن الأسعار 15"
+      },
+      {
+        "number": 241,
+        "title": "16 تناول اعتراضات العميل"
+      },
+      {
+        "number": 242,
+        "title": "17 علامات الإغلاق"
+      },
+      {
+        "number": 243,
+        "title": "18 علامات الإغلاق"
+      },
+      {
+        "number": 244,
+        "title": "19 أساليب الإغلاق،  الجزء الأول"
+      },
+      {
+        "number": 245,
+        "title": "أساليب الإغلاق،  الجزء الثاني 20"
+      },
+      {
+        "number": 246,
+        "title": "أساليب الإغلاق،  الجزء الثالث 21"
+      },
+      {
+        "number": 247,
+        "title": "أساليب الإغلاق،  الجزء الرابع 22"
+      },
+      {
+        "number": 248,
+        "title": "أساليب زيادة المبيعات 23"
+      },
+      {
+        "number": 249,
+        "title": "24 المتابعة"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 22: مهارات البيع الفعال",
+    "file_name": "MBA_S22_مهارات البيع الفعال.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S22_مهارات البيع الفعال.txt"
+  },
+  {
+    "id": "MBA_S23",
+    "title": "ادارة البيع",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 22,
+    "category": "إدارة وتوجيه فريق المبيعات",
+    "lectures": [
+      {
+        "number": 250,
+        "title": "دور مدير البيع"
+      },
+      {
+        "number": 251,
+        "title": "التنسيق بين إدارة التسويق وإدارة المبيعات"
+      },
+      {
+        "number": 252,
+        "title": "تحديد مهام فريق البيع"
+      },
+      {
+        "number": 253,
+        "title": "تحديد عدد أفراد فريق البيع ج1"
+      },
+      {
+        "number": 254,
+        "title": "تحديد عدد أفراد فريق البيع ج2"
+      },
+      {
+        "number": 255,
+        "title": "تدريب فريق البيع"
+      },
+      {
+        "number": 256,
+        "title": "تنظيم فريق البيع - الجزء الأول"
+      },
+      {
+        "number": 257,
+        "title": "تنظيم فريق البيع - الجزء الثاني"
+      },
+      {
+        "number": 258,
+        "title": "التنبؤ بالطلب - الجزء الأول"
+      },
+      {
+        "number": 259,
+        "title": "التنبؤ بالطلب - الجزء الثاني"
+      },
+      {
+        "number": 260,
+        "title": "التنبؤ بالطلب - الجزء الثالث"
+      },
+      {
+        "number": 261,
+        "title": "العمولات ج1"
+      },
+      {
+        "number": 262,
+        "title": "العمولات ج2"
+      },
+      {
+        "number": 263,
+        "title": "العمولات ج3"
+      },
+      {
+        "number": 264,
+        "title": "العمولات ج4"
+      },
+      {
+        "number": 265,
+        "title": "العمولات ج5"
+      },
+      {
+        "number": 266,
+        "title": "التارجت 1"
+      },
+      {
+        "number": 267,
+        "title": "التارجت 2"
+      },
+      {
+        "number": 268,
+        "title": "التحصيل"
+      },
+      {
+        "number": 269,
+        "title": "الإشراف على فريق البيع"
+      },
+      {
+        "number": 270,
+        "title": "تحفيز فريق البيع"
+      },
+      {
+        "number": 271,
+        "title": "قياس اداء فريق البيع"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 23: ادارة البيع",
+    "file_name": "MBA_S23_ادارة البيع.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S23_ادارة البيع.txt"
+  },
+  {
+    "id": "MBA_S24",
+    "title": "التسويق المباشر",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 5,
+    "category": "التسويق المباشر (Direct Marketing)",
+    "lectures": [
+      {
+        "number": 272,
+        "title": "1التسويق المباشر"
+      },
+      {
+        "number": 273,
+        "title": "التسويق المباشر2"
+      },
+      {
+        "number": 274,
+        "title": "التسويق المباشر3"
+      },
+      {
+        "number": 275,
+        "title": "التسويق المباشر4"
+      },
+      {
+        "number": 276,
+        "title": "التسويق المباشر5"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 24: التسويق المباشر",
+    "file_name": "MBA_S24_التسويق المباشر.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S24_التسويق المباشر.txt"
+  },
+  {
+    "id": "MBA_S25",
+    "title": "رضا العملاء",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 24,
+    "category": "رضا وولاء العملاء",
+    "lectures": [
+      {
+        "number": 277,
+        "title": "رضا العملاء 1"
+      },
+      {
+        "number": 278,
+        "title": "رضا العملاء 2"
+      },
+      {
+        "number": 279,
+        "title": "رضا العملاء 3"
+      },
+      {
+        "number": 280,
+        "title": "رضا العملاء 4"
+      },
+      {
+        "number": 281,
+        "title": "رضا العملاء 5"
+      },
+      {
+        "number": 282,
+        "title": "رضا العملاء 6"
+      },
+      {
+        "number": 283,
+        "title": "رضا العملاء 7"
+      },
+      {
+        "number": 284,
+        "title": "رضا العملاء 8"
+      },
+      {
+        "number": 285,
+        "title": "رضا العملاء 9"
+      },
+      {
+        "number": 286,
+        "title": "رضا العملاء 10"
+      },
+      {
+        "number": 287,
+        "title": "رضا العملاء 11"
+      },
+      {
+        "number": 288,
+        "title": "رضا العملاء 12"
+      },
+      {
+        "number": 289,
+        "title": "رضا العملاء 13"
+      },
+      {
+        "number": 290,
+        "title": "رضا العملاء 14"
+      },
+      {
+        "number": 291,
+        "title": "رضا العملاء 15"
+      },
+      {
+        "number": 292,
+        "title": "رضا العملاء 16"
+      },
+      {
+        "number": 293,
+        "title": "رضا العملاء 17"
+      },
+      {
+        "number": 294,
+        "title": "رضا العملاء 18"
+      },
+      {
+        "number": 295,
+        "title": "رضا العملاء 19"
+      },
+      {
+        "number": 296,
+        "title": "رضا العملاء 20"
+      },
+      {
+        "number": 297,
+        "title": "رضا العملاء 21"
+      },
+      {
+        "number": 298,
+        "title": "رضا العملاء 22"
+      },
+      {
+        "number": 299,
+        "title": "رضا العملاء 23"
+      },
+      {
+        "number": 300,
+        "title": "رضا العملاء 24"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 25: رضا العملاء",
+    "file_name": "MBA_S25_رضا العملاء.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S25_رضا العملاء.txt"
+  },
+  {
+    "id": "MBA_S26",
+    "title": "توجهات حديثة في خدمة العملاء",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 7,
+    "category": "خدمة وتجربة العملاء",
+    "lectures": [
+      {
+        "number": 301,
+        "title": "1"
+      },
+      {
+        "number": 302,
+        "title": "2"
+      },
+      {
+        "number": 303,
+        "title": "3"
+      },
+      {
+        "number": 304,
+        "title": "4"
+      },
+      {
+        "number": 305,
+        "title": "5"
+      },
+      {
+        "number": 306,
+        "title": "6"
+      },
+      {
+        "number": 307,
+        "title": "7"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 26: توجهات حديثة في خدمة العملاء",
+    "file_name": "MBA_S26_توجهات حديثة في خدمة العملاء.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S26_توجهات حديثة في خدمة العملاء.txt"
+  },
+  {
+    "id": "MBA_S27",
+    "title": "التسويق الاستراتيجي",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 17,
+    "category": "التسويق الاستراتيجي المتقدم",
+    "lectures": [
+      {
+        "number": 308,
+        "title": "التسويق الاستراتيجي 1"
+      },
+      {
+        "number": 309,
+        "title": "التسويق الاستراتيجي 2"
+      },
+      {
+        "number": 310,
+        "title": "التسويق الاستراتيجي 3"
+      },
+      {
+        "number": 311,
+        "title": "التسويق الاستراتيجي 4"
+      },
+      {
+        "number": 312,
+        "title": "التسويق الاستراتيجي 5"
+      },
+      {
+        "number": 313,
+        "title": "التسويق الاستراتيجي 6"
+      },
+      {
+        "number": 314,
+        "title": "التسويق الاستراتيجي 7"
+      },
+      {
+        "number": 315,
+        "title": "التسويق الاستراتيجي 8"
+      },
+      {
+        "number": 316,
+        "title": "التسويق الاستراتيجي 9"
+      },
+      {
+        "number": 317,
+        "title": "التسويق الاستراتيجي 10"
+      },
+      {
+        "number": 318,
+        "title": "التسويق الاستراتيجي 11"
+      },
+      {
+        "number": 319,
+        "title": "التسويق الاستراتيجي 12"
+      },
+      {
+        "number": 320,
+        "title": "التسويق الاستراتيجي 13"
+      },
+      {
+        "number": 321,
+        "title": "التسويق الاستراتيجي 14"
+      },
+      {
+        "number": 322,
+        "title": "التسويق الاستراتيجي 15"
+      },
+      {
+        "number": 323,
+        "title": "التسويق الاستراتيجي 16"
+      },
+      {
+        "number": 324,
+        "title": "التسويق الاستراتيجي 17"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 27: التسويق الاستراتيجي",
+    "file_name": "MBA_S27_التسويق الاستراتيجي.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S27_التسويق الاستراتيجي.txt"
+  },
+  {
+    "id": "MBA_S28",
+    "title": "الخطة التسويقية",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 13,
+    "category": "بناء وتنفيذ الخطة التسويقية",
+    "lectures": [
+      {
+        "number": 325,
+        "title": "الخطة التسويقية 1"
+      },
+      {
+        "number": 326,
+        "title": "الخطة التسويقية 2"
+      },
+      {
+        "number": 327,
+        "title": "الخطة التسويقية 3"
+      },
+      {
+        "number": 328,
+        "title": "الخطة التسويقية 4"
+      },
+      {
+        "number": 329,
+        "title": "الخطة التسويقية 5"
+      },
+      {
+        "number": 330,
+        "title": "الخطة التسويقية 6"
+      },
+      {
+        "number": 331,
+        "title": "الخطة التسويقية 7"
+      },
+      {
+        "number": 332,
+        "title": "الخطة التسويقية 8"
+      },
+      {
+        "number": 333,
+        "title": "الخطة التسويقية 9"
+      },
+      {
+        "number": 334,
+        "title": "الخطة التسويقية 10"
+      },
+      {
+        "number": 335,
+        "title": "الخطة التسويقية 11"
+      },
+      {
+        "number": 336,
+        "title": "الخطة التسويقية 12"
+      },
+      {
+        "number": 337,
+        "title": "الخطة التسويقية 13"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 28: الخطة التسويقية",
+    "file_name": "MBA_S28_الخطة التسويقية.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S28_الخطة التسويقية.txt"
+  },
+  {
+    "id": "MBA_S29",
+    "title": "التسويق الالكتروني",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 16,
+    "category": "التسويق الرقمي والأونلاين",
+    "lectures": [
+      {
+        "number": 338,
+        "title": "التسويق الإلكتروني 1"
+      },
+      {
+        "number": 339,
+        "title": "التسويق الإلكتروني 2"
+      },
+      {
+        "number": 340,
+        "title": "التسويق الإلكتروني 3"
+      },
+      {
+        "number": 341,
+        "title": "التسويق الإلكتروني 4"
+      },
+      {
+        "number": 342,
+        "title": "التسويق الإلكتروني 5"
+      },
+      {
+        "number": 343,
+        "title": "التسويق الإلكتروني 6"
+      },
+      {
+        "number": 344,
+        "title": "التسويق الإلكتروني 7"
+      },
+      {
+        "number": 345,
+        "title": "التسويق الإلكتروني 8"
+      },
+      {
+        "number": 346,
+        "title": "التسويق الإلكتروني 9"
+      },
+      {
+        "number": 347,
+        "title": "التسويق الإلكتروني 10"
+      },
+      {
+        "number": 348,
+        "title": "التسويق الإلكتروني 11"
+      },
+      {
+        "number": 349,
+        "title": "التسويق الإلكتروني 12"
+      },
+      {
+        "number": 350,
+        "title": "التسويق الإلكتروني 13"
+      },
+      {
+        "number": 351,
+        "title": "التسويق الإلكتروني 14"
+      },
+      {
+        "number": 352,
+        "title": "التسويق الإلكتروني 15"
+      },
+      {
+        "number": 353,
+        "title": "التسويق الإلكتروني 16"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 29: التسويق الالكتروني",
+    "file_name": "MBA_S29_التسويق الالكتروني.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S29_التسويق الالكتروني.txt"
+  },
+  {
+    "id": "MBA_S30",
+    "title": "اخلاقيات التسويق",
+    "course": "دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA",
+    "total_lectures": 1,
+    "category": "أخلاقيات وقيم التسويق",
+    "lectures": [
+      {
+        "number": 354,
+        "title": "اخلاقيات التسويق"
+      }
+    ],
+    "summary_preview": "Course: دبلومة التسويق 3في1 - ماجستير إدارة الأعمال MBA | القسم 30: اخلاقيات التسويق",
+    "file_name": "MBA_S30_اخلاقيات التسويق.txt",
+    "relative_path": "دبلومة التسويق 3في1، أهم ما في ماجستير إدارة الأعمال MBA/MBA_S30_اخلاقيات التسويق.txt"
+  }
+]

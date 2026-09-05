@@ -1,0 +1,182 @@
+################################################################################
+# S19: Search Engine
+# Course: Digital Marketing Strategy
+# Total Lectures: 7
+################################################################################
+
+================================================================================
+FILE: S19_L263_Google Search Console.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Search Engine
+Lecture 263: Google Search Console
+======================================================
+
+So by now, we have done a lot of different steps, they have made the research about keywords, we found our focus keywords, then we start creating our web page, following instructions from SEO perspective and so on and so on but you may ask how I can bring my website into search engines like Google, bing, Yahoo and Etc.. OK, you may do all of this stuff and go in Google search about your website, search about your web page and you see, you don't even exist. Right. How you can connect your website, let's say it this way, how you can introduce your website ,to the search engines, for that the first part that we are going to focus is on Google.
+
+How you can bring your website into Google search engine in the Google sheet that we had at the bottom of the page here in the tools, I have put Google search console or you can go ahead in Google and search for it. Here is the link. Open the link. It will come to a page. Look like this. Click on start now and you will come to a page.
+
+Of course, for you it should be empty. I have my websites here, before it had different looks but recently Google changed it before Google search console looked like this. If you see something like this, don't panic. It's the same thing. It still exists but also when you just try to search for Google search console, Google will direct you to this web page, Right?
+
+So, what you should do here, you should create a property here. Your property is your website. So you create a property here and tell Google search console that, hey, this is my website, OK, bring it in the search results. Right. So how you can create a property at the top left side here. You see, this is my website.
+
+Just click on it, at the bottom of it, you will see it is written at property. Right? So here you will come and write down. Let me just take my own URL and change this part, for example, test.com. OK, click on continue and Google search console will start to verify your website and the verifying part is a little bit...
+
+You have to do some things, but it is easy. OK, so there are different ways to verify your website, your property on Google search console and Google itself is doing a great job here, explaining everything. There are, for example, here there are five ways right now. One of them is that Google is giving us a html file.
+
+You can download this html file and upload it on your host and then come back here and click on verify. This is the first way. The second way is HTML tag is pretty much easy. If you have access to the head of your home page, you can just go there and copy and paste this meta tag there or if you are using WordPress on yoast, you can do all these things right.
+
+So you can come here. For example, if you have setup yoast on your WordPress dashboard, just click on it and at the top, select webmaster here is the part that you can verify different search engines. As you can see here, we have Bing, we have Google, we have Yandex and et cetera. So how you can do that?
+
+What you should do. In this meta tag that you see here, there's a part, it is written content, in front of it there is a code Right, a code inside a quotation. You see the quotations here, right? Just copy and paste the code and come to your WordPress dashboard and paste it here, Right and then come back to your Google search console and click on Verify.
+
+There are some other ways you can use Google Analytics, Google tag manager or domain name provider to verify your property. You can use all of these ways to complete this task and after that, your website will add. It will take some time, but it will appear in the search result of Google. It is exactly the same for the other search engines Right.
+
+Also, you have to pay attention that if your website if you're using for example, if you have SSL later in the upcoming elections, we're going to talk about it but if your website has, for example, HTTPs or HTTP, you have to use HTTP or HTTPs in your property. So as you can see here, I have my properties with HTTP and HTTPs, Right. So follow up on these instructions. Create your property and on the next lecture we are going to talk about site map.
+
+Let's go for the next one.
+
+================================================================================
+FILE: S19_L264_Sitemap.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Search Engine
+Lecture 264: Sitemap
+======================================================
+
+So what is sitemap? Well, the name is pretty much obvious, it's a map of your website, and with this map, you are telling Google that, hey, I have, for example, 20 pages on my website and for example, the direction is this way that you can come to this page and from this page you can go to these two pages and et cetera, et cetera. It's a general map of your website, but of course, it doesn't look like a normal map. So how we can generate our site map and how we can add it to our property.
+
+There are several ways that you can do it, depending on what service that you are using but since we're using WordPress here and yoast itself will create the site map too but if you are using other services, you can just search for it and it's pretty much easy, but it is different for every service out there. Right. So come to your yoast plugin and here at the top of the page, go to features, Right, come down and here at the middle of the page you will see it is written XML sitemaps. Click on the question mark.
+
+First of all, it should be on and when you click on the question mark, enable the XML site maps that Yoast SEO generates. So in front of it, you see it is written see the XML sitemap. So click on it and here it is, your site map right at the top. You see there is an address. This is what we need and here in this part, you will see each of these are the map of your website.
+
+So just copy this address in front of the URL of your website. Come back to Google search console and under index, you'll see, it is written site maps, click on it and here you have to add URL of your site map. So it already has the URL of my website in front of it. I just have to paste the URL of my site map and click submit, that's all and every couple of days it will refresh itself and take a look at your site map.
+
+If you add a new web page, your website, it will be updated and bring it to Google search results. Right. For example, for me, the last update was two days ago and I added some new web pages to my website. So here they are. Right. You can click on it, get more information about it, but more or less, that's all you have to do to add the site map to your Google search console.
+
+As I mentioned before, it's exactly the same. If you want to add your site map to Bing or Yahoo, to bring your website in their search results. All right. So that was all about the site map and the next part, we are going to talk about queries that we didn't mean to ranking. Let's go for the next one.
+
+================================================================================
+FILE: S19_L265_Indexing.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Search Engine
+Lecture 265: Indexing
+======================================================
+
+Indexing, along the way after you, for example, at your site map here sometime pass, you may add some new pages, new web pages to your website, and even though that you can come here, check out your site map and you see they are updated but when you search about your web, your new web page on Google, you will not find it. Right. So how you can fix this situation here. As you can see on the left menu, it is written URL inspection, click on it and at the top, write down your URL and press enter it will search and gather more information about your web page to see if it is on Google or not.
+
+Right now my web page is on Google OK and there are more information about it here but let's say if your web page is not on Google here, you will not see this checkmark. So what you should do here is to click on request indexing. It will take between one to three minutes usually, and after that it will send a request to Google. They will analyze it and if everything is fine, they will add your web page to Google Search.
+
+After a couple of hours, you can come back and check about the result and then you will see if it is rejected for any reason. Maybe there is some errors in your web page, or if not, you will see your web page is approved and as you can see, a checkmark will appear beside it. Also, you can see the mobile usability. You can click on it, you will see more information about it.
+
+So for any reason, if you don't see your web page on Google Search, just come here, request indexing, and soon it will be available. That was all. Let's go for the next one.
+
+================================================================================
+FILE: S19_L266_Queries.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Search Engine
+Lecture 266: Queries
+======================================================
+
+So in the previous lecture, I mentioned the queries that he didn't mean ranking in, right. So what did I mean by that along the way, as you go forward, as you create different web pages, of course, on each of these web pages, you will have your own focus keywords, but each of your web pages may rank in different type of keywords too for example, before we have seen our competitors analytics and how they are doing in keyword ranking. So let's take a look at it again. I want to point out to the organic keywords that, for example, Digital Marketing Institute. com is ranking.
+
+As you can see here, the organic keywords, they are ranking in the number of them is for almost 14000. It doesn't mean that they have 14000 web pages and all of these organic keywords are their focus keywords. It means that, for example, let's say they have 100 Web pages, but in these 100, they have different keywords for different each of the keywords in their copies. They are ranking in Google.
+
+Right. So what we can understand from this, how we can use this in our benefit, come to Google search console and here at the top of the page, as you can see, it is written performance, So click on it and if we come down a bit, you see here it is, written queries and queries are the keywords that people search in Google to find our website or our web pages. So for me, you can see it is written pouyaeti, pouyaeti, pouya eatemadi rad some of my courses and et cetera. Right, now what we can do with this information, how we can use it in our own interest, you may rank for some keywords that you didn't mean to, but you come here and you see you are doing pretty much a good job in some keywords, right?
+
+If you see something like that, you can invest on it, you can create a new web page for especially for that keyword ranked better in it, you can use these kind of opportunities to improve your website, to bring it higher in the search results. Right. To bring more traffic to your website or if you see, for example, two of your pages, three of your pages are ranking for the same keyword. You can work on them, maybe merge some of these web pages into each other and just being a traffic all into one place, these are the things that you can do.
+
+These are the ways that you can improve your web pages and your website using the information you're receiving from queries, Right. So that was all about the queries. Also, there are some other interesting stuff here. For example, you can click on pages and see how much clicks and how the traffic came to a website to which landing page they came, also you will see some information about the countries, devices.
+
+Of course, if you are using Google analytics, you will have access to all of this information and also, in addition, I will tell you that if you are using Google Analytics, there is a part I think, if I'm not mistaken in the acquisition, let me check it out. Right. Just a second. Let me bring this page here.
+
+Right in under acquisition, here it is written search console, OK, you can connect your Google Analytics to the search console, which we have here and this way. You will get also the information from the search console, you will see them on your Google Analytics too, Right. So more or less that was all about the queries on the next part. We are going to talk about something interesting, which is the pages.
+
+Let's go for the next lecture.
+
+================================================================================
+FILE: S19_L267_Page Speed.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Search Engine
+Lecture 267: Page Speed
+======================================================
+
+So in this part, we are going to focus and talk about our pages, which is pretty much important, Google itself say that the pages will not have any effect in the search results in SEO but if your page take a lot of time to load, you will have less chance to be in the search result. OK, it means that if you have a higher speed, it doesn't have any effect. It doesn't bring you higher in the search result but if you have a lower speed of loading your web page, you will come down in the search results. Right.
+
+So on the tools in our Google sheet, I have put the Google pages speed test so you can come here, just click on the link and this page will open here. You have the ability to write down the URL of your website and check the speed. So I'm going to test different websites here, for example, here. Let's test Spyfu in the page speed.
+
+So Google will analyze it, and the good thing about it is that if you have there are some problems here on your website, Google will tell you that, if you fix this, it will all come faster. If you fix this part, it will come faster and so on and so on and this is one of the important things that if you, for example, want to buy a WordPress website, it is extremely important to pay attention to the WordPress, to the speed of the pages. Right. As some of the WordPress websites, some of the WordPress templates that you can see out there, you see Right.
+
+There are tons of tools on these templates. There are tons of things that you can do with them, but you don't need them all but you like it. You may think, all right, maybe sometime later I'm going to use these tools. So I'm going to buy this one and to have more abilities but the thing is happening because of the huge amount of tools on those templates that the speed is going to decrease.
+
+Right. So here we are .. This is the result of a spyfu, as you can see, their page speed on mobile is a slow, the optimization is good, but it as you can see, it took two seconds to load the page and three almost four seconds to load all the documents. We can see the desktop too, you see it's average. You don't need to rank very high in it.
+
+Just try to be average and good is OK. If you can achieve good, it's perfect. For example, here they achieved 81 from 100, which is good but don't push yourself too hard to get. I must get 100. I just try to be in the Green Zone. Right and if you come down, for example, here, Google itself will suggest what you can do to improve the speed, the optimization suggestions.
+
+You can come down, show how to fix, click on it. It will explain to you how you can, for example, what file has, what type of problem. You're, for example, here your page has two blocking script resources and one blocking CSS resources. This causes a delay in rendering of your page, right. So you can go there and fix this kind of stuff, if you have the ability.
+
+If no, find someone who can help you with this because it's pretty much important. As you can see, Spyfu, even though that they are a great company on their mobile, they have a problem, on their desktop they are average but on mobile they are really slow. So they have to fix this kind of stuff. Right and this is one of the good benefits that when you buy a very good and high quality WordPress website, you are not going to have any kind of problems like this.
+
+So this was about the page speed. On the next lecture, we are going to talk about SSL certificate or simply HTTPs. Let's go for.
+
+================================================================================
+FILE: S19_L268_SSL Certificate.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Search Engine
+Lecture 268: SSL Certificate
+======================================================
+
+So HTTPs or SSL certificate, what is it? It's a certificate that you will install on your website and it will tell people, users and search consoles that your website is secure. You have paid attention that, for example, you write the URL of website and at the left side of it, you see it's a green lock or a text, the color will change and become green. It means that this website is secure.
+
+Right. So in search results, from SEO perspective, if you have a SSL certificate, if your website is secure, you will have a better chance to rank higher in the search results. Right. So this is something that it is important and you have to follow. Also beside that, the users that will visit your website will feel better.
+
+They will feel safer. So this is something important that you should do. Now, how you can accomplish this, first of all, depending on what web services you are using. For example, my website is on GoDaddy. I can go there on their website and search for SSL certificate and as you can see, here are the SSL certificates that they have.
+
+For example, it is started from 60 dollars per year, up to, for example, 300 dollars per year. Right. 300, Almost 400 and they have different type of SSL certificates, you may say. All right, I don't have a budget for this. If you search in Google, you can find some other organizations that simply they will provide a free SSL certificate.
+
+For example, if you search on YouTube for how to get a free SSL certificate and install it on GoDaddy, you will find a video tutorial that will teach you from where, from which website get a free SSL certification and install it on your website but there are some complications. For example, some of them only last for 3 months and you have to renew them over and over yourself. Right? you may have to follow up some instructions. It may be a little bit difficult, but Right, It is free, here you have to pay for it, but it will do the job itself and there are some different type on SSL certificates.
+
+Right. So that was all on SSL certificates. They are important. Do them just follow up on them and if you have any problem with them, if you have any challenges, you couldn't accomplish them depending on their web service that you are using. You can always come to me, ask me a question and I will answer them.
+
+I will be with you as soon as possible. Right. So that was all about HTTPs or SSL certificate and one thing I forgot to mention, if you don't know it normally your website is HTTP. When you install SSL certificate on your website, it will become https and don't forget, you have to go back to Google search console and install your property with HTTPs.
+
+Right. So that was all about this lecture, on the next part, we are going to talk about something pretty much interesting, which is called data highlighter. Let's go for the next one.
+
+================================================================================
+FILE: S19_L269_Data Highlighter.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Search Engine
+Lecture 269: Data Highlighter
+======================================================
+
+All right, so data highlight by now, we have done a lot of different tasks, which some of them were pretty much boring. For example, let's say writing a copy, you have to pay attention to a lot of different things, using internal links inside it, external link inside it. Take a look at your sentences. Don't write long sentences, use keywords inside them.
+
+There are a lot of boring stuff, right? but data highlighter is actually interesting. So here in our Google sheet, at the bottom of the page, you can see data highlighter. You can come on it and just click on the link and open, It will take you to the old version of search console, later they may change this UI and bring that data highlighter to some other place. So if you cannot find it this way, just go to Google and search for Google data highlight.
+
+Right. So here in search appearance, as you can see, we have data highlighter, so click on it. All right. So here we are and to start to select the web page that you want to highlight at the top right site, click on Start highlighting Right, here You have to select the URL, you have to paste the URL of the page that you want to highlight.
+
+So for our situation, let's highlight this page on the website. I'm going to paste the URL and then after that, I have to tell Google search console that what is the type of this web page, right? Is it the article, book review, events, local business, movie products, restaurant, software applications and TV episodes, the reason that you have to select the type here is that later the elements that you have to highlight inside the web page is going to be different, right? For my situation to show you, it's a product, right?
+
+It's one of my courses. It's the landing page of one of my courses. So here I have to come and select products and tag this page and other pages like this or just this one. Let's say you have 20 web pages that have the structure of your web pages exactly the same but it is for different products, right?
+
+You can make your work easier and just select tag this page and all others like it but for our situation, we will go with the second option. Tag just this page, OK and All right, so here we are and what we should do, we should go and click on the elements that exist in our web page and define them what they are. So generally, data highlighter is a tool that give you this opportunity to introduce every single element in your web page to Google and say, all right, Google. This is my headline in this web page.
+
+This is the image in this web page. This is the product name. This is the product price. This is the product reviews. Right. So data highlighter will make the work much easier both for you and Google to analyze the information on your web page. So here we have, I can select the title that I have here and then I can say, right, is it a name?
+
+Is it image pricing, product ID, average rating, et cetera, et cetera, Right. So for our situation, I'm going to select a name, also I'm going to select this one and write down a name. Then let's go down and I'm going to select this image and say these are images and itself, it will also try to guess what the other information on your web page is and if it is wrong, just select them and click on a clear tag and it will remove the tag from them. Right.
+
+For example, here I have. I have the price here, so this is the price and I don't have any reviews on my web page and more or less that's all, so let's say you have 10 elements, 20 elements, depending on what you have here. I have a video, but it's not loading. I don't know why. Here I have the video. So anyway, this is all data highlighted and when you're done, just come at the top part here, click on publish and continue anyway.
+
+Don't add the missing tags and that's it, so this way you introduce to Google that, hey, these are the elements on my web page. OK, so later Google will understand them easier and when people search for it, they will receive the information much faster and more clear. So that was all about data highlighter. Let's go for the next one.

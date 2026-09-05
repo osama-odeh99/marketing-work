@@ -1,0 +1,313 @@
+################################################################################
+# S38: Facebook Retargeting
+# Course: Digital Marketing Strategy
+# Total Lectures: 6
+################################################################################
+
+================================================================================
+FILE: S38_L414_Facebook Pixel.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Retargeting
+Lecture 414: Facebook Pixel
+======================================================
+
+Welcome to the next lecture where we are going to talk about Facebook Pixel. So first of all, let's talk about what is Facebook pixel. Pixel is just a simple code that you are going to install it or copy and paste that code on your website. And that code will track users. It will track users, it will send the data to Facebook.
+
+So let's take a look at it. It's pretty simple how to work with it, how to make it, but you got to play with it. Sometimes the installation for some platforms can be a little more challenging. I'm not going to explain for all platforms because for example, you can install Pixel for WordPress for simple code website for for example, if you have a website using if you created your website using Wix or Squarespace on all of these platforms, it is different.
+
+But anyway, I'm going to show you the general domain way to create it and the rest. With a little research, you can fix it yourself. So I have changed my account because on my on my other ADD account, I already had a Facebook pixel and I couldn't create a new one. So here you need to come to Events Manager.
+
+So click on Events Manager and then you come to this page where you need to first of all, you need to create Facebook pixel. So itself it has some tutorials so you can watch or read them too. So I'm going to click here, connect a data source and here I need to select the type. Okay, we have offline app and web.
+
+So in this case we are going to talk about web. Now later, if you have an application, for example, on iOS or on Android, you can select app and from here connect your app and track people there as well. Anyway, we are going to select a web and on the next page we are going to select Facebook Pixel. So here we need to name our Facebook pixel.
+
+And again, this name is mostly for ourselves, but other people can see too. So select the name which is relevant to your business, which is relevant to what you are going to do, and the process of tracking. So there are some descriptions here, but I'm going to just name it, practice pixel and then you need to check your website for easy setup. You need to write.
+
+It is optional, but you can write the link, get the URL off your website. But because I'm not going to install this Facebook pixel on any website, I'm just going to show you how you can do it until the point, until the place that I can, because after some point I need to install it on somewhere and usually it's a little bit difficult without having a website. So again, you need to have a website. If you don't have a website, you cannot use this feature.
+
+So choose how you want to install your pixel code. Now this is the part that Facebook helps you to install the pixel much easier so you can do it manually. Add pixel code to your website, how you can click on install manually, let's do it. And Facebook also you can see it shows you exactly what you need to do.
+
+So install the base code and here's the code. All you need to do is click on copy and then you need to, for example, they mentioned it here, the pixel code is a snippet of JavaScript that's added to the header section of your website. For example, if you have access to your website to the header part, you can just put this pixel in the header because the header part is usually it it usually exists on all pages on your website, right? So when you copy and paste it inside the header all the time in all pages, the code will be loaded and it will track people.
+
+So this is one way to do that. To do it, it is easy for those of you who are using, for example, WordPress, if you have a custom, let's say custom header, it should be a piece of cake for you. Right? Okay, let's go back and then you click on Continue. It will check if you have added it. Okay, so let's go back and here.
+
+Facebook also mentioned another way to use a partner. Now you see there are a lot of platforms here. You can go through them. For example, if you have a website on Shopify, you can select Shopify here. There are some. All right. It should be some more. I'm not sure if it is why it is not a scrolling. But anyway, you can select one of these.
+
+Let me see if I can. Let me go back because it was I zoomed for example, here they have WordPress, WooCommerce, Wix, Web fellow, a lot of Squarespace, a lot of platforms exist here. All you need to do, for example, for WordPress. Zoom in again. Okay. So advance matching or you need to download the plugin plugin on your WordPress.
+
+And for this step you can click on Continue. You need to download what we do in the Facebook pixel extension. You can download it from here, you c download it, then you can go on your WordPress website and in the plugin add new. You can upload your file, your plugin file there and install it so you can install this plugin then.
+
+Okay. I told you they have a lot of tutorials here. It's you can easily do it yourself. You come to plugin add new same way I mentioned it and inside add new, you click on upload plugin, then you choose the file as you can see here. And then continue. And then after the installation you need to activate the plugin, for example, on WordPress.
+
+I'm saying it on WordPress because most of the time and most people usually use WordPress. You can select, for example, Shopify depending if you have a Shopify, if you have Squarespace or weeks. And again, the same process, the same tutorial exists on those platforms as well. So after you activate the plugin, you need to go to the under settings.
+
+You should have a plugin, name, Facebook, Facebook, pixel settings, and here you need to paste the code. This is this you get this code from Facebook. From Facebook. Okay. So let's click on Continue. And when you did that, let me see if is there any place they have they give you a Facebook pixel ID, so you need to paste the pixel ivy here.
+
+If you have an API, you need to put the API here. But for your for our case, which we talked about till now, you are going to have a pixel ID. Where can you get this pixel ID? Let me close this. They should have given us. Let me find it. Okay. Here it is. You see, this is the pixel ID. Just copy and paste this number into.
+
+Go back WordPress. And continue. Continue. Continue. J. I will stop looking. Okay. You put the pixel ID and here after you install the affair, you put the pixel ID, you come here, put the URL of your website here, and then send the test traffic. And Facebook tells you that, all right, this pixel is activated or not, it is working or not when it becomes green.
+
+This red light here, when become green, then you can click and continue and then go to set up events. So we did we created the Facebook pixel using this account because I'm not going to connect this pixel to any website. I'm going to jump to my other account. And there I'm going to show you how you can set up events.
+
+It's easy if you just follow these steps. These are steps you're going to get it and you can do it on your own. But anyway, I'm going to tell you as well to make your work much easier. So that was all for this lecture about installing Pixel. And then the next part, we are going to talk about events, creating events and going deeper into those topics.
+
+Okay. So that was all for this lecture and I will see you in the next one.
+
+================================================================================
+FILE: S38_L415_Facebook events.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Retargeting
+Lecture 415: Facebook events
+======================================================
+
+All right. So in this part, we are going to take a look at how we can create events so our Facebook pixels can track people according to those events. Okay. So first of all, let me explain a little bit more. When we say events, for example, we can mention an event like for example, for example, purchasing a product like this can be an event, right?
+
+So we can define this inside our Facebook and tell our Facebook pixel that if someone comes here to this specific page and click on Buy Button, then for example, they have purchased our product. Okay, to this process, to this action, we call it event. So let's take a look at what we have here. So actually, this was on one of my test websites.
+
+Because of that, the numbers are not so fancy. But anyway, I'm going to show you how you can create each of these, let's say each of these events. Okay. So when you create your Facebook pixel and by the end of those steps it was mentioning setting up events, you can do it from there or you can come here, select your pixel pixel, select your pixel, the one that you want to work with it.
+
+And then you come down here, you see here this is an ad events. So click on it. There are different types, but the one that we are going to talk about is from the pixel right click on it. It will give you some tutorials, it will mention some stuff here and then you can click on this button here, open even set up tool.
+
+It's pretty easy. All you need to do is to write down the URL of that page where you want to have an event. Okay. So first, since we are anti okay, this is one of the websites that I have created, but they haven't I didn't have enough time to work on it yet, but I plan to spend more time on it anyway. You write down the you URL of your website, click open website and then it will go to that website, the page that you have mentioned.
+
+It will give you some short tutorial again and go through it. So the events on this page exist here on the left side. You see, I already have a lead event here. Now let me show you how you can create new events. And as you can see here, we have two types. You have track new button, track a URL. So let's start with you URL, which is a little bit simpler.
+
+This is all events here and events on this page. So track a URL, I'm going to click on it. And here the first thing that I have to select is the type of the event. What event it is, is it add to cart, is it initiate checkout, is it lead purchase or other things? So here, let's calm down. I'm going to put, for example, view content.
+
+I have two options here we have the URL equals and you are URL contain. Now it is giving me an error because I already have an event for this exact URL. Because of that it it doesn't let me to create another event because it will be two, two events doing the same thing. But I can create a URL contain. If you remember I mentioned that for example, this is your URL, whatever comes after it, it will be contained in this event.
+
+It will track them. So when you are done, you are going to click on confirm and. Here it is. This even now, exists. People come to your website, visit your website. They will see this, for example. Even this pixel will initiate the event, which will count as one. For example, person have visited this page inside your Facebook ads manager.
+
+Okay, because I don't need it. I already have one here. I'm going to remove this event. Now, this was tracking a URL. Let's click on Track New Button. When I click on Track New Button, it will guess all the buttons that exist on my page. All let me at the bottom of the screen there is one here, you see, but mostly at the top.
+
+Okay. Anyway, for example, I'm going to click on this one now. Then I can I need to select the even for example, let's say it was let's see this way. I'm going to show you to in a moment. For example, this was a button, I clicked on it. Now I need to select a type, for example, submit application and confirm, hey, that's all.
+
+Now let's do it this way. I'm going to cancel it. I'm going to, for example, click on one of these topics. Let's say I want to buy one of these products. Let me see if it shows me. Okay. Yeah, it works. Okay. So here I am, for example, this is my product I came to enroll in course. Let me see if it shows me the final page.
+
+I want to see if I can track this page and create events here. It's not okay. So, for example, here I this is let's say this is your landing page. People want people who click here. They will go to checkout page so I can come here, track new button and I can select this one. And on the events I can say it's not purchase, it is add to cart.
+
+I can click on Add to Cart and confirm it. Okay, so this way you can track buttons as well. Click on the buttons. For example, 20 people clicked on this buttons. You understand it. And when I went to the checkout page because because of the privacy and security there, it wasn't it didn't let Facebook pixel to to to track that page.
+
+Because of that I couldn't create a button there, for example, people who bought the product. But anyway, there are other ways to track that. For example, people who saw Thank You Page are the people who bought the product. Okay, you can do it that way. I'm going to click on Cancel. I'm going to close all of these pages.
+
+And anyway, when you are done, when you come back here, you will see your events and it will show you what was happening here. Okay. For example, on this date when pause, for example, August 23, I had 83 events initiated. Okay. Now you can, for example, select let's select one of these events, for example, page view, and then you can see, for example, on again August 23, 64, people saw my page which had the event page view.
+
+So anyway, it's that simple. As you can see here, it's not something complicated. And when you create this these events based on these events, now you can create audiences. So on the next part, I'm going to let's go back to the audience part and let's take a look at what we can do now that we have our events set up, how we can benefit from it and how we can create audiences from it.
+
+Okay, so that was all for this lecture. And if you are ready, let's go for the next one.
+
+================================================================================
+FILE: S38_L416_Audience based on events.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Retargeting
+Lecture 416: Audience based on events
+======================================================
+
+So as I mentioned in the previous lecture, in this part, we are going to talk about how we can benefit from events in creating our audiences on Facebook. So let's take a look at it. Here we are in the audiences. I came here. Audiences. Let's go again. So. All we need to do now is to create a new audience based on the people and based on the events that happened on our website.
+
+So all we need to do is to come here, create, click and create audience, and then select custom audience, and then you can click on website. Now make sure that you have selected the right Facebook pixel. Here you need to select your Facebook pixel and I'm going to select them, the one that is tracking all the events. And now here there are different type of visitors or audiences that I can create.
+
+For example, in general it is on all website visitors. You can click on it. People who visited specific pages for these two, I think I don't need you don't need any Facebook pixel without pixels. You can do it as well. But anyway, people who visited specific web pages, you can just write down the URL, but under it we have from your events so we have page you add to cart should check out lead, add payment info and purchase.
+
+Now on the next couple of lectures, I'm going to teach you some specific advertisements strategies which are very powerful. And some companies I know that they're using these exact strategies that I'm going to share with you and they're making a huge ton of money. Third it up to $60,000 per day they are making. Okay, so you can select for example, purchase and people who have purchased during the past, let's say 90 days and name this audience, for example, people who bought the product or if it is a specific product, people who bought, for example, shoes, people who bought phone or pens, I don't know.
+
+Okay, so create the name and then create click on Create Audience. So when you do that, as you see here, it may take a few minutes to finish, but usually it may sometimes it may take more than minutes, a couple of hours or even maximum one or two days it may take. But anyway, it depends on Facebook itself. Sometimes it is faster, sometimes it is a slower.
+
+Now, then it will show you the next step. Create a lookalike or create an ad. Now let me close this. So people who bought the product. So as you can see here, we have our custom audience, people who bought the product and this is the, for example, name, the size is still pending. It takes some time. And for example, you say you may say, right, these people already bought a product.
+
+Why do we need to target them again? So let's say you have one product, you may have other products after it. For example, these people may bought a $10 product. Let's say I have another product which is $50, so I can target these people and show ads to these people. Right. This is one thing that you can do one of the ways or instead of, for example, selecting the purchase event, let's go again website.
+
+And this one does come down here. Page view add to cart. Okay. Let's say we want to create an audience from the people who clicked on Add to Cart, but they didn't buy the product. So I'm going to click on Add to Cart the last, let's say 30 days, but exclude people who. Purchase the product. Okay, so this way I'm going to target the people who wanted to buy the product, but they didn't.
+
+Okay. I can create my audience this way. So you need to be smart now. You need to be innovative. Okay, I have these events. I can, for example, how I can create a good audience out of these events. So this is one of the strategies. There is another thing that on the next couple of lectures, I'm going to teach you some of the advertisement strategies, advanced advertisement strategies that some of the most successful companies out there are using it and making a ton of money every day.
+
+And I'm going to share those strategies with you. But before we get there, I'm going to point out how you can create those type of ads. Then we can go there and talk about it. So from there, I'm in on the next lecture on the board. I will write it for you. So anyway, click on Create Audience, and this time let's jump on lookalike audience.
+
+Now here you can click select the source, select your Facebook pixel. And here, for example itself it jumped on purchase. I can select other events. I have a lot of other events here. But anyway, let's go with purchase. So for example, you see how value passed this much seller lowest value pass, this much dollar.
+
+Facebook itself with guests. And now I can target the location. And from in that location, I can target people who are look like the people who bought my product. So let's say, for example, United States. I'm going to target the United States, for example, and 1% of the people who are look like my customers are 2.4 million people.
+
+I can create this. If you take a look at it, here it is written exactly 2.380 thousand. Any way I can create this audience and if I run an ad based on this audiences, I have a better chance to sell my product because they have almost the same characteristics and interest as my own customers, as the same people who bought my product. Okay.
+
+So I'm going to talk more about it in the next upcoming lectures. But till now, you have learned how you can create Facebook events, Facebook pixel, how then you can then you learn how you can create Facebook events. And after that, you learn based on these events how you can create custom audiences. All right.
+
+So that was all about this lecture. And the next part, I'm going to talk about custom conversions. It's very important and very useful. And if you are ready, let's go for the next lecture.
+
+================================================================================
+FILE: S38_L417_Conversion ad.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Retargeting
+Lecture 417: Conversion ad
+======================================================
+
+Okay. So in this part, I want to go back to creating an ad and show you something that now you are able to do based on what we have done till now, based on what we have created. So it is really important and really effective. Let's come let's go to as manager and click on Create a new ad. So here I'm going to select the conversion.
+
+Now, the conversion type, it's very effective when you have your events ready, when you have your audiences ready and you want to sell a product online. This is the one type of ad, the type of campaign you must select. I'm going to click on conversion and here I'm going to select a name, for example. But let's jump in here.
+
+The thing that I wanted to mention is here, under the first thing that you need to do after selecting a name is to define what is conversion for you here. So the destination is a website. Now here this is we need to select our Facebook pixel and from there we need to select the event. So purchase. Okay.
+
+And that's all. Okay, so this way. Now Facebook will track and understand that, right? I have sent, for example, 20 people to to your website. Then from this 20 people, for example, three of them bought the product. And now I know that this is the event that Pooja is looking for, and I can tell you that.
+
+All right. The conversion rate is, for example, 10%, 20% of the people who whom I have sent bought your product. So be happy about it. Okay? So this is how you need to set up a conversion ad. The rest of it is completely similar to what we had before. And there are a couple of things that we didn't talk about.
+
+I mentioned that later we are going to take a look at it. For example, one of them was dynamic, creative, and the other one was offer. These are very simple. I'm not going to get very into it. For example, offer, have you pay attention on Facebook when you want to upload a post or other things, you can also create offers, right?
+
+This is the same thing, but you're going to do it here. For example, let me show you quickly select the page and create an offer. So I'm going to create an offer. For example, I have a discount, I have something in event and I'm going to write it down talking about my product using put the links here, the for example, coupon code for the discounts and so on.
+
+You can write the text and whatever you need to mention about it and that's all you can click on Create and it will be read dynamic. Creative is when, for example, you can provide creative elements such as images, headlines, and we will automatically generate combinations optimized for your audience. So do you remember that we had a title, we had, for example, headline and description, and we could create five versions for each of them. It's the same thing, but you are doing it.
+
+Facebook will help you to do that. For example, you upload your logo, you upload your product image itself, you upload headlines, a title and stuff, and Facebook itself will combine this stuff and come up with a good combination that works for your works, for your audiences. So this was one of the things that I wanted to mention. Let's go for the next part and let's see if I miss anything during the first time that we have created an ad.
+
+Okay, let's wait here for it to load. And don't forget, you need to practice this as well. It is very important if you don't do the exercises, if you don't practice yourself, it's not going to work because you see there are a lot of stuff here and after a while you will forget them. I myself, if I don't do these things all the time, over and over, if I don't do it for a year, first of all, a lot of things will change.
+
+And I may forget a couple of things as well. So it is very important for you to do the practices and exercises. I don't know why it's taking so long for Facebook to load this anyway. Okay, so here we are. And one of the things that I wanted to mention when you have, for example, I didn't check the placement there.
+
+So it was targeting all of the devices, all of the platforms. And one thing you can do, for example, let me select an image here. Is it media image? And. Let's just select one of them. I don't know which one. It's taking so long for Facebook to load. Okay. I'm going to click and continue. I hope it lost the image.
+
+Okay, so here it is. And if I come down. So as you can see here on this side and this menu, we have, for example, mobile newsfeed, desktop newsfeed and mobile marketplace, for example. There are a lot of options here and you can see how your ad look like on those. For example, areas, for example, this is on mobile.
+
+This is going to be on desktop. You see things will change, right? You can check how your ad would look like. And then maybe if there is a problem with the size as we can fix it as well. Okay. All right. So more or less, that was all the things that I wanted to mention in this lecture. How we can create a conversion ad you saw everything is completely similar with the traffic ad, but there was only one place you needed to add the conversion even, right?
+
+So that was all for this lecture. On the next couple of lectures, I'm going to teach you a couple of advertising strategies that are very powerful and very effective. And don't forget to do the exercises. Don't forget to practice what we are going to learn in every single lecture. Don't forget to take notes why I'm saying this, why I'm stressing on it, because when, for example, when you write, it's not for most people, but it happens on your brain when you're writing.
+
+For example, one time I'm speaking, then you pause the video, then you write, one time you're hearing, second time you are writing. You see it, you you repeat it in your mind. So it will be two, three or four times repeating the notes that are important. This helps you to learn better and faster and keep the data on your mind longer.
+
+So that was all for this lecture. Don't forget to practice and I will see you on the next lecture.
+
+================================================================================
+FILE: S38_L418_Prospecting ads.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Retargeting
+Lecture 418: Prospecting ads
+======================================================
+
+Welcome to the next lecture. In this part, we are going to talk about some of the advanced advertising strategies, as I mentioned before, the strategy that I'm going to tell you about. A lot of successful companies are using it. They are making a lot of money just based on these strategies that I'm going to tell you.
+
+So all of these are working and they are proven techniques. Okay. So let's begin let's imagine that you want to start a business, not yourself. You want to start advertising for a business, for a product, maybe for a company and so on. You don't have anything else. It's brand new. You have a product there and you want to use, for example, Facebook ads to run this advertisement strategies.
+
+What is the first thing that you need to do? Your you have your store ready. Let me just write it here. This is let's say your. Website. Or you're a store. You have your website or your store ready and you make it look nicer and there's no traffic. The traffic is the issue, so you need to create an ad the best way you can target the people who you think are more likely to buy your product.
+
+So you need to more or less know your audience, more or less know who is going to buy this kind of product. When I say know who is going to buy, I mean, for example, are they young? Are they older? Or are they between, for example, 30 to 50 years old? Or mostly men will buy this product. Mostly women buy this product.
+
+You must know all of these things. So let's say you know who your potential customer are. So the first thing that you need to do is to. Create. Traffic. Or let's say I'm going to put over here traffic or. Lead at. This is the first thing you need to do. Traffic or lead app. You create your audience. All right.
+
+I'm going to guess, for example, this type of people will be more interested. You need to have a budget for it. And most people think that, all right, I'm going to make an ad and it's going to work. I'm going to make money. I'm going to spend, for example, $20, and then I'm going to make $40 out of it. Okay.
+
+Most people think like this. It's not like that. It's not going to be like that. Okay. This is just a guess work which never happens. There are different steps here. The first step, which is this one, it's going to cost you more, usually because you are not sure exactly who your customers are. You have an idea that's okay.
+
+You have a just blurry image from your customers that I think these people will like my product. You create your ad. Now you can do this from other views, with other strategies. But right now, since we are in the ad section, we are going to build these strategies from advertisement. For example, if you don't want to pay this for this part, you can start creating videos on YouTube and after, for example, a month or three months or five months, drive a huge traffic toward your store or your website.
+
+You can do that, but we are looking at it from an advertisement perspective. Okay, so you need to spend some money here. You are not going to make a lot of money out of it. It's going to work for you. For example, you may spend, let's say, for example, $100 and you may make, for example, 30 to $40 out of it.
+
+Maybe it depends on your ad. It can be worse. It can be better. But usually it won't happen that you put $20, get $40 out of it. So this is the first step. Now what will happen? Your website will have new users. On your website, you right now start to have new users. So what will happen is that the pixel, Facebook, pixel will start to track people and see what is happening.
+
+Exactly. And along the way, you see, for example, let's say some people buy your product, okay? You spent $100 on this ad, some people bought your product. And the next thing that you must do is that let's put it here. Number two, you need to create let's put it here. Create a conversion. And so the people whom you are, whom you have brought to buy the product, to drive them toward your store or your landing page, some of them both.
+
+Okay. We will talk about it in the next step. But some people saw the product, didn't buy it. So you can focus on those people who didn't buy from here. So you are going to use. Here use. Pixel. To target. Interested users. So you have learned during the previous lectures you have learned how to create the audience this way.
+
+How to create this app. Now there is another. And that it's going to help you. And most people don't pay attention to this part. So this ad, let's start from the beginning. This ad will bring users. This one will try to convince the people who have visited your landing page, visited your product, for example, you can target people who went to the checkout page but didn't they didn't pay.
+
+Okay. You can target them using this ad. Let's go for the next one. Ad number three. Now, here you're going to create. And. Plus texting. What does prospecting at the prospecting ad? We call it to an ad which will. Target the users who are more likely to buy our product. Okay, so now when we have this one, we don't need this one.
+
+But you can create this ad when you have some number of customers, when you have 100 and 201,000 customers, then you can go for this ad and turn this one off. So how we can use it, you need to create event. I'm going to put it here with another color. Okay. Of course, this event, you're going to see it, right?
+
+You're going to create a purchase event. Then you're going to create the audience. From here, people who bought my product. And then you are going to convert these audiences to. Look alike. Okay. People who are look like the audiences who bought your product this way. When you have this ad, when you started this ad, these two ads are the ones which will deliver the most revenue to your business.
+
+So here you may lose some money, but here you're going to make more money. Okay, so this is important. You must pay attention to these these two ads. You cannot have a prospecting ad until you have some number of customers. Customers. It's important. You needed to be able to create prospecting ads. And then when you forget about this, when this one is running.
+
+So you may say, all right, why do I need this one? I can go only with this one. So let's say, for example, this is the circle of users that you have on your website that pixel tracks. Okay. If you just run this one over and over and over, at some point you will have no one here to target again. The time is passing and you already targeted them hundreds of times.
+
+But some of them, some of them converted, some of them don't. And when they get converted, well, they will go out of this, for example, circle to another circle circle, which are, for example, customers. Okay. So this becomes empty. You need to drive new traffic. To add to this circle here, you need to inject more traffic, new users to your list of people whom you want to target, who whom you want to do retargeting.
+
+So these two ads are important. And let me give you a ratio based on the budget. For example, if you are spending, let's say, $100 on this one, you need to spend $20 in this one. Okay? So you need to drive a lot more new traffic to your website comparing to retargeting. Okay. So if it is 1000, then it will be 200.
+
+Usually you can test these things and come up with your own numbers, but usually this one is one fifth of the prospecting ad. This works usually better. You can test it and see how it is working for you and your own business. Okay. So this is one of the strategies that are very that is responding very good in different businesses.
+
+As I mentioned before, I saw companies making 20, 30, $50,000 using this one, this ad, this simple thing here, and usually people don't talk about it. Okay, but here I'm sharing with you. So, first of all, let's review. You need to have this ad here to drive new traffic people. Yes. Okay. And this is when you have no customers.
+
+If you already, for example, somewhat higher, you you are going to work. Let's go to the next page. You are going to work as a as an, let's say, agency or a freelancer. Okay. So when someone hire you to do this stuff, probably they already have a customer. Probably they already maybe have a system for their Facebook for pixel.
+
+It's tracking their audiences. Maybe if it is happening like this, you don't need the first app, you just need to create events. Okay, these people purchase my product and I'm going to target them, create a look alike, target them, and then I'm going to do retargeting and increase the money that we have if you are a product owner. I dare.
+
+You know who your customers are. Either you have a list. For example, I made a research and I send a forum to 1000 people. 200 of them said, We are interested in your product. When it is ready, let us know. We want to. We want to buy it so you can contact them. You can drive those traffic to your website and sell them the product and then creating the prospecting ads and so on.
+
+And if you want to work as an affiliate, then these two are a little bit similar. You need to build your list. You need to build a list of your customers and sell them other people product. Now, here on the affiliates, it's a little bit difficult. You cannot install pixel, for example, because you are selling other people product.
+
+Okay, you are driving traffic to different stores. But you need to have your own list, a list of users your website can have users. For example, on my website, people can sign up for free. They can just create an account for themselves. And then I have their, for example, the emails and I can contact them.
+
+I have my own list that way and using email marketing, I can drive them toward different stores and sell products to them. But usually so for Facebook pixel and retargeting, it's it doesn't work for let's say it works for affiliates, but not exactly. You cannot have, let's say, events for purchase, but you can have events for you can install pixel on your own website that for example, you have a blog post you mentioned, for example, this is the blog post you have one, two, three, four or five products. For example, for the one, four, two, three, four, five.
+
+Again, you can set up pixel. Okay. On this website and this page, for example, 200 people viewed this post. They are interested. They clicked on these buttons. For example, you can create an even for the buttons that they will click to go to their store. And here you can you can define the event. Then you can target people who have initiated this event, but you are not sure if they bought it or not.
+
+But you can run ad you can run different ads on them. It's not going to be very precise as having prospecting ad or having the second ad retargeting. You can have it, but because you do not have the final information that, all right, these people bought it or not, because of that, you cannot apply these strategies exactly for affiliates, but you can benefit from it some other way. Okay.
+
+So I have talked about all I think all the things. Okay, that was all for this lecture. And the next part, I'm going to talk about a B testing, you might say, right? A B testing is similar. It's easy. We can do it. But there are some again, some specific powerful strategies hidden there that I want to share it with you.
+
+So that was all for this part. Do not forget to come back here, review this stuff. If you if something is not clear for you, go back to the first to the beginning of the lecture and start watching more careful take notes. Notes are important on your own journal or notebook. All right. So that was all for this part.
+
+And on the next lecture, we are going to talk about HIV testing.
+
+================================================================================
+FILE: S38_L419_A_B testing.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: Facebook Retargeting
+Lecture 419: A/B testing
+======================================================
+
+All right. So we'll come to the next lecture where we are going to talk about a B testing. So let's begin a B testing. Okay. So for those of you who are not familiar with a B testing, we had it on the ad. I didn't talk about it there because at first I wanted you to get better at advertisement itself. Then let's jump on a B testing.
+
+So a B testing is for the time that you want to test different things on your ad. For example, let's say we have the elements that we have. We have all the answers. Okay. We have, let's say under ordinances, we have demographics, language, location. So on age range interests, then we have, for example, budget.
+
+And. Schedule. What else do we have? We have the ad media, for example. And media. Do you see it? OC all the answers budget, the schedule, add media. I tried to write it bigger. And what else do we have? We had, for example. Add. Caption or title. You can change these things, these elements and target people. You can create different variants, for example.
+
+Let's say this is your campaign and you create two ads set in one of them. You target people who, let's say, who are interested in option A and the second variant are interested in option B, for example. It depends on yourself to change these things. This is the part that we create a B testing to test to see which of these variants work better.
+
+For example, let's say you have a prospecting ad and you want to see which variant is going to make more money for you. You create this variant, change something in it. You create this variant when you want to do it on, for example, Facebook ads, either when you created your first variant. You can do ads manager to the ad set and duplicate that ad set and then edit the second one.
+
+Or when you want to create your ad right in the campaign part, you can select a B testing, you can select a B testing and a campaign part, and then change, select what you want to change in these two variants. And then when you get there, you have to create two types of it. You can test that. Then there is maybe we can test it.
+
+For example, this image works better on people or this image works better. You can test and see which one is better. But there is one problem here. This is the normal a B testing that everybody knows about it. Okay. And one other thing I want to mention here, another strategy that will give you a better result.
+
+Now, it is bad if you don't know something, but it is worse if you know something and that thing is wrong. If you have a wrong data, then you know when you don't know something, it's okay. You don't know it. Okay. It's better for you to know it. But when you have the wrong informations, it's going to destroy your business.
+
+For example, let's say you run an AB testing to variants and the results will tell you that it was better. But what if B was better? Okay, so you make decisions based on these informations, right? And after a while you see, okay, what happened? I ran a B test and it was working fine. The variant was better.
+
+But now that I'm working on it, now that I'm trying, it's not making a lot of money and my business is going down. How we can fix this situation. How we can make sure that the information we receive from this AB testing is precise and true. The thing is that you need to create two of these. Let me show you.
+
+This is your campaign. You have your, for example, ad or ad said whatever you want to change. You have option A. And write these. You have option A, but this is a number one. Again, you have option A number to be number one and B number two. A one and a two are exactly similar as each other. Okay. You don't change anything in the B one and B two are exactly similar as each other and you don't change anything in them, but B generally B one and B two are different from A and eight.
+
+Now what will happen? There are different elements that will affect A, B, testing the date, the hour that you run, the test, a lot of things. There are a lot maybe that week there is some some different things is happening. It's Black Friday. It's I don't know, it's some kind of general events in the world or in your country.
+
+Something is different. Those elements can affect on your a b testing and give you the wrong result to give you the wrong data. That is why when you do something like this, your a b testing must this ad, this campaign. Campaign. This campaign must run until the result of a one and a two is similar. And be one and be two is similar.
+
+You have to run this campaign until you get the same result from a one and A to B one and B two. Now you can make sure that the result is correct as precise, and you can trust this data. This is one of the things that, again, people don't share it, people don't know about it, and they just say, okay, I'm going to create an AB testing and I'm going to find out what is the best variant and then they make decisions on the false data. Now one other thing I need to mention.
+
+I do not suggest you to create a B testing on short amount, short number of people. For example, 1000 people, 5000 people try to do it more and more people. Because when you have a lot of audiences, when you have when you're targeting a lot of people, the result of AB testing will be more precise. It will be will give you a better result.
+
+So if you if you don't have enough customers, if you don't have enough targeted audience on your ad, do not go after a B testing. This is another tip that you need to remember. K So that was all about AB testing. You can try it now. Till now you have learned a lot of things. You are prepared and ready. To create ads yourself to go out there?
+
+Yeah, I didn't talk about every single element and for example, Facebook ads, but. You need to improve yourself, improve this mindset for yourself. That's all right. If we didn't talk about this small feature here, I can find it out myself. I can go out there. I can go on Google, search about it. I myself sometimes forget some of these features.
+
+Facebook add a lot of features every month to the platform and other platforms as well Pinterest, YouTube, Google ads. They have a lot of new features every month. I don't know about all of them. I make a research, I go out there, I go on Google, I go on some blogs, some forums, I search about it, I read about it, I test it myself, and then I get, All right, this tool will do this, this feature will do this.
+
+Okay, so you are ready and prepare, you know, all the fundamentals. Now he knows some of the advanced strategies as well. All you need to do is to test, make, do some practices, create some ads with low budget, $5, $10, $20. You don't need to spend $1,000 on an ad to learn this stuff practice. And then if something is not clear for you, search about it.
+
+Go on, Google. Okay. What is this? What is, for example, this tool? What this tool does search about it. Most people don't have this mindset and that is why it's hard for them to grow. Now, I had an A student, he sent me a message that, all right, you mention this a lot. You mention this mindset a lot. We know that we have to search on Google.
+
+Not true. Yes, some people does. If you know, if you have this mindset, that's perfect congratulation. It's going to help you a lot in your life if you don't practice. Okay. Because I still get a lot of questions that are very basic. Not for me. You can just spend 5 seconds on Google and find the answer. That is why I'm telling you I'm repeating these things over and over until you master it.
+
+Okay. That is why. Because still I see a lot of my students, they ask me, okay, for example, what is Facebook ads manager search on Google? Google will tell you faster than I do. I receive over 100, 200 messages every day. I cannot answer them all. Okay. So if you just spend 5 seconds on Google, you get the answer much faster.
+
+Why waste your time? So you need to grow this mindset. It was a side note beside this a B testing. I wanted you to know about it if it is new for you, if you if I have mentioned it previously in other lectures, I wanted to remind you again. Okay, so that was all for this lecture. And if you are ready, let's go for the next part.

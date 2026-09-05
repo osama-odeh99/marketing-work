@@ -1,0 +1,396 @@
+################################################################################
+# S04: AI Prompt Engineering Strategies
+# Course: Digital Marketing Strategy
+# Total Lectures: 11
+################################################################################
+
+================================================================================
+FILE: S04_L24_What is prompt engineering.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Prompt Engineering Strategies
+Lecture 24: What is prompt engineering
+======================================================
+
+Let's talk about prompt engineering. Now, first of all, I want you to answer this question. What is prompt engineering? We hear it about a lot in the market right. Everybody is talking about prompt engineering. Prompt engineering. What is that? Write it down. How we write prompts. Yeah. What strategies do we use in our prompts?
+
+Correct. Yeah, that's exactly it. Right. It's so simple. So prompt. Engineering is the art and science of crafting instructions that make I think and respond exactly how you need it to. Right. So if we learn how to write our prompt, what we add to that prompt, how we ask our questions from I, I will do exactly what we want it to do, right?
+
+If we want to explain it better, prompt engineering is a complete version of how to speak with AI, right? This is the way we communicate with AI. Correct. And if we learn how to do prompt engineering, how to form different prompts, how what kind of strategies we have there, we can get better responses from I correct.
+
+So good prompts are the difference between generic useless responses anyone could receive from I with strategic targeted assets that drive marketing results. So if you just ask some random questions which most people do, or give random tasks without any structure, without any strategy in the prompt, you will get something generic. Use this for the business. That's why.
+
+Remember this. That is why most people, most people think that I it doesn't help them in their business, whatever, whatever business they have. Um, they're not sure that it's it's going to help them, right. Because they don't know how to use it. Right? But if you know how to use it, then you will get a strategic targeted responses, high quality responses.
+
+So prompt engineering we have in this training is based on hundreds of hours developing them in real marketing and business projects. Okay. So what I'm going to teach you here, it's not as I said, it's not a theory. Right? It's what we do, right? It's what we do in our company, in our business, every single day, right?
+
+So I only teach you what I do myself. It's not something out of that, right? So we have been using these strategies over and over during the past couple of years, and we get the best one out of it. Package it here for you so you can benefit from them. So along this training we are going to have different prompt engineering strategies.
+
+And we have divided them into three groups of fundamentals right. Intermediate and advanced. But before we go to the fundamentals and I put the best ones in the advanced one right. So when you get there you will see how great they are. But before we get to the fundamentals even we have some general prompt engineering, right.
+
+We have some general prompt engineering tips that it's the basic. Some of you may know them, but I have to talk about them because most people still they don't know about them. And it's a it's a good practice to start from the base. Right. Learn all the fundamentals and little by little come to the advanced ones.
+
+Are you ready? Okay. See some hands. Right.
+
+================================================================================
+FILE: S04_L25_Core prompt engineering strategies.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Prompt Engineering Strategies
+Lecture 25: Core prompt engineering strategies
+======================================================
+
+Let's begin. So general prompt engineering tips the general prompting that will get you to the next level of using AI marketing. So tip number one provide more info to AI. The more context you give, the better results you will get. So when we ask a question from AI, AI doesn't know everything, right? Our human, the human mind is rewired this way that when we know something, we think everybody else knows that, right?
+
+How many of you felt that before? You know about something, but other people don't know about it, and you meet them and say, all right, you're talking about that thing, and you're surprised, wow, you didn't know. Wow, you haven't seen this movie. It's amazing. How did you miss this? Right? Who in this world doesn't know this?
+
+We are required this way. We think whatever we know, everybody knows and whatever we don't, everybody don't know. Right. Right. Correct. So AI is the same. AI is the same. AI also doesn't know, um, everything. And when we ask AI to do something for us, we must make sure AI has all the information it requires.
+
+Especially now that we want to use AI for marketing and marketing projects. If we don't provide all the information, we are going to get bad responses, right? Does it make sense? Yeah. So here's a formula for you. Write it down. Context formula for marketing prompts. This way you can provide more information if you follow this formula.
+
+When you want to ask AI to do something, especially in marketing. So there are a couple of questions here. Who, what, why, where and how. Who, what, why, where and how. So the who is our target audience? Details. Right. I want AI to do something for me. For example, to write an email for a campaign. I cannot tell AI that.
+
+All right. We have this promotional event, promotional campaign coming next week. I just want you to write an email for our subscribers for this campaign. Right. I cannot say that, am I correct? I cannot say that because AI doesn't know who should eat. Write this email for who is my target audience, right?
+
+Their details. Are they young? Are they old? Are they women? Are they men? Are they interested in this topic? Are they, uh, what is their job? What are they doing right? What are their hobbies? What are their problems? What are their dreams? Right. What rewards are looking after? I must provide all that information.
+
+Who? So when AI knows who is, uh. For example, writing this email for is write a better email, right? What? What a specific deliverable elements needed. Right. What I want AI to do for me. Exactly. All the little things. Do this, do this, do this, do this. Right. I need all of these elements. And as we go forward, we have some strategies that will complete this part.
+
+The next one, the next question. Why the purpose and the goal. Why am I writing this email? Okay. Why do we need this email? Why why we want people to open this email. Okay. What is the call to action. Where do we want them to go? So the goal of what we want to do is important. When I ask AI to create an application for me, I should explain why.
+
+Why I think this application is good and people need it. When I explained it today to AI, it will create better quality responses. Next one where platform or channel it will be used right? So I want you to write an email so I can send this email to my website subscribers or to my, let's say Instagram followers using MailChimp using Mailerlite.
+
+Right? I have provided all the platforms that I'm going to use and um, my target audience where they are on these platforms. And finally, how tone style, format preferences. So I want this email to be friendly. I want this email to be, uh. Um, very focused on, for example, pain points. Right? I want it to be very emotional.
+
+Right. This is a good one. I want it to be very emotional in marketing. Uh, as we go forward in this training, you will I will point, I will come back to this. It's important, the style of it. Right. How I want it to be. Do I want this email to be, for example? Um, is it promotional? I want to sell something or.
+
+It's for awareness. I'm giving information. Right? The format matters a lot, and later we'll get to it. So here's an example. Create Facebook ad copy for our new AI marketing course targeting digital marketing managers. Right. It's a simple prompt. Now how we can make it better, right? By adding more context, create Facebook ad copy for our new AI marketing course targeting digital marketing managers.
+
+Till here is the same targeting digital marketing managers who feel overwhelmed by new technology. The copy should emphasize time saving benefits and include a clear call to action. Keep the tone professional, but conversational character limits is 125. So you see its it's more clear we can go deeper to that, right?
+
+But comparing these two options option A and option B right. The second option is much better now. AI knows more okay. It knows for who is creating this ad for their right Facebook ad. It knows what emotions it has to focus on, what kind of call to action it should talk about. Right? The limit of the text and much more.
+
+Right? This way we can get better results. So tip number two summarize bullet points. Examples. Tell AI exactly how you want information structured. This is also very important. And um well about summarize most people have talked about it over the years since AI came out. Summarize this text. Summarize this article.
+
+Summarize this book. Right. But, um, we get deeper than that. Okay. We will get more information than just summarizing. I will show you now so when to use this approach simplifying complex marketing concepts for clients. We can use this approach right. Creating easy to scan social media content. Right. I want to create a social media post for, let's say, about this topic on LinkedIn.
+
+Right. And I want it to be simple. Okay, a couple of bullet points. Bullet points. Right. Create it in that way. Right. Or here's a big, long article. I want you to summarize it into a social media post for LinkedIn in a carousel. Right. Like for example, in five different slides, very short to the point. So I can deliver all the good knowledge from this long article to this simple 12345 carousel, right?
+
+Does it make sense? Yeah. Preparing presentation tuck points. You can do this a lot, especially if you do presentation a lot for us where you are working a company or different brands, different businesses. It's really helpful right. So here's an example prompt. Summarize the key benefits of using AI in email marketing campaigns.
+
+Format your response as five bullet points, each with a brief explanation and a practical example. Okay, so I did something here. As you can see we have summarize right. We have bullet points. And then I asked right to explain each of these bullet points um by providing a practical example. So I combine these three strategies at once in the single prompt.
+
+You can do this thing as well right. You are not limited to use one prompt engineering strategy. Right. You can use different things at the same time and it will be really helpful. So so far is it good. The things that you are learning. Do you have any questions till now. Okay. All right so let's continue. Tip number three.
+
+Teach me. Right. Um, this is also good. I pointed out to this strategy at the beginning. Right. Teach me this platform. Do you remember? Yeah. Teach me this platform. So turn AI into your personal marketing instructor. Teach me everything. Right. So using teach me when learning a new marketing platform, like, for example, I want to learn how to use SEMrush, right?
+
+Can you teach SEMrush to me in, um, ten different steps? Right. What are the important stuff about this platform? Next one understanding complex analytic data. I got this data right from, let's say, Google Analytics or other platforms from Google Ads. I want to analyze all this data. Can you help me? Can you teach it to me?
+
+Mastering new AI marketing tools similar like marketing platforms. Now we have different tools, for example on meta ads. This specific tool came out and I want you to teach it to me. Right. Breaking down competitor strategies, which later will talk more about the last one competitor strategies. Okay. So here we have an example.
+
+Teach me how to use AI to optimize Google ad campaigns. Break it down into beginner steps. Explain key concepts in simple terms, right? And provide examples of effective prompts I could use. Okay, so teach me everything I need right about this platform. It's very simple and very easy, right? So these were the the basic prompt, the general prompt engineering that everybody I think should know. right?
+
+And, um, if you have any question, write it down for me. Right. If not, we'll continue. Okay. I will read the questions. Um, as we go forward as well. So all right, we got to the fundamental, uh, prompt engineering strategies. So here we have our number one, the first strategy which is output template. How many of you heard this one before.
+
+Output templates. Yeah. Um, the fundamental strategies that we have here usually you can find it in different places. Most people talk about that. It's very common. But the intermediate level and advanced level is something that you cannot find anywhere else. Because mostly because we develop them, right?
+
+We developed them based our based on our needs and uh, the projects that we have done. Right.
+
+================================================================================
+FILE: S04_L26_Output Template.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Prompt Engineering Strategies
+Lecture 26: Output Template
+======================================================
+
+So output templates. First of all, what is output templates. It defines exactly how you want your result structured. Okay I want. Hey, ChatGPT. Hey, Claude. I want the response that you're giving me to be exactly right. To be exactly right. This first. Right. This one, then this, then this, then this. Okay, we will give a structure to our AI model to respond based on that structure.
+
+Is it clear. So this is where you give a structure to AI to respond based on that structure. You can mention all the elements you need to see in the responses as for example as a bullet point. Give me a b, c right. Here's an example. Create a five day email sequence for our product. Whatever it is, our product launch.
+
+Use this template for each email, so I need five emails, and each of these five emails must follow this this exact template. First write the subject line, then preview text headline body pain point address benefits right and call to action. So let's say I went on ChatGPT right. And here's the prompt I wrote for ChatGPT.
+
+Create a promotional email for our private piano classes launch next Monday. Right. So our product or our service I get this question a lot as well. Uh, you mentioned product. What about services? Whatever. We talk during all my marketing trainings. Okay. You can use it both for product and service, right? Unless I tell you that this strategy is not good for service, but it is good for product or it is good for, for example, This one.
+
+Not that one. Okay. Generally, everything that we talk about, you can use it both for other products and services. So here our product is piano a private piano classes. And use this template for the email subject line preview text headline body and so on. And here's the response I got from ChatGPT. You can see the subject line unlike your musical potential private piano classes beginning next Monday, right beginning May 5th.
+
+Preview text this headline, this body write pain point benefits. And finally we have call to action. Okay. So by giving a template you prepare AI for writing what you exactly need okay.
+
+================================================================================
+FILE: S04_L27_Output Format.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Prompt Engineering Strategies
+Lecture 27: Output Format
+======================================================
+
+All right. So let's go for the next prompt engineering strategy which is number two here. Output format. Tell AI what format you need for seamless workflow integration. Now most people make mistakes here between the output format and output template. Okay. So the format here is the type or the format of the response that you want okay.
+
+Not the structure but the format. Like which kind of file I can say okay. So here we have some common marketing formats right. CSV for data analysis, HTML for email templates, JSON for developer handoff, markdown for content publishing, and plain text for easy copying. Even if you don't know the format, just mention which tool or platform you need it for, right?
+
+So here we have an example of um, You of using a format in our prompt. So here I asked ChatGPT create Instagram post scheduling with topics for seven days about AI, digital marketing in CSV format, okay, and CSV format. As you can see, the response of AI is completely different than normal times, right? It didn't just chat with me.
+
+It it it's like that. It created a file. And inside that file we have the information right now. I asked the same question for another format I wrote down. Now the same thing as a table. Table is another format, right? And as you can see here, it gave me a table. Right. The dates on the first column, topics on the second column caption on the third column and so on.
+
+So this way, based on the format that you need, you can change. The more or less you can change the file that you want to receive as a response. Here we have another example. Now the same thing as a chart. Okay, so here you can see it created a chart for me. Even it has a download button right. You see at the top right side of the chart, I can download it as an image and have it right.
+
+So this way you can provide the information and ask I that here are my information. Or you extracted information from one of your other data analysis file. Right. You provide that or you provide that data analysis file itself like an Excel file to I and ask to create a chart for it. Right. And it will create a chart for you.
+
+So the difference between amateur and professional I prompt engineers is that amateurs focus on what they want only. Right. But professionals focus on how they want it to be. Does that make sense? Well how you want to receive this data. Do you want it in this format? Do you want it in this type? Do you want it in this template.
+
+Right. How do you want it? It is very, very important and plays a major role. Okay.
+
+================================================================================
+FILE: S04_L28_Act as - Role play.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Prompt Engineering Strategies
+Lecture 28: Act as - Role play
+======================================================
+
+Let's go for the next one. Strategy number three. Act as right. Act as transform AI into a specialized instructor, interviewer, skeptical customer, and so on. Now, if I want to talk about this, I have to go a little back. The act as do you know from where act as came from. Anybody knows here. Okay. So act as came.
+
+Uh, it's it will refer to the early ages of AI, right? Early time of AI, early ages. Early time I came out, right. I remember there was, um, there was a call, um, that, uh, OpenAI had. And they were I think they were, um, introducing ChatGPT three, if I'm not mistaken, 3 or 3. 3.5. Yeah, it was ChatGPT 3.5.
+
+They were introducing it and they used this a strategy there? They wrote down act as a lawyer, right? Act as a lawyer. And this strategy is coming from there. And well, over the time till now, I developed a lot. Right. You agree back then when you say this to I act as a lawyer, act as a digital marketer, act as a salesman.
+
+Right. The response that it was giving you, it would change a little bit. Right? Based on the character that you give them. But now, for example, if I write in a prompt, hey, I write an email for this campaign for me, or if I write, act as a professional digital marketer and then write this email for me, usually the response is not so different.
+
+Okay, it's not very different, but still many people use it. You can do it as well. But there is another way we can use act as which. in a moment I'm going to show you. So here are general marketing roles to simulate right. Like SEO specialist, conversion copywriter, social media manager, right analytics expert, brand strategist, and so on.
+
+So you can say act as SEO specialist and tell me, what should I do with this page from SEO point of view, which one of these keywords I should select. Right? Okay. But there is another way we can use act as. So here we have written for you using act as to do role play with instructor, project owner, skeptical customer, interviewer, um shareholders, lazy employees and so on.
+
+So what you can do is to do role play with AI. Okay, this is really interesting okay. This is advanced. You agree. Because what you can do with this strategy here, even though that I put it in the fundamental. Imagine what you will have in the advanced level. So the act as you can do it as role play. For example, um, you are working on a project and you want to convince your project owner to accept your offer or accept your idea, right?
+
+You can practice it with AI. You want to go to an interview, right? You want to, um, pass that interview job interview. Right? You can mention to AI that, hey, I want you to act as an interviewer for this job position and let's do role play. Ask me questions and I will answer your questions and then tell me if I'm wrong, or if I'm making mistakes and how I can improve my answers.
+
+Does it make sense? Yeah. So I want I haven't. Let's say I'm closer. First of all, how many of you know what is a closer? Who is a closer? Or what is closing right in the chat? Yes. Selling? More or less. Yeah. We call when we are closing a deal to this process called closing. Right to the person who closes deals is called closers, right?
+
+You come to me. You are interested in this product. I convince you to make the purchase. I'm closing you. Right? So I'm a closer. And I want to do role play with a skeptical customers, right? A customer came to me, but he or she is very skeptical. It's very hard to convince that person. Let's play it. Let's do a role play.
+
+Right. You act as a skeptical customers, right? And I try to convince you and you ask me questions or try to deflect, right? Dodge my questions or my strategies, and I try to convince you. Okay. And then tell me where I can do it much better or improve. So here we have an example. I want you to act as an interviewer for social media marketing position and ask me questions as I am a candidate.
+
+Every time I respond to a question before asking the next question, tell me my mistakes and how should I improve my previous response? Now, if you pay attention, I did something here who can say beside act as what other strategy I used here right in the chat. It's very obvious you should be able to see it. Yes.
+
+Output template. Right. I told I that act as this role. Okay. But after that, every time I wrote down, every time I responded to your question. Okay. Before answering the question, tell me how. What was my mistakes and how I can improve it. I'm giving a template. It's not like bullet points, but I'm giving you a template.
+
+Right? And here is the question one. It asks me the question one. Right. And here's my answer. For example, I have been working as a digital. Digital marketer in different companies for seven years and so on and so on. And then it gave me a feedback on my answer. Too vague, right? You mentioned different companies and campaign A and campaign B, right.
+
+Without naming them, lack of specific and specifics and outcomes. Even I had a typo here. I wrote down had with E, right. I made a mistake there and it got my typo as well. So you can see how precise it is. Then it gave me some instructions to improve my answer. Right. Name the companies or industries. Describe each campaign briefly.
+
+Include hard numbers. Right. And so on. So this way I can practice anything with AI and I can get better at that. How many of you found this valuable? Right? Especially, um, if you are a freelancer. If you are an employee, uh, from time to time, you go to different companies. You want to work there, you're looking for better job positions.
+
+You can use that. Even if you are a business owner and you want to use this strategy. How can you use it? Let's see right in the chat. How can you use this strategy if you are a business owner? Interviewing act as a candidate. I'm an interviewer. Now act as a candidate. I want you to answer my questions in three different ways.
+
+Bad candidate. Normal candidate. Best candidate. I want you to act as three different candidates. I ask you questions and you tell me answers. Right? Isn't this good? Yeah. It's good.
+
+================================================================================
+FILE: S04_L29_ABA framework.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Prompt Engineering Strategies
+Lecture 29: ABA framework
+======================================================
+
+So let's go for the next one. The strategy number for ABA. I like this one a lot ABA framework. Ask before answer. This is one of the other strategies that we worked on a lot. And I mentioned it a couple of years ago in my first AI course. Right. AI training. So do you remember we talked about providing more context to AI, right?
+
+But sometimes we don't remember everything, right? We're human. We want AI to do something for us. We try. We do our best to provide all the information we have on our mind, but we forget some of them, right? Some of the important ones that AI requires. But we forgot. So in general, we give a task to AI and ask it to respond.
+
+Not always. We provide all the information so we can tell AI to ask the information needed, information we missed before completing the task, right? So we missed some information, right? We or we think we missed some information. We are not sure. We ask AI If in case we miss some information and you need it, ask it before you answer.
+
+Ask before answer. Right. So here's how it works. Give a task to AI and request that I ask you clarifying questions first. Okay. Answer those questions. Then you will get much better response. Okay. So why ABA strategy is critical to use for important tasks? Who can tell me right. Who can tell me right in the chat?
+
+Why? It is important to use ABA, especially in important tasks? Yes. To get higher quality responses when we want to do important tasks. The name is on that important? It's important. Right. We cannot make mistakes there. And the better responses we get from AI, the better it would be for us. So because as we try to provide all the information, we often miss some information.
+
+The more info we provide, the higher quality responses we get. Okay. That's why it is important to use ABA. Does it make sense? Yeah, it's important to use ABA, especially when you want to do important tasks.
+
+================================================================================
+FILE: S04_L30_90 Year old grandma formula.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Prompt Engineering Strategies
+Lecture 30: 90 Year old grandma formula
+======================================================
+
+Let's go for the next strategy. The strategy number five. I like this one a lot. And we get to the intermediate level. The 90 year old grandma test. Now I learned this back in 2015 if I'm not mistaken. Um, my mentor Ty Ty Lopez teach me this. So he mentioned whenever you want to talk about an idea, write something about business, which is important.
+
+Business message. Write us some message for people whenever you want to talk about this. It should be super, super, super simple, right? It should be super simple. When it is complicated. It works against you, right? I have a marketing message in my advertisement. I'm paying for it. We are spending resources, energy, money on that, right?
+
+Eight, but it is working against us. This is bad. Do you see that? Complicated messaging is super bad? So simplify complex marketing messages so anyone can understand them. Back then, they told me that your marketing messages should be in a way that a 90 year old grandma and a ten year old child, both of them understand what you are talking about.
+
+If it's out of that, if they don't understand, you are making a mistake here. So why message? Simplicity is critical. Marketing is direct communication with customers, right? So we are directly in touch with the customer. If our message is complicated, we cannot convince them. We cannot get through. Right.
+
+So when customers don't understand Stand. All other efforts in marketing are wasted. It doesn't matter. Whatever we do, right? We have the best landing page. We have the best ecommerce store, right? We have the best email marketing system. It doesn't matter. We are running ads on, let's say, Instagram, on YouTube, on Google.
+
+And our message is not getting through. Our customers doesn't understand what we are talking about. Our potential customer, our target audience. It doesn't matter how good our website is, because they won't be convinced even to click on that ad and come and see our landing page. Do you see why it's important?
+
+The human brain automatically avoids complete messages to save energy. Now this is really important. I'm going to explain this a little bit deeper because I want you to understand it exactly. This goes back for many, many, many years, thousands of years ago. Right? For example, 3000 years ago, 4000 years ago, people didn't have everything available to them.
+
+There wasn't abundance as it is today. Today, if, for example, right now I'm hungry, right? I pick up my phone, I go into an app, I order a food that I like, any food that I like, press a couple of buttons. 30 minutes later, it's on my door, right? There's abundance, right? It's abundance. 3000 years ago, it wasn't like that.
+
+You eat today, you have food for today. Maybe tomorrow. You don't have any food, right? It will end your life if you don't get resources that you need. So our mind, the human mind, rewired this way to save energy as best as possible. So our mind rewired over the years, over the generations come and go. Our brain rewired this way that.
+
+Hey, this is not necessary. Why you spend so much energy here? You don't need it. Save energy. That is why. That is why. Let me give you a secret. That is why when you want to go to the gym, your brain convince you not to go. Boom, right? Your brain convince you not to go to the gym because it wants to save energy, right?
+
+So later when you need energy to get food, you have enough energy, right? But if you go to the gym, you spend your energy. What will happen then? Right. Our brain doesn't understand the abundance that exists here. This is I'm not talking about what we know or what we don't. Right? I'm talking about the subconscious mind.
+
+Right? I'm talking about the amygdala in our brain. Right. It doesn't know it has its own fear. List of fears that it has. So it avoids. Now, let's say you write a marketing message, right? You create an created an ad and the customer's, for example, a billboard or somewhere in for example, social media. They add up here and there are a lot of texts there.
+
+Immediately the mind of the viewer will tell it, okay, avoid this. You don't need it. It's too complicated. Too much energy here, too much energy. Avoid it. Right. Yeah. And start to avoid. That's why it's important to be simple. When this is simple, the mind says. no when it is complicated. Sorry. When it is complicated.
+
+The mind says no. But when it is simple, the mind doesn't have it. All right. Take one second to read it. Not much energy. Read it. Go ahead. Be my guest. Right. Even when we want to form habits. Which in the VIP, right? The VIP, if you are in it. Um, if you are a VIP member. Um, there, we talked about it, right?
+
+We talked about, um, how to form habits in our life and in our business. And there this thing appears again, right? The saving energy thing. So simplicity is equal to higher engagement plus better conversion rates, right. So in marketing, when your marketing message is simple, you get all that. How to apply the grandma test.
+
+Write your marketing message right in the eye and ask the. I simplify this message so both a ten year old child and a 90 year old grandma would understand it easily. Right. Then I will give you a respond review and refine through multiple iteration if you need it. Right. So you get the response. If it is good, it's okay, right?
+
+If it's not, try to go over. Provide feedback to I. Hey in this part the first part is good. The second part I don't like it. Can you make it more simple? It's still complicated. Don't use this single word. I don't like it. Right. I feel it's complicated. So here is an example. Who likes an example, right? So here's an example.
+
+Before simplifying our proprietary AI driven marketing automation platform leverages advanced algorithms to optimize cross-channel campaign performance through predictive analytics and data driven insights. Even reading it, it's hard, right? How many of you agree? Who agree with me? Reading this message here is very hard right now.
+
+After simplifying it, our tool makes your marketing work better by by using AI to show you what is working and what isn't, so you can focus on the good stuff. Simpler, right? I could read it easily right now. Even I can remember it. So you have a tool that is using AI to show me, as a business owner or as a marketer that these things are working.
+
+This is urgent, so I can focus on the things that are working right. The message is very clear, but the first one, it's really hard to understand. I'm going to read it once more. Our proprietary AI driven marketing automation platform leverages right advanced algorithms to optimize cross-channel campaign performance through predictive analytics and data driven insights.
+
+It's it's not understandable. I read it again. It's not understandable. That's why we need to simplify, right? If you see that the first one like an ad never ever you will not read it, right? Right. You won't read it. Just look at the other students you see, you won't read it. It's difficult. Why I should spend so much energy to read it and then don't understand it.
+
+I read the second one, I understand it, even I remember it. If you ask me tomorrow, I still remember that if you ask me next week, I will still remember that, right?
+
+================================================================================
+FILE: S04_L31_Better than before.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Prompt Engineering Strategies
+Lecture 31: Better than before
+======================================================
+
+Let's go for the next strategy. So prompt engineering intermediate strategy number six better than before. This is also a good one. Push AI to improve its first response for even better results. Okay. So many, many, many different times that when we use, uh AI, sometime out of that we will receive some responses that we don't like, right?
+
+It's not what we wanted. Don't get frustrated. All you need to do is to push AI. Hey, I like it, but it needs improvement. Can you fix the first part? Can you fix the second part? Right? I don't like it here. It's not very clear the way I want it to be, right? So when to use this technique for important marketing assets like landing pages, ad copy emails.
+
+Right. We can push AI to make the two responses in these areas. Much better. Right? When the initial response is good but not great, and you want it to be better when you need a specific emotional tone or perspective in your response or whatever, you need it for high stakes client deliverables. So my client asked me to do something.
+
+It's very important. It needs to be perfect, right? It needs it needs to be at the best level possible. So here is the first response that I got from for example, I, our AI marketing course help you learn new skills. Okay, but not what I wanted, right? It's so simple. So it's so short and it's not very clear what it is.
+
+Now, after pushing AI further, this is the response I got. Our AI marketing course helps you master the skills your competitors don't have. Giving you an unfair advantage in the crowded market. Okay, now which one of these messages? It would work better as an ad. The first one or the second one? The first one.
+
+Our AI marketing course helps you to learn new skills. Okay. Do I need that? Do I have this problem right now? My. If I learn new skills, my life will be perfect. No. Right. We don't. We don't connect this message to our problems. Okay. It's not relatable. Later. Remember this part? Relatable. Later. We'll get back to it because it's important.
+
+But the second answer our AI marketing course helps you master the skills your competitors don't have. Giving you an unfair advantage in the competitive market. Now it is connecting the message to my problems. Okay, I have competitors. What should I do with competitors? I want to grow. I want to increase the revenue.
+
+I can't, I'm probably. I need some skills. Right? And this I marketing course is teaching it to me right now. It makes sense. So push further prompts that work. You can use these prompts to push I further. So. What would you do if you want to improve this. Okay. How would you improve this to emphasize customer pain points.
+
+Rewrite this with more emotional impact. What would make this more compelling? Add more agency to this message. You see these are some examples. Okay. You can use as many as you want or as different as you want. But anyway, you have to push AI to do its best to make it better, right? Just push it forward. Add more urgency to the message.
+
+Right. And pushing it forward. If you want this, if you want to make this message or this whatever it is, this email, if you want it, if you want to make it better, what would you do as an AI? What is what's on your mind? We all know AI doesn't have mind, but. What would I do? Right? Ask it this way. Right.
+
+So these were about the intermediate strategies. Now we're going to get to the advanced part. And for these we have two advanced strategies if I'm not mistaken. Um I want you to pay extra attention. Right. Make more notes. Are you are you writing notes. Taking notes. Okay. Good. Take notes. Right. Because these are important.
+
+When you write it, you will save it better on your memory. Okay.
+
+================================================================================
+FILE: S04_L32_Exampling.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Prompt Engineering Strategies
+Lecture 32: Exampling
+======================================================
+
+Prompt Engineering Advanced Strategy number seven Exampling. This is one of the things that we used it many, many times in our business. Right. And it made marketing for me much easier. Even doing complicated tasks. Right. Exampling. And over this training, or as we go forward, we will use this strategy a lot.
+
+Okay. Are you ready? All right. Show AI exactly what you want. Beside of just describing it. So why Exampling work? First of all, when I say exampling, I'm referring to providing examples of what we want to AI, right? Hey, AI, I want you to write an email on this topic. Here are three examples. I want you to create an ad for this product.
+
+Here are ten examples. Now when I give examples right. I understand what I really need much better the form of it, right? The structure, the tone. Everything. Everything. Right. So why Exampling works? AI often misinterprets vague instructions. So when we tell some, when we give some instructions to AI and it's not very clear because sometimes we don't know how we have to communicate with AI.
+
+AI doesn't understand it, so it will give you some random response. Useless response. Generic response. Do you remember? We talked about it. It will give you some generic response and it's not good for you, right? And then you see okay, it's not good for my business. Throw it out. AI is bad. It doesn't work.
+
+I'm going to do it myself. It's not bad. You only don't know how to use it. So. if you provide examples beside the instructions that we gave, even if our instructions are bad, we are communicating with AI in a bad way. Those examples will fix it. Examples create clear patterns for AI to follow. It reduces back and forth revisions by 80%.
+
+One of the most powerful strategies for getting consistent results. This matters a lot as well. So when you are using AI for different projects, okay, uh, for different tasks as you go forward, especially in one single chat, right? Hey AI, can you help me with this with creating a presentation on this topic.
+
+Right. And then it will start different things for you. Then I will little by little I make some tweaks. Right? Okay. For the next ten slide, um, can you do it a little bit this way. Can you do it a little bit that way. And when we get to the bottom of the presentation the last slide comparing to the first slide is they're completely different, right?
+
+But if you have an example hey can you help me with this presentation creating the slides. And here are three examples. Now the response would be much better for us right. Yeah it would be much better for us. Samples of ways to use examples in examples in marketing. So upload past successful marketing emails.
+
+This is one of the ways that you can use. So we have done for example 100 times email marketing for our business. And out of this 100 times, five times are at the top highest conversion rate, highest open rate, right, highest click through rate. Why don't you use that? Upload those files on AI model and say, all right.
+
+Hey, ChatGPT. Hey, cloud, I want you to write a promotional email for me. Here are five examples. It will help you. It will make you make you better. Responses. Share a screenshots of competitor landing pages you like. So I went to some website. Not just competitors, but any website out there and I like it.
+
+Hey, can you help me to create something like this or some content like this? I like this example a lot. I think it's gonna respond very good for my product. Provide samples of your brand voice from other channels, right? Include examples of campaign messaging that performs well, and so on. Okay, these were some samples.
+
+Anywhere that you have a file on some topic, you can provide it as an example. So here we have proper prompt example. The first one is without examples and the second one is with example. So the first version write email copy for our AI marketing course launch. Okay. But also as a prompt I can say write email copy for our AI marketing course launch.
+
+Here are two examples of our previous successful launch emails. Example one. Example two. You can attach it on your prompt. Write follow similar structure and tone. Now this way AI understands better what it has to do. Okay, so any questions on examples. This is really important. Make notes out of it. And as I said as we go forward in this training, there are many different places that we want to use examples and it will make a huge difference in your marketing process.
+
+Okay, ready for the next one? By now everything is clear. Let me see some hands. Okay. Write.
+
+================================================================================
+FILE: S04_L33_Micro-Stepping.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Prompt Engineering Strategies
+Lecture 33: Micro-Stepping
+======================================================
+
+I think this is our last strategy. Prompt engineering advanced strategy number eight Microstepping transfer complex projects into simple, manageable tasks. If you remember, in the first part of the training, we talked about it, I mentioned how to speak with AI. And the first thing I told you do not provide.
+
+Do not ask AI to do big things at once. Here is the time that Microstepping comes to play, right? So Microstepping lets you to complete massive projects with high quality without knowing how, but AI does. So it will help you to create or to complete those projects. So never ever ask AI to complete a massive task in a single prompt because it can't.
+
+Okay. Don't ask I big things at once. Just make it macro, right. Small tiny steps. Right. So the macro stepping framework. Right. Ask AI to create a detailed plan with all required steps. This is the first step you have to do when you want to use this strategy. Let's say I want to create a marketing campaign okay?
+
+That includes Instagram ads, Facebook ads, Google ads, social media marketing, email marketing. Right. Uh, changing some changes in the landing pages. Right. This is the whole marketing campaign. It's so big. Right? It's so big. I don't come and say, all right, I want to do this. Complete all the steps for me.
+
+I don't say that. Instead, first of all, I come and say that. All right, I want to do something like this. Okay? Now, I want you to give me a thorough plan. A complete plan, right. Ask AI to create a detailed plan with all required assets. So AI in the first response will create a plan for you, right? You want to do Instagram ads.
+
+You want to do Facebook ads. Then you should do this. You should do that okay. Then Google ads. You should do this. You should do that right. It will create just like bullet points, right? It will create the plan for you. Step number two focus on completing one step at a time. So we are not going to work on all these steps.
+
+Start little by little one step right. First fix this part. Then create this part. Then create this part. Right. Three document each completed step right. So later we can use it. Number four troubleshoot errors with AI as they arise. So along the way if you face any problems this happens a lot mostly in marketing because you want to do something and then you face errors, right?
+
+You face errors. And then, uh, first of all, you need to fix errors, then move forward. And number five connect completed steps into final product. Okay. So now we have we have built our Instagram ad. We have built our Facebook ad. We have created everything all the resources, all the messaging, all the documents is ready.
+
+Now let's put everything together. Our marketing campaign is now ready. Isn't this good? I really enjoy this. Right? It's. It gives me good feeling, right? Wow. Completing. Completing a massive projects. Very simple with the help of AI. So again, if you remember, this was the app. We talked about it. It's a great example because back then you know how we started this app.
+
+I wanted to record a video for YouTube and it's a great story. I wanted to create a video about AI on YouTube and I was telling myself, okay, let's in this AI in this video, let's push AI and see how further we can go with it, what we can do with it. Okay. And I pushed it and pushed it and pushed it and completely forgot about the video.
+
+I didn't care about the video at all. Then I saw, wow, I can do these things. Wow. I can create an application from scratch without knowing anything about it, right? So we made this iOS app without knowing how to write the codes. All we did is to complete more than 200 steps one by one, right? So first of all, hey, I give me a plan.
+
+I want to create something like this. What should I do? What should I focus on first? Okay, first you should do this, then do this, then do this. Okay, let's start from step number one. Creating the first. The scratch from scratch. The first folder's the first files that we need. Okay, then let's work on the profile of the users.
+
+Okay. Let's work on the sign up system. Let's work on the email verification system. Let's work on the database okay. So on database, let's say our team want to add new books. How they have to do it. Okay then do this then do this. Little little little steps right. It's possible if you just do macro stepping.
+
+So here's another example. Let's say you want to capture leads on your website. You have a WordPress website and you want to capture leads. Now if you go on I and say how do I add a lead capture form to my website, you will get a bad response. First of all, what kind of website do you have. What tools are you using?
+
+I know nothing about it as an AI, right? But if I come and say if I do microstepping and say the first step, what was it? Right in the chat? The first step. Planning? Yeah. Great planning. So create a detailed plan with all the steps required to add a professional lead capture form to my WordPress website.
+
+Integrate integrate with my email marketing platform, for example, whatever it is, MailChimp, Mailerlite, Getresponse and so on and set up automated follow up sequences. So later we will send emails to them. Right now I don't want you to do it. I just want you to give me the detailed plan. Right then after that.
+
+Right. Save that detailed plan as a document file as a PDF file for yourself. Because, um, as you go forward for each chat that you have with AI. It's limited, right? You ask ten, 20, 30, 40 questions. Then that chat will tell you that you have no more space here. Either you should wait for a couple of hours or create a new chat, right?
+
+I have hit this ceiling a lot. I mean a lot, right? So that's why when you create a PDF from your from your detailed plan, anytime that you start a new chat you have that you just upload it and say, all right, we completed a step ten. Now let's work on step 11. And then I knows what you're talking about okay.
+
+So the most professional AI users combine multiple strategies together. So till now we have learned many different strategies in the general part of prompt engineering fundamentals intermediate and advanced. Right. We have used many and you should learn this. You should know where you should use different marketing, different prompt engineering strategies when you are communicating communicating with AI.
+
+So here we have another example. Act as an expert email marketer. I need to create a five part email sequence for our AI marketing course launch. Okay, here are three examples of our best performing emails. First, create a micro stepping plan for this project. Then help me execute each step individually.
+
+Start starting with defining our audience segments. Okay, so I use actor's here right? I used Exampling and micro stepping. Right. Three things. Uh, three strategies I used here. Is it clear? Right. Okay.
+
+================================================================================
+FILE: S04_L34_Key Takeaways.txt
+================================================================================
+
+Course: Digital Marketing Strategy
+Section: AI Prompt Engineering Strategies
+Lecture 34: Key Takeaways
+======================================================
+
+No Transcript Available
