@@ -47,6 +47,26 @@ export function ClientProvider({ children }: { children: React.ReactNode }) {
   const [activeClient, setActiveClientState] = useState<ClientRecord>(DEFAULT_CLIENT);
   const [isLoading, setIsLoading] = useState(true);
 
+  // 1. Immediate offline hydration from localStorage on mount
+  useEffect(() => {
+    try {
+      if (typeof window !== 'undefined') {
+        const cachedClients = localStorage.getItem('cached_clients_list');
+        const savedClientId = localStorage.getItem('active_client_id');
+        if (cachedClients) {
+          const parsed = JSON.parse(cachedClients);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            setClients(parsed);
+            const found = parsed.find((c: ClientRecord) => c.id === savedClientId);
+            setActiveClientState(found || parsed[0]);
+          }
+        }
+      }
+    } catch (e) {
+      console.warn('Failed to parse offline client cache:', e);
+    }
+  }, []);
+
   const refreshClients = async () => {
     try {
       const res = await fetch('/api/clients');
@@ -57,10 +77,17 @@ export function ClientProvider({ children }: { children: React.ReactNode }) {
           const savedClientId = typeof window !== 'undefined' ? localStorage.getItem('active_client_id') : null;
           const found = data.find((c: ClientRecord) => c.id === savedClientId);
           setActiveClientState(found || data[0]);
+
+          // Persist to offline cache
+          try {
+            if (typeof window !== 'undefined') {
+              localStorage.setItem('cached_clients_list', JSON.stringify(data));
+            }
+          } catch {}
         }
       }
     } catch (err) {
-      console.warn('Failed to fetch clients from API, using fallback:', err);
+      console.warn('Network offline, using cached clients list:', err);
     } finally {
       setIsLoading(false);
     }

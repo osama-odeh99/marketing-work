@@ -150,3 +150,114 @@ html.light ::-webkit-scrollbar-thumb {
 [dir="rtl"] {
   text-align: right;
 }
+
+/* ========================================================================= */
+/* EXECUTIVE PRINT STYLES (طباعة نقية للوثائق والتقارير التنفيذية)            */
+/* ========================================================================= */
+@media print {
+  /* Hide all UI elements, navigation bars, headers, buttons, and action bars */
+  header,
+  aside,
+  nav,
+  button,
+  input,
+  textarea,
+  .no-print,
+  .print-hidden,
+  .cell-action-btns,
+  .cell-action,
+  .fixed,
+  .blur-3xl,
+  .shadow-glow-primary {
+    display: none !important;
+  }
+
+  /* Reset body and container for pure document printing */
+  html, body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-size: 10.5pt !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    min-height: auto !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+  }
+
+  /* Printable container */
+  #printable-vsearch-doc,
+  .printable-document {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    display: block !important;
+  }
+
+  /* Tables and cells */
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    page-break-inside: auto;
+    margin-bottom: 1rem !important;
+  }
+
+  tr {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  th {
+    background-color: #f1f5f9 !important;
+    color: #0f172a !important;
+    font-weight: 800 !important;
+    border: 1px solid #cbd5e1 !important;
+    padding: 6px 8px !important;
+    font-size: 9.5pt !important;
+  }
+
+  td {
+    border: 1px solid #cbd5e1 !important;
+    color: #0f172a !important;
+    padding: 6px 8px !important;
+    font-size: 9.5pt !important;
+    background-color: #ffffff !important;
+  }
+
+  /* Section cards and persona blocks */
+  .print-avoid-break,
+  .rounded-2xl,
+  .rounded-3xl {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: none !important;
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  h1, h2, h3, h4 {
+    color: #0f172a !important;
+    page-break-after: avoid !important;
+  }
+
+  @page {
+    size: A4 portrait;
+    margin: 12mm 10mm;
+  }
+}

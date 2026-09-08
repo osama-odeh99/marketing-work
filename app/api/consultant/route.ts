@@ -121,9 +121,11 @@ ${searchResults.map((r, i) => `--- SOURCE #${i + 1} (${r.payload.section} - ${r.
 `.trim()
       : 'Core Direct-Response Marketing Frameworks: AIDA, PAS, Offer Stacking, Risk Reversal, and Psychological Friction Removal.';
 
-    // 2. Fetch saved marketing strategy for this client from PocketBase if available
+    // 2. Fetch saved marketing strategy & COD products for this client
     let strategyContext = '';
-    if (clientId) {
+    let strategyObj: any = body.currentStrategy || null;
+
+    if (!strategyObj && clientId) {
       try {
         const pb = await getAuthenticatedPocketBase();
         const strats = await pb.collection('marketing_strategies').getFullList({
@@ -131,20 +133,91 @@ ${searchResults.map((r, i) => `--- SOURCE #${i + 1} (${r.payload.section} - ${r.
         });
         if (strats.length > 0) {
           const s = strats[0];
-          strategyContext = `
-[SAVED MARKETING STRATEGY FOR THIS CLIENT]
-Title: ${s.title}
-Summary: ${s.summary}
-Target Audience Insights: ${s.target_audience_insights}
-Pricing & Offers: ${s.pricing_and_offers}
-Competitor Moat: ${s.competitor_moat}
-Shooting Guidelines: ${s.shooting_and_presentation}
-Ad Angles: ${s.ad_angles_and_hooks}
-`.trim();
+          try {
+            if (s.raw_strategy_json) {
+              strategyObj = JSON.parse(s.raw_strategy_json);
+            }
+          } catch (pe) {
+            console.warn('Failed to parse strategy JSON from PocketBase:', pe);
+          }
+          if (!strategyObj) {
+            strategyObj = {
+              title: s.title,
+              summary: s.summary
+            };
+          }
         }
       } catch (err) {
         console.warn('Strategy context fetch bypassed:', err);
       }
+    }
+
+    if (strategyObj) {
+      const parts: string[] = [];
+      parts.push(`=== [بيانات استراتيجية V-Search الشاملة لمشروع العميل] ===`);
+      if (strategyObj.title) parts.push(`- عنوان الخطة: ${strategyObj.title}`);
+      if (strategyObj.summary) parts.push(`- الملخص التنفيذي والقيمة الفريدة: ${strategyObj.summary}`);
+
+      // Step 1: Product definition
+      const pDef = strategyObj.step1_product_definition;
+      if (pDef) {
+        parts.push(`\n[تعريف الخدمة / المنتج والحل الأساسي]:`);
+        if (pDef.core_purpose) parts.push(`* الغرض والحل الأساسي: ${pDef.core_purpose}`);
+        if (pDef.unique_value) parts.push(`* القيمة الفريدة التنافسية (UVP): ${pDef.unique_value}`);
+        if (pDef.key_features) parts.push(`* المزايا والمواصفات: ${pDef.key_features}`);
+        if (pDef.target_user) parts.push(`* المستخدم المستهدف: ${pDef.target_user}`);
+      }
+
+      // Step 2 & 3: Market & Competitors
+      const pMkt = strategyObj.step2_market_segmentation;
+      if (pMkt?.priority_segments) parts.push(`* شرائح السوق ذات الأولوية: ${pMkt.priority_segments}`);
+      const pComp = strategyObj.step3_competitor_analysis;
+      if (pComp?.market_gaps) parts.push(`* الفجوات في السوق والمنافسة: ${pComp.market_gaps}`);
+
+      // Buyer Personas
+      if (strategyObj.buyer_personas && Array.isArray(strategyObj.buyer_personas) && strategyObj.buyer_personas.length > 0) {
+        parts.push(`\n[شخصيات المشترين المستهدفة (Buyer Personas)]:`);
+        strategyObj.buyer_personas.forEach((bp: any, idx: number) => {
+          parts.push(`- شخصية #${idx + 1} (${bp.persona_type || bp.name_age || 'عميل'}):`);
+          if (bp.pain_points) parts.push(`  * آلامه اليومية: ${bp.pain_points}`);
+          if (bp.goals) parts.push(`  * أهدافه ورغباته: ${bp.goals}`);
+          if (bp.core_objection || bp.decision_factors) parts.push(`  * أكبر اعتراض لديه: ${bp.core_objection || bp.decision_factors}`);
+        });
+      }
+
+      // COD Products, Psychological Angles & Scripts (CRITICAL)
+      if (strategyObj.cod_products && Array.isArray(strategyObj.cod_products) && strategyObj.cod_products.length > 0) {
+        parts.push(`\n[منتجات المتجر المسجلة وزواياها الإعلانية وسكريبتاتها (COD Products)]:`);
+        strategyObj.cod_products.forEach((prod: any, idx: number) => {
+          parts.push(`\n📦 منتج #${idx + 1}: ${prod.name || 'بدون اسم'}`);
+          if (prod.category) parts.push(`  - التصنيف: ${prod.category}`);
+          if (prod.price_offer) parts.push(`  - السعر وعرض الـ COD: ${prod.price_offer}`);
+          if (prod.core_problem) parts.push(`  - المشكلة الأساسية التي يحلها: ${prod.core_problem}`);
+          if (prod.key_features) parts.push(`  - المزايا والمواصفات: ${prod.key_features}`);
+
+          // Angles
+          if (prod.angles) {
+            parts.push(`  - الزوايا السيكولوجية للمنتج:`);
+            if (prod.angles.benefits) parts.push(`    * المنافع العميقة: ${prod.angles.benefits}`);
+            if (prod.angles.pain_points) parts.push(`    * مخاوف ومشاكل العميل: ${prod.angles.pain_points}`);
+            if (prod.angles.objections) parts.push(`    * الاعتراضات وردود الـ COD: ${prod.angles.objections}`);
+            if (prod.angles.unconventional_angle) parts.push(`    * الزاوية غير التقليدية وفضول الهوك: ${prod.angles.unconventional_angle}`);
+          }
+
+          // 3 Video Scripts if present
+          if (prod.scripts && Array.isArray(prod.scripts) && prod.scripts.length > 0) {
+            parts.push(`  - سكريبتات الفيديو المعتمدة للمنتج:`);
+            prod.scripts.forEach((sc: any, sIdx: number) => {
+              parts.push(`    * [سكريبت ${sIdx + 1}] (${sc.title || sc.duration || 'فيديو'}):`);
+              if (sc.hook) parts.push(`      - الهوك: "${sc.hook}"`);
+              if (sc.body) parts.push(`      - نص الإعلان: "${sc.body.slice(0, 150)}..."`);
+              if (sc.cta_and_guarantee) parts.push(`      - العرض والدعوة: "${sc.cta_and_guarantee}"`);
+            });
+          }
+        });
+      }
+
+      strategyContext = parts.join('\n');
     }
 
     // 3. Build system instruction

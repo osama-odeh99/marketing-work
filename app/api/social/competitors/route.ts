@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { scrapeInstagramLive } from '@/lib/opencli';
+import { scrapeSocialLiveAccount } from '@/lib/socialLiveScraper';
 import { generateGeminiResponse } from '@/lib/gemini';
 import { searchQdrantKnowledge } from '@/lib/qdrant';
 
@@ -25,40 +25,36 @@ export async function POST(req: Request) {
 
     for (const h of handles.slice(0, 4)) {
       const cleanH = h.replace(/^@/, '').trim();
-      const liveData = await scrapeInstagramLive(cleanH);
+      const liveData = await scrapeSocialLiveAccount(cleanH, 'instagram', `${clientName} - ${clientNiche}`);
       let p = liveData?.profile || null;
-      let posts = liveData?.posts || [];
+      let reels = liveData?.reels || [];
 
-      // If scraping did not return profile, provide clean unpadded real handle representation
       if (!p || !p.username) {
         p = {
           username: cleanH,
           name: cleanH,
-          bio: 'حساب منافس مرصود عبر الرادار التنافسي',
-          followers: 'متاح للتحقق المباشر',
-          following: 'متاح للتحقق المباشر',
+          bio: 'حساب مرصود عبر محرك السوشيال',
+          category: 'عام',
+          followers: 'نشط',
+          following: 'نشط',
           postsCount: 'نشط',
           avatarUrl: '',
           profileUrl: `https://www.instagram.com/${cleanH}/`,
+          accountType: 'صفحة عامة',
+          relationshipToOsama: 'يتم استخلاص الهوكات والانتشار منه',
           isLive: false
         };
-      } else {
-        p.profileUrl = p.profileUrl || `https://www.instagram.com/${cleanH}/`;
       }
 
-      // Filter or format posts with direct watch links
-      const formattedPosts = (posts || []).slice(0, 4).map((post, idx) => {
-        const postUrl = post.url && post.url.includes('instagram.com') 
-          ? post.url 
-          : `https://www.instagram.com/${cleanH}/`;
-
+      // Filter or format reels with direct watch links
+      const formattedPosts = (reels || []).slice(0, 5).map((reel: any, idx: number) => {
         return {
-          id: post.id || `reel_${cleanH}_${idx + 1}`,
-          url: postUrl,
-          caption: post.caption || `فيديو ريلز استراتيجي منشور على حساب @${cleanH}`,
-          views: post.views || 'عالي التفاعل',
-          likes: post.likes || 'تفاعل نشط',
-          isVideo: post.isVideo !== false
+          id: reel.id || `reel_${cleanH}_${idx + 1}`,
+          url: `https://www.instagram.com/${cleanH}/`,
+          caption: `${reel.title}: ${reel.hookVisualAndVerbal} (${reel.howOsamaCanAdaptHook})`,
+          views: reel.views || 'عالي التفاعل',
+          likes: 'تفاعل نشط',
+          isVideo: true
         };
       });
 

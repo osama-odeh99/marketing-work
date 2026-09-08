@@ -48,7 +48,7 @@ export function Header() {
 
   return (
     <>
-      <header className="h-16 border-b transition-colors duration-200 sticky top-0 z-40 px-4 sm:px-6 flex items-center justify-between bg-white/95 dark:bg-[#090a0f]/90 border-slate-200 dark:border-white/5 backdrop-blur-md">
+      <header className="h-16 border-b transition-colors duration-200 sticky top-0 z-40 px-4 sm:px-6 flex items-center justify-between bg-white/95 dark:bg-[#090a0f]/90 border-slate-200 dark:border-white/5 backdrop-blur-md print:hidden">
         {/* Left Side: Mobile Menu Button + Active Workspace Quick Pill */}
         <div className="flex items-center gap-3">
           {/* Hamburger button for Mobile */}

@@ -79,10 +79,10 @@ export function KnowledgeExplorer() {
   // Top Tabs: 'sections' vs 'vector'
   const [activeTab, setActiveTab] = useState<'sections' | 'vector'>('sections');
 
-  // 81 Sections State
+  // 88 Sections State
   const [sections, setSections] = useState<SectionMeta[]>([]);
   const [isLoadingSections, setIsLoadingSections] = useState(true);
-  const [selectedCourse, setSelectedCourse] = useState<'All' | 'Digital' | 'MBA'>('All');
+  const [selectedCourse, setSelectedCourse] = useState<'All' | 'Digital' | 'MBA' | 'COD'>('All');
   const [sectionSearch, setSectionSearch] = useState('');
   const [selectedSectionCategory, setSelectedSectionCategory] = useState<string>('All');
   const [activeSection, setActiveSection] = useState<SectionMeta | null>(null);
@@ -310,8 +310,10 @@ export function KnowledgeExplorer() {
   // Filter sections by course, search and category
   const filteredSections = sections.filter(sec => {
     const isMba = sec.id.startsWith('MBA_');
-    if (selectedCourse === 'Digital' && isMba) return false;
+    const isCod = sec.id.startsWith('COD_');
+    if (selectedCourse === 'Digital' && (isMba || isCod)) return false;
     if (selectedCourse === 'MBA' && !isMba) return false;
+    if (selectedCourse === 'COD' && !isCod) return false;
 
     const matchesQuery = !sectionSearch || 
       sec.title.toLowerCase().includes(sectionSearch.toLowerCase()) || 
@@ -324,8 +326,9 @@ export function KnowledgeExplorer() {
 
   const sectionCategoriesList = ['All', ...Array.from(new Set(sections.map(s => s.category)))];
 
-  const totalDigitalCount = sections.filter(s => !s.id.startsWith('MBA_')).length;
+  const totalDigitalCount = sections.filter(s => !s.id.startsWith('MBA_') && !s.id.startsWith('COD_')).length;
   const totalMbaCount = sections.filter(s => s.id.startsWith('MBA_')).length;
+  const totalCodCount = sections.filter(s => s.id.startsWith('COD_')).length;
 
   return (
     <div className="max-w-6xl mx-auto space-y-8 animate-fade-in pb-16">
@@ -428,6 +431,19 @@ export function KnowledgeExplorer() {
               <span>💼 {language === 'ar' ? 'ماجستير إدارة الأعمال MBA (3في1)' : 'MBA & Business Course'}</span>
               <span className="px-2 py-0.5 rounded-full text-[10px] font-black bg-black/15 dark:bg-white/20">
                 {totalMbaCount || 30}
+              </span>
+            </button>
+            <button
+              onClick={() => { setSelectedCourse('COD'); setSelectedSectionCategory('All'); }}
+              className={`px-4 py-2 rounded-xl text-xs font-black transition-all flex items-center gap-2 ${
+                selectedCourse === 'COD'
+                  ? 'bg-cyan-600 text-white shadow-sm'
+                  : 'text-slate-700 dark:text-slate-300 hover:bg-white/60 dark:hover:bg-white/10'
+              }`}
+            >
+              <span>🛒 {language === 'ar' ? 'التجارة الإلكترونية والدفع عند الاستلام (COD)' : 'COD E-commerce Series'}</span>
+              <span className="px-2 py-0.5 rounded-full text-[10px] font-black bg-black/15 dark:bg-white/20">
+                {totalCodCount || 7}
               </span>
             </button>
           </div>

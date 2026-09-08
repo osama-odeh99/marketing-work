@@ -41,12 +41,12 @@ function SocialRadarContent() {
             </span>
             <div>
               <h1 className="text-xl sm:text-2xl font-black text-slate-950 dark:text-white tracking-tight">
-                {language === 'ar' ? 'رادار السوشيال ميديا وتجسس المنافسين (Agent Reach)' : 'Social Radar & Competitor Intelligence'}
+                {language === 'ar' ? 'رادار تشريح حسابات السوشيال ميديا وريلزاتها (Social Media Dissection)' : 'Social Media & Reels Dissection'}
               </h1>
               <p className="text-xs text-slate-700 dark:text-slate-300 font-bold mt-0.5">
                 {language === 'ar'
-                  ? 'محرك فحص حي بدون اشتراكات مدفوعة: استكشف منافسيك في فلسطين، اسحب المنشورات والريلز، واكشف أسرار الانتشار.'
-                  : 'Live scraping without paid subscriptions: explore Palestine competitors, audit reels, and reverse-engineer virality.'}
+                  ? 'سحب حي مباشر: ادخل يوزرنيم أي حساب (شخصي، منافس، أو صانع محتوى) لسحب المتابعين الفعليين وآخر 10-15 ريلز وتشريح الخطافات والهندسة العكسية.'
+                  : 'Live scraping: enter any handle to fetch real followers, posts, and last 10-15 reels with hook reverse-engineering.'}
               </p>
             </div>
           </div>

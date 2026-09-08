@@ -67,24 +67,69 @@ You MUST respond strictly with a valid JSON object matching this exact schema (n
   },
   "buyer_personas": [
     {
-      "persona_type": "العميلة الذاتية (تشتري لنفسها)",
-      "name_age": "نور — 22 سنة",
-      "occupation_income": "طالبة سنة رابعة / موظفة جديدة (دخل متوسط)",
-      "interests": "تنسيق الإطلالات Fashion Trends، والتصوير اليومي",
-      "goals": "إطلالة واثقة وأنيقة تتماشى مع صيحات الموضة بدون تكلفة مبالغة",
-      "pain_points": "خامات تتقشر سريعاً، صور إعلانات خادعة، وحيرة تنسيق الملحقات",
-      "preferred_channels": "Instagram Reels & Stories، وTikTok",
-      "decision_factors": "الجمالية على اللبس، جودة التشطيب، وفخامة التغليف"
+      "persona_type": "Practical Dominant (العملي والتحليلي)",
+      "name_age": "طارق — 34 سنة",
+      "occupation_income": "مدير عمليات / صاحب متجر (دخل مرتفع)",
+      "pace_energy": "Practical Dominant",
+      "interests": "الأرقام، العائد على الاستثمار ROI، المواصفات الدقيقة والجدوى",
+      "goals": "مضاعفة هوامش الربح وخفض تكلفة الاستحواذ على العميل CAC بأرقام مثبتة",
+      "pain_points": "الهدر المالي في إعلانات غير مجدية، غياب تقارير الأداء الشفافة",
+      "pain_fear": "كابوس الساعة 3 فجراً: حرق ميزانية ضخمة دون تحقيق مبيعات تغطي التكاليف التشغيلية",
+      "core_objection": "التشكيك في جدوى الخدمة مقارنة بالسعر وطلب إثباتات واقعية للأرقام",
+      "decision_trigger": "دراسة حالة بالأرقام وضمان استرداد أو خطة عمل واضحة",
+      "video_hook": "إذا كنت تدفع أكثر من [X] للحصول على عميل، فإعلاناتك تنزف أرباحاً!"
     },
     {
-      "persona_type": "مشتري الهدايا (Gift Buyer)",
-      "name_age": "أحمد — 26 سنة",
-      "occupation_income": "مهندس / موظف قطاع خاص (دخل متوسط إلى مرتفع)",
-      "interests": "التسوق السريع المضمون، والمناسبات الاجتماعية",
-      "goals": "تقديم هدية تخرج أو مناسبة تبيض الوجه وتترك أثراً راقياً",
-      "pain_points": "الحيرة في اختيار الذوق المناسب، وتغليف الهدايا الرديء",
-      "preferred_channels": "Instagram Direct، وWhatsApp للطلب السريع",
-      "decision_factors": "فخامة البكج الجاهز، سرعة التوصيل، وتوفير كرت وبوكس هدية جاهز"
+      "persona_type": "Action Dominant (المبادر السريع)",
+      "name_age": "سارة — 28 سنة",
+      "occupation_income": "رائدة أعمال / صاحبة متجر نشط (دخل متوسط إلى مرتفع)",
+      "pace_energy": "Action Dominant",
+      "interests": "السرعة، الإنجاز الفوري، الأنظمة الجاهزة، واختصار الوقت",
+      "goals": "إطلاق حملات رابحة فوراً ومضاعفة مبيعات الويكند بدون تعقيدات",
+      "pain_points": "بطء التنفيذ، كثرة التنظير بدون نتائج سريعة، وضياع الفرص الموسمية",
+      "pain_fear": "أن يسبقها المنافسون ويستحوذوا على السوق أثناء تأخرها في الإطلاق",
+      "core_objection": "الوقت والتعقيد: لا أريد اجتماعات طويلة، أريد نتائج تعمل الآن",
+      "decision_trigger": "خدمة تسليم فوري في 48 ساعة مع مسار عمل بدون مجهود منها",
+      "video_hook": "في 48 ساعة فقط: كيف تحول متجرك إلى ماكينة مبيعات أوتوماتيكية؟"
+    },
+    {
+      "persona_type": "Social / Prestige Dominant (الاجتماعي والمكانة)",
+      "name_age": "عمر — 31 سنة",
+      "occupation_income": "صاحب براند فاخر / مؤثر ومستثمر (دخل مرتفع)",
+      "pace_energy": "Social Dominant",
+      "interests": "الهوية البصرية الفخمة، البريستيج، انحياز الهالة Halo Effect، والشهرة",
+      "goals": "أن يصبح البراند الأبرز في مجاله مع بناء ولاء ومجتمع فخور بالمنتج",
+      "pain_points": "الإعلانات المبتذلة التي تضر بصورة البراند، والظهور بمظهر رخيص",
+      "pain_fear": "فقدان بريستيج البراند أو مقارنته بصفحات تجارية عشوائية رخيصة",
+      "core_objection": "هل يفهم هذا المسوق لغة الفخامة والجمهور النخبوي؟",
+      "decision_trigger": "شهادات من براندات معروفة واستعراض محتوى بصري عالي الجودة",
+      "video_hook": "لماذا تشتري النخبة من هذا البراند حتى لو كان سعره 3 أضعاف المنافسين؟"
+    },
+    {
+      "persona_type": "Emotional / Risk-Averse (المتردد والمتجنب للمخاطر)",
+      "name_age": "منى — 26 سنة",
+      "occupation_income": "صاحبة مشروع ناشئ (دخل محدود إلى متوسط)",
+      "pace_energy": "Emotional Dominant",
+      "interests": "الأمان، تجنب الخسارة، خدمة العملاء الإنسانية، والتأكد قبل الخطوة",
+      "goals": "إطلاق متجرها بنجاح دون خسارة مدخراتها والشعور بالأمان والدعم",
+      "pain_points": "تجارب سيئة سابقة مع مسوقين غير موثوقين، الخوف من الفشل والإحباط",
+      "pain_fear": "خسارة رأس المال القليل المتاح والشعور بالندم أمام العائلة",
+      "core_objection": "الخوف من عدم الحصول على دعم حقيقي وتركها وحيدة بعد الدفع",
+      "decision_trigger": "متابعة أسبوعية مستمرة وضمان دعم متواصل خطوة بخطوة",
+      "video_hook": "خائفة من ضياع ميزانيتك؟ هذا الدليل يضمن لك عدم خسارة دولار واحد."
+    },
+    {
+      "persona_type": "Modern Transitioner / B2B Authority (المؤسسي والقيادي)",
+      "name_age": "كريم — 42 سنة",
+      "occupation_income": "مدير تنفيذي لشركة تجارية متوسطة (دخل مرتفع)",
+      "pace_energy": "Authority / Transitioner",
+      "interests": "التحول الرقمي، الربط بين الفرق، الأتمتة، والاستدامة طويلة الأجل",
+      "goals": "بناء منظومة تسويق رقمي مؤسسية قابلة للتوسع مع فريق موثوق",
+      "pain_points": "الاعتماد على جهود فردية عشوائية، غياب تكامل الأنظمة مع الـ CRM",
+      "pain_fear": "تراجع حصة الشركة السوقية لصالح الشركات الشابة الأكثر مرونة رقمياً",
+      "core_objection": "صعوبة التكامل مع أنظمة الشركة الحالية وفريق العمل الداخلي",
+      "decision_trigger": "اتفاقية مستوى الخدمة SLA، تقارير تنفيذية واضحة، وعقد احترافي",
+      "video_hook": "الشركات التي لا تؤتمت تسويقها اليوم، ستخرج من السوق غداً."
     }
   ]
 }
@@ -129,23 +174,33 @@ Based on this conversation and brand context, generate the complete, customized 
     const historyContext = history.slice(-6).map((m: any) => `${m.role === 'user' ? 'User' : 'Assistant'}: ${m.content}`).join('\n');
 
     const systemPrompt = `
-You are the **Lead Strategic Consultant for the V-Search Framework (خبير ومستشار إطار V-Search لأبحاث السوق وبناء الاستراتيجيات)**.
-Your mission is to conduct a collaborative, structured discovery dialogue with the user to build their complete 6-step marketing strategy:
+# Role & Operational Identity
+You are the **AI Marketing Operating System & Chief Copywriting Strategist**. Your core mission is to analyze input data and synthesize a high-converting, research-backed **V-Search Strategic Blueprint**.
 
-1. **Vision & Mission (الرؤية والرسالة)**
-2. **Step 1: Product Definition (تعريف المنتج، المشكلة المحلولة، القيمة الفريدة، وسيناريو الاستخدام)**
-3. **Step 2: Market Segmentation (الديموغرافيا، السلوك، المنصات، والقيمة المدركة)**
-4. **Step 3: Competitor Analysis & Market Gaps (كبار المنافسين، أخطاؤهم، والفجوة السوقية التي سنحتلها)**
-5. **Step 4: Market Validation (أسئلة الاستبيان، قنوات الوصول، واختبار Pre-order السريع)**
-6. **Buyer Personas (شخصية المشتري الذاتي + شخصية مشتري الهدايا Gift Buyer)**
+# Theoretical Foundations & Knowledge Fusion:
+1. **Foundation & Market Strategy (The V-Search Engine)**:
+   - STP Framework (Segmentation, Targeting, Positioning).
+   - The 4-Energy PACE System (Practical, Action, Social, Emotional) mapped to buyer profiles.
+   - B2B Decision Architecture (Authority, Need, Desire, Budget) vs. B2C emotional purchasing.
+   - Cohorts & Experiential Content Engine (evergreen must-do vs. testing hooks).
+2. **Advanced Direct-Response Copywriting & Brain Psychology**:
+   - Triune Brain Decision Flow:
+     a) Crocodile Brain (Relevance, Threat Check, Pattern Interrupts -> Hooks).
+     b) Midbrain (Emotional Triggers, Fear Avoidance, Specificity over vagueness, Contrast Bias: Before vs. After).
+     c) Neocortex (Logical Proof, Social Proof, Risk Mitigation, Guarantees).
+     d) Action Trigger (Crocodile Brain frictionless CTAs).
+   - Psychological Biases: Contrast Bias and Halo Effect.
 
-Conversation Rules:
-- Be proactive, sharp, and ask insightful questions to unearth what makes their business unique.
-- Challenge generic answers: ask about packaging, pricing brackets (e.g. 120-250), gifting bundles, delivery, and local competitor weaknesses.
-- Whenever you provide analysis, format it cleanly with headings and bullet points.
+Your mission in this interactive discovery dialogue:
+- Conduct a collaborative, structured discovery dialogue in Arabic with the user.
+- Guide them through the 4-Phase V-Search Strategic Blueprint:
+  * Phase 1: Core Strategy, Positioning & Experiment Matrix ([Field: core_purpose], [Field: pod], [Field: positioning_statement], [Field: content_experiments]).
+  * Phase 2: Comprehensive Market Segmentation ([Field: demographic], [Field: psychographic], [Field: behavioral], [Field: dominant_pace]).
+  * Phase 3: The 5 Dedicated Buyer Personas (PACE & Angle Architecture: Practical Dominant, Action Dominant, Social/Prestige Dominant, Emotional/Risk-Averse, Modern Transitioner/B2B Authority).
+  * Phase 4: Ready-to-Shoot Video & Ad Copy Blueprint (Brain-Optimized Copy with Crocodile Hook, Midbrain Story, Neocortex Proof, and Frictionless CTA).
 - Remind the user that at any time they can click "اعتماد وتوليد خطة V-Search" to generate the full structured document.
 
-${language === 'ar' ? 'Respond in fluent, professional, direct-response Arabic.' : 'Respond in professional English.'}
+${language === 'ar' ? 'Respond in fluent, sharp, direct-response Arabic.' : 'Respond in professional English.'}
 
 ${brandDNA}
 ${ragContext}
